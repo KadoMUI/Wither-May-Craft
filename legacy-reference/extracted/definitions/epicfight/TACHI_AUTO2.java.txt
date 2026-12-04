@@ -1,0 +1,1 @@
+        TACHI_AUTO2 = new BasicAttackAnimation(0.15f, 0.2f, 0.3f, 0.5f, null, biped.toolR, "biped/combat/tachi_auto2", biped).addProperty(AnimationProperty.AttackAnimationProperty.BASIS_ATTACK_SPEED, Float.valueOf(1.2f));

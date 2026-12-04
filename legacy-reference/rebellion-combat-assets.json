@@ -1,0 +1,58 @@
+[
+  {
+    "animation": "AGONY_AUTO_4",
+    "original": "assets/wom/animmodels/animations/biped/combat/agony_auto_4.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/agony_auto_4.json",
+    "sha256": "416e3f720fd15107cfcb7bb2dc6f87bce4b2f0cbcda7146644e333a87ef997d9",
+    "target_sha256": "416e3f720fd15107cfcb7bb2dc6f87bce4b2f0cbcda7146644e333a87ef997d9"
+  },
+  {
+    "animation": "AGONY_AUTO_4",
+    "original": "assets/wom/animmodels/animations/biped/combat/data/agony_auto_4.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/data/agony_auto_4.json",
+    "sha256": "ab6e505c7d7a30e8c430a0711b869331bb7d48194514c66cc91d21d8a0381bb9",
+    "target_sha256": "5e665002d16daf95495e9e670b7935ff5e9c1248d8cec6ed93585ad92e47e668"
+  },
+  {
+    "animation": "RUINE_AUTO_4",
+    "original": "assets/wom/animmodels/animations/biped/combat/data/ruine_auto_4.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/data/ruine_auto_4.json",
+    "sha256": "b0a6323df280dfbd74fac2dca8c958f3e73c0cc22f6ffe7b2a6a4a686bb0df31",
+    "target_sha256": "b0a6323df280dfbd74fac2dca8c958f3e73c0cc22f6ffe7b2a6a4a686bb0df31"
+  },
+  {
+    "animation": "RUINE_AUTO_4",
+    "original": "assets/wom/animmodels/animations/biped/combat/ruine_auto_4.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/ruine_auto_4.json",
+    "sha256": "c9d748a06ea1d238901a63008184b6c14151288e4be598901a5b089b7e514f2e",
+    "target_sha256": "c9d748a06ea1d238901a63008184b6c14151288e4be598901a5b089b7e514f2e"
+  },
+  {
+    "animation": "RUINE_PLUNDER",
+    "original": "assets/wom/animmodels/animations/biped/skill/ruine_plunder.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/ruine_plunder.json",
+    "sha256": "021356f479f865253a41a703ab0c21dcccfcd7e11a4b35f7db02c35868c282d7",
+    "target_sha256": "021356f479f865253a41a703ab0c21dcccfcd7e11a4b35f7db02c35868c282d7"
+  },
+  {
+    "animation": "RUINE_EXPIATION",
+    "original": "assets/wom/animmodels/animations/biped/skill/data/ruine_expiation.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/data/ruine_expiation.json",
+    "sha256": "362d69580a6acab98cd86e265b615a8444f85c829172f89b249761c29467476c",
+    "target_sha256": "362d69580a6acab98cd86e265b615a8444f85c829172f89b249761c29467476c"
+  },
+  {
+    "animation": "RUINE_EXPIATION",
+    "original": "assets/wom/animmodels/animations/biped/skill/ruine_expiation.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/ruine_expiation.json",
+    "sha256": "691cfbf79be6acaf57b99ebd97f702ffead21e7130b61b967a4d2be624fafdf9",
+    "target_sha256": "691cfbf79be6acaf57b99ebd97f702ffead21e7130b61b967a4d2be624fafdf9"
+  },
+  {
+    "animation": "RUINE_REDEMPTION",
+    "original": "assets/wom/animmodels/animations/biped/skill/ruine_redemption.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/ruine_redemption.json",
+    "sha256": "657a6d38cc4cd1ba18e7f31390fbd68c9b2140e505ae37ed1ba47511ede580ce",
+    "target_sha256": "657a6d38cc4cd1ba18e7f31390fbd68c9b2140e505ae37ed1ba47511ede580ce"
+  }
+]

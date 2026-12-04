@@ -1,0 +1,7 @@
+{
+  "source": "assets/occ/models/item/custom/forceedge.mtl",
+  "original_sha256": "374066bd50119a90f4419e41e6fe7ee3594d68a6c17087a907808aa050923cec",
+  "target": "src/main/resources/assets/wmc/models/item/custom/forceedge.mtl",
+  "target_sha256": "ab9feffabaef4d46a3803128c4061608b45a6f6a7a356d32c9bf85cdf102e57e",
+  "change": "Explicit map_Kd forge:white on both materials. Forge 1.18 resolves null diffuse maps to forge:white; Forge 1.20 resolves null to missingno. Original colors and UVs unchanged."
+}

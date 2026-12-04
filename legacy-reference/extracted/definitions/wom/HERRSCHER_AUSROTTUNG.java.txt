@@ -1,0 +1,14 @@
+        HERRSCHER_AUSROTTUNG = new BasicMultipleAttackAnimation(0.05f, "biped/combat/herrscher_ausrottung", (Armature)biped, new AttackAnimation.Phase(0.0f, 0.15f, 0.3f, 0.35f, 0.35f, biped.toolR, null), new AttackAnimation.Phase(0.35f, 0.45f, 0.6f, 0.65f, 0.65f, biped.toolR, null), new AttackAnimation.Phase(0.65f, 0.85f, 1.0f, 1.0f, Float.MAX_VALUE, biped.toolR, null)).addProperty(AnimationProperty.AttackPhaseProperty.DAMAGE_MODIFIER, ValueModifier.multiplier((float)0.8f)).addProperty(AnimationProperty.AttackPhaseProperty.DAMAGE_MODIFIER, (Object)ValueModifier.multiplier((float)0.8f), 1).addProperty(AnimationProperty.AttackPhaseProperty.DAMAGE_MODIFIER, (Object)ValueModifier.multiplier((float)0.8f), 2).addProperty(AnimationProperty.AttackPhaseProperty.IMPACT_MODIFIER, (Object)ValueModifier.multiplier((float)1.5f)).addProperty(AnimationProperty.AttackPhaseProperty.IMPACT_MODIFIER, (Object)ValueModifier.multiplier((float)4.0f), 1).addProperty(AnimationProperty.AttackPhaseProperty.IMPACT_MODIFIER, (Object)ValueModifier.multiplier((float)2.0f), 2).addProperty(AnimationProperty.AttackPhaseProperty.STUN_TYPE, (Object)StunType.FALL).addProperty(AnimationProperty.AttackPhaseProperty.STUN_TYPE, (Object)StunType.HOLD, 1).addProperty(AnimationProperty.AttackPhaseProperty.STUN_TYPE, (Object)StunType.NONE, 2).addProperty(AnimationProperty.AttackAnimationProperty.BASIS_ATTACK_SPEED, (Object)Float.valueOf(1.4f)).addProperty(AnimationProperty.ActionAnimationProperty.CANCELABLE_MOVE, (Object)false).addProperty(AnimationProperty.ActionAnimationProperty.MOVE_VERTICAL, (Object)true).addProperty(AnimationProperty.ActionAnimationProperty.NO_GRAVITY_TIME, (Object)TimePairList.create((float[])new float[]{0.0f, 1.0f})).addProperty(AnimationProperty.StaticAnimationProperty.PLAY_SPEED_MODIFIER, (self, entitypatch, speed, elapsedTime) -> {
+            if (elapsedTime >= 1.15f && elapsedTime < 1.5f) {
+                float dpx = (float)((LivingEntity)entitypatch.getOriginal()).m_20185_();
+                float dpy = (float)((LivingEntity)entitypatch.getOriginal()).m_20186_();
+                float dpz = (float)((LivingEntity)entitypatch.getOriginal()).m_20189_();
+                BlockState block = ((LivingEntity)entitypatch.getOriginal()).f_19853_.m_8055_(new BlockPos(new Vec3((double)dpx, (double)dpy, (double)dpz)));
+                while ((block.m_60734_() instanceof BushBlock || block.m_60795_()) && !block.m_60713_(Blocks.f_50626_)) {
+                    block = ((LivingEntity)entitypatch.getOriginal()).f_19853_.m_8055_(new BlockPos(new Vec3((double)dpx, (double)(dpy -= 1.0f), (double)dpz)));
+                }
+                float distanceToGround = (float)Math.max(Math.abs(((LivingEntity)entitypatch.getOriginal()).m_20186_() - (double)dpy) - 1.0, 0.0);
+                return 1.0f - (1.0f / (-distanceToGround - 1.0f) + 1.0f);
+            }
+            return 1.0f;
+        });

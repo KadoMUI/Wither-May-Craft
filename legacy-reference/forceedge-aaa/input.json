@@ -1,0 +1,22 @@
+{
+  "authorization": "Use AAA Particles to remove ACG dependency; recreate Force Edge effect as close as possible. Combat behavior stays on the exact-port track.",
+  "acg_input": {
+    "filename": "epicacg-18.5.21.3.fix3.jar",
+    "sha256": "8dff036d5f45714f6903e8dee390fa02b5cfab808ee1d665df6b65b8ce4f14b4"
+  },
+  "aaa_target": {
+    "filename": "aaa_particles-forge-1.20.1-2.2.3.jar",
+    "version": "2.2.3",
+    "coordinate": "maven.modrinth:aaa-particles:forge-1.20.1-2.2.3",
+    "sha256": "2d9e540e61feb5b7795c77014662f1556c73aee063391f1b0297ad60e62424fc",
+    "side": "CLIENT",
+    "url": "https://modrinth.com/mod/aaa-particles/version/9cBh3Vh8"
+  },
+  "exporter": {
+    "repository": "https://github.com/effekseer/Effekseer",
+    "tag": "1803",
+    "commit": "3ec538cad7d7e089da25516f993e9d27388a4a49",
+    "runtime_format": 1810,
+    "effect_sha256": "019206c2fdbbad152f2ec7c77f7e4acb492ce619192eda8c2a3075d4113aaac8"
+  }
+}

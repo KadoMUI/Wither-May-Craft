@@ -1,0 +1,13 @@
+{
+  "wom_sha256": "9dc14661ab2604dfc68c233b928519ed111aa0eda26d2b45627a2a858cff4e4c",
+  "skin_sha256": "5be8be31440e2cb0076e3e66a3ff4bc1c398a9d39a45a573b78a3288a6c75fe1",
+  "native_base_slots": [
+    "NAPOLEON_AUTO_1",
+    "NAPOLEON_AUTO_2",
+    "NAPOLEON_AUTO_3",
+    "NAPOLEON_AUTO_4",
+    "NAPOLEON_AUSTERLITZ",
+    "NAPOLEON_WATERLOW"
+  ],
+  "npc_scope": "Native six base attack slots; player-only bullet charge, reload, overload and Verdun skill containers are not NPC-adapted."
+}

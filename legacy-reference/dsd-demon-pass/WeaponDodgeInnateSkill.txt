@@ -1,0 +1,380 @@
+Compiled from "WeaponDodgeInnateSkill.java"
+public abstract class com.hm.efn.skill.WeaponDodgeInnateSkill extends com.hm.efn.skill.EFNWeaponInnateBase {
+  private static final java.util.UUID DODGE_CAST_UUID;
+
+  private static final int DODGE_CAST_PRIORITY;
+
+  protected com.hm.efn.skill.WeaponDodgeInnateSkill(com.p1nero.invincible.skill.ComboBasicAttack$Builder);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #34                 // Method com/hm/efn/skill/EFNWeaponInnateBase."<init>":(Lcom/p1nero/invincible/skill/ComboBasicAttack$Builder;)V
+       5: return
+
+  public abstract com.hm.efn.skill.dodge.WeaponDodgeSkill getDodgeSkill();
+
+  public boolean ownsDodge(yesman.epicfight.skill.SkillContainer);
+    Code:
+       0: aload_1
+       1: ifnull        29
+       4: aload_1
+       5: invokevirtual #48                 // Method yesman/epicfight/skill/SkillContainer.getSlot:()Lyesman/epicfight/skill/SkillSlot;
+       8: getstatic     #54                 // Field yesman/epicfight/skill/SkillSlots.WEAPON_INNATE:Lyesman/epicfight/skill/SkillSlots;
+      11: if_acmpne     29
+      14: aload_1
+      15: invokevirtual #58                 // Method yesman/epicfight/skill/SkillContainer.getSkill:()Lyesman/epicfight/skill/Skill;
+      18: aload_0
+      19: if_acmpne     29
+      22: aload_0
+      23: invokevirtual #60                 // Method getDodgeSkill:()Lcom/hm/efn/skill/dodge/WeaponDodgeSkill;
+      26: ifnonnull     31
+      29: iconst_0
+      30: ireturn
+      31: aload_1
+      32: invokevirtual #64                 // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+      35: invokevirtual #70                 // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      38: checkcast     #72                 // class net/minecraft/world/entity/player/Player
+      41: invokevirtual #76                 // Method net/minecraft/world/entity/player/Player.m_21205_:()Lnet/minecraft/world/item/ItemStack;
+      44: astore_2
+      45: aload_2
+      46: invokestatic  #82                 // Method yesman/epicfight/world/capabilities/EpicFightCapabilities.getItemStackCapability:(Lnet/minecraft/world/item/ItemStack;)Lyesman/epicfight/world/capabilities/item/CapabilityItem;
+      49: astore_3
+      50: aload_3
+      51: ifnull        71
+      54: aload_3
+      55: aload_1
+      56: invokevirtual #64                 // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+      59: aload_2
+      60: invokevirtual #88                 // Method yesman/epicfight/world/capabilities/item/CapabilityItem.getInnateSkill:(Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;Lnet/minecraft/world/item/ItemStack;)Lyesman/epicfight/skill/Skill;
+      63: aload_0
+      64: if_acmpne     71
+      67: iconst_1
+      68: goto          72
+      71: iconst_0
+      72: ireturn
+
+  public static boolean isDodgeCast(yesman.epicfight.world.entity.eventlistener.SkillCastEvent);
+    Code:
+       0: aload_0
+       1: invokevirtual #104                // Method yesman/epicfight/world/entity/eventlistener/SkillCastEvent.getSkillContainer:()Lyesman/epicfight/skill/SkillContainer;
+       4: invokevirtual #58                 // Method yesman/epicfight/skill/SkillContainer.getSkill:()Lyesman/epicfight/skill/Skill;
+       7: ifnull        78
+      10: aload_0
+      11: invokevirtual #104                // Method yesman/epicfight/world/entity/eventlistener/SkillCastEvent.getSkillContainer:()Lyesman/epicfight/skill/SkillContainer;
+      14: invokevirtual #58                 // Method yesman/epicfight/skill/SkillContainer.getSkill:()Lyesman/epicfight/skill/Skill;
+      17: invokevirtual #108                // Method yesman/epicfight/skill/Skill.getCategory:()Lyesman/epicfight/skill/SkillCategory;
+      20: getstatic     #114                // Field yesman/epicfight/skill/SkillCategories.DODGE:Lyesman/epicfight/skill/SkillCategories;
+      23: if_acmpeq     74
+      26: aload_0
+      27: invokevirtual #104                // Method yesman/epicfight/world/entity/eventlistener/SkillCastEvent.getSkillContainer:()Lyesman/epicfight/skill/SkillContainer;
+      30: invokevirtual #58                 // Method yesman/epicfight/skill/SkillContainer.getSkill:()Lyesman/epicfight/skill/Skill;
+      33: astore_2
+      34: aload_2
+      35: instanceof    #2                  // class com/hm/efn/skill/WeaponDodgeInnateSkill
+      38: ifeq          78
+      41: aload_2
+      42: checkcast     #2                  // class com/hm/efn/skill/WeaponDodgeInnateSkill
+      45: astore_1
+      46: aload_1
+      47: aload_0
+      48: invokevirtual #104                // Method yesman/epicfight/world/entity/eventlistener/SkillCastEvent.getSkillContainer:()Lyesman/epicfight/skill/SkillContainer;
+      51: invokevirtual #116                // Method ownsDodge:(Lyesman/epicfight/skill/SkillContainer;)Z
+      54: ifeq          78
+      57: aload_1
+      58: invokevirtual #60                 // Method getDodgeSkill:()Lcom/hm/efn/skill/dodge/WeaponDodgeSkill;
+      61: aload_0
+      62: invokevirtual #120                // Method yesman/epicfight/world/entity/eventlistener/SkillCastEvent.getArguments:()Lnet/minecraft/network/FriendlyByteBuf;
+      65: invokestatic  #126                // Method com/hm/efn/skill/dodge/WeaponDodgeRequest.read:(Lnet/minecraft/network/FriendlyByteBuf;)Lcom/hm/efn/skill/dodge/WeaponDodgeRequest;
+      68: invokevirtual #132                // Method com/hm/efn/skill/dodge/WeaponDodgeSkill.isValidRequest:(Lcom/hm/efn/skill/dodge/WeaponDodgeRequest;)Z
+      71: ifeq          78
+      74: iconst_1
+      75: goto          79
+      78: iconst_0
+      79: ireturn
+
+  public yesman.epicfight.world.entity.eventlistener.SkillCastEvent sendDodgeRequest(yesman.epicfight.skill.SkillContainer, yesman.epicfight.client.events.engine.ControlEngine);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #116                // Method ownsDodge:(Lyesman/epicfight/skill/SkillContainer;)Z
+       5: ifeq          23
+       8: aload_0
+       9: invokevirtual #60                 // Method getDodgeSkill:()Lcom/hm/efn/skill/dodge/WeaponDodgeSkill;
+      12: aload_1
+      13: aconst_null
+      14: invokevirtual #145                // Method com/hm/efn/skill/dodge/WeaponDodgeSkill.getExecutionPacket:(Lyesman/epicfight/skill/SkillContainer;Lnet/minecraft/network/FriendlyByteBuf;)Ljava/lang/Object;
+      17: checkcast     #147                // class yesman/epicfight/network/client/CPSkillRequest
+      20: goto          24
+      23: aconst_null
+      24: astore_3
+      25: new           #100                // class yesman/epicfight/world/entity/eventlistener/SkillCastEvent
+      28: dup
+      29: aload_1
+      30: invokevirtual #64                 // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+      33: aload_1
+      34: aload_3
+      35: ifnonnull     42
+      38: aconst_null
+      39: goto          46
+      42: aload_3
+      43: invokevirtual #152                // Method yesman/epicfight/network/client/CPSkillRequest.getBuffer:()Lnet/minecraft/network/FriendlyByteBuf;
+      46: invokespecial #157                // Method yesman/epicfight/world/entity/eventlistener/SkillCastEvent."<init>":(Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;Lyesman/epicfight/skill/SkillContainer;Lnet/minecraft/network/FriendlyByteBuf;)V
+      49: astore        4
+      51: aload_3
+      52: ifnonnull     64
+      55: aload         4
+      57: iconst_1
+      58: invokevirtual #161                // Method yesman/epicfight/world/entity/eventlistener/SkillCastEvent.setCanceled:(Z)V
+      61: goto          93
+      64: aload_1
+      65: aload_1
+      66: invokevirtual #64                 // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+      69: aload         4
+      71: invokevirtual #165                // Method yesman/epicfight/skill/SkillContainer.canUse:(Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;Lyesman/epicfight/world/entity/eventlistener/SkillCastEvent;)Z
+      74: ifeq          85
+      77: aload_2
+      78: aload_3
+      79: invokevirtual #169                // Method yesman/epicfight/client/events/engine/ControlEngine.addPacketToSend:(Ljava/lang/Object;)V
+      82: goto          93
+      85: aload_0
+      86: invokevirtual #60                 // Method getDodgeSkill:()Lcom/hm/efn/skill/dodge/WeaponDodgeSkill;
+      89: aload_1
+      90: invokevirtual #173                // Method com/hm/efn/skill/dodge/WeaponDodgeSkill.validationFeedback:(Lyesman/epicfight/skill/SkillContainer;)V
+      93: aload         4
+      95: areturn
+
+  public void onInitiate(yesman.epicfight.skill.SkillContainer);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #180                // Method com/hm/efn/skill/EFNWeaponInnateBase.onInitiate:(Lyesman/epicfight/skill/SkillContainer;)V
+       5: aload_1
+       6: invokevirtual #64                 // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+       9: invokevirtual #184                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getEventListener:()Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener;
+      12: getstatic     #188                // Field yesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType.SKILL_CAST_EVENT:Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;
+      15: getstatic     #190                // Field DODGE_CAST_UUID:Ljava/util/UUID;
+      18: aload_0
+      19: aload_1
+      20: invokedynamic #209,  0            // InvokeDynamic #0:accept:(Lcom/hm/efn/skill/WeaponDodgeInnateSkill;Lyesman/epicfight/skill/SkillContainer;)Ljava/util/function/Consumer;
+      25: sipush        1000
+      28: invokevirtual #213                // Method yesman/epicfight/world/entity/eventlistener/PlayerEventListener.addEventListener:(Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;Ljava/util/UUID;Ljava/util/function/Consumer;I)V
+      31: return
+
+  public boolean resourcePredicate(yesman.epicfight.world.capabilities.entitypatch.player.PlayerPatch<?>, yesman.epicfight.world.entity.eventlistener.SkillCastEvent);
+    Code:
+       0: aload_2
+       1: invokevirtual #120                // Method yesman/epicfight/world/entity/eventlistener/SkillCastEvent.getArguments:()Lnet/minecraft/network/FriendlyByteBuf;
+       4: invokestatic  #219                // Method com/hm/efn/skill/dodge/WeaponDodgeRequest.isDodgeRequest:(Lnet/minecraft/network/FriendlyByteBuf;)Z
+       7: ifeq          47
+      10: aload_0
+      11: invokevirtual #60                 // Method getDodgeSkill:()Lcom/hm/efn/skill/dodge/WeaponDodgeSkill;
+      14: astore_3
+      15: aload_3
+      16: ifnull        45
+      19: aload_1
+      20: aload_0
+      21: aload_3
+      22: invokevirtual #223                // Method com/hm/efn/skill/dodge/WeaponDodgeSkill.getResourceType:()Lyesman/epicfight/skill/Skill$Resource;
+      25: aload_3
+      26: aload_1
+      27: invokevirtual #227                // Method com/hm/efn/skill/dodge/WeaponDodgeSkill.getDefaultConsumptionAmount:(Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;)F
+      30: iconst_0
+      31: aload_2
+      32: invokevirtual #120                // Method yesman/epicfight/world/entity/eventlistener/SkillCastEvent.getArguments:()Lnet/minecraft/network/FriendlyByteBuf;
+      35: invokevirtual #231                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.consumeForSkill:(Lyesman/epicfight/skill/Skill;Lyesman/epicfight/skill/Skill$Resource;FZLnet/minecraft/network/FriendlyByteBuf;)Z
+      38: ifeq          45
+      41: iconst_1
+      42: goto          46
+      45: iconst_0
+      46: ireturn
+      47: aload_0
+      48: aload_1
+      49: aload_2
+      50: invokespecial #233                // Method com/hm/efn/skill/EFNWeaponInnateBase.resourcePredicate:(Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;Lyesman/epicfight/world/entity/eventlistener/SkillCastEvent;)Z
+      53: ireturn
+
+  public void executeOnServer(yesman.epicfight.skill.SkillContainer, net.minecraft.network.FriendlyByteBuf);
+    Code:
+       0: aload_2
+       1: invokestatic  #219                // Method com/hm/efn/skill/dodge/WeaponDodgeRequest.isDodgeRequest:(Lnet/minecraft/network/FriendlyByteBuf;)Z
+       4: ifeq          55
+       7: aload_0
+       8: aload_1
+       9: invokevirtual #116                // Method ownsDodge:(Lyesman/epicfight/skill/SkillContainer;)Z
+      12: ifeq          54
+      15: aload_0
+      16: invokevirtual #60                 // Method getDodgeSkill:()Lcom/hm/efn/skill/dodge/WeaponDodgeSkill;
+      19: aload_2
+      20: invokestatic  #126                // Method com/hm/efn/skill/dodge/WeaponDodgeRequest.read:(Lnet/minecraft/network/FriendlyByteBuf;)Lcom/hm/efn/skill/dodge/WeaponDodgeRequest;
+      23: invokevirtual #132                // Method com/hm/efn/skill/dodge/WeaponDodgeSkill.isValidRequest:(Lcom/hm/efn/skill/dodge/WeaponDodgeRequest;)Z
+      26: ifeq          54
+      29: aload_0
+      30: invokevirtual #60                 // Method getDodgeSkill:()Lcom/hm/efn/skill/dodge/WeaponDodgeSkill;
+      33: aload_1
+      34: invokevirtual #243                // Method com/hm/efn/skill/dodge/WeaponDodgeSkill.canExecute:(Lyesman/epicfight/skill/SkillContainer;)Z
+      37: ifeq          54
+      40: aload_0
+      41: invokevirtual #60                 // Method getDodgeSkill:()Lcom/hm/efn/skill/dodge/WeaponDodgeSkill;
+      44: aload_1
+      45: aload_2
+      46: invokevirtual #245                // Method com/hm/efn/skill/dodge/WeaponDodgeSkill.executeOnServer:(Lyesman/epicfight/skill/SkillContainer;Lnet/minecraft/network/FriendlyByteBuf;)V
+      49: aload_0
+      50: aload_1
+      51: invokevirtual #248                // Method onWeaponDodgeExecuted:(Lyesman/epicfight/skill/SkillContainer;)V
+      54: return
+      55: aload_0
+      56: aload_1
+      57: aload_2
+      58: invokespecial #249                // Method com/hm/efn/skill/EFNWeaponInnateBase.executeOnServer:(Lyesman/epicfight/skill/SkillContainer;Lnet/minecraft/network/FriendlyByteBuf;)V
+      61: return
+
+  protected void onWeaponDodgeExecuted(yesman.epicfight.skill.SkillContainer);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #254                // Method resetCombo:(Lyesman/epicfight/skill/SkillContainer;)V
+       5: return
+
+  public void updateContainer(yesman.epicfight.skill.SkillContainer);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #257                // Method com/hm/efn/skill/EFNWeaponInnateBase.updateContainer:(Lyesman/epicfight/skill/SkillContainer;)V
+       5: aload_0
+       6: invokevirtual #60                 // Method getDodgeSkill:()Lcom/hm/efn/skill/dodge/WeaponDodgeSkill;
+       9: ifnull        20
+      12: aload_0
+      13: invokevirtual #60                 // Method getDodgeSkill:()Lcom/hm/efn/skill/dodge/WeaponDodgeSkill;
+      16: aload_1
+      17: invokevirtual #260                // Method com/hm/efn/skill/dodge/WeaponDodgeSkill.updateDodgeState:(Lyesman/epicfight/skill/SkillContainer;)V
+      20: return
+
+  public void onRemoved(yesman.epicfight.skill.SkillContainer);
+    Code:
+       0: aload_1
+       1: invokevirtual #64                 // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+       4: invokevirtual #184                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getEventListener:()Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener;
+       7: getstatic     #188                // Field yesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType.SKILL_CAST_EVENT:Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;
+      10: getstatic     #190                // Field DODGE_CAST_UUID:Ljava/util/UUID;
+      13: sipush        1000
+      16: invokevirtual #265                // Method yesman/epicfight/world/entity/eventlistener/PlayerEventListener.removeListener:(Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;Ljava/util/UUID;I)V
+      19: aload_0
+      20: aload_1
+      21: invokespecial #267                // Method com/hm/efn/skill/EFNWeaponInnateBase.onRemoved:(Lyesman/epicfight/skill/SkillContainer;)V
+      24: return
+
+  private void lambda$onInitiate$0(yesman.epicfight.skill.SkillContainer, yesman.epicfight.world.entity.eventlistener.SkillCastEvent);
+    Code:
+       0: aload_2
+       1: invokevirtual #104                // Method yesman/epicfight/world/entity/eventlistener/SkillCastEvent.getSkillContainer:()Lyesman/epicfight/skill/SkillContainer;
+       4: aload_1
+       5: if_acmpne     210
+       8: aload_2
+       9: invokevirtual #120                // Method yesman/epicfight/world/entity/eventlistener/SkillCastEvent.getArguments:()Lnet/minecraft/network/FriendlyByteBuf;
+      12: invokestatic  #219                // Method com/hm/efn/skill/dodge/WeaponDodgeRequest.isDodgeRequest:(Lnet/minecraft/network/FriendlyByteBuf;)Z
+      15: ifeq          210
+      18: aload_0
+      19: aload_1
+      20: invokevirtual #116                // Method ownsDodge:(Lyesman/epicfight/skill/SkillContainer;)Z
+      23: ifeq          47
+      26: aload_0
+      27: invokevirtual #60                 // Method getDodgeSkill:()Lcom/hm/efn/skill/dodge/WeaponDodgeSkill;
+      30: aload_2
+      31: invokevirtual #120                // Method yesman/epicfight/world/entity/eventlistener/SkillCastEvent.getArguments:()Lnet/minecraft/network/FriendlyByteBuf;
+      34: invokestatic  #126                // Method com/hm/efn/skill/dodge/WeaponDodgeRequest.read:(Lnet/minecraft/network/FriendlyByteBuf;)Lcom/hm/efn/skill/dodge/WeaponDodgeRequest;
+      37: invokevirtual #132                // Method com/hm/efn/skill/dodge/WeaponDodgeSkill.isValidRequest:(Lcom/hm/efn/skill/dodge/WeaponDodgeRequest;)Z
+      40: ifeq          47
+      43: iconst_1
+      44: goto          48
+      47: iconst_0
+      48: istore_3
+      49: aload_2
+      50: iload_3
+      51: ifeq          167
+      54: aload_1
+      55: invokevirtual #271                // Method yesman/epicfight/skill/SkillContainer.isDisabled:()Z
+      58: ifne          167
+      61: aload_0
+      62: aload_1
+      63: invokevirtual #272                // Method canExecute:(Lyesman/epicfight/skill/SkillContainer;)Z
+      66: ifeq          167
+      69: aload_1
+      70: invokevirtual #64                 // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+      73: invokevirtual #70                 // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      76: checkcast     #72                 // class net/minecraft/world/entity/player/Player
+      79: invokevirtual #275                // Method net/minecraft/world/entity/player/Player.m_6084_:()Z
+      82: ifeq          167
+      85: aload_1
+      86: invokevirtual #64                 // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+      89: invokevirtual #70                 // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      92: checkcast     #72                 // class net/minecraft/world/entity/player/Player
+      95: invokevirtual #278                // Method net/minecraft/world/entity/player/Player.m_5833_:()Z
+      98: ifne          167
+     101: aload_1
+     102: invokevirtual #64                 // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+     105: invokevirtual #70                 // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     108: checkcast     #72                 // class net/minecraft/world/entity/player/Player
+     111: invokevirtual #282                // Method net/minecraft/world/entity/player/Player.m_150110_:()Lnet/minecraft/world/entity/player/Abilities;
+     114: getfield      #288                // Field net/minecraft/world/entity/player/Abilities.f_35935_:Z
+     117: ifne          167
+     120: aload_1
+     121: invokevirtual #64                 // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+     124: invokevirtual #70                 // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     127: checkcast     #72                 // class net/minecraft/world/entity/player/Player
+     130: invokevirtual #291                // Method net/minecraft/world/entity/player/Player.m_20202_:()Lnet/minecraft/world/entity/Entity;
+     133: ifnonnull     167
+     136: aload_1
+     137: invokevirtual #64                 // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+     140: invokevirtual #70                 // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     143: checkcast     #72                 // class net/minecraft/world/entity/player/Player
+     146: invokevirtual #294                // Method net/minecraft/world/entity/player/Player.m_6147_:()Z
+     149: ifne          167
+     152: aload_0
+     153: invokevirtual #60                 // Method getDodgeSkill:()Lcom/hm/efn/skill/dodge/WeaponDodgeSkill;
+     156: aload_1
+     157: invokevirtual #243                // Method com/hm/efn/skill/dodge/WeaponDodgeSkill.canExecute:(Lyesman/epicfight/skill/SkillContainer;)Z
+     160: ifeq          167
+     163: iconst_1
+     164: goto          168
+     167: iconst_0
+     168: invokevirtual #297                // Method yesman/epicfight/world/entity/eventlistener/SkillCastEvent.setSkillExecutable:(Z)V
+     171: aload_2
+     172: iload_3
+     173: ifeq          194
+     176: aload_0
+     177: invokevirtual #60                 // Method getDodgeSkill:()Lcom/hm/efn/skill/dodge/WeaponDodgeSkill;
+     180: aload_1
+     181: invokevirtual #64                 // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+     184: invokevirtual #301                // Method com/hm/efn/skill/dodge/WeaponDodgeSkill.isExecutableState:(Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;)Z
+     187: ifeq          194
+     190: iconst_1
+     191: goto          195
+     194: iconst_0
+     195: invokevirtual #304                // Method yesman/epicfight/world/entity/eventlistener/SkillCastEvent.setStateExecutable:(Z)V
+     198: iload_3
+     199: ifne          207
+     202: aload_2
+     203: iconst_1
+     204: invokevirtual #161                // Method yesman/epicfight/world/entity/eventlistener/SkillCastEvent.setCanceled:(Z)V
+     207: goto          236
+     210: aload_2
+     211: invokevirtual #104                // Method yesman/epicfight/world/entity/eventlistener/SkillCastEvent.getSkillContainer:()Lyesman/epicfight/skill/SkillContainer;
+     214: invokevirtual #48                 // Method yesman/epicfight/skill/SkillContainer.getSlot:()Lyesman/epicfight/skill/SkillSlot;
+     217: getstatic     #306                // Field yesman/epicfight/skill/SkillSlots.DODGE:Lyesman/epicfight/skill/SkillSlots;
+     220: if_acmpne     236
+     223: aload_0
+     224: aload_1
+     225: invokevirtual #116                // Method ownsDodge:(Lyesman/epicfight/skill/SkillContainer;)Z
+     228: ifeq          236
+     231: aload_2
+     232: iconst_1
+     233: invokevirtual #161                // Method yesman/epicfight/world/entity/eventlistener/SkillCastEvent.setCanceled:(Z)V
+     236: return
+
+  static {};
+    Code:
+       0: ldc_w         #311                // String 613f45e9-f951-4db5-af04-4fe244be8fa9
+       3: invokestatic  #317                // Method java/util/UUID.fromString:(Ljava/lang/String;)Ljava/util/UUID;
+       6: putstatic     #190                // Field DODGE_CAST_UUID:Ljava/util/UUID;
+       9: return
+}

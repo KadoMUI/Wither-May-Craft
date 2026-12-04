@@ -1,0 +1,245 @@
+{
+  "legacy_ground_slam": {
+    "category": "master",
+    "subtitle": "sfx.ground_slam",
+    "sounds": [
+      {
+        "name": "wmc:legacy/ground_slam",
+        "stream": true,
+        "attenuation_distance": 100
+      }
+    ]
+  },
+  "legacy_solar_hit": {
+    "category": "master",
+    "subtitle": "sfx.solar_hit",
+    "sounds": [
+      {
+        "name": "wmc:legacy/sfx/solar_hit",
+        "stream": true
+      }
+    ]
+  },
+  "vergil_1": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "wmc:vergilauto1",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_2": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "wmc:vergilauto2",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_rapid": {
+    "category": "master",
+    "subtitle": "subtitles.vergil_rapid",
+    "sounds": [
+      {
+        "name": "wmc:vergilrapid",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_breaker": {
+    "category": "master",
+    "subtitle": "subtitles.vergil_breaker",
+    "sounds": [
+      {
+        "name": "wmc:vergilbreaker",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_stinger": {
+    "category": "master",
+    "subtitle": "subtitles.vergil_stinger",
+    "sounds": [
+      {
+        "name": "wmc:vergilstinger",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_finish": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "wmc:vergiliadio",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_taunt": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "wmc:vergiltaunt",
+        "stream": false
+      }
+    ]
+  },
+  "cutsfx": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "wmc:cutsfx",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_death": {
+    "category": "master",
+    "subtitle": "subtitles.vergil_death",
+    "sounds": [
+      {
+        "name": "wmc:vergildeath",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_hurt1": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "wmc:vergilhurt1",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_hurt2": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "wmc:vergilhurt2",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_hurt3": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "wmc:vergilhurt3",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_hurt4": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "wmc:vergilhurt4",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_cut2": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "wmc:vergiljc2",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_cut3": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "wmc:vergiljc3",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_cut1": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "wmc:vergiljc1",
+        "stream": false
+      }
+    ]
+  },
+  "vergiltheme": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "wmc:vergiltheme",
+        "stream": false
+      }
+    ]
+  },
+  "music.taste_the_blood_evolved": {
+    "sounds": [
+      {
+        "name": "wmc:music/taste_the_blood_evolved",
+        "stream": true
+      }
+    ]
+  },
+  "music.taste_the_blood": {
+    "sounds": [
+      {
+        "name": "wmc:music/taste_the_blood",
+        "stream": true
+      }
+    ]
+  },
+  "music.subhuman": {
+    "sounds": [
+      {
+        "name": "wmc:music/subhuman",
+        "stream": true
+      }
+    ]
+  },
+  "music.bury_the_light": {
+    "sounds": [
+      {
+        "name": "wmc:music/bury_the_light",
+        "stream": true
+      }
+    ]
+  },
+  "music.crimson_cloud": {
+    "sounds": [
+      {
+        "name": "wmc:music/crimson_cloud",
+        "stream": true
+      }
+    ]
+  },
+  "music.devil_trigger": {
+    "sounds": [
+      {
+        "name": "wmc:music/devil_trigger",
+        "stream": true
+      }
+    ]
+  },
+  "dante.voice.jackpot": {
+    "sounds": [
+      "wmc:dante/jackpot"
+    ]
+  },
+  "dante.voice.royal_guard": {
+    "sounds": [
+      "wmc:dante/royal_guard"
+    ],
+    "subtitle": "subtitles.wmc.dante.royal_guard"
+  },
+  "dante.voice.come_and_get_me": {
+    "sounds": [
+      "wmc:dante/come_and_get_me"
+    ],
+    "subtitle": "subtitles.wmc.dante.come_and_get_me"
+  }
+}

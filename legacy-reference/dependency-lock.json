@@ -1,0 +1,57 @@
+{
+  "minecraft": "1.20.1",
+  "forge_build": "47.4.4",
+  "forge_minimum": "47.4.0",
+  "verified_on": "2026-10-06",
+  "inputs": {
+    "wom": {
+      "filename": "WeaponsOfMiracles-18.1.7.38.jar",
+      "sha256": "ad27e09a39b1cd1e17a8b1ab61ef504e43d3493a0a6dfd67d69d720895ddc8ee"
+    },
+    "epicacg": {
+      "filename": "epicacg-18.5.21.3.fix3.jar",
+      "sha256": "8dff036d5f45714f6903e8dee390fa02b5cfab808ee1d665df6b65b8ce4f14b4"
+    },
+    "epicfight_target": {
+      "filename": "epic-fight-20.14.17.jar",
+      "sha256": "69566cf70ae2d91d3f2564c608f014c87e290cef6215c2a27719851165485f73",
+      "version": "20.14.17",
+      "coordinate": "maven.modrinth:vu3NZ5Ma:KEBfkBat",
+      "url": "https://modrinth.com/mod/epic-fight/version/KEBfkBat"
+    },
+    "nightfall_target": {
+      "filename": "nightfall-3.4.2.jar",
+      "sha256": "44f8892e62824148e1484b3e5a250f2e0f8cf1ce9a88cd1bc7a8e2b8ceef7818",
+      "version": "3.4.2",
+      "coordinate": "curse.maven:epicfight-nightfall-1307848:9015395",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/epicfight-nightfall/files/9015395",
+      "required_dependencies": {
+        "invincible": "[20.14.7.3,)",
+        "epic_fight_avalon": "[20.12.4,)"
+      }
+    },
+    "epicfight_reference": {
+      "filename": "18.5.26.jar",
+      "sha256": "d05d769786e5a3a4e1982e736cecdbf7ee26bc49f0be8b3cf4efe01f0120db9c"
+    },
+    "invincible_target": {
+      "filename": "epic-fight-invincible-1184379-7437492.jar",
+      "sha256": "5084e683a5499001f55a610ece13bd87bdc1e5ce4bffb308582d8c3abfeddc06",
+      "coordinate": "curse.maven:epic-fight-invincible-1184379:7437492"
+    },
+    "avalon_target": {
+      "filename": "epic-fight-avalon-1268823-8849430.jar",
+      "sha256": "2520f6e9693ba81faf8ab6083f1bd98bef9658886578482a6896ec7e4029939e",
+      "coordinate": "curse.maven:epic-fight-avalon-1268823:8849430"
+    },
+    "aaa_particles_target": {
+      "filename": "aaa_particles-forge-1.20.1-2.2.3.jar",
+      "version": "2.2.3",
+      "coordinate": "maven.modrinth:aaa-particles:forge-1.20.1-2.2.3",
+      "sha256": "2d9e540e61feb5b7795c77014662f1556c73aee063391f1b0297ad60e62424fc",
+      "side": "CLIENT",
+      "url": "https://modrinth.com/mod/aaa-particles/version/9cBh3Vh8"
+    }
+  },
+  "forgegradle": "6.0.54"
+}

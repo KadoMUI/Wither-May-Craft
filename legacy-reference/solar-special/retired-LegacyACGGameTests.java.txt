@@ -1,0 +1,139 @@
+package com.voidjam.occ.port.epicfight;
+import com.voidjam.occ.port.epicfight.acg.LegacyACGAnimations;
+import com.voidjam.occ.port.epicfight.acg.LegacyACGMoveCoord;
+import com.voidjam.occ.port.epicfight.acg.LegacyACGSkill;
+import net.minecraft.core.BlockPos;
+import net.minecraft.gametest.framework.GameTest;
+import net.minecraft.gametest.framework.GameTestHelper;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.monster.Zombie;
+import net.minecraftforge.gametest.GameTestHolder;
+import net.minecraftforge.gametest.PrefixGameTestTemplate;
+import net.minecraftforge.fml.ModList;
+import yesman.epicfight.api.animation.TransformSheet;
+import yesman.epicfight.api.animation.property.AnimationProperty;
+import yesman.epicfight.api.animation.types.EntityState;
+import yesman.epicfight.api.data.reloader.SkillManager;
+import yesman.epicfight.skill.Skill;
+import yesman.epicfight.skill.weaponinnate.SimpleWeaponInnateSkill;
+import yesman.epicfight.world.capabilities.EpicFightCapabilities;
+import yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch;
+import yesman.epicfight.world.damagesource.StunType;
+@GameTestHolder("occ")
+@PrefixGameTestTemplate(false)
+public final class LegacyACGGameTests {
+ @GameTest(template = "empty")
+ public static void battleScytheKeepsOriginalPhaseBoundariesAndProperties(GameTestHelper helper) {
+  var animation = LegacyACGAnimations.BATTLE_SCYTHE_SA1.get();
+  helper.assertTrue(Math.abs(animation.getTotalTime() - 2.2833f) < 0.0001f, "Original ACG clip duration");
+  helper.assertTrue(animation.getTransitionTime() == 0.05f && animation.isBasicAttackAnimation(), "Original transition and basic attack semantics");
+  helper.assertTrue(animation.phases.length == 7, "Original seven phases");
+  helper.assertTrue(!animation.getState(EntityState.TURNING_LOCKED, null, 0.18f), "First phase turns before its original anticipation boundary");
+  helper.assertTrue(animation.getState(EntityState.TURNING_LOCKED, null, 0.185f), "First phase turns lock at 0.1833");
+  helper.assertTrue(animation.getState(EntityState.TURNING_LOCKED, null, 0.36f), "Later phases lock immediately");
+  helper.assertTrue(animation.getState(EntityState.ATTACKING, null, 1.772f), "Original contact + 0.01 grace");
+  helper.assertTrue(!animation.getState(EntityState.ATTACKING, null, 1.78f), "Original grace ends");
+  float[] modifiers = {0.8f, 0.5f, 0.5f, 0.5f, 0.5f, 0.5f, 1.0f};
+  for (int i = 0; i < 7; i++) {
+   float damage = yesman.epicfight.api.utils.math.ValueModifier.calculator()
+     .attach(animation.phases[i].getProperty(AnimationProperty.AttackPhaseProperty.DAMAGE_MODIFIER).orElseThrow()).getResult(10.0f);
+   helper.assertTrue(Math.abs(damage - 10.0f * modifiers[i]) < 0.0001f, "Original damage modifier for phase " + i);
+   helper.assertTrue(animation.phases[i].getProperty(AnimationProperty.AttackPhaseProperty.PARTICLE).orElseThrow() == LegacyParticles.BLACK_KNIGHT, "Original hit effect for phase " + i);
+  }
+  helper.assertTrue(animation.phases[0].getProperty(AnimationProperty.AttackPhaseProperty.STUN_TYPE).orElseThrow() == StunType.NEUTRALIZE, "Original first-phase stun");
+  helper.assertTrue(animation.phases[1].getProperty(AnimationProperty.AttackPhaseProperty.STUN_TYPE).isEmpty(), "Original later phases do not inherit first-phase stun property");
+  helper.succeed();
+ }
+ @GameTest(template = "empty")
+ public static void originalTrackingCapsFrontDistanceAndDoesNotAmplifyBehind(GameTestHelper helper) {
+  Zombie attacker = helper.spawn(EntityType.ZOMBIE, new BlockPos(2, 1, 2));
+  Zombie target = helper.spawn(EntityType.ZOMBIE, new BlockPos(4, 1, 2));
+  attacker.setNoAi(true); target.setNoAi(true); attacker.setYRot(0.0f); attacker.yRotO = 0.0f;
+  attacker.setYHeadRot(0.0f); attacker.yHeadRotO = 0.0f;
+  attacker.setXRot(0.0f); attacker.xRotO = 0.0f;
+  helper.assertTrue(attacker.getViewVector(1.0f).z > 0.999f, "Tracking fixture faces positive Z, including head rotation");
+  LivingEntityPatch<?> patch = EpicFightCapabilities.getEntityPatch(attacker, LivingEntityPatch.class);
+  var animation = LegacyACGAnimations.BATTLE_SCYTHE_SA1.get();
+  TransformSheet output = new TransformSheet();
+  attacker.setTarget(null);
+  LegacyACGMoveCoord.TraceLockedTargetEx(3.0f).set(animation, patch, output);
+  compare(helper, animation.getCoord(), output, 1.0f);
+  attacker.setTarget(target); target.setPos(attacker.getX(), attacker.getY(), attacker.getZ() + 20.0);
+  LegacyACGMoveCoord.TraceLockedTargetEx(3.0f).set(animation, patch, output);
+  compare(helper, animation.getCoord(), output, 2.0f);
+  target.setPos(attacker.getX(), attacker.getY(), attacker.getZ() - 20.0);
+  LegacyACGMoveCoord.TraceLockedTargetEx(3.0f).set(animation, patch, output);
+  compare(helper, animation.getCoord(), output, 1.0f);
+  helper.succeed();
+ }
+ private static void compare(GameTestHelper helper, TransformSheet original, TransformSheet actual, float scale) {
+  var before = original.getKeyframes(); var after = actual.getKeyframes();
+  helper.assertTrue(before.length == after.length, "Original tracking preserves keyframe count");
+  boolean negative = false;
+  for (int i = 0; i < before.length; i++) {
+   var b = before[i].transform().translation(); var a = after[i].transform().translation();
+   float expected = b.z < 0.0f ? b.z * scale : b.z;
+   negative |= b.z < 0.0f;
+   helper.assertTrue(Math.abs(a.z - expected) < 0.0001f && a.x == b.x && a.y == b.y, "Original signed tracking at keyframe " + i + ": expected " + expected + ", got " + a.z + " (scale " + scale + ")");
+  }
+  helper.assertTrue(negative, "Movement fixture must contain a negative-Z root keyframe");
+ }
+ @GameTest(template = "empty")
+ public static void originalHitDispatchRestoresRecoveryAndDeduplicatesEachPhase(GameTestHelper helper) throws Exception {
+  Zombie attacker = helper.spawn(EntityType.ZOMBIE, new BlockPos(2, 1, 2));
+  var target = helper.spawn(EntityType.COW, new BlockPos(2, 1, 3));
+  attacker.setNoAi(true); target.setNoAi(true);
+  target.getAttribute(net.minecraft.world.entity.ai.attributes.Attributes.MAX_HEALTH).setBaseValue(100.0);
+  target.setHealth(100.0f); target.invulnerableTime = 42;
+  LivingEntityPatch<?> patch = EpicFightCapabilities.getEntityPatch(attacker, LivingEntityPatch.class);
+  var animation = LegacyACGAnimations.BATTLE_SCYTHE_SA1.get();
+  var original = animation.phases.clone();
+  var method = animation.getClass().getDeclaredMethod("hurtCollidingEntities", LivingEntityPatch.class,
+      float.class, float.class, EntityState.class, EntityState.class,
+      yesman.epicfight.api.animation.types.AttackAnimation.Phase.class);
+  method.setAccessible(true);
+  try {
+   for (int i = 0; i < original.length; i++) {
+    var old = original[i];
+    var fixture = new yesman.epicfight.api.animation.types.AttackAnimation.Phase(
+        old.start, old.antic, old.preDelay, old.contact, old.recovery, old.end, old.hand,
+        yesman.epicfight.gameasset.Armatures.BIPED.get().toolR, null) {
+     @Override public java.util.List<net.minecraft.world.entity.Entity> getCollidingEntities(
+         LivingEntityPatch<?> entity, yesman.epicfight.api.animation.types.AttackAnimation self,
+         float previous, float time, float speed) { return java.util.List.of(target); }
+    };
+    old.getProperty(AnimationProperty.AttackPhaseProperty.DAMAGE_MODIFIER).ifPresent(v -> fixture.addProperty(AnimationProperty.AttackPhaseProperty.DAMAGE_MODIFIER, v));
+    old.getProperty(AnimationProperty.AttackPhaseProperty.STUN_TYPE).ifPresent(v -> fixture.addProperty(AnimationProperty.AttackPhaseProperty.STUN_TYPE, v));
+    old.getProperty(AnimationProperty.AttackPhaseProperty.PARTICLE).ifPresent(v -> fixture.addProperty(AnimationProperty.AttackPhaseProperty.PARTICLE, v));
+    animation.phases[i] = fixture;
+   }
+   for (var phase : animation.phases) {
+    patch.removeHurtEntities();
+    float before = target.getHealth();
+    var state = animation.getState(patch, phase.contact);
+    method.invoke(animation, patch, phase.contact - 0.001f, phase.contact, state, state, phase);
+    helper.assertTrue(target.getHealth() < before, "Every original phase can hit through ordinary recovery");
+    helper.assertTrue(target.invulnerableTime == 42, "Original dispatcher restores the saved recovery counter");
+    float after = target.getHealth();
+    method.invoke(animation, patch, phase.contact - 0.001f, phase.contact, state, state, phase);
+    helper.assertTrue(target.getHealth() == after, "One target is counted once within a phase");
+   }
+   helper.assertTrue(target.getTags().stream().noneMatch(t -> t.startsWith("anti_stunlock:")), "ACG uses original EF dispatch without WoM history tags");
+  } finally {
+   System.arraycopy(original, 0, animation.phases, 0, original.length);
+  }
+  helper.succeed();
+ }
+ @GameTest(template = "empty")
+ public static void originalACGSkillRegistersWithoutACGAndLoadsItsCost(GameTestHelper helper) throws Exception {
+  helper.assertTrue(!ModList.get().isLoaded("epicacg"), "Regression pack must run without ACG");
+  var skill = SkillManager.getSkill("occ:legacy_battle_scythe_sa");
+  helper.assertTrue(skill == LegacyACGSkill.BATTLE_SCYTHE_SA && skill != null, "OCC owns the migrated skill");
+  helper.assertTrue(skill.getResourceType() == Skill.Resource.WEAPON_CHARGE, "Modern counterpart of original innate energy resource");
+  helper.assertTrue(skill.getConsumption() == 50.0f, "Original 50-point energy cost loaded from original parameter bytes");
+  var field = SimpleWeaponInnateSkill.class.getDeclaredField("attackAnimation"); field.setAccessible(true);
+  helper.assertTrue(field.get(skill) == LegacyACGAnimations.BATTLE_SCYTHE_SA1, "Skill invokes OCC's original ACG animation accessor");
+  // Tooltip behavior belongs to client verification: EF strips this API on dedicated servers.
+  helper.succeed();
+ }
+}

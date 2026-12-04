@@ -1,0 +1,31 @@
+Compiled from "VergilEntity.java"
+class com.voidjam.occ.entity.VergilEntity$1 extends net.minecraft.world.entity.ai.goal.MeleeAttackGoal {
+  final com.voidjam.occ.entity.VergilEntity this$0;
+
+  com.voidjam.occ.entity.VergilEntity$1(com.voidjam.occ.entity.VergilEntity, net.minecraft.world.entity.PathfinderMob, double, boolean);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #16                 // Field this$0:Lcom/voidjam/occ/entity/VergilEntity;
+       5: aload_0
+       6: aload_2
+       7: dload_3
+       8: iload         5
+      10: invokespecial #19                 // Method net/minecraft/world/entity/ai/goal/MeleeAttackGoal."<init>":(Lnet/minecraft/world/entity/PathfinderMob;DZ)V
+      13: return
+
+  protected double m_6639_(net.minecraft.world.entity.LivingEntity);
+    Code:
+       0: aload_0
+       1: getfield      #32                 // Field f_25540_:Lnet/minecraft/world/entity/PathfinderMob;
+       4: invokevirtual #38                 // Method net/minecraft/world/entity/PathfinderMob.m_20205_:()F
+       7: aload_0
+       8: getfield      #32                 // Field f_25540_:Lnet/minecraft/world/entity/PathfinderMob;
+      11: invokevirtual #38                 // Method net/minecraft/world/entity/PathfinderMob.m_20205_:()F
+      14: fmul
+      15: aload_1
+      16: invokevirtual #41                 // Method net/minecraft/world/entity/LivingEntity.m_20205_:()F
+      19: fadd
+      20: f2d
+      21: dreturn
+}

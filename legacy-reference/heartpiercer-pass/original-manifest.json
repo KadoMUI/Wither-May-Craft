@@ -1,0 +1,42 @@
+[
+  {
+    "original": "data/reimportrob/animmodels/animations/biped/asanginxst_heartpiercer.json",
+    "archived": "legacy-reference/heartpiercer-pass/original/data/reimportrob/animmodels/animations/biped/asanginxst_heartpiercer.json",
+    "sha256": "707cbc0cc25446a911cd8710ce605d6a326f531cf93778daeb3f73e47517039a"
+  },
+  {
+    "original": "assets/reimportrob/animmodels/animations/biped/asanginxst_heartpiercer.json",
+    "archived": "legacy-reference/heartpiercer-pass/original/assets/reimportrob/animmodels/animations/biped/asanginxst_heartpiercer.json",
+    "sha256": "707cbc0cc25446a911cd8710ce605d6a326f531cf93778daeb3f73e47517039a"
+  },
+  {
+    "original": "assets/reimportrob/animmodels/animations/biped/data/asanginxst_heartpiercer.json",
+    "archived": "legacy-reference/heartpiercer-pass/original/assets/reimportrob/animmodels/animations/biped/data/asanginxst_heartpiercer.json",
+    "sha256": "89a06eb0eb2c29a66953c12e17a14d88f38255b384073b0d539127d2d29b4a96"
+  },
+  {
+    "original": "data/dmc_reborn/capabilities/weapons/types/rebellion.json",
+    "archived": "legacy-reference/heartpiercer-pass/original/data/dmc_reborn/capabilities/weapons/types/rebellion.json",
+    "sha256": "f1bc6fd275374044b00bb8eac93653873bdbf81d5dc5274280e9a52466a42f2a"
+  },
+  {
+    "original": "data/devil_may_cry_weapons_reborn/capabilities/weapons/rebellion_sword.json",
+    "archived": "legacy-reference/heartpiercer-pass/original/data/devil_may_cry_weapons_reborn/capabilities/weapons/rebellion_sword.json",
+    "sha256": "10645d6cbc218a4a3e4dac0b06102f5a2e7bdd0732ba089cbaba3858d8650f27"
+  },
+  {
+    "original": "assets/devil_may_cry_weapons_reborn/item_skins/rebellion_sword.json",
+    "archived": "legacy-reference/heartpiercer-pass/original/assets/devil_may_cry_weapons_reborn/item_skins/rebellion_sword.json",
+    "sha256": "dde325a74b06a65261d7d125f6c839d501d1e55b838c14a62893e644388eeb85"
+  },
+  {
+    "original": "META-INF/mods.toml",
+    "archived": "legacy-reference/heartpiercer-pass/original/META-INF/mods.toml",
+    "sha256": "ea8e2b768c957ac0a6e00c1bd8908a020ba2bf739d7f67073cba7ff548149558"
+  },
+  {
+    "original": "pack.mcmeta",
+    "archived": "legacy-reference/heartpiercer-pass/original/pack.mcmeta",
+    "sha256": "e6c8c8b8f8dd81fd85de18c91c1d0d3d427ffb6da2a406a34b35a3ac685888ec"
+  }
+]

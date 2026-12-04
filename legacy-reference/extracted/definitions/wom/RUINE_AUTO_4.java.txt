@@ -1,0 +1,46 @@
+        RUINE_AUTO_4 = new BasicMultipleAttackAnimation(0.05f, "biped/combat/ruine_auto_4", (Armature)biped, new AttackAnimation.Phase(0.0f, 0.3f, 0.5f, 0.55f, 0.55f, biped.toolR, WOMColliders.RUINE_COMET), new AttackAnimation.Phase(0.55f, 0.8f, 1.05f, 1.45f, Float.MAX_VALUE, biped.toolR, null)).addProperty(AnimationProperty.AttackPhaseProperty.DAMAGE_MODIFIER, ValueModifier.multiplier((float)1.2f)).addProperty(AnimationProperty.AttackPhaseProperty.DAMAGE_MODIFIER, (Object)ValueModifier.multiplier((float)0.4f), 1).addProperty(AnimationProperty.AttackPhaseProperty.EXTRA_DAMAGE, Set.of(WOMExtraDamageInstance.TARGET_LOST_HEALTH.create(new float[]{0.1f})), 1).addProperty(AnimationProperty.AttackPhaseProperty.IMPACT_MODIFIER, (Object)ValueModifier.multiplier((float)2.4f)).addProperty(AnimationProperty.AttackPhaseProperty.IMPACT_MODIFIER, (Object)ValueModifier.multiplier((float)2.4f), 1).addProperty(AnimationProperty.AttackPhaseProperty.STUN_TYPE, (Object)StunType.HOLD).addProperty(AnimationProperty.AttackPhaseProperty.STUN_TYPE, (Object)StunType.NONE, 1).addProperty(AnimationProperty.AttackPhaseProperty.SOURCE_TAG, Set.of(SourceTags.WEAPON_INNATE), 1).addProperty(AnimationProperty.AttackAnimationProperty.BASIS_ATTACK_SPEED, (Object)Float.valueOf(1.5f)).addProperty(AnimationProperty.ActionAnimationProperty.COORD_SET_BEGIN, (self, entitypatch, transformSheet) -> {
+            LivingEntity attackTarget = entitypatch.getTarget();
+            if (!self.getRealAnimation().getProperty((AnimationProperty)AnimationProperty.AttackAnimationProperty.FIXED_MOVE_DISTANCE).orElse(false).booleanValue() && attackTarget != null) {
+                TransformSheet transform = ((TransformSheet)self.getTransfroms().get("Root")).copyAll();
+                Keyframe[] keyframes = transform.getKeyframes();
+                int startFrame = 0;
+                int endFrame = transform.getKeyframes().length - 1;
+                Vec3f keyLast = keyframes[endFrame].transform().translation();
+                Vec3 pos = ((LivingEntity)entitypatch.getOriginal()).m_146892_();
+                Vec3 targetpos = attackTarget.m_20182_();
+                float horizontalDistance = Math.max((float)targetpos.m_82546_(pos).m_165924_() - (attackTarget.m_20205_() + ((LivingEntity)entitypatch.getOriginal()).m_20205_()) * 0.75f, 0.0f);
+                Vec3f worldPosition = new Vec3f(keyLast.x, 0.0f, -horizontalDistance);
+                float scale = Math.min(worldPosition.length() / keyLast.length(), 2.0f);
+                for (int i = startFrame; i <= endFrame; ++i) {
+                    Vec3f translation = keyframes[i].transform().translation();
+                    translation.z *= scale;
+                }
+                transformSheet.readFrom(transform);
+            } else {
+                transformSheet.readFrom((TransformSheet)self.getTransfroms().get("Root"));
+            }
+        }).addProperty(AnimationProperty.ActionAnimationProperty.COORD_SET_TICK, (self, entitypatch, transformSheet) -> {
+            LivingEntity attackTarget = entitypatch.getTarget();
+            if (entitypatch instanceof PlayerPatch) {
+                PlayerPatch playerPatch = (PlayerPatch)entitypatch;
+                if (!self.getRealAnimation().getProperty((AnimationProperty)AnimationProperty.AttackAnimationProperty.FIXED_MOVE_DISTANCE).orElse(false).booleanValue() && attackTarget != null) {
+                    TransformSheet transform = ((TransformSheet)self.getTransfroms().get("Root")).copyAll();
+                    Keyframe[] keyframes = transform.getKeyframes();
+                    int startFrame = 0;
+                    int endFrame = transform.getKeyframes().length - 1;
+                    Vec3f keyLast = keyframes[endFrame].transform().translation();
+                    Vec3 pos = ((LivingEntity)entitypatch.getOriginal()).m_146892_();
+                    Vec3 targetpos = attackTarget.m_20182_();
+                    float horizontalDistance = Math.max((float)targetpos.m_82546_(pos).m_165924_() * (1.0f + 1.0f / playerPatch.getAttackSpeed(InteractionHand.MAIN_HAND)) - (attackTarget.m_20205_() + ((LivingEntity)entitypatch.getOriginal()).m_20205_()) * 0.75f, 0.0f);
+                    Vec3f worldPosition = new Vec3f(keyLast.x, 0.0f, -horizontalDistance);
+                    float scale = Math.min(worldPosition.length() / keyLast.length(), 2.0f);
+                    for (int i = startFrame; i <= endFrame; ++i) {
+                        Vec3f translation = keyframes[i].transform().translation();
+                        translation.z *= scale;
+                    }
+                    transformSheet.readFrom(transform);
+                } else {
+                    transformSheet.readFrom((TransformSheet)self.getTransfroms().get("Root"));
+                }
+            }
+        }).addProperty(AnimationProperty.ActionAnimationProperty.CANCELABLE_MOVE, (Object)false).addEvents(new AnimationEvent.TimeStampedEvent[]{AnimationEvent.TimeStampedEvent.create((float)0.4f, (AnimationEvent.AnimationEventConsumer)ReuseableEvents.RUINE_COMET_AIRBURST, (AnimationEvent.Side)AnimationEvent.Side.CLIENT)});

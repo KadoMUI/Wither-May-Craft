@@ -1,0 +1,169 @@
+[
+  {
+    "original": "assets/wom/animmodels/animations/biped/combat/solar_auto_1.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/solar_auto_1.json",
+    "sha256": "2686239e9f4919805ede2fbaca26b9c4b31fb6b87eff5a9c34787f07865e71ad"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/combat/data/solar_auto_1.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/data/solar_auto_1.json",
+    "sha256": "771a631d11841b3da31a65de458cd12bd43a504c26265b276c26b22fc48be5d6"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/combat/solar_auto_2.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/solar_auto_2.json",
+    "sha256": "16aaa3a48417e2e2ac0542881dccd46d49f908652a5dfdc544965ac588c54346"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/combat/data/solar_auto_2.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/data/solar_auto_2.json",
+    "sha256": "a643139031d50f321b2ef5ca058cc1d19a81d3bd41c84dd353e75ddbe358af59"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/combat/solar_auto_4.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/solar_auto_4.json",
+    "sha256": "13c15aabb735cac8319d9e91fc4a5b415018745e471c9e6da6bce90a6b7d5799"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/combat/data/solar_auto_4.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/data/solar_auto_4.json",
+    "sha256": "381d9b3d583beb850720a238190eab08d364ff4cd10f7400ff293844752352d7"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/solar_auto_2_polvora.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/solar_auto_2_polvora.json",
+    "sha256": "b8181667cf1ed4a823ed2644c7d77f8b090f0fcfa689a00e1b234dcfe7486dbd"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/solar_auto_4_polvora.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/solar_auto_4_polvora.json",
+    "sha256": "f0117ad84c4d501d2d31d79f7398f89f6ee11a2902ad4c449a109e7587a43b5c"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/data/solar_auto_4_polvora.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/data/solar_auto_4_polvora.json",
+    "sha256": "c23704e820ae36ed6fe17108978be3149e557396b1cd48470353d1098dfccf86"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/combat/ruine_comet.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/ruine_comet.json",
+    "sha256": "8378f84ceb11eeb25fd06ea670111bd77e8d396ebf3b2ef3f29a8c2c33a7335c"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/combat/data/ruine_comet.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/data/ruine_comet.json",
+    "sha256": "69065d65fd622fcb99c7821ffe55675c05b494ce7b5fce0a13bab35bd852df5c"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/dodgemaster_back.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/dodgemaster_back.json",
+    "sha256": "7040ca0087864cb6fcbf521f4d32c4672e0c324036ee96ecde5f21ea9f84bd7b"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/dodgemaster_left.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/dodgemaster_left.json",
+    "sha256": "306a83934d82b549ca06a6676148f52ad16dfb298e38012455cf674aedb2bc4c"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/dodgemaster_right.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/dodgemaster_right.json",
+    "sha256": "b2c595840fe3c7c297d960f03a96ee22fe15ccc5d4c19461fe49ddc9e4187204"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar_hit_0000.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/solar_hit_0000.png",
+    "sha256": "bd9020917b2da1998a86e0a9329525f747f26827a316bc3b9848749779ea57e1"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar_hit_0001.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/solar_hit_0001.png",
+    "sha256": "672530b4f2491ca6ee8f546a2b907e9832f2320a2b861bfef7e3a993ca9b9897"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar_hit_0002.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/solar_hit_0002.png",
+    "sha256": "688c6a72ef24e66e38e8b2cb9e84b393f68e4fa902f3a258a6dab2ecfbaedc4e"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar_hit_0003.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/solar_hit_0003.png",
+    "sha256": "684f524960b15f24aba87a64aa303e747a6575bad491260e0d5cfabe03e9b767"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar_hit_0004.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/solar_hit_0004.png",
+    "sha256": "dda1f9397980a864e90f2cc7ac0c17d99123731d95bcc046e36520cd456751a3"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar_hit_0005.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/solar_hit_0005.png",
+    "sha256": "d469cc3f3caf4e70f0d7e65420be8f4ae74d5595ec073c9f59373c56026488ad"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar_hit_0006.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/solar_hit_0006.png",
+    "sha256": "2022e907315a9c31e734d0b1b933bb56b4a15878534b7fb274a4446093465fbd"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar_hit_0007.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/solar_hit_0007.png",
+    "sha256": "77051c2cf1e3bf4494c588818a53df1476fea2016fad0a67f80477286c587da1"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar_hit_polvora_0000.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/solar_hit_polvora_0000.png",
+    "sha256": "a934d25fc436fc77ae62b263c95284d525e49357ca07c1e2b2471912cc7ef141"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar_hit_polvora_0001.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/solar_hit_polvora_0001.png",
+    "sha256": "5c57c3c38145dc931576cd9ce555bd04e844dd985db15ae161ab8f92b921c01d"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar_hit_polvora_0002.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/solar_hit_polvora_0002.png",
+    "sha256": "613cbfb931d457ff5ae80f179fe170a6d59f8d6389e6a393f43f6f5ca6a28867"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar_hit_polvora_0003.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/solar_hit_polvora_0003.png",
+    "sha256": "a687ef1ca2291b84ce281afd93ed0a1470fea4f94bbf6e3dc476bb2453659cec"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar_hit_polvora_0004.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/solar_hit_polvora_0004.png",
+    "sha256": "ab2e969c0124ae3d370e0968933a387083feddafe14889b135d5d007f78f209c"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar_hit_polvora_0005.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/solar_hit_polvora_0005.png",
+    "sha256": "2a8558489a84a2826be09ea1a8cef8812bd3d4c8e42017b4a0a7f6e845fcc36f"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar_hit_polvora_0006.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/solar_hit_polvora_0006.png",
+    "sha256": "5bdec35591ac479a8332000077f472a945024dd9a5d3954a0622332c83d4ce99"
+  },
+  {
+    "original": "assets/wom/textures/gui/skills/dodge_master.png",
+    "ported": "src/main/resources/assets/wmc/textures/gui/skills/weapon_passive/dodge_master.png",
+    "sha256": "226beca9d4ed0d646c96ca76b5558db50cc9c408d4d4c33a06d729329cfabc05"
+  },
+  {
+    "original": "assets/wom/sounds/sfx/solar_hit.ogg",
+    "ported": "src/main/resources/assets/wmc/sounds/legacy/sfx/solar_hit.ogg",
+    "sha256": "04a26e62a779bc86b43e5c4acc9217d3306f2c20f4da87c5da69e1544b448348"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar/weapon_trail/basic.png",
+    "ported": "src/main/resources/assets/wmc/textures/legacy/wom/particle/solar/weapon_trail/basic.png",
+    "sha256": "e69ec53e23d7a959314cee3a3e70304d3d7e61d5a61fe1e4d439dcd5923234cc"
+  },
+  {
+    "original": "assets/occ/item_skins/redqueen.json",
+    "ported": "src/main/resources/assets/wmc/item_skins/redqueen.json",
+    "sha256": "679c5878e2979d5743bfb8ed35220d92be39996010da5b99a82b374cd9d2c244",
+    "source_sha256": "4f53cfe20aea4213e08380eeb1c1574f9df6ec41088e236ccf69c09875dd2e0f",
+    "adaptation": "texture namespace only"
+  }
+]

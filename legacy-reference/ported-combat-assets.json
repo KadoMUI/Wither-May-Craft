@@ -1,0 +1,154 @@
+[
+  {
+    "animation": "AGONY_CLAWSTRIKE",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/agony_clawstrike.json",
+    "sha256": "bee5064700ae63b903fe2bd3c1959b0dfda1cebab4837aaf294f708b86a98a9a",
+    "original": "assets/wom/animmodels/animations/biped/combat/agony_clawstrike.json"
+  },
+  {
+    "animation": "AGONY_CLAWSTRIKE",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/data/agony_clawstrike.json",
+    "sha256": "4bdb4943d32ced6e8d7954151e69e6386ed9eea1a2d839ab04ede5a963ea22fc",
+    "original": "assets/wom/animmodels/animations/biped/combat/data/agony_clawstrike.json"
+  },
+  {
+    "animation": "HERRSCHER_AUSROTTUNG",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/data/herrscher_ausrottung.json",
+    "sha256": "30da8071f3216469d889e2c45ea46d2a3fec608aa3faeb786981476b4dc07c40",
+    "original": "assets/wom/animmodels/animations/biped/combat/data/herrscher_ausrottung.json"
+  },
+  {
+    "animation": "HERRSCHER_AUSROTTUNG",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/herrscher_ausrottung.json",
+    "sha256": "5b130e95df2961361d3369bfe61f200a54607af119011a85d5fdf2403f7b9e99",
+    "original": "assets/wom/animmodels/animations/biped/combat/herrscher_ausrottung.json"
+  },
+  {
+    "animation": "KATANA_DASH",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/data/katana_dash.json",
+    "sha256": "771a631d11841b3da31a65de458cd12bd43a504c26265b276c26b22fc48be5d6",
+    "original": "assets/wom/animmodels/animations/biped/combat/data/katana_dash.json"
+  },
+  {
+    "animation": "KATANA_DASH",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/katana_dash.json",
+    "sha256": "03063e732681ed670b82579d548d0c2677ffeacad3599b6427d3e4069c021988",
+    "original": "assets/wom/animmodels/animations/biped/combat/katana_dash.json"
+  },
+  {
+    "animation": "RUINE_AUTO_2",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/data/ruine_auto_2.json",
+    "sha256": "f42d09e8f64cedc246a17db8f26db18f5b529aa537928424b105b4c0c90c2a7d",
+    "original": "assets/wom/animmodels/animations/biped/combat/data/ruine_auto_2.json"
+  },
+  {
+    "animation": "RUINE_AUTO_2",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/ruine_auto_2.json",
+    "sha256": "8d8a4ff7724eaa7efde2828e963a098f8e90389e8099917d531c90a027753022",
+    "original": "assets/wom/animmodels/animations/biped/combat/ruine_auto_2.json"
+  },
+  {
+    "animation": "RUINE_AUTO_3",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/data/ruine_auto_3.json",
+    "sha256": "8694970874ec4c351f136acfc4f6f3d9e45b9f4f97d39eb13fb5d4e5a2ddd881",
+    "original": "assets/wom/animmodels/animations/biped/combat/data/ruine_auto_3.json"
+  },
+  {
+    "animation": "RUINE_AUTO_3",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/ruine_auto_3.json",
+    "sha256": "01fbd45254144a4935d344ccd448e2705fe6b953a9db60f1a241f13d84ef1ab1",
+    "original": "assets/wom/animmodels/animations/biped/combat/ruine_auto_3.json"
+  },
+  {
+    "animation": "TORMENT_AUTO_1",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/data/torment_auto_1.json",
+    "sha256": "b06fd52278736044a3fda7db7bf9696dd523631dce8374a9202cc55987f2d231",
+    "original": "assets/wom/animmodels/animations/biped/combat/data/torment_auto_1.json"
+  },
+  {
+    "animation": "TORMENT_AUTO_1",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/torment_auto_1.json",
+    "sha256": "208a8160880cce6af1499d7d34a1b48d46e93747c45e5cfa9c559770d154f135",
+    "original": "assets/wom/animmodels/animations/biped/combat/torment_auto_1.json"
+  },
+  {
+    "animation": "TORMENT_AUTO_2",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/data/torment_auto_2.json",
+    "sha256": "69065d65fd622fcb99c7821ffe55675c05b494ce7b5fce0a13bab35bd852df5c",
+    "original": "assets/wom/animmodels/animations/biped/combat/data/torment_auto_2.json"
+  },
+  {
+    "animation": "TORMENT_AUTO_2",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/torment_auto_2.json",
+    "sha256": "da13c6f19d468da93edae5a1383899146d1555223e36f9499b2cd291d549d641",
+    "original": "assets/wom/animmodels/animations/biped/combat/torment_auto_2.json"
+  },
+  {
+    "animation": "TORMENT_BERSERK_CONVERT",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/torment_berserk_convert.json",
+    "sha256": "c1fc03fd0a44385a3bd910564bed7d54e95167e2603ba5e084ce467ff53c5c6c",
+    "original": "assets/wom/animmodels/animations/biped/skill/torment_berserk_convert.json"
+  },
+  {
+    "animation": "TORMENT_CHARGED_ATTACK_2",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/data/torment_charged_attack_2.json",
+    "sha256": "381d9b3d583beb850720a238190eab08d364ff4cd10f7400ff293844752352d7",
+    "original": "assets/wom/animmodels/animations/biped/combat/data/torment_charged_attack_2.json"
+  },
+  {
+    "animation": "TORMENT_CHARGED_ATTACK_2",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/torment_charged_attack_2.json",
+    "sha256": "c3301ebe1535c4afec07953afc0c6707ad6ae8b2cbf217a9f9d9b4f0cac5ff71",
+    "original": "assets/wom/animmodels/animations/biped/combat/torment_charged_attack_2.json"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_airshoot.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_onehand_airshoot.json",
+    "sha256": "3f14465f37bd0c4f10df5c5871c726664a7371ad041d7038213e2c40992605dd"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_shoot.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_onehand_shoot.json",
+    "sha256": "dd9af0409bd018f01352b955ea219561480991889397d50dc26a9276576651c3"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_shoot_1.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_onehand_shoot_1.json",
+    "sha256": "39711c83ce01077999fd44ab8963920768986c97d772d02f8eeefc120d8cea79"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_shoot_dash.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_onehand_shoot_dash.json",
+    "sha256": "cd1d8702c7ee9f5bfac0af54363c10b7b47b7da9d950289291ba80033fdcb011"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_airshoot.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_twohand_airshoot.json",
+    "sha256": "803b20d46f8d2fd303e9dbaeef8ffb65465017fa1f6e8ee045d5f7a4ecb98b57"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_shoot_2.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_twohand_shoot_2.json",
+    "sha256": "2430319522ee20957ce94835c016df74575657eef355fb6552a7abf42c98bd4b"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_shoot_3.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_twohand_shoot_3.json",
+    "sha256": "1f57675d67e2d7858b12fc4c68fc9391d4a5832874e202aa705c3e076d493265"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_shoot_dash.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_twohand_shoot_dash.json",
+    "sha256": "07503ec745d27591782a54e574a06e99e83e282fd880b760390edff5c1cc527f"
+  },
+  {
+    "original": "assets/epicacg/animmodels/animations/biped/battle_scythe/battle_scythe_sa1.json",
+    "ported": "legacy-reference/retired-acg/src/main/resources/assets/wmc/animmodels/animations/legacy/biped/battle_scythe/battle_scythe_sa1.json",
+    "sha256": "300f62aaef1eb2c6d04d84b0738d48caa8c118517623d98f42353fccccd698ae"
+  },
+  {
+    "original": "assets/epicacg/animmodels/animations/biped/battle_scythe/data/battle_scythe_sa1.json",
+    "ported": "legacy-reference/retired-acg/src/main/resources/assets/wmc/animmodels/animations/legacy/biped/battle_scythe/data/battle_scythe_sa1.json",
+    "sha256": "eebd8d3cb3a00b94d2cbf8d79373fb5094e5be8c40305db9c9fafc33858cdd08"
+  }
+]

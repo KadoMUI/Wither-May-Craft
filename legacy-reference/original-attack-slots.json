@@ -1,0 +1,178 @@
+{
+  "forceedge": {
+    "TWO_HAND": {
+      "basic": [
+        "Animations.LONGSWORD_AUTO1",
+        "Animations.LONGSWORD_AUTO2",
+        "WOMAnimations.RUINE_AUTO_2",
+        "WOMAnimations.AGONY_AUTO_4",
+        "WOMAnimations.RUINE_AUTO_4",
+        "Animations.LONGSWORD_AUTO1",
+        "Animations.LONGSWORD_AUTO2",
+        "WOMAnimations.RUINE_AUTO_2",
+        "Animations.SWORD_DUAL_DASH",
+        "Animations.TSUNAMI_REINFORCED",
+        "Animations.TSUNAMI_REINFORCED",
+        "Animations.TSUNAMI_REINFORCED",
+        "WOMAnimations.TORMENT_CHARGED_ATTACK_1"
+      ],
+      "dash": "WOMAnimations.KATANA_DASH",
+      "air": "WOMAnimations.TORMENT_CHARGED_ATTACK_3"
+    },
+    "MOUNT": {
+      "mount": [
+        "Animations.SWORD_MOUNT_ATTACK"
+      ]
+    }
+  },
+  "rebellion": {
+    "TWO_HAND": {
+      "basic": [
+        "Animations.TACHI_AUTO1",
+        "Animations.GREATSWORD_AUTO2",
+        "WOMAnimations.TORMENT_AUTO_1",
+        "Animations.TACHI_AUTO1",
+        "WOMAnimations.RUINE_AUTO_2",
+        "WOMAnimations.AGONY_AUTO_4",
+        "WOMAnimations.RUINE_AUTO_4"
+      ],
+      "dash": "WOMAnimations.AGONY_CLAWSTRIKE",
+      "air": "WOMAnimations.HERRSCHER_AUSROTTUNG"
+    },
+    "OCHS": {
+      "basic": [
+        "Animations.TACHI_AUTO1",
+        "Animations.LONGSWORD_AUTO2",
+        "WOMAnimations.RUINE_AUTO_2",
+        "WOMAnimations.RUINE_AUTO_3",
+        "WOMAnimations.AGONY_AUTO_4"
+      ],
+      "dash": "WOMAnimations.AGONY_CLAWSTRIKE",
+      "air": "WOMAnimations.HERRSCHER_AUSROTTUNG"
+    },
+    "MOUNT": {
+      "mount": [
+        "Animations.SWORD_MOUNT_ATTACK"
+      ]
+    }
+  },
+  "sparda": {
+    "TWO_HAND": {
+      "basic": [
+        "Animations.TACHI_AUTO1",
+        "Animations.TACHI_AUTO2",
+        "WOMAnimations.RUINE_AUTO_2",
+        "WOMAnimations.RUINE_AUTO_3",
+        "WOMAnimations.TORMENT_AUTO_4"
+      ],
+      "dash": "WOMAnimations.AGONY_CLAWSTRIKE",
+      "air": "WOMAnimations.TORMENT_CHARGED_ATTACK_3"
+    },
+    "MOUNT": {
+      "mount": [
+        "Animations.SWORD_MOUNT_ATTACK"
+      ]
+    },
+    "ONE_HAND": {
+      "basic": [
+        "WOMAnimations.TORMENT_BERSERK_AUTO_1",
+        "WOMAnimations.TORMENT_BERSERK_AUTO_2",
+        "WOMAnimations.TORMENT_CHARGED_ATTACK_2",
+        "WOMAnimations.TORMENT_CHARGED_ATTACK_3"
+      ],
+      "dash": "WOMAnimations.TORMENT_BERSERK_DASH",
+      "air": "WOMAnimations.HERRSCHER_AUSROTTUNG"
+    }
+  },
+  "redqueen": {
+    "TWO_HAND": {
+      "basic": [
+        "WOMAnimations.TORMENT_BERSERK_AUTO_2",
+        "WOMAnimations.TORMENT_BERSERK_AUTO_1",
+        "WOMAnimations.TORMENT_AUTO_1",
+        "WOMAnimations.SOLAR_AUTO_2",
+        "WOMAnimations.TORMENT_BERSERK_AUTO_1",
+        "WOMAnimations.TORMENT_BERSERK_DASH",
+        "WOMAnimations.AGONY_CLAWSTRIKE",
+        "WOMAnimations.TORMENT_BERSERK_AUTO_2",
+        "WOMAnimations.TORMENT_BERSERK_AUTO_1",
+        "WOMAnimations.SOLAR_AUTO_4",
+        "WOMAnimations.SOLAR_AUTO_4_POLVORA",
+        "WOMAnimations.TORMENT_AUTO_2",
+        "WOMAnimations.TORMENT_AUTO_1",
+        "WOMAnimations.SOLAR_AUTO_1",
+        "WOMAnimations.TORMENT_BERSERK_AUTO_1",
+        "WOMAnimations.TORMENT_BERSERK_AUTO_2",
+        "WOMAnimations.TORMENT_AUTO_1",
+        "WOMAnimations.SOLAR_AUTO_2",
+        "WOMAnimations.SOLAR_AUTO_2_POLVORA"
+      ],
+      "dash": "WOMAnimations.RUINE_COMET",
+      "air": "WOMAnimations.HERRSCHER_AUSROTTUNG"
+    },
+    "MOUNT": {
+      "mount": [
+        "Animations.SWORD_MOUNT_ATTACK"
+      ]
+    }
+  },
+  "ivory": {
+    "TWO_HAND": {
+      "basic": [
+        "WOMAnimations.ENDERBLASTER_TWOHAND_SHOOT_2",
+        "WOMAnimations.ENDERBLASTER_TWOHAND_SHOOT_3"
+      ],
+      "dash": "WOMAnimations.ENDERBLASTER_TWOHAND_PISTOLERO",
+      "air": "WOMAnimations.ENDERBLASTER_TWOHAND_AIRSHOOT"
+    },
+    "MOUNT": {
+      "mount": [
+        "Animations.SWORD_MOUNT_ATTACK"
+      ]
+    }
+  },
+  "bluerose": {
+    "TWO_HAND": {
+      "basic": [
+        "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT_1"
+      ],
+      "dash": "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT_DASH",
+      "air": "WOMAnimations.ENDERBLASTER_ONEHAND_AIRSHOOT"
+    },
+    "MOUNT": {
+      "mount": [
+        "Animations.SWORD_MOUNT_ATTACK"
+      ]
+    }
+  },
+  "rpg": {
+    "TWO_HAND": {
+      "basic": [
+        "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT_1",
+        "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT_1",
+        "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT_3"
+      ],
+      "dash": "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT_DASH",
+      "air": "WOMAnimations.ENDERBLASTER_ONEHAND_AIRSHOOT"
+    },
+    "MOUNT": {
+      "mount": [
+        "Animations.SWORD_MOUNT_ATTACK"
+      ]
+    }
+  },
+  "coyote": {
+    "TWO_HAND": {
+      "basic": [
+        "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT"
+      ],
+      "dash": "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT",
+      "air": "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT"
+    },
+    "MOUNT": {
+      "mount": [
+        "Animations.SWORD_MOUNT_ATTACK"
+      ]
+    }
+  }
+}

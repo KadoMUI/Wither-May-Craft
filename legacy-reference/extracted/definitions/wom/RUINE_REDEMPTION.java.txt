@@ -1,0 +1,37 @@
+        RUINE_REDEMPTION = new SpecialAttackAnimation(0.05f, "biped/skill/ruine_redemption", (Armature)biped, new AttackAnimation.Phase(0.0f, 0.6f, 0.75f, 1.0f, Float.MAX_VALUE, biped.rootJoint, WOMColliders.RUINE_REDEMPTION)).addProperty(AnimationProperty.AttackPhaseProperty.DAMAGE_MODIFIER, ValueModifier.multiplier((float)1.8f)).addProperty(AnimationProperty.AttackPhaseProperty.IMPACT_MODIFIER, (Object)ValueModifier.multiplier((float)2.0f)).addProperty(AnimationProperty.AttackPhaseProperty.HIT_SOUND, (Object)EpicFightSounds.BLADE_HIT).addProperty(AnimationProperty.AttackPhaseProperty.PARTICLE, WOMParticles.RUINE_PLUNDER_SWORD).addProperty(AnimationProperty.AttackPhaseProperty.EXTRA_DAMAGE, Set.of(WOMExtraDamageInstance.WOM_SWEEPING_EDGE_ENCHANTMENT.create(new float[]{0.5f}))).addProperty(AnimationProperty.AttackPhaseProperty.SOURCE_TAG, Set.of(SourceTags.WEAPON_INNATE)).addProperty(AnimationProperty.AttackPhaseProperty.STUN_TYPE, (Object)StunType.HOLD).addProperty(AnimationProperty.AttackAnimationProperty.BASIS_ATTACK_SPEED, (Object)Float.valueOf(1.45f)).addProperty(AnimationProperty.AttackAnimationProperty.FIXED_MOVE_DISTANCE, (Object)false).addProperty(AnimationProperty.ActionAnimationProperty.MOVE_VERTICAL, (Object)true).addProperty(AnimationProperty.ActionAnimationProperty.STOP_MOVEMENT, (Object)true).addProperty(AnimationProperty.ActionAnimationProperty.CANCELABLE_MOVE, (Object)false).addProperty(AnimationProperty.ActionAnimationProperty.NO_GRAVITY_TIME, (Object)TimePairList.create((float[])new float[]{0.0f, 0.8f})).addEvents(new AnimationEvent.TimeStampedEvent[]{AnimationEvent.TimeStampedEvent.create((float)0.15f, (entitypatch, self, params) -> {
+            if (!entitypatch.isLogicalClient() && entitypatch instanceof PlayerPatch) {
+                boolean hypervitality;
+                LivingEntity entity = (LivingEntity)entitypatch.getOriginal();
+                PlayerPatch playerPatch = (PlayerPatch)entitypatch;
+                boolean bl = hypervitality = playerPatch.getSkill(EpicFightSkills.HYPERVITALITY) != null;
+                if (((LivingEntity)entitypatch.getOriginal()).m_21214_() != null && (playerPatch.getSkill((SkillSlot)SkillSlots.WEAPON_INNATE).getStack() > 1 || ((ServerPlayer)entitypatch.getOriginal()).m_7500_() || hypervitality && playerPatch.hasStamina(6.0f))) {
+                    LivingEntity target = ((LivingEntity)entitypatch.getOriginal()).m_21214_();
+                    if (playerPatch.getSkill(EpicFightSkills.HYPERVITALITY) != null && playerPatch.getSkill((SkillSlot)SkillSlots.WEAPON_INNATE).getStack() == 1) {
+                        playerPatch.consumeStamina(6.0f);
+                    }
+                    if (target != null) {
+                        double offset = 4.0;
+                        double referenceX = target.m_20185_();
+                        double referenceY = target.m_20186_();
+                        double referenceZ = target.m_20189_();
+                        double newX = referenceX;
+                        double newZ = referenceZ;
+                        double newY = referenceY + offset;
+                        entity.m_6021_(newX, newY, newZ);
+                        entity.m_20256_(target.m_20184_());
+                    }
+                }
+            }
+        }, (AnimationEvent.Side)AnimationEvent.Side.SERVER), AnimationEvent.TimeStampedEvent.create((float)0.0f, (entitypatch, self, params) -> {
+            if (!entitypatch.isLogicalClient() && entitypatch instanceof PlayerPatch) {
+                LivingEntity entity = (LivingEntity)entitypatch.getOriginal();
+                ((ServerLevel)entity.f_19853_).m_8767_((ParticleOptions)ParticleTypes.f_123789_, entity.m_20185_(), entity.m_20186_() + 1.0, entity.m_20189_(), 60, 0.05, 0.05, 0.05, 0.5);
+                entity.f_19853_.m_6263_(null, entity.f_19854_, entity.f_19855_ + 1.0, entity.f_19856_, SoundEvents.f_11852_, entity.m_5720_(), 2.0f, 1.0f - (new Random().nextFloat() - 0.5f) * 0.2f);
+            } else {
+                LivingEntity entity = (LivingEntity)entitypatch.getOriginal();
+                ((LivingEntity)entitypatch.getOriginal()).f_19853_.m_7106_((ParticleOptions)EpicFightParticles.ENTITY_AFTER_IMAGE.get(), entity.m_20185_(), entity.m_20186_(), entity.m_20189_(), Double.longBitsToDouble(entity.m_142049_()), 0.0, 0.0);
+            }
+        }, (AnimationEvent.Side)AnimationEvent.Side.BOTH), AnimationEvent.TimeStampedEvent.create((float)0.75f, (entitypatch, self, params) -> {
+            Vec3 bodyFloorPos = WOMAnimations.getfloor(entitypatch, self, new Vec3f(0.0f, 0.0f, 0.0f), Armatures.BIPED.rootJoint);
+            ((LivingEntity)entitypatch.getOriginal()).m_6021_(bodyFloorPos.f_82479_, (double)((int)bodyFloorPos.f_82480_ + 1), bodyFloorPos.f_82481_);
+        }, (AnimationEvent.Side)AnimationEvent.Side.SERVER)});

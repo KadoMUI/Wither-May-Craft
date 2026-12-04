@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EffekseerProject>
+  <Root>
+    <Name>Root</Name>
+    <Children>
+      <Node>
+        <CommonValues>
+          <Life>
+            <Center>100000</Center>
+            <Max>100000</Max>
+            <Min>100000</Min>
+          </Life>
+        </CommonValues>
+        <RendererCommonValues>
+          <ColorTexture>../textures/trail/trail2.png</ColorTexture>
+          <Wrap>1</Wrap>
+          <ZWrite>True</ZWrite>
+        </RendererCommonValues>
+        <DrawingValues>
+          <Type>5</Type>
+          <Model>
+            <Model>ribbon.efkmodel</Model>
+            <Culling>2</Culling>
+          </Model>
+        </DrawingValues>
+        <AdvancedRendererCommonValuesValues>
+          <AlphaCutoffParam>
+            <Enabled>True</Enabled>
+            <Fixed>
+              <Threshold>0.1</Threshold>
+            </Fixed>
+          </AlphaCutoffParam>
+        </AdvancedRendererCommonValuesValues>
+        <Name>Force Edge dynamic ribbon carrier</Name>
+        <Children />
+      </Node>
+    </Children>
+  </Root>
+  <Dynamic>
+    <Inputs>
+      <DynamicInput>
+        <Input>0</Input>
+      </DynamicInput>
+      <DynamicInput>
+        <Input>0</Input>
+      </DynamicInput>
+      <DynamicInput>
+        <Input>0</Input>
+      </DynamicInput>
+      <DynamicInput>
+        <Input>0</Input>
+      </DynamicInput>
+    </Inputs>
+    <Equations />
+  </Dynamic>
+  <ProceduralModel>
+    <ProceduralModels />
+  </ProceduralModel>
+  <ToolVersion>1.80.3</ToolVersion>
+  <Version>3</Version>
+  <StartFrame>0</StartFrame>
+  <EndFrame>120</EndFrame>
+  <IsLoop>True</IsLoop>
+</EffekseerProject>

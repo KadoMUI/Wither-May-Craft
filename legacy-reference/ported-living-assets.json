@@ -1,0 +1,182 @@
+[
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/enderblaster_onehand_run.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/enderblaster_onehand_run.json",
+    "sha256": "55760dd810aa03313b8bd255081557341b3679ac20ad8d2943bad1b6b1a28334"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/data/enderblaster_onehand_run.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/data/enderblaster_onehand_run.json",
+    "sha256": "fad5389fe5355beac14db3b0426accdd4f9338577ba4184033c0ffa77fc754a8"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/enderblaster_onehand_walk.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/enderblaster_onehand_walk.json",
+    "sha256": "b849d6e0e08955e5f0b62049d6681f8f35af23f31e5558f42de386a1531ddac7"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/data/enderblaster_onehand_walk.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/data/enderblaster_onehand_walk.json",
+    "sha256": "fad5389fe5355beac14db3b0426accdd4f9338577ba4184033c0ffa77fc754a8"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/enderblaster_twohand_idle.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/enderblaster_twohand_idle.json",
+    "sha256": "1097bc39a26e9461c1e22b2dbb19a3f9e0837de1e6309472f4f2d584980c1932"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/data/enderblaster_twohand_idle.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/data/enderblaster_twohand_idle.json",
+    "sha256": "9967e86c6210c34f9b91e3b8ebb20c7d14be355483f2b5f9fd174b57e308d2f1"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/herrscher_idle.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/herrscher_idle.json",
+    "sha256": "da7a6be1fce56aef28216bf63f382c74a56b07aa1595740e59519c100354901e"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/data/herrscher_idle.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/data/herrscher_idle.json",
+    "sha256": "b9a2fbf4dbf7010db95ce77d79ab6e3a2698848006dedb2893a18c8c775df179"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/herrscher_run.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/herrscher_run.json",
+    "sha256": "8d2bc09abcd46e8b157f2622376d04b019a8a541d5fc91556f2dcc89f7bd202f"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/data/herrscher_run.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/data/herrscher_run.json",
+    "sha256": "fad5389fe5355beac14db3b0426accdd4f9338577ba4184033c0ffa77fc754a8"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/herrscher_walk.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/herrscher_walk.json",
+    "sha256": "baa4323985e1066f1313de2203f429842faa416c13ba6feb835aa16dbdb44c57"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/data/herrscher_walk.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/data/herrscher_walk.json",
+    "sha256": "fad5389fe5355beac14db3b0426accdd4f9338577ba4184033c0ffa77fc754a8"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/ruine_block.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/ruine_block.json",
+    "sha256": "c4d59c7bffa131db916e34b7cf9ea0cd7616b40c8b4f9345558e777a9c29566f"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/data/ruine_block.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/data/ruine_block.json",
+    "sha256": "ae61a348157205de6428f737096447ef1a996606c92fd653594df0fe444e7f3f"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/ruine_boosted_idle.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/ruine_boosted_idle.json",
+    "sha256": "a1f94c6f087e7fd4d5d5d2104d775f28f03e583074648443cd4146d16f62c08b"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/data/ruine_boosted_idle.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/data/ruine_boosted_idle.json",
+    "sha256": "b9a2fbf4dbf7010db95ce77d79ab6e3a2698848006dedb2893a18c8c775df179"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/ruine_boosted_walk.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/ruine_boosted_walk.json",
+    "sha256": "7c2527e8baeeca8059b50b60f7519638a38c87745c87cbfd4b14d4af77fd3fec"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/data/ruine_boosted_walk.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/data/ruine_boosted_walk.json",
+    "sha256": "5ad16aaf6d6767649c7e289f3f93e40858e3fe921da14060bab0b8a46d0c3a81"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/ruine_run.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/ruine_run.json",
+    "sha256": "d6443823a4015261fe7d6bc6dd42e799b1c90b05a1a3cb62bb14211bf90508bd"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/data/ruine_run.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/data/ruine_run.json",
+    "sha256": "fad5389fe5355beac14db3b0426accdd4f9338577ba4184033c0ffa77fc754a8"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/torment_berserk_idle.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/torment_berserk_idle.json",
+    "sha256": "06b358f2203f3944f1c2a711de3645049f2158c8999bcd9d336f0e317d6bfc7b"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/data/torment_berserk_idle.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/data/torment_berserk_idle.json",
+    "sha256": "b9a2fbf4dbf7010db95ce77d79ab6e3a2698848006dedb2893a18c8c775df179"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/torment_berserk_run.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/torment_berserk_run.json",
+    "sha256": "66203b9261a7bced02392e9187d9abd63203a9327a6dea2afd881d5cdb42c082"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/data/torment_berserk_run.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/data/torment_berserk_run.json",
+    "sha256": "fad5389fe5355beac14db3b0426accdd4f9338577ba4184033c0ffa77fc754a8"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/torment_berserk_walk.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/torment_berserk_walk.json",
+    "sha256": "061e654fa922d70d77af659eb08f1910dfc34e48ff59ee9455c0dd3b0df71538"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/living/data/torment_berserk_walk.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/living/data/torment_berserk_walk.json",
+    "sha256": "fad5389fe5355beac14db3b0426accdd4f9338577ba4184033c0ffa77fc754a8"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_aiming.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_onehand_aiming.json",
+    "sha256": "e834cfc5eab5bde9016a982ed54b766b952379d9d43d9a4227b0378ed2d1f961"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/data/enderblaster_onehand_aiming.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/data/enderblaster_onehand_aiming.json",
+    "sha256": "ae61a348157205de6428f737096447ef1a996606c92fd653594df0fe444e7f3f"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_aiming_up.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_onehand_aiming_up.json",
+    "sha256": "b457360e450017f82006925253cd53d415e618902b61143f7846a133a183cacd"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_aiming_down.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_onehand_aiming_down.json",
+    "sha256": "a149d6eb0dc9a488ff86e104d3fc8b4f198cb851b84a636f01b1376820aa2ec8"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_aiming_layed.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_onehand_aiming_layed.json",
+    "sha256": "261f655d63b6262762c1e2921e0a577ee24b3f643be76a693496c9a7a24de775"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_aiming.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_twohand_aiming.json",
+    "sha256": "eece63b26b609722d093a7c89d9cd9bb4719296044d22e8a9d05808a5d35b664"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/data/enderblaster_twohand_aiming.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/data/enderblaster_twohand_aiming.json",
+    "sha256": "ae61a348157205de6428f737096447ef1a996606c92fd653594df0fe444e7f3f"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_aiming_up.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_twohand_aiming_up.json",
+    "sha256": "62d130fcbed907583333b769696a624a7cc069b110b541cb74a1fc89f7ef82f1"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_aiming_down.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_twohand_aiming_down.json",
+    "sha256": "1422142766982f7a63fcc474fc223dae8e606bc5236b02cdf4f876988a60d89e"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_aiming_layed.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_twohand_aiming_layed.json",
+    "sha256": "9d7bc98ac201a67cd391285de628be511d4d3716ef08349976d11e561f73c337"
+  }
+]

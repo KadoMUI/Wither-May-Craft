@@ -1,0 +1,25 @@
+        TORMENT_CHARGED_ATTACK_2 = new BasicMultipleAttackAnimation(0.05f, 0.25f, 0.4f, 1.0f, null, biped.toolR, "biped/combat/torment_charged_attack_2", (Armature)biped).addProperty(AnimationProperty.AttackPhaseProperty.DAMAGE_MODIFIER, ValueModifier.multiplier((float)2.0f)).addProperty(AnimationProperty.AttackPhaseProperty.IMPACT_MODIFIER, (Object)ValueModifier.multiplier((float)1.2f)).addProperty(AnimationProperty.AttackPhaseProperty.STUN_TYPE, (Object)StunType.FALL).addProperty(AnimationProperty.AttackAnimationProperty.BASIS_ATTACK_SPEED, (Object)Float.valueOf(1.0f)).addProperty(AnimationProperty.ActionAnimationProperty.MOVE_VERTICAL, (Object)true).addProperty(AnimationProperty.ActionAnimationProperty.NO_GRAVITY_TIME, (Object)TimePairList.create((float[])new float[]{0.15f, 0.65f})).addProperty(AnimationProperty.ActionAnimationProperty.CANCELABLE_MOVE, (Object)false).addProperty(AnimationProperty.ActionAnimationProperty.COORD_SET_TICK, (self, entitypatch, transformSheet) -> {
+            LivingEntity attackTarget = entitypatch.getTarget();
+            if (entitypatch instanceof PlayerPatch) {
+                PlayerPatch playerPatch = (PlayerPatch)entitypatch;
+                if (!self.getRealAnimation().getProperty((AnimationProperty)AnimationProperty.AttackAnimationProperty.FIXED_MOVE_DISTANCE).orElse(false).booleanValue() && attackTarget != null) {
+                    TransformSheet transform = ((TransformSheet)self.getTransfroms().get("Root")).copyAll();
+                    Keyframe[] keyframes = transform.getKeyframes();
+                    int startFrame = 0;
+                    int endFrame = transform.getKeyframes().length - 1;
+                    Vec3f keyLast = keyframes[endFrame].transform().translation();
+                    Vec3 pos = ((LivingEntity)entitypatch.getOriginal()).m_146892_();
+                    Vec3 targetpos = attackTarget.m_20182_();
+                    float horizontalDistance = Math.max((float)targetpos.m_82546_(pos).m_165924_() * (1.0f + 1.0f / playerPatch.getAttackSpeed(InteractionHand.MAIN_HAND)) - (attackTarget.m_20205_() + ((LivingEntity)entitypatch.getOriginal()).m_20205_()) * 0.75f, 0.0f);
+                    Vec3f worldPosition = new Vec3f(keyLast.x, 0.0f, -horizontalDistance);
+                    float scale = Math.min(worldPosition.length() / keyLast.length(), 2.0f);
+                    for (int i = startFrame; i <= endFrame; ++i) {
+                        Vec3f translation = keyframes[i].transform().translation();
+                        translation.z *= scale;
+                    }
+                    transformSheet.readFrom(transform);
+                } else {
+                    transformSheet.readFrom((TransformSheet)self.getTransfroms().get("Root"));
+                }
+            }
+        });

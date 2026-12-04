@@ -1,0 +1,398 @@
+{
+  "lady": {
+    "cubes": 194,
+    "faces": 1164,
+    "vertices": 4656,
+    "texture_size": [
+      1536,
+      1536
+    ],
+    "origin_translation_pixels": [
+      0,
+      -8,
+      0
+    ],
+    "coordinate_transform": {
+      "bedrock_source_front": "-X",
+      "blockbench_front": "+X",
+      "minecraft_model_front": "-Z",
+      "renderer_yaw_degrees": 180,
+      "world_yaw_zero_front": "+Z",
+      "blender_mesh_axes": [
+        "blockbenchZ",
+        "blockbenchX",
+        "blockbenchY-8"
+      ],
+      "handedness_reflection": false
+    },
+    "bedrock_import": {
+      "reflect_x_bounds_and_pivots": true,
+      "rotation_signs": [
+        -1,
+        -1,
+        1
+      ],
+      "euler_order": "ZYX",
+      "reverse_up_down_uv_endpoints": true,
+      "preserve_signed_uv_sizes": true,
+      "face_uv_rotation": true
+    },
+    "bindings": {
+      "0-head.base": [
+        "head",
+        9
+      ],
+      "1-chest.base": [
+        "torso",
+        8
+      ],
+      "2-chest.leftArm": [
+        "leftArm",
+        16
+      ],
+      "3-chest.leftArm2": [
+        "leftArm",
+        17
+      ],
+      "4-chest.rightArm": [
+        "rightArm",
+        11
+      ],
+      "5-chest.rightArm2": [
+        "rightArm",
+        12
+      ],
+      "6-legs.leftLeg": [
+        "leftLeg",
+        4
+      ],
+      "7-legs.leftLeg2": [
+        "leftLeg",
+        5
+      ],
+      "8-legs.rightLeg": [
+        "rightLeg",
+        1
+      ],
+      "9-legs.rightLeg2": [
+        "rightLeg",
+        2
+      ],
+      "10-feet.leftFoot": [
+        "leftLeg",
+        5
+      ],
+      "11-feet.rightFoot": [
+        "rightLeg",
+        2
+      ]
+    },
+    "geometry_simplified": false,
+    "maximum_height": 1.93125,
+    "horizontal_radius": 0.3786014560193872,
+    "excluded_hidden_cubes": 2,
+    "hashes": {
+      "model-source/geo/Lady_DMC3_v1.bbmodel": "2507764d06716af9d7535646d26fe63de9b5f1577728ea2b8e837bc99f60cd3f",
+      "model-source/geo/lady.geo.json": "d539466943f15c1672a3eee2a79f6368e11ab565d948405e17ddded96be7bf3d",
+      "src/main/resources/assets/wmc/animmodels/entity/lady.json": "372dd1b826027ff37f8752616e92fd46c9272a4bdb0e034d38030e452ad776e6",
+      "src/main/resources/assets/wmc/textures/entities/lady_model.png": "b8a20a4657a363e182c7eceb267659c136f6d0031a5e2c04b66cb9a36dadf74b"
+    }
+  },
+  "trish": {
+    "cubes": 167,
+    "faces": 1002,
+    "vertices": 4008,
+    "texture_size": [
+      1536,
+      1536
+    ],
+    "origin_translation_pixels": [
+      0,
+      -8,
+      0
+    ],
+    "coordinate_transform": {
+      "bedrock_source_front": "-X",
+      "blockbench_front": "+X",
+      "minecraft_model_front": "-Z",
+      "renderer_yaw_degrees": 180,
+      "world_yaw_zero_front": "+Z",
+      "blender_mesh_axes": [
+        "blockbenchZ",
+        "blockbenchX",
+        "blockbenchY-8"
+      ],
+      "handedness_reflection": false
+    },
+    "bedrock_import": {
+      "reflect_x_bounds_and_pivots": true,
+      "rotation_signs": [
+        -1,
+        -1,
+        1
+      ],
+      "euler_order": "ZYX",
+      "reverse_up_down_uv_endpoints": true,
+      "preserve_signed_uv_sizes": true,
+      "face_uv_rotation": true
+    },
+    "bindings": {
+      "0-head.base": [
+        "head",
+        9
+      ],
+      "1-chest.base": [
+        "torso",
+        8
+      ],
+      "2-chest.leftArm": [
+        "leftArm",
+        16
+      ],
+      "3-chest.leftArm2": [
+        "leftArm",
+        17
+      ],
+      "4-chest.rightArm": [
+        "rightArm",
+        11
+      ],
+      "5-chest.rightArm2": [
+        "rightArm",
+        12
+      ],
+      "6-legs.leftLeg": [
+        "leftLeg",
+        4
+      ],
+      "7-legs.leftLeg2": [
+        "leftLeg",
+        5
+      ],
+      "8-legs.rightLeg": [
+        "rightLeg",
+        1
+      ],
+      "9-legs.rightLeg2": [
+        "rightLeg",
+        2
+      ],
+      "10-feet.leftFoot": [
+        "leftLeg",
+        5
+      ],
+      "11-feet.rightFoot": [
+        "rightLeg",
+        2
+      ]
+    },
+    "geometry_simplified": false,
+    "maximum_height": 1.936092741099582,
+    "horizontal_radius": 0.3618836354755489,
+    "excluded_hidden_cubes": 2,
+    "hashes": {
+      "model-source/geo/Trish_v1.bbmodel": "cc14dde7cb9235e0002992f4d475ddc0da13970f6fbd246d8a2a30b4698d0171",
+      "model-source/geo/trish.geo.json": "feb96a4dcfbee42528ccb770c51fda68eb097b977074ff31b626b437985589e9",
+      "src/main/resources/assets/wmc/animmodels/entity/trish.json": "e8d95d0aad2ec9db941a169e960e3bf9067bf519bf115e936cd709cbfbd67d3b",
+      "src/main/resources/assets/wmc/textures/entities/trish_model.png": "2a3908920405b46c987202dd60649c1d115ef840671a09f62e344ef37f7df0e0"
+    }
+  },
+  "dante_dt": {
+    "cubes": 233,
+    "faces": 1398,
+    "vertices": 5592,
+    "texture_size": [
+      1536,
+      1536
+    ],
+    "origin_translation_pixels": [
+      0,
+      -8,
+      0
+    ],
+    "coordinate_transform": {
+      "bedrock_source_front": "-X",
+      "blockbench_front": "+X",
+      "minecraft_model_front": "-Z",
+      "renderer_yaw_degrees": 180,
+      "world_yaw_zero_front": "+Z",
+      "blender_mesh_axes": [
+        "blockbenchZ",
+        "blockbenchX",
+        "blockbenchY-8"
+      ],
+      "handedness_reflection": false
+    },
+    "bedrock_import": {
+      "reflect_x_bounds_and_pivots": true,
+      "rotation_signs": [
+        -1,
+        -1,
+        1
+      ],
+      "euler_order": "ZYX",
+      "reverse_up_down_uv_endpoints": true,
+      "preserve_signed_uv_sizes": true,
+      "face_uv_rotation": true
+    },
+    "bindings": {
+      "0-head.base": [
+        "head",
+        9
+      ],
+      "1-chest.base": [
+        "torso",
+        8
+      ],
+      "2-chest.leftArm": [
+        "leftArm",
+        16
+      ],
+      "3-chest.leftArm2": [
+        "leftArm",
+        17
+      ],
+      "4-chest.rightArm": [
+        "rightArm",
+        11
+      ],
+      "5-chest.rightArm2": [
+        "rightArm",
+        12
+      ],
+      "6-legs.leftLeg": [
+        "leftLeg",
+        4
+      ],
+      "7-legs.leftLeg2": [
+        "leftLeg",
+        5
+      ],
+      "8-legs.rightLeg": [
+        "rightLeg",
+        1
+      ],
+      "9-legs.rightLeg2": [
+        "rightLeg",
+        2
+      ],
+      "10-feet.leftFoot": [
+        "leftLeg",
+        5
+      ],
+      "11-feet.rightFoot": [
+        "rightLeg",
+        2
+      ]
+    },
+    "geometry_simplified": false,
+    "maximum_height": 2.0754152273992688,
+    "horizontal_radius": 0.47817066461508345,
+    "excluded_hidden_cubes": 0,
+    "hashes": {
+      "model-source/geo/Dante_Devil_Trigger_v1.bbmodel": "9b0fa8740088cebc36ba318fd642928065960bcf141032a55ab33e22abee2af4",
+      "model-source/geo/dante_dt.geo.json": "3e88fc152414406975ddc3c5b36c53bd7030b55e1f4c7cda7d683355944f4cda",
+      "src/main/resources/assets/wmc/animmodels/entity/dante_dt.json": "9782a898d81bc90b8d32222ede1fbe6a49635af6274d99485fe7335b78934499",
+      "src/main/resources/assets/wmc/textures/entities/dante_dt_model.png": "f0111037d93c340839960f968131713e6a62b56426da7c37a3a3d507a498de51"
+    }
+  },
+  "dante_sdt": {
+    "cubes": 709,
+    "faces": 4254,
+    "vertices": 17016,
+    "texture_size": [
+      1536,
+      1536
+    ],
+    "origin_translation_pixels": [
+      0,
+      -8,
+      0
+    ],
+    "coordinate_transform": {
+      "bedrock_source_front": "-X",
+      "blockbench_front": "+X",
+      "minecraft_model_front": "-Z",
+      "renderer_yaw_degrees": 180,
+      "world_yaw_zero_front": "+Z",
+      "blender_mesh_axes": [
+        "blockbenchZ",
+        "blockbenchX",
+        "blockbenchY-8"
+      ],
+      "handedness_reflection": false
+    },
+    "bedrock_import": {
+      "reflect_x_bounds_and_pivots": true,
+      "rotation_signs": [
+        -1,
+        -1,
+        1
+      ],
+      "euler_order": "ZYX",
+      "reverse_up_down_uv_endpoints": true,
+      "preserve_signed_uv_sizes": true,
+      "face_uv_rotation": true
+    },
+    "bindings": {
+      "0-head.base": [
+        "head",
+        9
+      ],
+      "1-chest.base": [
+        "torso",
+        8
+      ],
+      "2-chest.leftArm": [
+        "leftArm",
+        16
+      ],
+      "3-chest.leftArm2": [
+        "leftArm",
+        17
+      ],
+      "4-chest.rightArm": [
+        "rightArm",
+        11
+      ],
+      "5-chest.rightArm2": [
+        "rightArm",
+        12
+      ],
+      "6-legs.leftLeg": [
+        "leftLeg",
+        4
+      ],
+      "7-legs.leftLeg2": [
+        "leftLeg",
+        5
+      ],
+      "8-legs.rightLeg": [
+        "rightLeg",
+        1
+      ],
+      "9-legs.rightLeg2": [
+        "rightLeg",
+        2
+      ],
+      "10-feet.leftFoot": [
+        "leftLeg",
+        5
+      ],
+      "11-feet.rightFoot": [
+        "rightLeg",
+        2
+      ]
+    },
+    "geometry_simplified": false,
+    "maximum_height": 2.7525607222465727,
+    "horizontal_radius": 0.930930744059368,
+    "excluded_hidden_cubes": 0,
+    "hashes": {
+      "model-source/geo/Dante_SDT_v1.bbmodel": "5e91cdc14f1019ab5205d89798034cee0b52cb79c4a9af45f06a7dd67153a923",
+      "model-source/geo/dante_sdt.geo.json": "560a54b1f134d4675f73ea326e35acef545cc6ed0c4fbd3afbc0fde5c08a946b",
+      "src/main/resources/assets/wmc/animmodels/entity/dante_sdt.json": "2f066c50e5275ed5ea33d3e46983adcc95130f9bf6dcbb3e62977df3b31b0aba",
+      "src/main/resources/assets/wmc/textures/entities/dante_sdt_model.png": "0443930a3f073e590d0df47867d05280323f64dfd4795f633a89721c0501123e"
+    }
+  }
+}

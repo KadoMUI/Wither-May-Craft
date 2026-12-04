@@ -1,0 +1,1133 @@
+Compiled from "EFNClawAnimations.java"
+public class com.hm.efn.gameasset.animations.EFNClawAnimations {
+  public static final yesman.epicfight.api.collider.Collider CLAW;
+
+  public static final yesman.epicfight.api.collider.Collider CLAW_AUTO3;
+
+  public static final yesman.epicfight.api.collider.Collider CLAW_ROAR;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<yesman.epicfight.api.animation.types.StaticAnimation> NF_CLAW_IDLE;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.merlin204.avalon.epicfight.animations.AvalonMovementAnimation> NF_CLAW_WALK;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.merlin204.avalon.epicfight.animations.AvalonMovementAnimation> NF_CLAW_RUN;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.merlin204.avalon.epicfight.animations.AvalonAttackAnimation> NF_CLAW_AUTO1;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.merlin204.avalon.epicfight.animations.AvalonAttackAnimation> NF_CLAW_AUTO2;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.merlin204.avalon.epicfight.animations.AvalonAttackAnimation> NF_CLAW_AUTO3;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.merlin204.avalon.epicfight.animations.AvalonAttackAnimation> NF_CLAW_AIRSLASH;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.merlin204.avalon.epicfight.animations.AvalonAttackAnimation> NF_CLAW_DASH;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.merlin204.avalon.epicfight.animations.AvalonAttackAnimation> NF_CLAW_BEASTROAR;
+
+  public com.hm.efn.gameasset.animations.EFNClawAnimations();
+    Code:
+       0: aload_0
+       1: invokespecial #106                // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void build(yesman.epicfight.api.animation.AnimationManager$AnimationBuilder);
+    Code:
+       0: ldc           #111                // String efn
+       2: ldc           #113                // String weapon/nf_claw
+       4: invokedynamic #132,  0            // InvokeDynamic #0:invoke:()Lyesman/epicfight/gameasset/Armatures$ArmatureContructor;
+       9: invokestatic  #136                // Method yesman/epicfight/gameasset/Armatures$ArmatureAccessor.create:(Ljava/lang/String;Ljava/lang/String;Lyesman/epicfight/gameasset/Armatures$ArmatureContructor;)Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      12: astore_1
+      13: aload_0
+      14: ldc           #138                // String biped/nf_claw/nf_claw_idle
+      16: aload_1
+      17: invokedynamic #151,  0            // InvokeDynamic #1:apply:(Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;)Ljava/util/function/Function;
+      22: invokevirtual #155                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      25: putstatic     #157                // Field NF_CLAW_IDLE:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      28: aload_0
+      29: ldc           #159                // String biped/nf_claw/nf_claw_walk
+      31: aload_1
+      32: invokedynamic #167,  0            // InvokeDynamic #2:apply:(Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;)Ljava/util/function/Function;
+      37: invokevirtual #155                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      40: putstatic     #169                // Field NF_CLAW_WALK:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      43: aload_0
+      44: ldc           #171                // String biped/nf_claw/nf_claw_run
+      46: aload_1
+      47: invokedynamic #176,  0            // InvokeDynamic #3:apply:(Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;)Ljava/util/function/Function;
+      52: invokevirtual #155                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      55: putstatic     #178                // Field NF_CLAW_RUN:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      58: aload_0
+      59: ldc           #180                // String biped/nf_claw/nf_claw_auto1
+      61: aload_1
+      62: invokedynamic #188,  0            // InvokeDynamic #4:apply:(Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;)Ljava/util/function/Function;
+      67: invokevirtual #155                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      70: putstatic     #190                // Field NF_CLAW_AUTO1:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      73: aload_0
+      74: ldc           #192                // String biped/nf_claw/nf_claw_auto2
+      76: aload_1
+      77: invokedynamic #197,  0            // InvokeDynamic #5:apply:(Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;)Ljava/util/function/Function;
+      82: invokevirtual #155                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      85: putstatic     #199                // Field NF_CLAW_AUTO2:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      88: aload_0
+      89: ldc           #201                // String biped/nf_claw/nf_claw_auto3
+      91: aload_1
+      92: invokedynamic #206,  0            // InvokeDynamic #6:apply:(Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;)Ljava/util/function/Function;
+      97: invokevirtual #155                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     100: putstatic     #208                // Field NF_CLAW_AUTO3:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     103: aload_0
+     104: ldc           #210                // String biped/nf_claw/nf_claw_dash
+     106: aload_1
+     107: invokedynamic #215,  0            // InvokeDynamic #7:apply:(Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;)Ljava/util/function/Function;
+     112: invokevirtual #155                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     115: putstatic     #217                // Field NF_CLAW_DASH:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     118: aload_0
+     119: ldc           #219                // String biped/nf_claw/nf_claw_airslash
+     121: aload_1
+     122: invokedynamic #224,  0            // InvokeDynamic #8:apply:(Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;)Ljava/util/function/Function;
+     127: invokevirtual #155                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     130: putstatic     #226                // Field NF_CLAW_AIRSLASH:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     133: aload_0
+     134: ldc           #228                // String biped/nf_claw/nf_claw_beastroar
+     136: aload_1
+     137: invokedynamic #233,  0            // InvokeDynamic #9:apply:(Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;)Ljava/util/function/Function;
+     142: invokevirtual #155                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     145: putstatic     #235                // Field NF_CLAW_BEASTROAR:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     148: return
+
+  private static com.merlin204.avalon.epicfight.animations.AvalonAttackAnimation lambda$build$18(yesman.epicfight.gameasset.Armatures$ArmatureAccessor, yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #31                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation
+       3: dup
+       4: ldc           #241                // float 0.1f
+       6: aload_1
+       7: aload_0
+       8: fconst_1
+       9: fconst_1
+      10: iconst_4
+      11: anewarray     #29                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase
+      14: dup
+      15: iconst_0
+      16: bipush        27
+      18: bipush        33
+      20: bipush        33
+      22: getstatic     #247                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+      25: ldc           #248                // float 0.6f
+      27: ldc           #248                // float 0.6f
+      29: aload_0
+      30: invokevirtual #252                // Method yesman/epicfight/gameasset/Armatures$ArmatureAccessor.get:()Lyesman/epicfight/api/model/Armature;
+      33: ldc           #254                // String Root
+      35: invokevirtual #258                // Method yesman/epicfight/api/model/Armature.searchJointByName:(Ljava/lang/String;)Lyesman/epicfight/api/animation/Joint;
+      38: getstatic     #260                // Field CLAW_ROAR:Lyesman/epicfight/api/collider/Collider;
+      41: invokestatic  #266                // Method com/merlin204/avalon/util/AvalonAnimationUtils.createSimplePhase:(IIILnet/minecraft/world/InteractionHand;FFLyesman/epicfight/api/animation/Joint;Lyesman/epicfight/api/collider/Collider;)Lcom/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase;
+      44: aastore
+      45: dup
+      46: iconst_1
+      47: bipush        33
+      49: bipush        39
+      51: bipush        39
+      53: getstatic     #247                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+      56: ldc           #248                // float 0.6f
+      58: ldc           #248                // float 0.6f
+      60: aload_0
+      61: invokevirtual #252                // Method yesman/epicfight/gameasset/Armatures$ArmatureAccessor.get:()Lyesman/epicfight/api/model/Armature;
+      64: ldc           #254                // String Root
+      66: invokevirtual #258                // Method yesman/epicfight/api/model/Armature.searchJointByName:(Ljava/lang/String;)Lyesman/epicfight/api/animation/Joint;
+      69: getstatic     #260                // Field CLAW_ROAR:Lyesman/epicfight/api/collider/Collider;
+      72: invokestatic  #266                // Method com/merlin204/avalon/util/AvalonAnimationUtils.createSimplePhase:(IIILnet/minecraft/world/InteractionHand;FFLyesman/epicfight/api/animation/Joint;Lyesman/epicfight/api/collider/Collider;)Lcom/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase;
+      75: aastore
+      76: dup
+      77: iconst_2
+      78: bipush        39
+      80: bipush        45
+      82: bipush        45
+      84: getstatic     #247                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+      87: ldc           #248                // float 0.6f
+      89: ldc           #248                // float 0.6f
+      91: aload_0
+      92: invokevirtual #252                // Method yesman/epicfight/gameasset/Armatures$ArmatureAccessor.get:()Lyesman/epicfight/api/model/Armature;
+      95: ldc           #254                // String Root
+      97: invokevirtual #258                // Method yesman/epicfight/api/model/Armature.searchJointByName:(Ljava/lang/String;)Lyesman/epicfight/api/animation/Joint;
+     100: getstatic     #260                // Field CLAW_ROAR:Lyesman/epicfight/api/collider/Collider;
+     103: invokestatic  #266                // Method com/merlin204/avalon/util/AvalonAnimationUtils.createSimplePhase:(IIILnet/minecraft/world/InteractionHand;FFLyesman/epicfight/api/animation/Joint;Lyesman/epicfight/api/collider/Collider;)Lcom/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase;
+     106: aastore
+     107: dup
+     108: iconst_3
+     109: bipush        45
+     111: bipush        51
+     113: bipush        60
+     115: getstatic     #247                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+     118: ldc           #248                // float 0.6f
+     120: ldc           #248                // float 0.6f
+     122: aload_0
+     123: invokevirtual #252                // Method yesman/epicfight/gameasset/Armatures$ArmatureAccessor.get:()Lyesman/epicfight/api/model/Armature;
+     126: ldc           #254                // String Root
+     128: invokevirtual #258                // Method yesman/epicfight/api/model/Armature.searchJointByName:(Ljava/lang/String;)Lyesman/epicfight/api/animation/Joint;
+     131: getstatic     #260                // Field CLAW_ROAR:Lyesman/epicfight/api/collider/Collider;
+     134: invokestatic  #266                // Method com/merlin204/avalon/util/AvalonAnimationUtils.createSimplePhase:(IIILnet/minecraft/world/InteractionHand;FFLyesman/epicfight/api/animation/Joint;Lyesman/epicfight/api/collider/Collider;)Lcom/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase;
+     137: aastore
+     138: invokespecial #269                // Method com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation."<init>":(FLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;FF[Lcom/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase;)V
+     141: getstatic     #273                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty.SWING_SOUND:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;
+     144: getstatic     #279                // Field yesman/epicfight/gameasset/EpicFightSounds.WHOOSH_BIG:Lnet/minecraftforge/registries/RegistryObject;
+     147: invokevirtual #284                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     150: checkcast     #286                // class net/minecraft/sounds/SoundEvent
+     153: invokevirtual #290                // Method com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/AttackAnimation;
+     156: getstatic     #293                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty.STUN_TYPE:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;
+     159: getstatic     #299                // Field yesman/epicfight/world/damagesource/StunType.LONG:Lyesman/epicfight/world/damagesource/StunType;
+     162: invokevirtual #302                // Method yesman/epicfight/api/animation/types/AttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/AttackAnimation;
+     165: getstatic     #306                // Field yesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty.PLAY_SPEED_MODIFIER:Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;
+     168: getstatic     #312                // Field com/hm/efn/gameasset/EFNAnimations.ATTACK_SPEED_CAP_CLAW:Lyesman/epicfight/api/animation/property/AnimationProperty$PlaybackSpeedModifier;
+     171: invokevirtual #315                // Method yesman/epicfight/api/animation/types/AttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     174: bipush        6
+     176: anewarray     #47                 // class yesman/epicfight/api/animation/property/AnimationEvent
+     179: dup
+     180: iconst_0
+     181: bipush        27
+     183: bipush        30
+     185: ldc_w         #316                // float 4.0f
+     188: ldc_w         #316                // float 4.0f
+     191: fconst_2
+     192: invokestatic  #322                // Method com/merlin204/avalon/util/AvalonEventUtils.simpleCameraShake:(IIFFF)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     195: aastore
+     196: dup
+     197: iconst_1
+     198: bipush        29
+     200: ldc2_w        #323                // double 0.5d
+     203: dconst_0
+     204: dconst_0
+     205: dconst_0
+     206: fconst_2
+     207: iconst_1
+     208: invokestatic  #330                // Method com/hm/efn/util/ParticleEffectInvoker.simpleGroundSplit:(IDDDDFZ)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     211: aastore
+     212: dup
+     213: iconst_2
+     214: ldc_w         #331                // float 27.0f
+     217: invokestatic  #335                // Method com/hm/efn/util/ParticleEffectInvoker.createBeastRoarEffect:(F)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     220: aastore
+     221: dup
+     222: iconst_3
+     223: ldc_w         #331                // float 27.0f
+     226: invokestatic  #338                // Method com/hm/efn/util/ParticleEffectInvoker.createRoarShockwave:(F)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     229: aastore
+     230: dup
+     231: iconst_4
+     232: ldc_w         #339                // float 0.4f
+     235: invokedynamic #349,  0            // InvokeDynamic #10:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     240: getstatic     #353                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.CLIENT:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     243: invokestatic  #356                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     246: aastore
+     247: dup
+     248: iconst_5
+     249: ldc_w         #357                // float 0.45f
+     252: invokedynamic #362,  0            // InvokeDynamic #11:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     257: getstatic     #353                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.CLIENT:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     260: invokestatic  #356                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     263: aastore
+     264: invokevirtual #368                // Method yesman/epicfight/api/animation/types/StaticAnimation.addEvents:([Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     267: checkcast     #31                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation
+     270: areturn
+
+  private static void lambda$build$17(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: new           #58                 // class com/hm/efn/client/screeneffect/BlackWhiteFlashEffect
+       3: dup
+       4: aload_0
+       5: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+       8: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      11: invokevirtual #381                // Method net/minecraft/world/entity/LivingEntity.m_20182_:()Lnet/minecraft/world/phys/Vec3;
+      14: getstatic     #385                // Field com/hm/efn/client/screeneffect/BlackWhiteFlashEffect$ImpactMode.LIGHT:Lcom/hm/efn/client/screeneffect/BlackWhiteFlashEffect$ImpactMode;
+      17: invokespecial #388                // Method com/hm/efn/client/screeneffect/BlackWhiteFlashEffect."<init>":(Lnet/minecraft/world/phys/Vec3;Lcom/hm/efn/client/screeneffect/BlackWhiteFlashEffect$ImpactMode;)V
+      20: astore_3
+      21: aload_3
+      22: invokestatic  #394                // Method com/guhao/vix/client/event/ScreenEffectEngine.PushScreenEffectADD:(Lcom/guhao/vix/client/screeneffect/ScreenEffectBase;)V
+      25: return
+
+  private static void lambda$build$16(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: ldc_w         #403                // float 5.0f
+       3: invokestatic  #409                // Method com/guhao/vix/camera/VIXCameraFOV.applyExplosionPulse:(F)V
+       6: return
+
+  private static com.merlin204.avalon.epicfight.animations.AvalonAttackAnimation lambda$build$15(yesman.epicfight.gameasset.Armatures$ArmatureAccessor, yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #31                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation
+       3: dup
+       4: ldc           #241                // float 0.1f
+       6: aload_1
+       7: aload_0
+       8: fconst_1
+       9: fconst_1
+      10: iconst_2
+      11: anewarray     #29                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase
+      14: dup
+      15: iconst_0
+      16: bipush        20
+      18: bipush        26
+      20: bipush        40
+      22: getstatic     #247                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+      25: ldc           #248                // float 0.6f
+      27: ldc           #248                // float 0.6f
+      29: aload_0
+      30: invokevirtual #252                // Method yesman/epicfight/gameasset/Armatures$ArmatureAccessor.get:()Lyesman/epicfight/api/model/Armature;
+      33: ldc_w         #411                // String Claw_L
+      36: invokevirtual #258                // Method yesman/epicfight/api/model/Armature.searchJointByName:(Ljava/lang/String;)Lyesman/epicfight/api/animation/Joint;
+      39: getstatic     #413                // Field CLAW:Lyesman/epicfight/api/collider/Collider;
+      42: invokestatic  #266                // Method com/merlin204/avalon/util/AvalonAnimationUtils.createSimplePhase:(IIILnet/minecraft/world/InteractionHand;FFLyesman/epicfight/api/animation/Joint;Lyesman/epicfight/api/collider/Collider;)Lcom/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase;
+      45: aastore
+      46: dup
+      47: iconst_1
+      48: bipush        41
+      50: bipush        48
+      52: bipush        56
+      54: getstatic     #247                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+      57: ldc_w         #414                // float 0.7f
+      60: ldc           #248                // float 0.6f
+      62: aload_0
+      63: invokevirtual #252                // Method yesman/epicfight/gameasset/Armatures$ArmatureAccessor.get:()Lyesman/epicfight/api/model/Armature;
+      66: ldc_w         #416                // String Claw_R
+      69: invokevirtual #258                // Method yesman/epicfight/api/model/Armature.searchJointByName:(Ljava/lang/String;)Lyesman/epicfight/api/animation/Joint;
+      72: getstatic     #413                // Field CLAW:Lyesman/epicfight/api/collider/Collider;
+      75: invokestatic  #266                // Method com/merlin204/avalon/util/AvalonAnimationUtils.createSimplePhase:(IIILnet/minecraft/world/InteractionHand;FFLyesman/epicfight/api/animation/Joint;Lyesman/epicfight/api/collider/Collider;)Lcom/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase;
+      78: aastore
+      79: invokespecial #269                // Method com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation."<init>":(FLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;FF[Lcom/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase;)V
+      82: getstatic     #419                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty.PARTICLE:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;
+      85: getstatic     #424                // Field yesman/epicfight/particle/EpicFightParticles.HIT_BLADE:Lnet/minecraftforge/registries/RegistryObject;
+      88: invokevirtual #290                // Method com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/AttackAnimation;
+      91: getstatic     #293                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty.STUN_TYPE:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;
+      94: getstatic     #427                // Field yesman/epicfight/world/damagesource/StunType.HOLD:Lyesman/epicfight/world/damagesource/StunType;
+      97: invokevirtual #302                // Method yesman/epicfight/api/animation/types/AttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/AttackAnimation;
+     100: getstatic     #431                // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.MOVE_VERTICAL:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+     103: iconst_1
+     104: invokestatic  #437                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     107: invokevirtual #315                // Method yesman/epicfight/api/animation/types/AttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     110: getstatic     #440                // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.NO_GRAVITY_TIME:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+     113: iconst_2
+     114: newarray       float
+     116: dup
+     117: iconst_0
+     118: fconst_0
+     119: fastore
+     120: dup
+     121: iconst_1
+     122: ldc_w         #441                // float 0.25f
+     125: fastore
+     126: invokestatic  #446                // Method yesman/epicfight/api/utils/TimePairList.create:([F)Lyesman/epicfight/api/utils/TimePairList;
+     129: invokevirtual #447                // Method yesman/epicfight/api/animation/types/StaticAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     132: getstatic     #450                // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.AFFECT_SPEED:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+     135: iconst_1
+     136: invokestatic  #437                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     139: invokevirtual #447                // Method yesman/epicfight/api/animation/types/StaticAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     142: getstatic     #306                // Field yesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty.PLAY_SPEED_MODIFIER:Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;
+     145: getstatic     #312                // Field com/hm/efn/gameasset/EFNAnimations.ATTACK_SPEED_CAP_CLAW:Lyesman/epicfight/api/animation/property/AnimationProperty$PlaybackSpeedModifier;
+     148: invokevirtual #447                // Method yesman/epicfight/api/animation/types/StaticAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     151: iconst_2
+     152: anewarray     #47                 // class yesman/epicfight/api/animation/property/AnimationEvent
+     155: dup
+     156: iconst_0
+     157: ldc_w         #451                // float 0.33333334f
+     160: invokedynamic #456,  0            // InvokeDynamic #12:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     165: getstatic     #353                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.CLIENT:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     168: invokestatic  #356                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     171: aastore
+     172: dup
+     173: iconst_1
+     174: ldc_w         #457                // float 0.68333334f
+     177: invokedynamic #462,  0            // InvokeDynamic #13:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     182: getstatic     #353                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.CLIENT:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     185: invokestatic  #356                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     188: aastore
+     189: invokevirtual #368                // Method yesman/epicfight/api/animation/types/StaticAnimation.addEvents:([Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     192: checkcast     #31                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation
+     195: areturn
+
+  private static void lambda$build$14(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: invokestatic  #468                // Method com/hm/efn/util/EffekUnits.VFXENABLE:()Z
+       3: ifeq          117
+       6: getstatic     #474                // Field com/hm/efn/EFNClientConfig.CLAW_SKILL_VFX:Lnet/minecraftforge/common/ForgeConfigSpec$BooleanValue;
+       9: invokevirtual #475                // Method net/minecraftforge/common/ForgeConfigSpec$BooleanValue.get:()Ljava/lang/Object;
+      12: checkcast     #433                // class java/lang/Boolean
+      15: invokevirtual #478                // Method java/lang/Boolean.booleanValue:()Z
+      18: ifeq          117
+      21: aload_0
+      22: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      25: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      28: getstatic     #482                // Field com/hm/efn/registries/EFNMobEffectRegistry.CLAW:Lnet/minecraftforge/registries/RegistryObject;
+      31: invokevirtual #284                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      34: checkcast     #484                // class net/minecraft/world/effect/MobEffect
+      37: invokevirtual #488                // Method net/minecraft/world/entity/LivingEntity.m_21023_:(Lnet/minecraft/world/effect/MobEffect;)Z
+      40: ifeq          117
+      43: getstatic     #492                // Field com/hm/efn/client/effek/Claw$Type.LEVEL1:Lcom/hm/efn/client/effek/Claw$Type;
+      46: aload_0
+      47: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      50: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      53: getfield      #496                // Field net/minecraft/world/entity/LivingEntity.f_19853_:Lnet/minecraft/world/level/Level;
+      56: aload_0
+      57: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      60: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      63: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      66: invokevirtual #506                // Method net/minecraft/world/phys/Vec3.m_7096_:()D
+      69: aload_0
+      70: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      73: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      76: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      79: invokevirtual #509                // Method net/minecraft/world/phys/Vec3.m_7098_:()D
+      82: aload_0
+      83: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      86: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      89: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      92: invokevirtual #512                // Method net/minecraft/world/phys/Vec3.m_7094_:()D
+      95: fconst_0
+      96: aload_0
+      97: invokestatic  #516                // Method com/hm/efn/util/EffekUnits.getRY:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;)F
+     100: f2d
+     101: ldc2_w        #517                // double 1.5707963267948966d
+     104: dsub
+     105: d2f
+     106: ldc_w         #519                // float 1.5707964f
+     109: fconst_1
+     110: aload_0
+     111: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     114: invokestatic  #523                // Method com/hm/efn/client/effek/Claw.playClaw:(Lcom/hm/efn/client/effek/Claw$Type;Lnet/minecraft/world/level/Level;DDDFFFFLnet/minecraft/world/entity/Entity;)V
+     117: return
+
+  private static void lambda$build$13(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: invokestatic  #468                // Method com/hm/efn/util/EffekUnits.VFXENABLE:()Z
+       3: ifeq          117
+       6: getstatic     #474                // Field com/hm/efn/EFNClientConfig.CLAW_SKILL_VFX:Lnet/minecraftforge/common/ForgeConfigSpec$BooleanValue;
+       9: invokevirtual #475                // Method net/minecraftforge/common/ForgeConfigSpec$BooleanValue.get:()Ljava/lang/Object;
+      12: checkcast     #433                // class java/lang/Boolean
+      15: invokevirtual #478                // Method java/lang/Boolean.booleanValue:()Z
+      18: ifeq          117
+      21: aload_0
+      22: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      25: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      28: getstatic     #482                // Field com/hm/efn/registries/EFNMobEffectRegistry.CLAW:Lnet/minecraftforge/registries/RegistryObject;
+      31: invokevirtual #284                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      34: checkcast     #484                // class net/minecraft/world/effect/MobEffect
+      37: invokevirtual #488                // Method net/minecraft/world/entity/LivingEntity.m_21023_:(Lnet/minecraft/world/effect/MobEffect;)Z
+      40: ifeq          117
+      43: getstatic     #492                // Field com/hm/efn/client/effek/Claw$Type.LEVEL1:Lcom/hm/efn/client/effek/Claw$Type;
+      46: aload_0
+      47: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      50: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      53: getfield      #496                // Field net/minecraft/world/entity/LivingEntity.f_19853_:Lnet/minecraft/world/level/Level;
+      56: aload_0
+      57: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      60: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      63: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      66: invokevirtual #506                // Method net/minecraft/world/phys/Vec3.m_7096_:()D
+      69: aload_0
+      70: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      73: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      76: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      79: invokevirtual #509                // Method net/minecraft/world/phys/Vec3.m_7098_:()D
+      82: aload_0
+      83: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      86: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      89: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      92: invokevirtual #512                // Method net/minecraft/world/phys/Vec3.m_7094_:()D
+      95: fconst_0
+      96: aload_0
+      97: invokestatic  #516                // Method com/hm/efn/util/EffekUnits.getRY:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;)F
+     100: f2d
+     101: ldc2_w        #517                // double 1.5707963267948966d
+     104: dsub
+     105: d2f
+     106: ldc_w         #525                // float -1.5707964f
+     109: fconst_1
+     110: aload_0
+     111: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     114: invokestatic  #523                // Method com/hm/efn/client/effek/Claw.playClaw:(Lcom/hm/efn/client/effek/Claw$Type;Lnet/minecraft/world/level/Level;DDDFFFFLnet/minecraft/world/entity/Entity;)V
+     117: return
+
+  private static com.merlin204.avalon.epicfight.animations.AvalonAttackAnimation lambda$build$12(yesman.epicfight.gameasset.Armatures$ArmatureAccessor, yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #31                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation
+       3: dup
+       4: ldc           #241                // float 0.1f
+       6: aload_1
+       7: aload_0
+       8: fconst_1
+       9: fconst_1
+      10: iconst_2
+      11: anewarray     #29                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase
+      14: dup
+      15: iconst_0
+      16: bipush        20
+      18: bipush        27
+      20: bipush        45
+      22: getstatic     #247                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+      25: ldc_w         #526                // float 0.5f
+      28: ldc_w         #526                // float 0.5f
+      31: aload_0
+      32: invokevirtual #252                // Method yesman/epicfight/gameasset/Armatures$ArmatureAccessor.get:()Lyesman/epicfight/api/model/Armature;
+      35: ldc_w         #411                // String Claw_L
+      38: invokevirtual #258                // Method yesman/epicfight/api/model/Armature.searchJointByName:(Ljava/lang/String;)Lyesman/epicfight/api/animation/Joint;
+      41: getstatic     #413                // Field CLAW:Lyesman/epicfight/api/collider/Collider;
+      44: invokestatic  #266                // Method com/merlin204/avalon/util/AvalonAnimationUtils.createSimplePhase:(IIILnet/minecraft/world/InteractionHand;FFLyesman/epicfight/api/animation/Joint;Lyesman/epicfight/api/collider/Collider;)Lcom/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase;
+      47: aastore
+      48: dup
+      49: iconst_1
+      50: bipush        23
+      52: bipush        30
+      54: bipush        45
+      56: getstatic     #247                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+      59: ldc_w         #526                // float 0.5f
+      62: ldc_w         #526                // float 0.5f
+      65: aload_0
+      66: invokevirtual #252                // Method yesman/epicfight/gameasset/Armatures$ArmatureAccessor.get:()Lyesman/epicfight/api/model/Armature;
+      69: ldc_w         #416                // String Claw_R
+      72: invokevirtual #258                // Method yesman/epicfight/api/model/Armature.searchJointByName:(Ljava/lang/String;)Lyesman/epicfight/api/animation/Joint;
+      75: getstatic     #413                // Field CLAW:Lyesman/epicfight/api/collider/Collider;
+      78: invokestatic  #266                // Method com/merlin204/avalon/util/AvalonAnimationUtils.createSimplePhase:(IIILnet/minecraft/world/InteractionHand;FFLyesman/epicfight/api/animation/Joint;Lyesman/epicfight/api/collider/Collider;)Lcom/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase;
+      81: aastore
+      82: invokespecial #269                // Method com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation."<init>":(FLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;FF[Lcom/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase;)V
+      85: getstatic     #419                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty.PARTICLE:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;
+      88: getstatic     #424                // Field yesman/epicfight/particle/EpicFightParticles.HIT_BLADE:Lnet/minecraftforge/registries/RegistryObject;
+      91: invokevirtual #290                // Method com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/AttackAnimation;
+      94: getstatic     #529                // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.CANCELABLE_MOVE:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+      97: iconst_0
+      98: invokestatic  #437                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     101: invokevirtual #315                // Method yesman/epicfight/api/animation/types/AttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     104: getstatic     #450                // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.AFFECT_SPEED:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+     107: iconst_1
+     108: invokestatic  #437                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     111: invokevirtual #447                // Method yesman/epicfight/api/animation/types/StaticAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     114: getstatic     #306                // Field yesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty.PLAY_SPEED_MODIFIER:Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;
+     117: getstatic     #312                // Field com/hm/efn/gameasset/EFNAnimations.ATTACK_SPEED_CAP_CLAW:Lyesman/epicfight/api/animation/property/AnimationProperty$PlaybackSpeedModifier;
+     120: invokevirtual #447                // Method yesman/epicfight/api/animation/types/StaticAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     123: iconst_2
+     124: anewarray     #47                 // class yesman/epicfight/api/animation/property/AnimationEvent
+     127: dup
+     128: iconst_0
+     129: ldc_w         #451                // float 0.33333334f
+     132: invokedynamic #534,  0            // InvokeDynamic #14:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     137: getstatic     #353                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.CLIENT:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     140: invokestatic  #356                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     143: aastore
+     144: dup
+     145: iconst_1
+     146: ldc_w         #535                // float 0.38333333f
+     149: invokedynamic #540,  0            // InvokeDynamic #15:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     154: getstatic     #353                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.CLIENT:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     157: invokestatic  #356                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     160: aastore
+     161: invokevirtual #368                // Method yesman/epicfight/api/animation/types/StaticAnimation.addEvents:([Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     164: checkcast     #31                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation
+     167: areturn
+
+  private static void lambda$build$11(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: invokestatic  #468                // Method com/hm/efn/util/EffekUnits.VFXENABLE:()Z
+       3: ifeq          117
+       6: getstatic     #474                // Field com/hm/efn/EFNClientConfig.CLAW_SKILL_VFX:Lnet/minecraftforge/common/ForgeConfigSpec$BooleanValue;
+       9: invokevirtual #475                // Method net/minecraftforge/common/ForgeConfigSpec$BooleanValue.get:()Ljava/lang/Object;
+      12: checkcast     #433                // class java/lang/Boolean
+      15: invokevirtual #478                // Method java/lang/Boolean.booleanValue:()Z
+      18: ifeq          117
+      21: aload_0
+      22: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      25: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      28: getstatic     #482                // Field com/hm/efn/registries/EFNMobEffectRegistry.CLAW:Lnet/minecraftforge/registries/RegistryObject;
+      31: invokevirtual #284                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      34: checkcast     #484                // class net/minecraft/world/effect/MobEffect
+      37: invokevirtual #488                // Method net/minecraft/world/entity/LivingEntity.m_21023_:(Lnet/minecraft/world/effect/MobEffect;)Z
+      40: ifeq          117
+      43: getstatic     #492                // Field com/hm/efn/client/effek/Claw$Type.LEVEL1:Lcom/hm/efn/client/effek/Claw$Type;
+      46: aload_0
+      47: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      50: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      53: getfield      #496                // Field net/minecraft/world/entity/LivingEntity.f_19853_:Lnet/minecraft/world/level/Level;
+      56: aload_0
+      57: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      60: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      63: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      66: invokevirtual #506                // Method net/minecraft/world/phys/Vec3.m_7096_:()D
+      69: aload_0
+      70: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      73: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      76: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      79: invokevirtual #509                // Method net/minecraft/world/phys/Vec3.m_7098_:()D
+      82: aload_0
+      83: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      86: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      89: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      92: invokevirtual #512                // Method net/minecraft/world/phys/Vec3.m_7094_:()D
+      95: fconst_0
+      96: aload_0
+      97: invokestatic  #516                // Method com/hm/efn/util/EffekUnits.getRY:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;)F
+     100: f2d
+     101: ldc2_w        #517                // double 1.5707963267948966d
+     104: dsub
+     105: d2f
+     106: ldc_w         #541                // float 3.1415927f
+     109: fconst_1
+     110: aload_0
+     111: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     114: invokestatic  #523                // Method com/hm/efn/client/effek/Claw.playClaw:(Lcom/hm/efn/client/effek/Claw$Type;Lnet/minecraft/world/level/Level;DDDFFFFLnet/minecraft/world/entity/Entity;)V
+     117: return
+
+  private static void lambda$build$10(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: invokestatic  #468                // Method com/hm/efn/util/EffekUnits.VFXENABLE:()Z
+       3: ifeq          115
+       6: getstatic     #474                // Field com/hm/efn/EFNClientConfig.CLAW_SKILL_VFX:Lnet/minecraftforge/common/ForgeConfigSpec$BooleanValue;
+       9: invokevirtual #475                // Method net/minecraftforge/common/ForgeConfigSpec$BooleanValue.get:()Ljava/lang/Object;
+      12: checkcast     #433                // class java/lang/Boolean
+      15: invokevirtual #478                // Method java/lang/Boolean.booleanValue:()Z
+      18: ifeq          115
+      21: aload_0
+      22: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      25: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      28: getstatic     #482                // Field com/hm/efn/registries/EFNMobEffectRegistry.CLAW:Lnet/minecraftforge/registries/RegistryObject;
+      31: invokevirtual #284                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      34: checkcast     #484                // class net/minecraft/world/effect/MobEffect
+      37: invokevirtual #488                // Method net/minecraft/world/entity/LivingEntity.m_21023_:(Lnet/minecraft/world/effect/MobEffect;)Z
+      40: ifeq          115
+      43: getstatic     #492                // Field com/hm/efn/client/effek/Claw$Type.LEVEL1:Lcom/hm/efn/client/effek/Claw$Type;
+      46: aload_0
+      47: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      50: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      53: getfield      #496                // Field net/minecraft/world/entity/LivingEntity.f_19853_:Lnet/minecraft/world/level/Level;
+      56: aload_0
+      57: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      60: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      63: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      66: invokevirtual #506                // Method net/minecraft/world/phys/Vec3.m_7096_:()D
+      69: aload_0
+      70: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      73: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      76: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      79: invokevirtual #509                // Method net/minecraft/world/phys/Vec3.m_7098_:()D
+      82: aload_0
+      83: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      86: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      89: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      92: invokevirtual #512                // Method net/minecraft/world/phys/Vec3.m_7094_:()D
+      95: fconst_0
+      96: aload_0
+      97: invokestatic  #516                // Method com/hm/efn/util/EffekUnits.getRY:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;)F
+     100: f2d
+     101: ldc2_w        #517                // double 1.5707963267948966d
+     104: dsub
+     105: d2f
+     106: fconst_0
+     107: fconst_1
+     108: aload_0
+     109: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     112: invokestatic  #523                // Method com/hm/efn/client/effek/Claw.playClaw:(Lcom/hm/efn/client/effek/Claw$Type;Lnet/minecraft/world/level/Level;DDDFFFFLnet/minecraft/world/entity/Entity;)V
+     115: return
+
+  private static com.merlin204.avalon.epicfight.animations.AvalonAttackAnimation lambda$build$9(yesman.epicfight.gameasset.Armatures$ArmatureAccessor, yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #31                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation
+       3: dup
+       4: ldc_w         #542                // float 0.05f
+       7: aload_1
+       8: aload_0
+       9: fconst_1
+      10: fconst_1
+      11: iconst_1
+      12: anewarray     #29                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase
+      15: dup
+      16: iconst_0
+      17: bipush        39
+      19: bipush        51
+      21: bipush        65
+      23: getstatic     #247                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+      26: fconst_1
+      27: fconst_1
+      28: aload_0
+      29: invokevirtual #252                // Method yesman/epicfight/gameasset/Armatures$ArmatureAccessor.get:()Lyesman/epicfight/api/model/Armature;
+      32: ldc           #254                // String Root
+      34: invokevirtual #258                // Method yesman/epicfight/api/model/Armature.searchJointByName:(Ljava/lang/String;)Lyesman/epicfight/api/animation/Joint;
+      37: getstatic     #544                // Field CLAW_AUTO3:Lyesman/epicfight/api/collider/Collider;
+      40: invokestatic  #266                // Method com/merlin204/avalon/util/AvalonAnimationUtils.createSimplePhase:(IIILnet/minecraft/world/InteractionHand;FFLyesman/epicfight/api/animation/Joint;Lyesman/epicfight/api/collider/Collider;)Lcom/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase;
+      43: aastore
+      44: invokespecial #269                // Method com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation."<init>":(FLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;FF[Lcom/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase;)V
+      47: getstatic     #419                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty.PARTICLE:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;
+      50: getstatic     #424                // Field yesman/epicfight/particle/EpicFightParticles.HIT_BLADE:Lnet/minecraftforge/registries/RegistryObject;
+      53: invokevirtual #290                // Method com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/AttackAnimation;
+      56: getstatic     #293                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty.STUN_TYPE:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;
+      59: getstatic     #299                // Field yesman/epicfight/world/damagesource/StunType.LONG:Lyesman/epicfight/world/damagesource/StunType;
+      62: invokevirtual #302                // Method yesman/epicfight/api/animation/types/AttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/AttackAnimation;
+      65: getstatic     #273                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty.SWING_SOUND:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;
+      68: getstatic     #279                // Field yesman/epicfight/gameasset/EpicFightSounds.WHOOSH_BIG:Lnet/minecraftforge/registries/RegistryObject;
+      71: invokevirtual #284                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      74: checkcast     #286                // class net/minecraft/sounds/SoundEvent
+      77: invokevirtual #302                // Method yesman/epicfight/api/animation/types/AttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/AttackAnimation;
+      80: getstatic     #450                // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.AFFECT_SPEED:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+      83: iconst_1
+      84: invokestatic  #437                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      87: invokevirtual #315                // Method yesman/epicfight/api/animation/types/AttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      90: getstatic     #306                // Field yesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty.PLAY_SPEED_MODIFIER:Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;
+      93: getstatic     #312                // Field com/hm/efn/gameasset/EFNAnimations.ATTACK_SPEED_CAP_CLAW:Lyesman/epicfight/api/animation/property/AnimationProperty$PlaybackSpeedModifier;
+      96: invokevirtual #447                // Method yesman/epicfight/api/animation/types/StaticAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      99: iconst_3
+     100: anewarray     #47                 // class yesman/epicfight/api/animation/property/AnimationEvent
+     103: dup
+     104: iconst_0
+     105: bipush        48
+     107: bipush        8
+     109: ldc_w         #545                // float 3.0f
+     112: fconst_2
+     113: fconst_2
+     114: invokestatic  #322                // Method com/merlin204/avalon/util/AvalonEventUtils.simpleCameraShake:(IIFFF)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     117: aastore
+     118: dup
+     119: iconst_1
+     120: bipush        48
+     122: dconst_1
+     123: dconst_0
+     124: dconst_0
+     125: dconst_0
+     126: ldc_w         #546                // float 1.8f
+     129: iconst_1
+     130: invokestatic  #330                // Method com/hm/efn/util/ParticleEffectInvoker.simpleGroundSplit:(IDDDDFZ)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     133: aastore
+     134: dup
+     135: iconst_2
+     136: ldc_w         #547                // float 0.65f
+     139: invokedynamic #552,  0            // InvokeDynamic #16:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     144: getstatic     #353                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.CLIENT:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     147: invokestatic  #356                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     150: aastore
+     151: invokevirtual #368                // Method yesman/epicfight/api/animation/types/StaticAnimation.addEvents:([Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     154: checkcast     #31                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation
+     157: areturn
+
+  private static void lambda$build$8(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: invokestatic  #468                // Method com/hm/efn/util/EffekUnits.VFXENABLE:()Z
+       3: ifeq          191
+       6: getstatic     #474                // Field com/hm/efn/EFNClientConfig.CLAW_SKILL_VFX:Lnet/minecraftforge/common/ForgeConfigSpec$BooleanValue;
+       9: invokevirtual #475                // Method net/minecraftforge/common/ForgeConfigSpec$BooleanValue.get:()Ljava/lang/Object;
+      12: checkcast     #433                // class java/lang/Boolean
+      15: invokevirtual #478                // Method java/lang/Boolean.booleanValue:()Z
+      18: ifeq          191
+      21: aload_0
+      22: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      25: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      28: getstatic     #482                // Field com/hm/efn/registries/EFNMobEffectRegistry.CLAW:Lnet/minecraftforge/registries/RegistryObject;
+      31: invokevirtual #284                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      34: checkcast     #484                // class net/minecraft/world/effect/MobEffect
+      37: invokevirtual #488                // Method net/minecraft/world/entity/LivingEntity.m_21023_:(Lnet/minecraft/world/effect/MobEffect;)Z
+      40: ifeq          191
+      43: getstatic     #492                // Field com/hm/efn/client/effek/Claw$Type.LEVEL1:Lcom/hm/efn/client/effek/Claw$Type;
+      46: aload_0
+      47: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      50: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      53: getfield      #496                // Field net/minecraft/world/entity/LivingEntity.f_19853_:Lnet/minecraft/world/level/Level;
+      56: aload_0
+      57: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      60: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      63: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      66: invokevirtual #506                // Method net/minecraft/world/phys/Vec3.m_7096_:()D
+      69: aload_0
+      70: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      73: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      76: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      79: invokevirtual #509                // Method net/minecraft/world/phys/Vec3.m_7098_:()D
+      82: aload_0
+      83: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      86: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      89: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      92: invokevirtual #512                // Method net/minecraft/world/phys/Vec3.m_7094_:()D
+      95: fconst_0
+      96: aload_0
+      97: invokestatic  #516                // Method com/hm/efn/util/EffekUnits.getRY:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;)F
+     100: f2d
+     101: ldc2_w        #517                // double 1.5707963267948966d
+     104: dsub
+     105: d2f
+     106: ldc_w         #553                // float 1.0707964f
+     109: fconst_1
+     110: aload_0
+     111: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     114: invokestatic  #523                // Method com/hm/efn/client/effek/Claw.playClaw:(Lcom/hm/efn/client/effek/Claw$Type;Lnet/minecraft/world/level/Level;DDDFFFFLnet/minecraft/world/entity/Entity;)V
+     117: getstatic     #492                // Field com/hm/efn/client/effek/Claw$Type.LEVEL1:Lcom/hm/efn/client/effek/Claw$Type;
+     120: aload_0
+     121: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     124: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+     127: getfield      #496                // Field net/minecraft/world/entity/LivingEntity.f_19853_:Lnet/minecraft/world/level/Level;
+     130: aload_0
+     131: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     134: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+     137: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+     140: invokevirtual #506                // Method net/minecraft/world/phys/Vec3.m_7096_:()D
+     143: aload_0
+     144: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     147: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+     150: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+     153: invokevirtual #509                // Method net/minecraft/world/phys/Vec3.m_7098_:()D
+     156: aload_0
+     157: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     160: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+     163: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+     166: invokevirtual #512                // Method net/minecraft/world/phys/Vec3.m_7094_:()D
+     169: fconst_0
+     170: aload_0
+     171: invokestatic  #516                // Method com/hm/efn/util/EffekUnits.getRY:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;)F
+     174: f2d
+     175: ldc2_w        #517                // double 1.5707963267948966d
+     178: dsub
+     179: d2f
+     180: ldc_w         #519                // float 1.5707964f
+     183: fconst_1
+     184: aload_0
+     185: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     188: invokestatic  #523                // Method com/hm/efn/client/effek/Claw.playClaw:(Lcom/hm/efn/client/effek/Claw$Type;Lnet/minecraft/world/level/Level;DDDFFFFLnet/minecraft/world/entity/Entity;)V
+     191: return
+
+  private static com.merlin204.avalon.epicfight.animations.AvalonAttackAnimation lambda$build$7(yesman.epicfight.gameasset.Armatures$ArmatureAccessor, yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #31                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation
+       3: dup
+       4: ldc_w         #542                // float 0.05f
+       7: aload_1
+       8: aload_0
+       9: fconst_1
+      10: fconst_1
+      11: iconst_2
+      12: anewarray     #29                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase
+      15: dup
+      16: iconst_0
+      17: bipush        19
+      19: bipush        29
+      21: bipush        32
+      23: getstatic     #247                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+      26: ldc           #248                // float 0.6f
+      28: ldc           #248                // float 0.6f
+      30: aload_0
+      31: invokevirtual #252                // Method yesman/epicfight/gameasset/Armatures$ArmatureAccessor.get:()Lyesman/epicfight/api/model/Armature;
+      34: ldc_w         #416                // String Claw_R
+      37: invokevirtual #258                // Method yesman/epicfight/api/model/Armature.searchJointByName:(Ljava/lang/String;)Lyesman/epicfight/api/animation/Joint;
+      40: getstatic     #413                // Field CLAW:Lyesman/epicfight/api/collider/Collider;
+      43: invokestatic  #266                // Method com/merlin204/avalon/util/AvalonAnimationUtils.createSimplePhase:(IIILnet/minecraft/world/InteractionHand;FFLyesman/epicfight/api/animation/Joint;Lyesman/epicfight/api/collider/Collider;)Lcom/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase;
+      46: aastore
+      47: dup
+      48: iconst_1
+      49: bipush        39
+      51: bipush        55
+      53: bipush        65
+      55: getstatic     #247                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+      58: ldc_w         #414                // float 0.7f
+      61: ldc_w         #414                // float 0.7f
+      64: aload_0
+      65: invokevirtual #252                // Method yesman/epicfight/gameasset/Armatures$ArmatureAccessor.get:()Lyesman/epicfight/api/model/Armature;
+      68: ldc_w         #411                // String Claw_L
+      71: invokevirtual #258                // Method yesman/epicfight/api/model/Armature.searchJointByName:(Ljava/lang/String;)Lyesman/epicfight/api/animation/Joint;
+      74: getstatic     #413                // Field CLAW:Lyesman/epicfight/api/collider/Collider;
+      77: invokestatic  #266                // Method com/merlin204/avalon/util/AvalonAnimationUtils.createSimplePhase:(IIILnet/minecraft/world/InteractionHand;FFLyesman/epicfight/api/animation/Joint;Lyesman/epicfight/api/collider/Collider;)Lcom/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase;
+      80: aastore
+      81: invokespecial #269                // Method com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation."<init>":(FLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;FF[Lcom/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase;)V
+      84: getstatic     #419                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty.PARTICLE:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;
+      87: getstatic     #424                // Field yesman/epicfight/particle/EpicFightParticles.HIT_BLADE:Lnet/minecraftforge/registries/RegistryObject;
+      90: invokevirtual #290                // Method com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/AttackAnimation;
+      93: getstatic     #293                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty.STUN_TYPE:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;
+      96: getstatic     #427                // Field yesman/epicfight/world/damagesource/StunType.HOLD:Lyesman/epicfight/world/damagesource/StunType;
+      99: invokevirtual #302                // Method yesman/epicfight/api/animation/types/AttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/AttackAnimation;
+     102: getstatic     #450                // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.AFFECT_SPEED:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+     105: iconst_1
+     106: invokestatic  #437                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     109: invokevirtual #315                // Method yesman/epicfight/api/animation/types/AttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     112: getstatic     #306                // Field yesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty.PLAY_SPEED_MODIFIER:Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;
+     115: getstatic     #312                // Field com/hm/efn/gameasset/EFNAnimations.ATTACK_SPEED_CAP_CLAW:Lyesman/epicfight/api/animation/property/AnimationProperty$PlaybackSpeedModifier;
+     118: invokevirtual #447                // Method yesman/epicfight/api/animation/types/StaticAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     121: iconst_2
+     122: anewarray     #47                 // class yesman/epicfight/api/animation/property/AnimationEvent
+     125: dup
+     126: iconst_0
+     127: ldc_w         #554                // float 0.31666666f
+     130: invokedynamic #559,  0            // InvokeDynamic #17:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     135: getstatic     #353                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.CLIENT:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     138: invokestatic  #356                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     141: aastore
+     142: dup
+     143: iconst_1
+     144: ldc_w         #547                // float 0.65f
+     147: invokedynamic #564,  0            // InvokeDynamic #18:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     152: getstatic     #353                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.CLIENT:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     155: invokestatic  #356                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     158: aastore
+     159: invokevirtual #368                // Method yesman/epicfight/api/animation/types/StaticAnimation.addEvents:([Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     162: checkcast     #31                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation
+     165: areturn
+
+  private static void lambda$build$6(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: invokestatic  #468                // Method com/hm/efn/util/EffekUnits.VFXENABLE:()Z
+       3: ifeq          117
+       6: getstatic     #474                // Field com/hm/efn/EFNClientConfig.CLAW_SKILL_VFX:Lnet/minecraftforge/common/ForgeConfigSpec$BooleanValue;
+       9: invokevirtual #475                // Method net/minecraftforge/common/ForgeConfigSpec$BooleanValue.get:()Ljava/lang/Object;
+      12: checkcast     #433                // class java/lang/Boolean
+      15: invokevirtual #478                // Method java/lang/Boolean.booleanValue:()Z
+      18: ifeq          117
+      21: aload_0
+      22: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      25: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      28: getstatic     #482                // Field com/hm/efn/registries/EFNMobEffectRegistry.CLAW:Lnet/minecraftforge/registries/RegistryObject;
+      31: invokevirtual #284                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      34: checkcast     #484                // class net/minecraft/world/effect/MobEffect
+      37: invokevirtual #488                // Method net/minecraft/world/entity/LivingEntity.m_21023_:(Lnet/minecraft/world/effect/MobEffect;)Z
+      40: ifeq          117
+      43: getstatic     #492                // Field com/hm/efn/client/effek/Claw$Type.LEVEL1:Lcom/hm/efn/client/effek/Claw$Type;
+      46: aload_0
+      47: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      50: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      53: getfield      #496                // Field net/minecraft/world/entity/LivingEntity.f_19853_:Lnet/minecraft/world/level/Level;
+      56: aload_0
+      57: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      60: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      63: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      66: invokevirtual #506                // Method net/minecraft/world/phys/Vec3.m_7096_:()D
+      69: aload_0
+      70: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      73: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      76: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      79: invokevirtual #509                // Method net/minecraft/world/phys/Vec3.m_7098_:()D
+      82: aload_0
+      83: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      86: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      89: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      92: invokevirtual #512                // Method net/minecraft/world/phys/Vec3.m_7094_:()D
+      95: fconst_0
+      96: aload_0
+      97: invokestatic  #516                // Method com/hm/efn/util/EffekUnits.getRY:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;)F
+     100: f2d
+     101: ldc2_w        #517                // double 1.5707963267948966d
+     104: dsub
+     105: d2f
+     106: ldc_w         #565                // float 0.7853982f
+     109: fconst_1
+     110: aload_0
+     111: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     114: invokestatic  #523                // Method com/hm/efn/client/effek/Claw.playClaw:(Lcom/hm/efn/client/effek/Claw$Type;Lnet/minecraft/world/level/Level;DDDFFFFLnet/minecraft/world/entity/Entity;)V
+     117: return
+
+  private static void lambda$build$5(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: invokestatic  #468                // Method com/hm/efn/util/EffekUnits.VFXENABLE:()Z
+       3: ifeq          115
+       6: getstatic     #474                // Field com/hm/efn/EFNClientConfig.CLAW_SKILL_VFX:Lnet/minecraftforge/common/ForgeConfigSpec$BooleanValue;
+       9: invokevirtual #475                // Method net/minecraftforge/common/ForgeConfigSpec$BooleanValue.get:()Ljava/lang/Object;
+      12: checkcast     #433                // class java/lang/Boolean
+      15: invokevirtual #478                // Method java/lang/Boolean.booleanValue:()Z
+      18: ifeq          115
+      21: aload_0
+      22: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      25: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      28: getstatic     #482                // Field com/hm/efn/registries/EFNMobEffectRegistry.CLAW:Lnet/minecraftforge/registries/RegistryObject;
+      31: invokevirtual #284                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      34: checkcast     #484                // class net/minecraft/world/effect/MobEffect
+      37: invokevirtual #488                // Method net/minecraft/world/entity/LivingEntity.m_21023_:(Lnet/minecraft/world/effect/MobEffect;)Z
+      40: ifeq          115
+      43: getstatic     #492                // Field com/hm/efn/client/effek/Claw$Type.LEVEL1:Lcom/hm/efn/client/effek/Claw$Type;
+      46: aload_0
+      47: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      50: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      53: getfield      #496                // Field net/minecraft/world/entity/LivingEntity.f_19853_:Lnet/minecraft/world/level/Level;
+      56: aload_0
+      57: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      60: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      63: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      66: invokevirtual #506                // Method net/minecraft/world/phys/Vec3.m_7096_:()D
+      69: aload_0
+      70: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      73: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      76: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      79: invokevirtual #509                // Method net/minecraft/world/phys/Vec3.m_7098_:()D
+      82: aload_0
+      83: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      86: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      89: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      92: invokevirtual #512                // Method net/minecraft/world/phys/Vec3.m_7094_:()D
+      95: fconst_0
+      96: aload_0
+      97: invokestatic  #516                // Method com/hm/efn/util/EffekUnits.getRY:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;)F
+     100: f2d
+     101: ldc2_w        #517                // double 1.5707963267948966d
+     104: dsub
+     105: d2f
+     106: fconst_0
+     107: fconst_1
+     108: aload_0
+     109: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     112: invokestatic  #523                // Method com/hm/efn/client/effek/Claw.playClaw:(Lcom/hm/efn/client/effek/Claw$Type;Lnet/minecraft/world/level/Level;DDDFFFFLnet/minecraft/world/entity/Entity;)V
+     115: return
+
+  private static com.merlin204.avalon.epicfight.animations.AvalonAttackAnimation lambda$build$4(yesman.epicfight.gameasset.Armatures$ArmatureAccessor, yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #31                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation
+       3: dup
+       4: ldc_w         #566                // float 0.12f
+       7: aload_1
+       8: aload_0
+       9: fconst_1
+      10: fconst_1
+      11: iconst_1
+      12: anewarray     #29                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase
+      15: dup
+      16: iconst_0
+      17: bipush        26
+      19: bipush        34
+      21: bipush        40
+      23: getstatic     #247                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+      26: ldc_w         #567                // float 0.8f
+      29: ldc_w         #567                // float 0.8f
+      32: aload_0
+      33: invokevirtual #252                // Method yesman/epicfight/gameasset/Armatures$ArmatureAccessor.get:()Lyesman/epicfight/api/model/Armature;
+      36: ldc_w         #416                // String Claw_R
+      39: invokevirtual #258                // Method yesman/epicfight/api/model/Armature.searchJointByName:(Ljava/lang/String;)Lyesman/epicfight/api/animation/Joint;
+      42: getstatic     #413                // Field CLAW:Lyesman/epicfight/api/collider/Collider;
+      45: invokestatic  #266                // Method com/merlin204/avalon/util/AvalonAnimationUtils.createSimplePhase:(IIILnet/minecraft/world/InteractionHand;FFLyesman/epicfight/api/animation/Joint;Lyesman/epicfight/api/collider/Collider;)Lcom/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase;
+      48: aastore
+      49: invokespecial #269                // Method com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation."<init>":(FLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;FF[Lcom/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase;)V
+      52: getstatic     #419                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty.PARTICLE:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;
+      55: getstatic     #424                // Field yesman/epicfight/particle/EpicFightParticles.HIT_BLADE:Lnet/minecraftforge/registries/RegistryObject;
+      58: invokevirtual #290                // Method com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/AttackAnimation;
+      61: getstatic     #450                // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.AFFECT_SPEED:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+      64: iconst_1
+      65: invokestatic  #437                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      68: invokevirtual #315                // Method yesman/epicfight/api/animation/types/AttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      71: getstatic     #306                // Field yesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty.PLAY_SPEED_MODIFIER:Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;
+      74: getstatic     #312                // Field com/hm/efn/gameasset/EFNAnimations.ATTACK_SPEED_CAP_CLAW:Lyesman/epicfight/api/animation/property/AnimationProperty$PlaybackSpeedModifier;
+      77: invokevirtual #447                // Method yesman/epicfight/api/animation/types/StaticAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      80: iconst_1
+      81: anewarray     #47                 // class yesman/epicfight/api/animation/property/AnimationEvent
+      84: dup
+      85: iconst_0
+      86: ldc_w         #568                // float 0.43333334f
+      89: invokedynamic #573,  0            // InvokeDynamic #19:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+      94: getstatic     #353                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.CLIENT:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+      97: invokestatic  #356                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     100: aastore
+     101: invokevirtual #368                // Method yesman/epicfight/api/animation/types/StaticAnimation.addEvents:([Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     104: checkcast     #31                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation
+     107: areturn
+
+  private static void lambda$build$3(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: invokestatic  #468                // Method com/hm/efn/util/EffekUnits.VFXENABLE:()Z
+       3: ifeq          132
+       6: getstatic     #474                // Field com/hm/efn/EFNClientConfig.CLAW_SKILL_VFX:Lnet/minecraftforge/common/ForgeConfigSpec$BooleanValue;
+       9: invokevirtual #475                // Method net/minecraftforge/common/ForgeConfigSpec$BooleanValue.get:()Ljava/lang/Object;
+      12: checkcast     #433                // class java/lang/Boolean
+      15: invokevirtual #478                // Method java/lang/Boolean.booleanValue:()Z
+      18: ifeq          132
+      21: getstatic     #474                // Field com/hm/efn/EFNClientConfig.CLAW_SKILL_VFX:Lnet/minecraftforge/common/ForgeConfigSpec$BooleanValue;
+      24: invokevirtual #475                // Method net/minecraftforge/common/ForgeConfigSpec$BooleanValue.get:()Ljava/lang/Object;
+      27: checkcast     #433                // class java/lang/Boolean
+      30: invokevirtual #478                // Method java/lang/Boolean.booleanValue:()Z
+      33: ifeq          132
+      36: aload_0
+      37: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      40: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      43: getstatic     #482                // Field com/hm/efn/registries/EFNMobEffectRegistry.CLAW:Lnet/minecraftforge/registries/RegistryObject;
+      46: invokevirtual #284                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      49: checkcast     #484                // class net/minecraft/world/effect/MobEffect
+      52: invokevirtual #488                // Method net/minecraft/world/entity/LivingEntity.m_21023_:(Lnet/minecraft/world/effect/MobEffect;)Z
+      55: ifeq          132
+      58: getstatic     #492                // Field com/hm/efn/client/effek/Claw$Type.LEVEL1:Lcom/hm/efn/client/effek/Claw$Type;
+      61: aload_0
+      62: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      65: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      68: getfield      #496                // Field net/minecraft/world/entity/LivingEntity.f_19853_:Lnet/minecraft/world/level/Level;
+      71: aload_0
+      72: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      75: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      78: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      81: invokevirtual #506                // Method net/minecraft/world/phys/Vec3.m_7096_:()D
+      84: aload_0
+      85: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      88: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+      91: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+      94: invokevirtual #509                // Method net/minecraft/world/phys/Vec3.m_7098_:()D
+      97: aload_0
+      98: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     101: checkcast     #377                // class net/minecraft/world/entity/LivingEntity
+     104: getfield      #500                // Field net/minecraft/world/entity/LivingEntity.f_19825_:Lnet/minecraft/world/phys/Vec3;
+     107: invokevirtual #512                // Method net/minecraft/world/phys/Vec3.m_7094_:()D
+     110: fconst_0
+     111: aload_0
+     112: invokestatic  #516                // Method com/hm/efn/util/EffekUnits.getRY:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;)F
+     115: f2d
+     116: ldc2_w        #517                // double 1.5707963267948966d
+     119: dsub
+     120: d2f
+     121: ldc_w         #553                // float 1.0707964f
+     124: fconst_1
+     125: aload_0
+     126: invokevirtual #375                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     129: invokestatic  #523                // Method com/hm/efn/client/effek/Claw.playClaw:(Lcom/hm/efn/client/effek/Claw$Type;Lnet/minecraft/world/level/Level;DDDFFFFLnet/minecraft/world/entity/Entity;)V
+     132: return
+
+  private static com.merlin204.avalon.epicfight.animations.AvalonMovementAnimation lambda$build$2(yesman.epicfight.gameasset.Armatures$ArmatureAccessor, yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #575                // class com/merlin204/avalon/epicfight/animations/AvalonMovementAnimation
+       3: dup
+       4: ldc           #241                // float 0.1f
+       6: iconst_1
+       7: aload_1
+       8: aload_0
+       9: ldc_w         #567                // float 0.8f
+      12: invokespecial #578                // Method com/merlin204/avalon/epicfight/animations/AvalonMovementAnimation."<init>":(FZLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;F)V
+      15: areturn
+
+  private static com.merlin204.avalon.epicfight.animations.AvalonMovementAnimation lambda$build$1(yesman.epicfight.gameasset.Armatures$ArmatureAccessor, yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #575                // class com/merlin204/avalon/epicfight/animations/AvalonMovementAnimation
+       3: dup
+       4: ldc           #241                // float 0.1f
+       6: iconst_1
+       7: aload_1
+       8: aload_0
+       9: fconst_1
+      10: invokespecial #578                // Method com/merlin204/avalon/epicfight/animations/AvalonMovementAnimation."<init>":(FZLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;F)V
+      13: areturn
+
+  private static yesman.epicfight.api.animation.types.StaticAnimation lambda$build$0(yesman.epicfight.gameasset.Armatures$ArmatureAccessor, yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #364                // class yesman/epicfight/api/animation/types/StaticAnimation
+       3: dup
+       4: iconst_1
+       5: aload_1
+       6: aload_0
+       7: invokespecial #581                // Method yesman/epicfight/api/animation/types/StaticAnimation."<init>":(ZLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;)V
+      10: areturn
+
+  static {};
+    Code:
+       0: new           #584                // class yesman/epicfight/api/collider/OBBCollider
+       3: dup
+       4: ldc2_w        #585                // double 0.8d
+       7: ldc2_w        #585                // double 0.8d
+      10: ldc2_w        #585                // double 0.8d
+      13: dconst_0
+      14: dconst_0
+      15: ldc2_w        #587                // double 0.4d
+      18: invokespecial #591                // Method yesman/epicfight/api/collider/OBBCollider."<init>":(DDDDDD)V
+      21: putstatic     #413                // Field CLAW:Lyesman/epicfight/api/collider/Collider;
+      24: new           #584                // class yesman/epicfight/api/collider/OBBCollider
+      27: dup
+      28: ldc2_w        #592                // double 1.5d
+      31: ldc2_w        #592                // double 1.5d
+      34: ldc2_w        #592                // double 1.5d
+      37: dconst_0
+      38: ldc2_w        #323                // double 0.5d
+      41: dconst_0
+      42: invokespecial #591                // Method yesman/epicfight/api/collider/OBBCollider."<init>":(DDDDDD)V
+      45: putstatic     #544                // Field CLAW_AUTO3:Lyesman/epicfight/api/collider/Collider;
+      48: new           #584                // class yesman/epicfight/api/collider/OBBCollider
+      51: dup
+      52: ldc2_w        #592                // double 1.5d
+      55: ldc2_w        #592                // double 1.5d
+      58: ldc2_w        #594                // double 2.5d
+      61: dconst_0
+      62: ldc2_w        #585                // double 0.8d
+      65: ldc2_w        #596                // double -1.5d
+      68: invokespecial #591                // Method yesman/epicfight/api/collider/OBBCollider."<init>":(DDDDDD)V
+      71: putstatic     #260                // Field CLAW_ROAR:Lyesman/epicfight/api/collider/Collider;
+      74: return
+}

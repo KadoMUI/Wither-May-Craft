@@ -1,0 +1,22 @@
+[
+  {
+    "original": "assets/epicacg/textures/particle/blackknight_hit.png",
+    "ported": "legacy-reference/retired-acg/src/main/resources/assets/wmc/textures/legacy/acg/particle/blackknight_hit.png",
+    "sha256": "47885da6d634201152d4f6bff563d84c209a562236a035ad6a3e604562046221"
+  },
+  {
+    "original": "assets/epicacg/textures/none.png",
+    "ported": "legacy-reference/retired-acg/src/main/resources/assets/wmc/textures/legacy/acg/none.png",
+    "sha256": "fed1dea7c2960a028d39ed366ddbb8e35b48cff8ba9e77a8422377a8a79189aa"
+  },
+  {
+    "original": "assets/epicacg/textures/gui/skills/battle_scythe_sa.png",
+    "ported": "legacy-reference/retired-acg/src/main/resources/assets/wmc/textures/gui/skills/legacy_battle_scythe_sa.png",
+    "sha256": "65fc21625c3dd1d259b7b68b54c74f311079e18e31a869e3dbd8afef93da9967"
+  },
+  {
+    "original": "data/epicacg/skill_parameters/battle_scythe_sa.json",
+    "ported": "legacy-reference/retired-acg/src/main/resources/data/wmc/skill_parameters/legacy_battle_scythe_sa.json",
+    "sha256": "4634ce40cdb90f558f4d279755a2702b6620101570040aa576942a42d9f361b3"
+  }
+]

@@ -1,0 +1,1 @@
+        RUINE_RUN = new MovementAnimation(0.1f, true, "biped/living/ruine_run", (Armature)biped);

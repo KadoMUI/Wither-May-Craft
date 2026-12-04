@@ -1,0 +1,1 @@
+        ENDERBLASTER_TWOHAND_AIMING = new AimAnimation(true, "biped/skill/enderblaster_twohand_aiming", "biped/skill/enderblaster_twohand_aiming_up", "biped/skill/enderblaster_twohand_aiming_down", "biped/skill/enderblaster_twohand_aiming_layed", (Armature)biped);

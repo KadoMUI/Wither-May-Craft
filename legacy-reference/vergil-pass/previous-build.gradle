@@ -1,0 +1,60 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+version = '0.9.0-heartpiercer-dev'
+group = 'com.voidjam.occ'
+base { archivesName = 'occ-1.20.1' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+if (project.hasProperty('gameTests')) {
+    sourceSets.main.java.srcDir 'src/gametest/java'
+    sourceSets.main.resources.srcDir 'src/gametest/resources'
+    if (project.hasProperty('combatRuntime')) {
+        sourceSets.main.java.srcDir 'src/combatgametest/java'
+    }
+}
+if (project.hasProperty('clientAudit')) { sourceSets.main.java.srcDir 'src/clientaudit/java' }
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        configureEach {
+            args '--mixin', 'occ.mixins.json'
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${buildDir}/createSrgToMcp/output.srg"
+        }
+        client {
+            workingDirectory project.file('run')
+            mods { occ { source sourceSets.main } }
+        }
+        server {
+            workingDirectory project.file('run-server')
+            args '--nogui'
+            mods { occ { source sourceSets.main } }
+        }
+        gameTestServer {
+            workingDirectory project.file('run-gametest')
+            property 'forge.enabledGameTestNamespaces', 'occ'
+            mods { occ { source sourceSets.main } }
+        }
+    }
+}
+repositories {
+    mavenCentral()
+    maven { url = 'https://api.modrinth.com/maven'; content { includeGroup 'maven.modrinth' } }
+    maven { url = 'https://cursemaven.com'; content { includeGroupByRegex 'curse\\.maven' } }
+}
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.4'
+    compileOnly fg.deobf('maven.modrinth:vu3NZ5Ma:KEBfkBat')
+    implementation fg.deobf('maven.modrinth:aaa-particles:forge-1.20.1-2.2.3')
+    if (project.hasProperty('combatRuntime')) {
+        runtimeOnly fg.deobf('maven.modrinth:vu3NZ5Ma:KEBfkBat')
+        runtimeOnly fg.deobf('curse.maven:epicfight-nightfall-1307848:9015395')
+        runtimeOnly fg.deobf('curse.maven:epic-fight-invincible-1184379:7437492')
+        runtimeOnly fg.deobf('curse.maven:epic-fight-avalon-1268823:8849430')
+    }
+}
+tasks.named('jar', Jar).configure { finalizedBy 'reobfJar' }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+// Epic Fight's own class/method names are not Minecraft-obfuscated; no refmap is needed.
+tasks.named('jar', Jar).configure { manifest.attributes('MixinConfigs': 'occ.mixins.json') }

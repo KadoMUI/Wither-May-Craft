@@ -1,0 +1,331 @@
+Compiled from "EFNKeyLongPressCondition.java"
+public class com.hm.efn.comboevents.condition.input.EFNKeyLongPressCondition implements yesman.epicfight.data.conditions.Condition<yesman.epicfight.world.capabilities.entitypatch.player.ServerPlayerPatch> {
+  private final com.hm.efn.comboevents.condition.input.EFNKeyLongPressCondition$TargetKey targetKey;
+
+  private com.hm.efn.comboevents.condition.input.EFNKeyLongPressCondition$KeyState currentState;
+
+  private int lastPressTicks;
+
+  public com.hm.efn.comboevents.condition.input.EFNKeyLongPressCondition(com.hm.efn.comboevents.condition.input.EFNKeyLongPressCondition$TargetKey);
+    Code:
+       0: aload_0
+       1: invokespecial #37                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: getstatic     #40                 // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState.RELEASED:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState;
+       8: putfield      #42                 // Field currentState:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState;
+      11: aload_0
+      12: iconst_0
+      13: putfield      #44                 // Field lastPressTicks:I
+      16: aload_0
+      17: aload_1
+      18: putfield      #46                 // Field targetKey:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey;
+      21: return
+
+  public yesman.epicfight.data.conditions.Condition<yesman.epicfight.world.capabilities.entitypatch.player.ServerPlayerPatch> read(net.minecraft.nbt.CompoundTag);
+    Code:
+       0: aload_1
+       1: ldc           #52                 // String targetKey
+       3: invokevirtual #58                 // Method net/minecraft/nbt/CompoundTag.m_128461_:(Ljava/lang/String;)Ljava/lang/String;
+       6: astore_2
+       7: aload_2
+       8: invokestatic  #62                 // Method com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey.valueOf:(Ljava/lang/String;)Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey;
+      11: astore_3
+      12: new           #2                  // class com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition
+      15: dup
+      16: aload_3
+      17: invokespecial #64                 // Method "<init>":(Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey;)V
+      20: areturn
+
+  public net.minecraft.nbt.CompoundTag serializePredicate();
+    Code:
+       0: new           #54                 // class net/minecraft/nbt/CompoundTag
+       3: dup
+       4: invokespecial #71                 // Method net/minecraft/nbt/CompoundTag."<init>":()V
+       7: astore_1
+       8: aload_1
+       9: ldc           #52                 // String targetKey
+      11: aload_0
+      12: getfield      #46                 // Field targetKey:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey;
+      15: invokevirtual #75                 // Method com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey.name:()Ljava/lang/String;
+      18: invokevirtual #79                 // Method net/minecraft/nbt/CompoundTag.m_128359_:(Ljava/lang/String;Ljava/lang/String;)V
+      21: aload_1
+      22: areturn
+
+  public boolean predicate(yesman.epicfight.world.capabilities.entitypatch.player.ServerPlayerPatch);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #84                 // Method validatePlayer:(Lyesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch;)Z
+       5: ifne          10
+       8: iconst_0
+       9: ireturn
+      10: aload_0
+      11: aload_1
+      12: invokevirtual #88                 // Method getDataManager:(Lyesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch;)Lyesman/epicfight/skill/SkillDataManager;
+      15: astore_2
+      16: aload_2
+      17: ifnonnull     22
+      20: iconst_0
+      21: ireturn
+      22: aload_0
+      23: aload_2
+      24: aload_1
+      25: invokevirtual #96                 // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      28: checkcast     #98                 // class net/minecraft/server/level/ServerPlayer
+      31: invokevirtual #102                // Method syncKeyData:(Lyesman/epicfight/skill/SkillDataManager;Lnet/minecraft/server/level/ServerPlayer;)V
+      34: aload_0
+      35: aload_2
+      36: invokevirtual #106                // Method updateAndCheckState:(Lyesman/epicfight/skill/SkillDataManager;)Z
+      39: ireturn
+
+  public com.hm.efn.comboevents.condition.input.EFNKeyLongPressCondition$KeyState getCurrentState();
+    Code:
+       0: aload_0
+       1: getfield      #42                 // Field currentState:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState;
+       4: areturn
+
+  public boolean isPressed();
+    Code:
+       0: aload_0
+       1: getfield      #42                 // Field currentState:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState;
+       4: getstatic     #117                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState.PRESSED:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState;
+       7: if_acmpne     14
+      10: iconst_1
+      11: goto          15
+      14: iconst_0
+      15: ireturn
+
+  public boolean isLongPressed();
+    Code:
+       0: aload_0
+       1: getfield      #42                 // Field currentState:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState;
+       4: getstatic     #121                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState.LONG_PRESSED:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState;
+       7: if_acmpne     14
+      10: iconst_1
+      11: goto          15
+      14: iconst_0
+      15: ireturn
+
+  public boolean isReleasedAfterShort();
+    Code:
+       0: aload_0
+       1: getfield      #42                 // Field currentState:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState;
+       4: getstatic     #125                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState.RELEASED_AFTER_SHORT:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState;
+       7: if_acmpne     14
+      10: iconst_1
+      11: goto          15
+      14: iconst_0
+      15: ireturn
+
+  public boolean isReleasedAfterLong();
+    Code:
+       0: aload_0
+       1: getfield      #42                 // Field currentState:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState;
+       4: getstatic     #129                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState.RELEASED_AFTER_LONG:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState;
+       7: if_acmpne     14
+      10: iconst_1
+      11: goto          15
+      14: iconst_0
+      15: ireturn
+
+  public int getLastPressDuration();
+    Code:
+       0: aload_0
+       1: getfield      #44                 // Field lastPressTicks:I
+       4: ireturn
+
+  private boolean validatePlayer(yesman.epicfight.world.capabilities.entitypatch.player.ServerPlayerPatch);
+    Code:
+       0: aload_1
+       1: ifnull        18
+       4: aload_1
+       5: invokevirtual #96                 // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+       8: instanceof    #98                 // class net/minecraft/server/level/ServerPlayer
+      11: ifeq          18
+      14: iconst_1
+      15: goto          19
+      18: iconst_0
+      19: ireturn
+
+  private yesman.epicfight.skill.SkillDataManager getDataManager(yesman.epicfight.world.capabilities.entitypatch.player.ServerPlayerPatch);
+    Code:
+       0: aload_1
+       1: getstatic     #137                // Field yesman/epicfight/skill/SkillSlots.WEAPON_INNATE:Lyesman/epicfight/skill/SkillSlots;
+       4: invokevirtual #141                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getSkill:(Lyesman/epicfight/skill/SkillSlot;)Lyesman/epicfight/skill/SkillContainer;
+       7: astore_2
+       8: aload_2
+       9: ifnull        19
+      12: aload_2
+      13: invokevirtual #146                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+      16: goto          20
+      19: aconst_null
+      20: areturn
+
+  private void syncKeyData(yesman.epicfight.skill.SkillDataManager, net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: getfield      #46                 // Field targetKey:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey;
+       5: getfield      #152                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey.keyData:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyData;
+       8: getfield      #156                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyData.pressKey:Ljava/util/function/Supplier;
+      11: invokeinterface #162,  1          // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+      16: checkcast     #164                // class yesman/epicfight/skill/SkillDataKey
+      19: invokevirtual #168                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+      22: checkcast     #170                // class java/lang/Boolean
+      25: astore_3
+      26: aload_1
+      27: aload_0
+      28: getfield      #46                 // Field targetKey:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey;
+      31: getfield      #152                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey.keyData:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyData;
+      34: getfield      #173                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyData.timerKey:Ljava/util/function/Supplier;
+      37: invokeinterface #162,  1          // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+      42: checkcast     #164                // class yesman/epicfight/skill/SkillDataKey
+      45: invokevirtual #168                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+      48: checkcast     #175                // class java/lang/Integer
+      51: astore        4
+      53: aload_1
+      54: aload_0
+      55: getfield      #46                 // Field targetKey:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey;
+      58: getfield      #152                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey.keyData:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyData;
+      61: getfield      #178                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyData.longPressKey:Ljava/util/function/Supplier;
+      64: invokeinterface #162,  1          // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+      69: checkcast     #164                // class yesman/epicfight/skill/SkillDataKey
+      72: invokevirtual #168                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+      75: checkcast     #170                // class java/lang/Boolean
+      78: astore        5
+      80: aload_3
+      81: ifnull        107
+      84: aload_1
+      85: aload_0
+      86: getfield      #46                 // Field targetKey:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey;
+      89: getfield      #152                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey.keyData:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyData;
+      92: getfield      #156                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyData.pressKey:Ljava/util/function/Supplier;
+      95: invokeinterface #162,  1          // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+     100: checkcast     #164                // class yesman/epicfight/skill/SkillDataKey
+     103: aload_3
+     104: invokevirtual #182                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     107: aload         4
+     109: ifnull        136
+     112: aload_1
+     113: aload_0
+     114: getfield      #46                 // Field targetKey:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey;
+     117: getfield      #152                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey.keyData:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyData;
+     120: getfield      #173                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyData.timerKey:Ljava/util/function/Supplier;
+     123: invokeinterface #162,  1          // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+     128: checkcast     #164                // class yesman/epicfight/skill/SkillDataKey
+     131: aload         4
+     133: invokevirtual #182                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     136: aload         5
+     138: ifnull        165
+     141: aload_1
+     142: aload_0
+     143: getfield      #46                 // Field targetKey:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey;
+     146: getfield      #152                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey.keyData:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyData;
+     149: getfield      #178                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyData.longPressKey:Ljava/util/function/Supplier;
+     152: invokeinterface #162,  1          // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+     157: checkcast     #164                // class yesman/epicfight/skill/SkillDataKey
+     160: aload         5
+     162: invokevirtual #182                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     165: return
+
+  private boolean updateAndCheckState(yesman.epicfight.skill.SkillDataManager);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: getfield      #46                 // Field targetKey:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey;
+       5: getfield      #152                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey.keyData:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyData;
+       8: getfield      #156                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyData.pressKey:Ljava/util/function/Supplier;
+      11: invokeinterface #162,  1          // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+      16: checkcast     #164                // class yesman/epicfight/skill/SkillDataKey
+      19: invokevirtual #168                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+      22: checkcast     #170                // class java/lang/Boolean
+      25: astore_2
+      26: aload_1
+      27: aload_0
+      28: getfield      #46                 // Field targetKey:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey;
+      31: getfield      #152                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey.keyData:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyData;
+      34: getfield      #173                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyData.timerKey:Ljava/util/function/Supplier;
+      37: invokeinterface #162,  1          // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+      42: checkcast     #164                // class yesman/epicfight/skill/SkillDataKey
+      45: invokevirtual #168                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+      48: checkcast     #175                // class java/lang/Integer
+      51: astore_3
+      52: aload_1
+      53: aload_0
+      54: getfield      #46                 // Field targetKey:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey;
+      57: getfield      #152                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$TargetKey.keyData:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyData;
+      60: getfield      #178                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyData.longPressKey:Ljava/util/function/Supplier;
+      63: invokeinterface #162,  1          // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+      68: checkcast     #164                // class yesman/epicfight/skill/SkillDataKey
+      71: invokevirtual #168                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+      74: checkcast     #170                // class java/lang/Boolean
+      77: astore        4
+      79: aload_2
+      80: ifnull        87
+      83: aload_3
+      84: ifnonnull     96
+      87: aload_0
+      88: getstatic     #40                 // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState.RELEASED:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState;
+      91: putfield      #42                 // Field currentState:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState;
+      94: iconst_0
+      95: ireturn
+      96: aload_2
+      97: invokevirtual #192                // Method java/lang/Boolean.booleanValue:()Z
+     100: ifeq          148
+     103: aload_0
+     104: aload_3
+     105: invokevirtual #195                // Method java/lang/Integer.intValue:()I
+     108: putfield      #44                 // Field lastPressTicks:I
+     111: getstatic     #198                // Field java/lang/Boolean.TRUE:Ljava/lang/Boolean;
+     114: aload         4
+     116: invokevirtual #202                // Method java/lang/Boolean.equals:(Ljava/lang/Object;)Z
+     119: ifne          130
+     122: aload_3
+     123: invokevirtual #195                // Method java/lang/Integer.intValue:()I
+     126: iconst_4
+     127: if_icmplt     139
+     130: aload_0
+     131: getstatic     #121                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState.LONG_PRESSED:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState;
+     134: putfield      #42                 // Field currentState:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState;
+     137: iconst_1
+     138: ireturn
+     139: aload_0
+     140: getstatic     #117                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState.PRESSED:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState;
+     143: putfield      #42                 // Field currentState:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState;
+     146: iconst_0
+     147: ireturn
+     148: aload_0
+     149: getfield      #44                 // Field lastPressTicks:I
+     152: ifle          184
+     155: aload_0
+     156: aload_0
+     157: getfield      #44                 // Field lastPressTicks:I
+     160: iconst_4
+     161: if_icmplt     170
+     164: getstatic     #129                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState.RELEASED_AFTER_LONG:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState;
+     167: goto          173
+     170: getstatic     #125                // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState.RELEASED_AFTER_SHORT:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState;
+     173: putfield      #42                 // Field currentState:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState;
+     176: aload_0
+     177: iconst_0
+     178: putfield      #44                 // Field lastPressTicks:I
+     181: goto          191
+     184: aload_0
+     185: getstatic     #40                 // Field com/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState.RELEASED:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState;
+     188: putfield      #42                 // Field currentState:Lcom/hm/efn/comboevents/condition/input/EFNKeyLongPressCondition$KeyState;
+     191: iconst_0
+     192: ireturn
+
+  public java.util.List<yesman.epicfight.data.conditions.Condition$ParameterEditor> getAcceptingParameters(net.minecraft.client.gui.screens.Screen);
+    Code:
+       0: invokestatic  #213                // Method java/util/Collections.emptyList:()Ljava/util/List;
+       3: areturn
+
+  public boolean predicate(java.lang.Object);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #92                 // class yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch
+       5: invokevirtual #217                // Method predicate:(Lyesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch;)Z
+       8: ireturn
+}

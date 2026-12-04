@@ -1,0 +1,9 @@
+{
+  "type": "wmc:redqueen_solar",
+  "attributes": {
+    "common": {
+      "impact": 1.4,
+      "max_strikes": 3
+    }
+  }
+}

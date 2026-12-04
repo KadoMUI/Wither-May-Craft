@@ -1,0 +1,1 @@
+        TORMENT_BERSERK_WALK = new MovementAnimation(0.1f, true, "biped/living/torment_berserk_walk", (Armature)biped);

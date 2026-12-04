@@ -1,0 +1,81 @@
+
+#Damage uses Minecraft health points (2 points = 1 heart). No ammunition items are required.
+[firearms]
+	#Show bullet trails to nearby players.
+	tracers = true
+
+	[firearms.ebony]
+		#Range: 0.0 ~ 1000.0
+		damagePerBullet = 3.0
+		#Range: 1 ~ 1200
+		cooldownTicks = 4
+		#Range: 0.0 ~ 128.0
+		rangeBlocks = 48.0
+		#Range: 0 ~ 32
+		bulletCount = 1
+		#Range: 0.0 ~ 45.0
+		spreadDegrees = 0.35
+
+	[firearms.ebony_ivory]
+		#Range: 0.0 ~ 1000.0
+		damagePerBullet = 3.0
+		#Range: 1 ~ 1200
+		cooldownTicks = 4
+		#Range: 0.0 ~ 128.0
+		rangeBlocks = 48.0
+		#Range: 0 ~ 32
+		bulletCount = 2
+		#Range: 0.0 ~ 45.0
+		spreadDegrees = 0.55
+
+	[firearms.blue_rose]
+		#Range: 0.0 ~ 1000.0
+		damagePerBullet = 8.0
+		#Range: 1 ~ 1200
+		cooldownTicks = 12
+		#Range: 0.0 ~ 128.0
+		rangeBlocks = 64.0
+		#Range: 0 ~ 32
+		bulletCount = 1
+		#Range: 0.0 ~ 45.0
+		spreadDegrees = 0.15
+
+	[firearms.coyote]
+		#Range: 0.0 ~ 1000.0
+		damagePerBullet = 2.0
+		#Range: 1 ~ 1200
+		cooldownTicks = 20
+		#Range: 0.0 ~ 128.0
+		rangeBlocks = 18.0
+		#Range: 0 ~ 32
+		bulletCount = 8
+		#Range: 0.0 ~ 45.0
+		spreadDegrees = 5.0
+
+	[firearms.bazooka]
+		#Range: 0.0 ~ 1000.0
+		damagePerBullet = 0.0
+		#Range: 1 ~ 1200
+		cooldownTicks = 40
+		#Range: 0.0 ~ 128.0
+		rangeBlocks = 0.0
+		#Range: 0 ~ 32
+		bulletCount = 0
+		#Range: 0.0 ~ 45.0
+		spreadDegrees = 0.0
+
+	[firearms.blueRoseCharge]
+		#Full charge time; half charge gives 1.5x damage, full charge gives 2.25x.
+		#Range: 2 ~ 1200
+		fullChargeTicks = 40
+
+	[firearms.rocket]
+		#Range: 0.1 ~ 8.0
+		explosionPower = 2.5
+		#Range: 0.1 ~ 8.0
+		speedBlocksPerTick = 1.5
+		#Range: 1 ~ 1200
+		lifetimeTicks = 80
+		#False keeps blocks intact. True follows normal mob-griefing explosion rules.
+		destroyBlocks = false
+

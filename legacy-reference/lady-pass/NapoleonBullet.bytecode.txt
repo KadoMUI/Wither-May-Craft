@@ -1,0 +1,518 @@
+Compiled from "NapoleonBullet.java"
+public class reascer.wom.world.entity.projectile.NapoleonBullet extends net.minecraft.world.entity.projectile.AbstractHurtingProjectile {
+  public int life;
+
+  public reascer.wom.world.entity.projectile.NapoleonBullet(net.minecraft.world.entity.EntityType<? extends reascer.wom.world.entity.projectile.NapoleonBullet>, net.minecraft.world.level.Level);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokespecial #27                 // Method net/minecraft/world/entity/projectile/AbstractHurtingProjectile."<init>":(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V
+       6: return
+
+  public reascer.wom.world.entity.projectile.NapoleonBullet(net.minecraft.world.level.Level, net.minecraft.world.entity.LivingEntity, double, double, double);
+    Code:
+       0: aload_0
+       1: getstatic     #41                 // Field reascer/wom/world/entity/WOMEntities.ENDERBLAST:Lnet/minecraftforge/registries/RegistryObject;
+       4: invokevirtual #47                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+       7: checkcast     #49                 // class net/minecraft/world/entity/EntityType
+      10: aload_2
+      11: dload_3
+      12: dload         5
+      14: dload         7
+      16: aload_1
+      17: invokespecial #52                 // Method net/minecraft/world/entity/projectile/AbstractHurtingProjectile."<init>":(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/entity/LivingEntity;DDDLnet/minecraft/world/level/Level;)V
+      20: return
+
+  public boolean m_6060_();
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public void m_8119_();
+    Code:
+       0: aload_0
+       1: invokevirtual #67                 // Method m_19749_:()Lnet/minecraft/world/entity/Entity;
+       4: astore_1
+       5: aload_0
+       6: invokevirtual #71                 // Method m_9236_:()Lnet/minecraft/world/level/Level;
+       9: invokevirtual #76                 // Method net/minecraft/world/level/Level.m_5776_:()Z
+      12: ifne          26
+      15: aload_1
+      16: ifnull        26
+      19: aload_1
+      20: invokevirtual #81                 // Method net/minecraft/world/entity/Entity.m_213877_:()Z
+      23: ifne          401
+      26: aload_0
+      27: invokevirtual #84                 // Method m_5931_:()Z
+      30: ifeq          38
+      33: aload_0
+      34: iconst_1
+      35: invokevirtual #88                 // Method m_20254_:(I)V
+      38: aload_0
+      39: aload_0
+      40: invokedynamic #108,  0            // InvokeDynamic #0:test:(Lreascer/wom/world/entity/projectile/NapoleonBullet;)Ljava/util/function/Predicate;
+      45: invokestatic  #114                // Method net/minecraft/world/entity/projectile/ProjectileUtil.m_278158_:(Lnet/minecraft/world/entity/Entity;Ljava/util/function/Predicate;)Lnet/minecraft/world/phys/HitResult;
+      48: astore_2
+      49: aload_2
+      50: invokevirtual #118                // Method net/minecraft/world/phys/HitResult.m_6662_:()Lnet/minecraft/world/phys/HitResult$Type;
+      53: getstatic     #122                // Field net/minecraft/world/phys/HitResult$Type.MISS:Lnet/minecraft/world/phys/HitResult$Type;
+      56: if_acmpeq     72
+      59: aload_0
+      60: aload_2
+      61: invokestatic  #128                // Method net/minecraftforge/event/ForgeEventFactory.onProjectileImpact:(Lnet/minecraft/world/entity/projectile/Projectile;Lnet/minecraft/world/phys/HitResult;)Z
+      64: ifne          72
+      67: aload_0
+      68: aload_2
+      69: invokevirtual #132                // Method m_6532_:(Lnet/minecraft/world/phys/HitResult;)V
+      72: aload_0
+      73: invokevirtual #135                // Method m_20101_:()V
+      76: aload_0
+      77: invokevirtual #139                // Method m_20184_:()Lnet/minecraft/world/phys/Vec3;
+      80: astore_3
+      81: aload_0
+      82: invokevirtual #143                // Method m_20185_:()D
+      85: aload_3
+      86: getfield      #148                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+      89: dadd
+      90: dstore        4
+      92: aload_0
+      93: invokevirtual #151                // Method m_20186_:()D
+      96: aload_3
+      97: getfield      #154                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+     100: dadd
+     101: dstore        6
+     103: aload_0
+     104: invokevirtual #157                // Method m_20189_:()D
+     107: aload_3
+     108: getfield      #160                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+     111: dadd
+     112: dstore        8
+     114: aload_0
+     115: fconst_1
+     116: invokestatic  #164                // Method net/minecraft/world/entity/projectile/ProjectileUtil.m_37284_:(Lnet/minecraft/world/entity/Entity;F)V
+     119: aload_0
+     120: invokevirtual #168                // Method m_6884_:()F
+     123: fstore        10
+     125: aload_0
+     126: invokevirtual #171                // Method m_20069_:()Z
+     129: ifeq          206
+     132: iconst_0
+     133: istore        11
+     135: iload         11
+     137: iconst_4
+     138: if_icmpge     202
+     141: aload_0
+     142: invokevirtual #71                 // Method m_9236_:()Lnet/minecraft/world/level/Level;
+     145: getstatic     #177                // Field net/minecraft/core/particles/ParticleTypes.f_123795_:Lnet/minecraft/core/particles/SimpleParticleType;
+     148: dload         4
+     150: aload_3
+     151: getfield      #148                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+     154: ldc2_w        #178                // double 0.25d
+     157: dmul
+     158: dsub
+     159: dload         6
+     161: aload_3
+     162: getfield      #154                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+     165: ldc2_w        #178                // double 0.25d
+     168: dmul
+     169: dsub
+     170: dload         8
+     172: aload_3
+     173: getfield      #160                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+     176: ldc2_w        #178                // double 0.25d
+     179: dmul
+     180: dsub
+     181: aload_3
+     182: getfield      #148                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+     185: aload_3
+     186: getfield      #154                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+     189: aload_3
+     190: getfield      #160                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+     193: invokevirtual #183                // Method net/minecraft/world/level/Level.m_7106_:(Lnet/minecraft/core/particles/ParticleOptions;DDDDDD)V
+     196: iinc          11, 1
+     199: goto          135
+     202: ldc           #184                // float 0.8f
+     204: fstore        10
+     206: aload_0
+     207: aload_3
+     208: aload_0
+     209: getfield      #187                // Field f_36813_:D
+     212: aload_0
+     213: getfield      #190                // Field f_36814_:D
+     216: aload_0
+     217: getfield      #193                // Field f_36815_:D
+     220: invokevirtual #197                // Method net/minecraft/world/phys/Vec3.m_82520_:(DDD)Lnet/minecraft/world/phys/Vec3;
+     223: fload         10
+     225: f2d
+     226: invokevirtual #201                // Method net/minecraft/world/phys/Vec3.m_82490_:(D)Lnet/minecraft/world/phys/Vec3;
+     229: invokevirtual #205                // Method m_20256_:(Lnet/minecraft/world/phys/Vec3;)V
+     232: aload_0
+     233: invokevirtual #71                 // Method m_9236_:()Lnet/minecraft/world/level/Level;
+     236: aload_0
+     237: invokevirtual #209                // Method m_5967_:()Lnet/minecraft/core/particles/ParticleOptions;
+     240: dload         4
+     242: new           #211                // class java/util/Random
+     245: dup
+     246: invokespecial #213                // Method java/util/Random."<init>":()V
+     249: invokevirtual #216                // Method java/util/Random.nextFloat:()F
+     252: ldc           #217                // float 0.5f
+     254: fsub
+     255: ldc           #218                // float 0.1f
+     257: fmul
+     258: f2d
+     259: dadd
+     260: dload         6
+     262: new           #211                // class java/util/Random
+     265: dup
+     266: invokespecial #213                // Method java/util/Random."<init>":()V
+     269: invokevirtual #216                // Method java/util/Random.nextFloat:()F
+     272: ldc           #217                // float 0.5f
+     274: fsub
+     275: ldc           #219                // float 0.17f
+     277: fmul
+     278: f2d
+     279: dadd
+     280: dload         8
+     282: new           #211                // class java/util/Random
+     285: dup
+     286: invokespecial #213                // Method java/util/Random."<init>":()V
+     289: invokevirtual #216                // Method java/util/Random.nextFloat:()F
+     292: ldc           #217                // float 0.5f
+     294: fsub
+     295: ldc           #218                // float 0.1f
+     297: fmul
+     298: f2d
+     299: dadd
+     300: dconst_0
+     301: dconst_0
+     302: dconst_0
+     303: invokevirtual #183                // Method net/minecraft/world/level/Level.m_7106_:(Lnet/minecraft/core/particles/ParticleOptions;DDDDDD)V
+     306: aload_0
+     307: dload         4
+     309: dload         6
+     311: dload         8
+     313: invokevirtual #223                // Method m_6034_:(DDD)V
+     316: aload_0
+     317: invokevirtual #139                // Method m_20184_:()Lnet/minecraft/world/phys/Vec3;
+     320: getfield      #148                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+     323: invokestatic  #229                // Method java/lang/Math.abs:(D)D
+     326: aload_0
+     327: invokevirtual #139                // Method m_20184_:()Lnet/minecraft/world/phys/Vec3;
+     330: getfield      #154                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+     333: invokestatic  #229                // Method java/lang/Math.abs:(D)D
+     336: dadd
+     337: aload_0
+     338: invokevirtual #139                // Method m_20184_:()Lnet/minecraft/world/phys/Vec3;
+     341: getfield      #160                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+     344: invokestatic  #229                // Method java/lang/Math.abs:(D)D
+     347: dadd
+     348: ldc2_w        #230                // double 100.0d
+     351: dcmpl
+     352: ifgt          394
+     355: aload_0
+     356: invokevirtual #139                // Method m_20184_:()Lnet/minecraft/world/phys/Vec3;
+     359: getfield      #148                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+     362: invokestatic  #229                // Method java/lang/Math.abs:(D)D
+     365: aload_0
+     366: invokevirtual #139                // Method m_20184_:()Lnet/minecraft/world/phys/Vec3;
+     369: getfield      #154                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+     372: invokestatic  #229                // Method java/lang/Math.abs:(D)D
+     375: dadd
+     376: aload_0
+     377: invokevirtual #139                // Method m_20184_:()Lnet/minecraft/world/phys/Vec3;
+     380: getfield      #160                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+     383: invokestatic  #229                // Method java/lang/Math.abs:(D)D
+     386: dadd
+     387: ldc2_w        #232                // double 0.1d
+     390: dcmpg
+     391: ifge          398
+     394: aload_0
+     395: invokevirtual #236                // Method m_146870_:()V
+     398: goto          405
+     401: aload_0
+     402: invokevirtual #236                // Method m_146870_:()V
+     405: return
+
+  protected float m_6884_();
+    Code:
+       0: ldc           #249                // float 0.98f
+       2: freturn
+
+  protected void m_5790_(net.minecraft.world.phys.EntityHitResult);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #253                // Method net/minecraft/world/entity/projectile/AbstractHurtingProjectile.m_5790_:(Lnet/minecraft/world/phys/EntityHitResult;)V
+       5: aload_0
+       6: invokevirtual #71                 // Method m_9236_:()Lnet/minecraft/world/level/Level;
+       9: invokevirtual #76                 // Method net/minecraft/world/level/Level.m_5776_:()Z
+      12: ifne          412
+      15: aload_1
+      16: invokevirtual #258                // Method net/minecraft/world/phys/EntityHitResult.m_82443_:()Lnet/minecraft/world/entity/Entity;
+      19: astore_2
+      20: aload_0
+      21: invokevirtual #67                 // Method m_19749_:()Lnet/minecraft/world/entity/Entity;
+      24: astore_3
+      25: aload_0
+      26: invokevirtual #67                 // Method m_19749_:()Lnet/minecraft/world/entity/Entity;
+      29: ldc_w         #260                // class yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch
+      32: invokestatic  #266                // Method yesman/epicfight/world/capabilities/EpicFightCapabilities.getEntityPatch:(Lnet/minecraft/world/entity/Entity;Ljava/lang/Class;)Lyesman/epicfight/world/capabilities/entitypatch/EntityPatch;
+      35: checkcast     #260                // class yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch
+      38: astore        4
+      40: aload_3
+      41: instanceof    #268                // class net/minecraft/world/entity/LivingEntity
+      44: ifeq          397
+      47: aload         4
+      49: ifnull        397
+      52: aload_3
+      53: checkcast     #268                // class net/minecraft/world/entity/LivingEntity
+      56: astore        5
+      58: aload         4
+      60: getstatic     #274                // Field reascer/wom/gameasset/animations/weapons/AnimsEnderblaster.ENDERBLASTER_ONEHAND_SHOOT:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      63: getstatic     #280                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+      66: invokevirtual #284                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getDamageSource:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lnet/minecraft/world/InteractionHand;)Lyesman/epicfight/world/damagesource/EpicFightDamageSource;
+      69: astore        6
+      71: aload         6
+      73: getstatic     #290                // Field yesman/epicfight/world/damagesource/StunType.HOLD:Lyesman/epicfight/world/damagesource/StunType;
+      76: invokevirtual #296                // Method yesman/epicfight/world/damagesource/EpicFightDamageSource.setStunType:(Lyesman/epicfight/world/damagesource/StunType;)Lyesman/epicfight/world/damagesource/EpicFightDamageSource;
+      79: pop
+      80: aload         6
+      82: ldc           #217                // float 0.5f
+      84: invokevirtual #300                // Method yesman/epicfight/world/damagesource/EpicFightDamageSource.setBaseImpact:(F)Lyesman/epicfight/world/damagesource/EpicFightDamageSource;
+      87: pop
+      88: aload         6
+      90: getstatic     #306                // Field yesman/epicfight/world/damagesource/EpicFightDamageTypeTags.WEAPON_INNATE:Lnet/minecraft/tags/TagKey;
+      93: invokevirtual #310                // Method yesman/epicfight/world/damagesource/EpicFightDamageSource.addRuntimeTag:(Lnet/minecraft/tags/TagKey;)Lyesman/epicfight/world/damagesource/EpicFightDamageSource;
+      96: pop
+      97: aload_2
+      98: getfield      #313                // Field net/minecraft/world/entity/Entity.f_19802_:I
+     101: istore        7
+     103: aload_2
+     104: iconst_0
+     105: putfield      #313                // Field net/minecraft/world/entity/Entity.f_19802_:I
+     108: ldc_w         #314                // float 5.0f
+     111: fstore        8
+     113: fconst_0
+     114: fstore        9
+     116: aload_2
+     117: instanceof    #268                // class net/minecraft/world/entity/LivingEntity
+     120: ifeq          236
+     123: aload_0
+     124: invokevirtual #318                // Method m_19880_:()Ljava/util/Set;
+     127: invokeinterface #324,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+     132: astore        10
+     134: aload         10
+     136: invokeinterface #329,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     141: ifeq          223
+     144: aload         10
+     146: invokeinterface #332,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     151: checkcast     #334                // class java/lang/String
+     154: astore        11
+     156: aload         11
+     158: ldc_w         #336                // String wom_enderbullet
+     161: invokevirtual #340                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     164: ifeq          220
+     167: aload         11
+     169: ldc_w         #342                // String :
+     172: invokevirtual #346                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+     175: iconst_1
+     176: aaload
+     177: getstatic     #280                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+     180: invokevirtual #350                // Method net/minecraft/world/InteractionHand.toString:()Ljava/lang/String;
+     183: invokevirtual #353                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     186: ifeq          206
+     189: aload         5
+     191: invokevirtual #357                // Method net/minecraft/world/entity/LivingEntity.m_21205_:()Lnet/minecraft/world/item/ItemStack;
+     194: getstatic     #363                // Field net/minecraft/world/item/enchantment/Enchantments.f_44988_:Lnet/minecraft/world/item/enchantment/Enchantment;
+     197: invokevirtual #369                // Method net/minecraft/world/item/ItemStack.getEnchantmentLevel:(Lnet/minecraft/world/item/enchantment/Enchantment;)I
+     200: i2f
+     201: fstore        9
+     203: goto          220
+     206: aload         5
+     208: invokevirtual #372                // Method net/minecraft/world/entity/LivingEntity.m_21206_:()Lnet/minecraft/world/item/ItemStack;
+     211: getstatic     #363                // Field net/minecraft/world/item/enchantment/Enchantments.f_44988_:Lnet/minecraft/world/item/enchantment/Enchantment;
+     214: invokevirtual #369                // Method net/minecraft/world/item/ItemStack.getEnchantmentLevel:(Lnet/minecraft/world/item/enchantment/Enchantment;)I
+     217: i2f
+     218: fstore        9
+     220: goto          134
+     223: fload         8
+     225: fconst_1
+     226: fload         9
+     228: ldc_w         #314                // float 5.0f
+     231: fdiv
+     232: fadd
+     233: fmul
+     234: fstore        8
+     236: aload_2
+     237: aload         6
+     239: fload         8
+     241: invokevirtual #376                // Method net/minecraft/world/entity/Entity.m_6469_:(Lnet/minecraft/world/damagesource/DamageSource;F)Z
+     244: pop
+     245: fload         9
+     247: fconst_0
+     248: fcmpl
+     249: ifeq          292
+     252: aload_0
+     253: invokevirtual #71                 // Method m_9236_:()Lnet/minecraft/world/level/Level;
+     256: checkcast     #378                // class net/minecraft/server/level/ServerLevel
+     259: getstatic     #381                // Field net/minecraft/core/particles/ParticleTypes.f_123808_:Lnet/minecraft/core/particles/SimpleParticleType;
+     262: aload_1
+     263: invokevirtual #384                // Method net/minecraft/world/phys/EntityHitResult.m_82450_:()Lnet/minecraft/world/phys/Vec3;
+     266: getfield      #148                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+     269: aload_0
+     270: invokevirtual #151                // Method m_20186_:()D
+     273: aload_1
+     274: invokevirtual #384                // Method net/minecraft/world/phys/EntityHitResult.m_82450_:()Lnet/minecraft/world/phys/Vec3;
+     277: getfield      #160                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+     280: bipush        20
+     282: dconst_0
+     283: dconst_0
+     284: dconst_0
+     285: ldc2_w        #385                // double 0.5d
+     288: invokevirtual #390                // Method net/minecraft/server/level/ServerLevel.m_8767_:(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I
+     291: pop
+     292: aload_0
+     293: invokevirtual #71                 // Method m_9236_:()Lnet/minecraft/world/level/Level;
+     296: checkcast     #378                // class net/minecraft/server/level/ServerLevel
+     299: getstatic     #395                // Field reascer/wom/particle/WOMParticles.ENDERBLASTER_BULLET:Lnet/minecraftforge/registries/RegistryObject;
+     302: invokevirtual #47                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     305: checkcast     #397                // class net/minecraft/core/particles/SimpleParticleType
+     308: aload_1
+     309: invokevirtual #384                // Method net/minecraft/world/phys/EntityHitResult.m_82450_:()Lnet/minecraft/world/phys/Vec3;
+     312: getfield      #148                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+     315: aload_0
+     316: invokevirtual #151                // Method m_20186_:()D
+     319: aload_1
+     320: invokevirtual #384                // Method net/minecraft/world/phys/EntityHitResult.m_82450_:()Lnet/minecraft/world/phys/Vec3;
+     323: getfield      #160                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+     326: iconst_1
+     327: dconst_0
+     328: dconst_0
+     329: dconst_0
+     330: dconst_0
+     331: invokevirtual #390                // Method net/minecraft/server/level/ServerLevel.m_8767_:(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I
+     334: pop
+     335: aload_0
+     336: invokevirtual #71                 // Method m_9236_:()Lnet/minecraft/world/level/Level;
+     339: checkcast     #378                // class net/minecraft/server/level/ServerLevel
+     342: aconst_null
+     343: aload_3
+     344: invokevirtual #398                // Method net/minecraft/world/entity/Entity.m_20185_:()D
+     347: aload_3
+     348: invokevirtual #399                // Method net/minecraft/world/entity/Entity.m_20186_:()D
+     351: aload_3
+     352: invokevirtual #400                // Method net/minecraft/world/entity/Entity.m_20189_:()D
+     355: getstatic     #406                // Field net/minecraft/sounds/SoundEvents.f_11928_:Lnet/minecraft/sounds/SoundEvent;
+     358: aload_0
+     359: invokevirtual #410                // Method m_5720_:()Lnet/minecraft/sounds/SoundSource;
+     362: ldc_w         #411                // float 0.7f
+     365: ldc           #217                // float 0.5f
+     367: invokevirtual #415                // Method net/minecraft/server/level/ServerLevel.m_6263_:(Lnet/minecraft/world/entity/player/Player;DDDLnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V
+     370: aload_2
+     371: iload         7
+     373: putfield      #313                // Field net/minecraft/world/entity/Entity.f_19802_:I
+     376: aload_0
+     377: dup
+     378: getfield      #417                // Field life:I
+     381: dup_x1
+     382: iconst_1
+     383: isub
+     384: putfield      #417                // Field life:I
+     387: ifgt          394
+     390: aload_0
+     391: invokevirtual #236                // Method m_146870_:()V
+     394: goto          412
+     397: aload_2
+     398: aload_0
+     399: invokevirtual #421                // Method m_269291_:()Lnet/minecraft/world/damagesource/DamageSources;
+     402: invokevirtual #427                // Method net/minecraft/world/damagesource/DamageSources.m_269425_:()Lnet/minecraft/world/damagesource/DamageSource;
+     405: ldc_w         #428                // float 6.0f
+     408: invokevirtual #376                // Method net/minecraft/world/entity/Entity.m_6469_:(Lnet/minecraft/world/damagesource/DamageSource;F)Z
+     411: pop
+     412: return
+
+  protected net.minecraft.core.particles.ParticleOptions m_5967_();
+    Code:
+       0: getstatic     #445                // Field net/minecraft/core/particles/ParticleTypes.f_123762_:Lnet/minecraft/core/particles/SimpleParticleType;
+       3: areturn
+
+  protected void m_6532_(net.minecraft.world.phys.HitResult);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #446                // Method net/minecraft/world/entity/projectile/AbstractHurtingProjectile.m_6532_:(Lnet/minecraft/world/phys/HitResult;)V
+       5: aload_0
+       6: invokevirtual #71                 // Method m_9236_:()Lnet/minecraft/world/level/Level;
+       9: invokevirtual #76                 // Method net/minecraft/world/level/Level.m_5776_:()Z
+      12: ifne          115
+      15: aload_1
+      16: invokevirtual #118                // Method net/minecraft/world/phys/HitResult.m_6662_:()Lnet/minecraft/world/phys/HitResult$Type;
+      19: getstatic     #449                // Field net/minecraft/world/phys/HitResult$Type.BLOCK:Lnet/minecraft/world/phys/HitResult$Type;
+      22: if_acmpne     115
+      25: aload_0
+      26: invokevirtual #71                 // Method m_9236_:()Lnet/minecraft/world/level/Level;
+      29: checkcast     #378                // class net/minecraft/server/level/ServerLevel
+      32: getstatic     #395                // Field reascer/wom/particle/WOMParticles.ENDERBLASTER_BULLET:Lnet/minecraftforge/registries/RegistryObject;
+      35: invokevirtual #47                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      38: checkcast     #397                // class net/minecraft/core/particles/SimpleParticleType
+      41: aload_1
+      42: invokevirtual #450                // Method net/minecraft/world/phys/HitResult.m_82450_:()Lnet/minecraft/world/phys/Vec3;
+      45: getfield      #148                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+      48: aload_1
+      49: invokevirtual #450                // Method net/minecraft/world/phys/HitResult.m_82450_:()Lnet/minecraft/world/phys/Vec3;
+      52: getfield      #154                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+      55: aload_1
+      56: invokevirtual #450                // Method net/minecraft/world/phys/HitResult.m_82450_:()Lnet/minecraft/world/phys/Vec3;
+      59: getfield      #160                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+      62: iconst_1
+      63: dconst_0
+      64: dconst_0
+      65: dconst_0
+      66: dconst_0
+      67: invokevirtual #390                // Method net/minecraft/server/level/ServerLevel.m_8767_:(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I
+      70: pop
+      71: aload_0
+      72: invokevirtual #71                 // Method m_9236_:()Lnet/minecraft/world/level/Level;
+      75: checkcast     #378                // class net/minecraft/server/level/ServerLevel
+      78: aconst_null
+      79: aload_1
+      80: invokevirtual #450                // Method net/minecraft/world/phys/HitResult.m_82450_:()Lnet/minecraft/world/phys/Vec3;
+      83: getfield      #148                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+      86: aload_0
+      87: invokevirtual #151                // Method m_20186_:()D
+      90: aload_1
+      91: invokevirtual #450                // Method net/minecraft/world/phys/HitResult.m_82450_:()Lnet/minecraft/world/phys/Vec3;
+      94: getfield      #160                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+      97: getstatic     #406                // Field net/minecraft/sounds/SoundEvents.f_11928_:Lnet/minecraft/sounds/SoundEvent;
+     100: aload_0
+     101: invokevirtual #410                // Method m_5720_:()Lnet/minecraft/sounds/SoundSource;
+     104: ldc           #184                // float 0.8f
+     106: ldc           #217                // float 0.5f
+     108: invokevirtual #415                // Method net/minecraft/server/level/ServerLevel.m_6263_:(Lnet/minecraft/world/entity/player/Player;DDDLnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V
+     111: aload_0
+     112: invokevirtual #236                // Method m_146870_:()V
+     115: return
+
+  public boolean m_6087_();
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public boolean m_6469_(net.minecraft.world.damagesource.DamageSource, float);
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  protected boolean m_5931_();
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  private static boolean lambda$tick$0(reascer.wom.world.entity.projectile.NapoleonBullet, net.minecraft.world.entity.Entity);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #457                // Method m_5603_:(Lnet/minecraft/world/entity/Entity;)Z
+       5: ireturn
+}

@@ -1,0 +1,1 @@
+        ENDERBLASTER_ONEHAND_RUN = new MovementAnimation(0.1f, true, "biped/living/enderblaster_onehand_run", (Armature)biped);

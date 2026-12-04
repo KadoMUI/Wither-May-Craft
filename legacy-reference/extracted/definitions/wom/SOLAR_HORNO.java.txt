@@ -1,0 +1,14 @@
+        SOLAR_HORNO = new BasicMultipleAttackAnimation(0.05f, "biped/combat/solar_horno", (Armature)biped, new AttackAnimation.Phase(0.0f, 0.35f, 0.65f, 0.8f, Float.MAX_VALUE, biped.rootJoint, WOMColliders.SOLAR_HORNO)).addProperty(AnimationProperty.AttackPhaseProperty.DAMAGE_MODIFIER, ValueModifier.multiplier((float)1.0f)).addProperty(AnimationProperty.AttackPhaseProperty.IMPACT_MODIFIER, (Object)ValueModifier.multiplier((float)1.8f)).addProperty(AnimationProperty.AttackPhaseProperty.STUN_TYPE, (Object)StunType.HOLD).addProperty(AnimationProperty.AttackPhaseProperty.SOURCE_TAG, Set.of(SourceTags.WEAPON_INNATE)).addProperty(AnimationProperty.AttackPhaseProperty.PARTICLE, WOMParticles.SOLAR_HIT_UP).addProperty(AnimationProperty.AttackPhaseProperty.HIT_SOUND, (Object)EpicFightSounds.BLADE_RUSH_FINISHER).addProperty(AnimationProperty.AttackAnimationProperty.BASIS_ATTACK_SPEED, (Object)Float.valueOf(1.2f)).addProperty(AnimationProperty.AttackAnimationProperty.FIXED_MOVE_DISTANCE, (Object)true).addProperty(AnimationProperty.ActionAnimationProperty.MOVE_VERTICAL, (Object)true).addProperty(AnimationProperty.ActionAnimationProperty.STOP_MOVEMENT, (Object)false).addProperty(AnimationProperty.ActionAnimationProperty.CANCELABLE_MOVE, (Object)false).addProperty(AnimationProperty.ActionAnimationProperty.NO_GRAVITY_TIME, (Object)TimePairList.create((float[])new float[]{0.0f, 0.15f})).addProperty(AnimationProperty.StaticAnimationProperty.PLAY_SPEED_MODIFIER, (self, entitypatch, speed, elapsedTime) -> {
+            if (elapsedTime >= 0.15f && elapsedTime < 0.25f) {
+                float dpx = (float)((LivingEntity)entitypatch.getOriginal()).m_20185_();
+                float dpy = (float)((LivingEntity)entitypatch.getOriginal()).m_20186_();
+                float dpz = (float)((LivingEntity)entitypatch.getOriginal()).m_20189_();
+                BlockState block = ((LivingEntity)entitypatch.getOriginal()).f_19853_.m_8055_(new BlockPos(new Vec3((double)dpx, (double)dpy, (double)dpz)));
+                while ((block.m_60734_() instanceof BushBlock || block.m_60795_()) && !block.m_60713_(Blocks.f_50626_)) {
+                    block = ((LivingEntity)entitypatch.getOriginal()).f_19853_.m_8055_(new BlockPos(new Vec3((double)dpx, (double)(dpy -= 1.0f), (double)dpz)));
+                }
+                float distanceToGround = (float)Math.max(Math.abs(((LivingEntity)entitypatch.getOriginal()).m_20186_() - (double)dpy) - 1.0, 0.0);
+                return 1.0f - (1.0f / (-distanceToGround - 1.0f) + 1.0f);
+            }
+            return 1.0f;
+        }).addEvents(new AnimationEvent.TimeStampedEvent[]{AnimationEvent.TimeStampedEvent.create((float)0.35f, (AnimationEvent.AnimationEventConsumer)ReuseableEvents.TORMENT_GROUNDSLAM_SMALL, (AnimationEvent.Side)AnimationEvent.Side.CLIENT)});

@@ -1,0 +1,144 @@
+[
+  {
+    "name": "taste_the_blood_evolved.ogg",
+    "sha256": "1ff6387cff7ee0d2d4affbffd0f5b20998e282d6d17056c6d78b43779a293981",
+    "bytes": 3268973,
+    "audio": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "duration": "234.219683"
+      }
+    },
+    "output_sha256": "1ff6387cff7ee0d2d4affbffd0f5b20998e282d6d17056c6d78b43779a293981",
+    "output_bytes": 3268973
+  },
+  {
+    "name": "taste_the_blood.ogg",
+    "sha256": "735ce0c74d6774a4f9b742fec325c97bba05e6c463005e1331655fcc8a6d2466",
+    "bytes": 3081399,
+    "audio": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "duration": "237.586576"
+      }
+    },
+    "output_sha256": "735ce0c74d6774a4f9b742fec325c97bba05e6c463005e1331655fcc8a6d2466",
+    "output_bytes": 3081399
+  },
+  {
+    "name": "subhuman.ogg",
+    "sha256": "e76abc00634e170f84f260093fe97fc44e0d63fefa5764519bceeb47a51b6a3a",
+    "bytes": 6199271,
+    "audio": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "44100",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "duration": "424.019592"
+      }
+    },
+    "output_sha256": "e76abc00634e170f84f260093fe97fc44e0d63fefa5764519bceeb47a51b6a3a",
+    "output_bytes": 6199271
+  },
+  {
+    "name": "bury_the_light.ogg",
+    "sha256": "97f1c73d3f87cde2ca472df73c56dbb6ba8a716a71b8191d8cb91c661fed6c38",
+    "bytes": 9459514,
+    "audio": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "duration": "580.882000"
+      }
+    },
+    "output_sha256": "97f1c73d3f87cde2ca472df73c56dbb6ba8a716a71b8191d8cb91c661fed6c38",
+    "output_bytes": 9459514
+  },
+  {
+    "name": "crimson_cloud.ogg",
+    "sha256": "2103ca3985bbba17a47389fe4b814f4ffbdb4f7463db91f01c125dc9e1e5aa91",
+    "bytes": 4375879,
+    "audio": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "opus",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "duration": "289.140500"
+      }
+    },
+    "output_sha256": "612e48b309aca6f1a721bcf784ee59f90cc6db97ee26f6d4c659b1690dc1017b",
+    "output_bytes": 10363430,
+    "conversion": "Opus to Vorbis with libvorbis quality 8; original upload unchanged"
+  },
+  {
+    "name": "devil_trigger.ogg",
+    "sha256": "3d96801fc601cf5fd7b7c8fa9462bd43a9450d767ceb42b2ff0f9e977f72d869",
+    "bytes": 3078497,
+    "audio": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "opus",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "duration": "204.620500"
+      }
+    },
+    "output_sha256": "f0965eae967547a4227627583f092e8e5cc300f5c2847edbd831a4f4e07a5f94",
+    "output_bytes": 5763621,
+    "conversion": "Replacement uploaded Devil Trigger.ogg: Opus to Vorbis with libvorbis quality 8; original upload unchanged",
+    "superseded_track": {
+      "name": "devil_trigger.ogg",
+      "sha256": "3fa8e68d142ebbe38e30ba8d0e615c623bd0b6682bdf62d3640c3c26ece904dd",
+      "bytes": 6482526,
+      "audio": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "405.199833"
+        }
+      },
+      "output_sha256": "3fa8e68d142ebbe38e30ba8d0e615c623bd0b6682bdf62d3640c3c26ece904dd",
+      "output_bytes": 6482526
+    }
+  }
+]

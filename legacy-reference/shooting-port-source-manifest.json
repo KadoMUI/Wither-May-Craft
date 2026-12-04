@@ -1,0 +1,58 @@
+[
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/LegacyExtraDamage.java",
+    "sha256": "4a05bf4ef7454a824453defa1e84786bb9f89d9bb6b8880f246eb4f7a6d58ad3"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/LegacyShootingAnimations.java",
+    "sha256": "a59f2cd427411be01ed729c59b4c7b45fe5df9a08fa2b62eaf06965e768151de"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/LegacyShootingEvents.java",
+    "sha256": "17912563ea5608bfc311522b58d1521222d19362159ee3edcad6a3aa82e47d8e"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/LegacyParticles.java",
+    "sha256": "134e1f092fee2b5be958df24006bab330cc16a84158d503930b5fbbc52116664"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/LegacyEntities.java",
+    "sha256": "ae3e8a1cc2c45edb47ead5a48af19ceeeecda975a62791c4c320b43a2d612abe"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/animation/EnderblasterShootAttackAnimation.java",
+    "sha256": "adee77558cbff9adc1aa473f95e20ffaec3a1044f3630e8c5cec1f5ba054766e"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/projectile/LegacyEnderBullet.java",
+    "sha256": "46e929c329b7bf68c12fa5a315275b74134db2cab9b348c0440a27f307fd9349"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/LegacyEnderBulletParticle.java",
+    "sha256": "f70933b3c4440d497f580b239a6a0ecd5fc46d339a01121022b0673f5730536e"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/LegacyEnderBulletHitParticle.java",
+    "sha256": "d090884fba6a86f8a827e34e80273972084eaeacb8d60a40a71c6c1bb2f52d91"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/LegacyEnderBlastRenderer.java",
+    "sha256": "3cac18c5de0221d57b669649ec8488dc6ae369439445b8cd0723143752655b00"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/LegacyShootingClient.java",
+    "sha256": "76d2e51f061d9160ff226db1b02d5e186cddf51c0da462f93a4c0578897cc710"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/LegacyAimAnimation.java",
+    "sha256": "ff68919c28e2db0e2644bc61d3f739d885b34811b981eec2d0e49ddb6cef81f0"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/LegacyLivingAnimations.java",
+    "sha256": "2d93f832299f64dda61031c19468c72e5038ffae34b4a0e2e9ab8d79ff89447d"
+  },
+  {
+    "source": "src/combatgametest/java/com/voidjam/wmc/port/epicfight/LegacyShootingGameTests.java",
+    "sha256": "fa68243726e0530d563139e7a8ce1ebd9c10a5dec8c114befc816eb7f4bde989"
+  }
+]

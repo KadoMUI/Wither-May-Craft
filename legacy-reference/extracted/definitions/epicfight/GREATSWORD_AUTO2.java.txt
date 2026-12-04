@@ -1,0 +1,1 @@
+        GREATSWORD_AUTO2 = new BasicAttackAnimation(0.1f, 0.5f, 0.65f, 1.5f, null, biped.toolR, "biped/combat/greatsword_auto2", biped).addProperty(AnimationProperty.AttackAnimationProperty.BASIS_ATTACK_SPEED, Float.valueOf(1.0f));

@@ -1,0 +1,118 @@
+Compiled from "SolarCutParticle.java"
+public class reascer.wom.client.particle.SolarCutParticle extends yesman.epicfight.client.particle.HitParticle {
+  public reascer.wom.client.particle.SolarCutParticle(net.minecraft.client.multiplayer.ClientLevel, double, double, double, net.minecraft.client.particle.SpriteSet);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: dload_2
+       3: dload         4
+       5: dload         6
+       7: aload         8
+       9: invokespecial #16                 // Method yesman/epicfight/client/particle/HitParticle."<init>":(Lnet/minecraft/client/multiplayer/ClientLevel;DDDLnet/minecraft/client/particle/SpriteSet;)V
+      12: aload_0
+      13: fconst_1
+      14: putfield      #20                 // Field f_107227_:F
+      17: aload_0
+      18: fconst_1
+      19: putfield      #23                 // Field f_107228_:F
+      22: aload_0
+      23: fconst_1
+      24: putfield      #26                 // Field f_107229_:F
+      27: aload_0
+      28: ldc           #27                 // float 1.5f
+      30: putfield      #30                 // Field f_107663_:F
+      33: aload_0
+      34: bipush        8
+      36: putfield      #34                 // Field f_107225_:I
+      39: aload_0
+      40: aload         8
+      42: invokevirtual #38                 // Method m_108339_:(Lnet/minecraft/client/particle/SpriteSet;)V
+      45: aload_0
+      46: fconst_0
+      47: putfield      #41                 // Field f_107204_:F
+      50: aload_0
+      51: fconst_0
+      52: putfield      #44                 // Field f_107231_:F
+      55: return
+
+  public void m_5989_();
+    Code:
+       0: aload_0
+       1: aload_0
+       2: getfield      #59                 // Field f_107212_:D
+       5: putfield      #62                 // Field f_107209_:D
+       8: aload_0
+       9: aload_0
+      10: getfield      #65                 // Field f_107213_:D
+      13: putfield      #68                 // Field f_107210_:D
+      16: aload_0
+      17: aload_0
+      18: getfield      #71                 // Field f_107214_:D
+      21: putfield      #74                 // Field f_107211_:D
+      24: aload_0
+      25: dup
+      26: getfield      #77                 // Field f_107224_:I
+      29: dup_x1
+      30: iconst_1
+      31: iadd
+      32: putfield      #77                 // Field f_107224_:I
+      35: aload_0
+      36: getfield      #34                 // Field f_107225_:I
+      39: if_icmplt     49
+      42: aload_0
+      43: invokevirtual #80                 // Method m_107274_:()V
+      46: goto          57
+      49: aload_0
+      50: aload_0
+      51: getfield      #82                 // Field animatedSprite:Lnet/minecraft/client/particle/SpriteSet;
+      54: invokevirtual #38                 // Method m_108339_:(Lnet/minecraft/client/particle/SpriteSet;)V
+      57: return
+
+  static float access$002(reascer.wom.client.particle.SolarCutParticle, float);
+    Code:
+       0: aload_0
+       1: fload_1
+       2: dup_x1
+       3: putfield      #44                 // Field f_107231_:F
+       6: freturn
+
+  static float access$102(reascer.wom.client.particle.SolarCutParticle, float);
+    Code:
+       0: aload_0
+       1: fload_1
+       2: dup_x1
+       3: putfield      #41                 // Field f_107204_:F
+       6: freturn
+
+  static float access$202(reascer.wom.client.particle.SolarCutParticle, float);
+    Code:
+       0: aload_0
+       1: fload_1
+       2: dup_x1
+       3: putfield      #41                 // Field f_107204_:F
+       6: freturn
+
+  static float access$302(reascer.wom.client.particle.SolarCutParticle, float);
+    Code:
+       0: aload_0
+       1: fload_1
+       2: dup_x1
+       3: putfield      #44                 // Field f_107231_:F
+       6: freturn
+
+  static float access$402(reascer.wom.client.particle.SolarCutParticle, float);
+    Code:
+       0: aload_0
+       1: fload_1
+       2: dup_x1
+       3: putfield      #41                 // Field f_107204_:F
+       6: freturn
+
+  static float access$502(reascer.wom.client.particle.SolarCutParticle, float);
+    Code:
+       0: aload_0
+       1: fload_1
+       2: dup_x1
+       3: putfield      #44                 // Field f_107231_:F
+       6: freturn
+}

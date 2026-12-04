@@ -1,0 +1,416 @@
+{
+  "purpose": "Compatibility references only. A name match does not establish legacy behavior parity.",
+  "inputs": {
+    "wom": {
+      "filename": "WeaponsOfMiracles-2.0.171-mc1.20.1-forge.jar",
+      "sha256": "9dc14661ab2604dfc68c233b928519ed111aa0eda26d2b45627a2a858cff4e4c",
+      "mods_toml": "modLoader=\"javafml\" #mandatory\nloaderVersion=\"[47,)\" #mandatory This is typically bumped every Minecraft version by Forge. See our download page for lists of versions.\nlicense=\"All RIGHT RESERVED\"\nissueTrackerURL=\"https://github.com/Reascer/WeaponsOfMinecraft/issues\" #optional\n[[mods]] #mandatory\nmodId=\"wom\" #mandatory\nversion=\"2.0.171\" #mandatory\ndisplayName=\"Weapons of miracle\" #mandatory\ndisplayURL=\"https://www.curseforge.com/minecraft/mc-mods/weapons-of-miracles-epicfight\" #optional\nlogoFile=\"wom_logo.png\" #optional\ncredits=\"Special mention to Asan who started it all... Yesman, METAL, Ellet and all of you who support wom.\" #optional\nauthors=\"Reascer\" #optional\ndescription='''Weapons from another reality, waiting for you to find them and witness their powers !'''\n\n[[dependencies.wom]]\n    modId=\"forge\" #mandatory\n    mandatory=true #mandatory\n    versionRange=\"[47,)\" #mandatory\n    ordering=\"NONE\"\n    side=\"BOTH\"\n\n[[dependencies.wom]]\n    modId=\"minecraft\"\n    mandatory=true\n    versionRange=\"[1.20.1,)\"\n    ordering=\"NONE\"\n    side=\"BOTH\"\n\n[[dependencies.wom]]\n    modId=\"epicfight\"\n    mandatory=true\n    versionRange=\"[20.14.3,)\"\n    ordering=\"AFTER\"\n    side=\"BOTH\"\n"
+    },
+    "epicacg": {
+      "filename": "epicacg-20.12.5.0-all.jar",
+      "sha256": "f0314ecd0345ef629759711bac0e438e1eff6d758d8bc6621007e823c80b5504",
+      "mods_toml": "# This is an example mods.toml file. It contains the data relating to the loading mods.\n# There are several mandatory fields (#mandatory), and many more that are optional (#optional).\n# The overall format is standard TOML format, v0.5.0.\n# Note that there are a couple of TOML lists in this file.\n# Find more information on toml format here:  https://github.com/toml-lang/toml\n# The name of the mod loader type to load - for regular FML @Mod mods it should be javafml\nmodLoader=\"javafml\" #mandatory\n# A version range to match for said mod loader - for regular FML @Mod it will be the forge version\nloaderVersion=\"[47,)\" #mandatory This is typically bumped every Minecraft version by Forge. See our download page for lists of versions.\n# The license for you mod. This is mandatory metadata and allows for easier comprehension of your redistributive properties.\n# Review your options at https://choosealicense.com/. All rights reserved is the default copyright stance, and is thus the default here.\nlicense=\"All Rights Reserved\"\n# A URL to refer people to when problems occur with this mod\n#issueTrackerURL=\"https://change.me.to.your.issue.tracker.example.invalid/\" #optional\n# A list of mods - how many allowed here is determined by the individual mod loader\n[[mods]] #mandatory\n# The modid of the mod\nmodId=\"epicacg\" #mandatory\n# The version number of the mod\nversion=\"20.12.5.0\" #mandatory\n# A display name for the mod\ndisplayName=\"Epic ACG\" #mandatory\n# A URL to query for updates for this mod. See the JSON update specification https://docs.minecraftforge.net/en/latest/misc/updatechecker/\n#updateJSONURL=\"https://change.me.example.invalid/updates.json\" #optional\n# A URL for the \"homepage\" for this mod, displayed in the mod UI\n#displayURL=\"https://change.me.to.your.mods.homepage.example.invalid/\" #optional\n# A file name (in the root of the mod JAR) containing a logo for display\n# logoFile=\"epicacg.png\" #optional\n# A text field displayed in the mod UI\n#credits=\"\" #optional\n# A text field displayed in the mod UI\nauthors=\"DFDYZ\" #optional\n# Display Test controls the display for your mod in the server connection screen\n# MATCH_VERSION means that your mod will cause a red X if the versions on client and server differ. This is the default behaviour and should be what you choose if you have server and client elements to your mod.\n# IGNORE_SERVER_VERSION means that your mod will not cause a red X if it's present on the server but not on the client. This is what you should use if you're a server only mod.\n# IGNORE_ALL_VERSION means that your mod will not cause a red X if it's present on the client or the server. This is a special case and should only be used if your mod has no server component.\n# NONE means that no display test is set on your mod. You need to do this yourself, see IExtensionPoint.DisplayTest for more information. You can define any scheme you wish with this value.\n# IMPORTANT NOTE: this is NOT an instruction as to which environments (CLIENT or DEDICATED SERVER) your mod loads on. Your mod should load (and maybe do nothing!) whereever it finds itself.\n#displayTest=\"MATCH_VERSION\" # MATCH_VERSION is the default if nothing is specified (#optional)\n\n# The description text for the mod (multi line!) (#mandatory)\ndescription='''Example mod description.\nNewline characters can be used and will be replaced properly.'''\n# A dependency - use the . to indicate dependency for a specific modid. Dependencies are optional.\n[[dependencies.epicacg]] #optional\n    # the modid of the dependency\n    modId=\"forge\" #mandatory\n    # Does this dependency have to exist - if not, ordering below must be specified\n    mandatory=true #mandatory\n    # The version range of the dependency\n    versionRange=\"[47,)\" #mandatory\n    # An ordering relationship for the dependency - BEFORE or AFTER required if the dependency is not mandatory\n    # BEFORE - This mod is loaded BEFORE the dependency\n    # AFTER - This mod is loaded AFTER the dependency\n    ordering=\"NONE\"\n    # Side this dependency is applied on - BOTH, CLIENT, or SERVER\n    side=\"BOTH\"\n# Here's another dependency\n[[dependencies.epicacg]]\n    modId=\"minecraft\"\n    mandatory=true\n    # This version range declares a minimum of the current minecraft version up to but not including the next major version\n    versionRange=\"[1.20.1,1.21)\"\n    ordering=\"NONE\"\n    side=\"BOTH\"\n\n# Features are specific properties of the game environment, that you may want to declare you require. This example declares\n# that your mod requires GL version 3.2 or higher. Other features will be added. They are side aware so declaring this won't\n# stop your mod loading on the server for example.\n#[features.epicacg]\n#openGLVersion=\"[3.2,)\"\n\n[[dependencies.epicacg]]\nmodId=\"epicfight\"\nmandatory=true\n# This version range declares a minimum of the current minecraft version up to but not including the next major version\nversionRange=\"[20.12.5, 20.13.0)\"\nordering=\"BEFORE\"\nside=\"BOTH\""
+    }
+  },
+  "assets": [
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/agony_auto_4.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/data/agony_auto_4.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/agony_clawstrike.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/data/agony_clawstrike.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_aiming.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/data/enderblaster_onehand_aiming.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_aiming_down.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_aiming_layed.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_aiming_up.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_airshoot.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/enderblaster_onehand_run.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/data/enderblaster_onehand_run.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_shoot.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_shoot_1.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_shoot_3.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_shoot_dash.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/enderblaster_onehand_walk.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/data/enderblaster_onehand_walk.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_aiming.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/data/enderblaster_twohand_aiming.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_aiming_down.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_aiming_layed.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_aiming_up.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_airshoot.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/enderblaster_twohand_idle.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/data/enderblaster_twohand_idle.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_shoot_dash.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_shoot_2.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_shoot_3.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/herrscher_ausrottung.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/data/herrscher_ausrottung.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/herrscher_idle.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/data/herrscher_idle.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/herrscher_run.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/data/herrscher_run.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/herrscher_walk.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/data/herrscher_walk.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/katana_dash.json",
+      "comparison": "missing_same_path"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/data/katana_dash.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/ruine_auto_2.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/data/ruine_auto_2.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/ruine_auto_3.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/data/ruine_auto_3.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/ruine_auto_4.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/data/ruine_auto_4.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/ruine_block.json",
+      "comparison": "missing_same_path"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/data/ruine_block.json",
+      "comparison": "missing_same_path"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/ruine_boosted_idle.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/data/ruine_boosted_idle.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/ruine_boosted_walk.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/data/ruine_boosted_walk.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/ruine_comet.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/data/ruine_comet.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/ruine_expiation.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/data/ruine_expiation.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/ruine_plunder.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/ruine_redemption.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/ruine_run.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/data/ruine_run.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/solar_auto_1.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/data/solar_auto_1.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/solar_auto_2.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/data/solar_auto_2.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/solar_auto_2_polvora.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/solar_auto_4.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/data/solar_auto_4.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/solar_auto_4_polvora.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/data/solar_auto_4_polvora.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/solar_horno.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/torment_auto_1.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/data/torment_auto_1.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/torment_auto_2.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/data/torment_auto_2.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/torment_auto_4.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/data/torment_auto_4.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/torment_berserk_airslam.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/data/torment_berserk_airslam.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/torment_berserk_auto_1.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/data/torment_berserk_auto_1.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/torment_berserk_auto_2.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/data/torment_berserk_auto_2.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/torment_berserk_convert.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/torment_berserk_dash.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/skill/data/torment_berserk_dash.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/torment_berserk_idle.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/data/torment_berserk_idle.json",
+      "comparison": "changed"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/torment_berserk_run.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/data/torment_berserk_run.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/torment_berserk_walk.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/living/data/torment_berserk_walk.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/torment_charged_attack_1.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/data/torment_charged_attack_1.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/torment_charged_attack_2.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/data/torment_charged_attack_2.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/torment_charged_attack_3.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/wom/animmodels/animations/biped/combat/data/torment_charged_attack_3.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/epicacg/animmodels/animations/biped/battle_scythe/battle_scythe_sa1.json",
+      "comparison": "byte_identical"
+    },
+    {
+      "legacy_path": "assets/epicacg/animmodels/animations/biped/battle_scythe/data/battle_scythe_sa1.json",
+      "comparison": "byte_identical"
+    }
+  ],
+  "declared_epicfight_ranges_intersect": false,
+  "reason": "WoM 2.0.171 declares [20.14.3,); Epic ACG 20.12.5.0 declares [20.12.5,20.13.0).",
+  "summary": {
+    "byte_identical": 68,
+    "changed": 27,
+    "missing_same_path": 3
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "loader": "forge:separate_transforms",
+  "base": {
+    "loader": "forge:obj",
+    "model": "wmc:models/item/custom/ivory.obj",
+    "display": {
+      "thirdperson_righthand": {
+        "translation": [
+          5.5,
+          -7.0,
+          6
+        ],
+        "rotation": [
+          90,
+          0,
+          0
+        ],
+        "scale": [
+          0.65,
+          0.65,
+          0.65
+        ]
+      },
+      "firstperson_righthand": {
+        "translation": [
+          13,
+          -6,
+          0
+        ],
+        "rotation": [
+          75,
+          0,
+          0
+        ],
+        "scale": [
+          0.6,
+          0.6,
+          0.6
+        ]
+      },
+      "thirdperson_lefthand": {
+        "translation": [
+          -5.5,
+          -7.5,
+          6
+        ],
+        "rotation": [
+          90,
+          0,
+          0
+        ],
+        "scale": [
+          0.65,
+          0.65,
+          0.65
+        ]
+      },
+      "firstperson_lefthand": {
+        "translation": [
+          -13,
+          -6,
+          0
+        ],
+        "rotation": [
+          75,
+          0,
+          0
+        ],
+        "scale": [
+          0.6,
+          0.6,
+          0.6
+        ]
+      }
+    },
+    "flip_v": true,
+    "mtl_override": "wmc:models/item/custom/ivory.mtl"
+  },
+  "perspectives": {
+    "ground": {
+      "parent": "item/generated",
+      "textures": {
+        "layer0": "wmc:items/eniitem"
+      }
+    },
+    "gui": {
+      "parent": "item/generated",
+      "textures": {
+        "layer0": "wmc:items/eniitem"
+      },
+      "gui_light": "front"
+    },
+    "fixed": {
+      "parent": "item/generated",
+      "textures": {
+        "layer0": "wmc:items/eniitem"
+      }
+    }
+  }
+}

@@ -1,0 +1,1177 @@
+Compiled from "WOMItems.java"
+public class reascer.wom.world.item.WOMItems {
+  public static final net.minecraftforge.registries.DeferredRegister<net.minecraft.world.item.Item> ITEMS;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> AGONY;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> TORMENTED_MIND;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> RUINE;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> ENDER_BLASTER;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> ANTITHEUS;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> SATSUJIN;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> SATSUJIN_SHEATH;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> HERRSCHER;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> HERRSCHER_AURA;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> GESETZ;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> GESETZ_HANDLE;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> GESETZ_AURA;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> MOONLESS;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> MOONLESS_HANDLE;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> SOLAR;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> SOLAR_OBSCURIDAD;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> NAPOLEON;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> EVIL_TACHI;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> HOLLOW_LONGSWORD;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> JABBERWOCKY;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> NOVA;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> ORBIT;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> BLACKSTAR;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> IRON_GREATAXE;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> GOLDEN_GREATAXE;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> DIAMOND_GREATAXE;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> NETHERITE_GREATAXE;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> WOODEN_STAFF;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> STONE_STAFF;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> IRON_STAFF;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> GOLDEN_STAFF;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> DIAMOND_STAFF;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> NETHERITE_STAFF;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> NETHERITE_MASK;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> NETHERITE_MANICLE;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> NETHERITE_BELT;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> NETHERITE_CHAINS;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> EMERALD_EARRINGS;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> EMERALD_CHAKRA;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> EMERALD_TASSET;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> EMERALD_ANKLEBRACELET;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> DIAMOND_CROWN;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> DIAMOND_ARMBRACELET;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> DIAMOND_LEGTOPSEAL;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> DIAMOND_LEGBOTTOMSEAL;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> GOLDEN_MONOCLE;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> GOLDEN_KIT;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> GOLDEN_CHRONO;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> GOLDEN_MOKASSIN;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> CURSED_MASK;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> UNHOLY_CURSED_MASK;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> DEMON_BRACELET;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> CELERITY_BRACELET;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> OBSIDIAN_BRACELET;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> DEMON_SEAL;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> ETERNAL_FIRE_ARCANE;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> OVERLY_LARGE_CYLINDER;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> FUR;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.Item> ClAW;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.SpawnEggItem> LYCANTH_SPAWN_EGG;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.SpawnEggItem> SAULOMONK_SPAWN_EGG;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.SpawnEggItem> HOLLOW_SPAWN_EGG;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.SpawnEggItem> EVIL_SKELETON_SPAWN_EGG;
+
+  public static final java.util.function.Supplier<net.minecraft.world.item.SpawnEggItem> LUPUS_REX_SPAWN_EGG;
+
+  public reascer.wom.world.item.WOMItems();
+    Code:
+       0: aload_0
+       1: invokespecial #94                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  private static <T extends net.minecraft.world.item.Item> java.util.function.Supplier<T> registerItem(java.lang.String, java.util.function.Supplier<T>);
+    Code:
+       0: getstatic     #101                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+       3: aload_0
+       4: aload_1
+       5: invokevirtual #107                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+       8: areturn
+
+  private static <T extends net.minecraft.world.entity.Mob> java.util.function.Supplier<net.minecraft.world.item.SpawnEggItem> registerSpawnEggItem(java.lang.String, java.util.function.Supplier<net.minecraft.world.entity.EntityType<T>>, int, int);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: iload_3
+       4: invokedynamic #134,  0            // InvokeDynamic #0:get:(Ljava/util/function/Supplier;II)Ljava/util/function/Supplier;
+       9: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+      12: areturn
+
+  private static net.minecraft.world.item.SpawnEggItem lambda$registerSpawnEggItem$59(java.util.function.Supplier, int, int);
+    Code:
+       0: new           #143                // class net/minecraftforge/common/ForgeSpawnEggItem
+       3: dup
+       4: aload_0
+       5: iload_1
+       6: iload_2
+       7: new           #7                  // class net/minecraft/world/item/Item$Properties
+      10: dup
+      11: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      14: invokespecial #147                // Method net/minecraftforge/common/ForgeSpawnEggItem."<init>":(Ljava/util/function/Supplier;IILnet/minecraft/world/item/Item$Properties;)V
+      17: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$58();
+    Code:
+       0: new           #9                  // class net/minecraft/world/item/Item
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #155                // Field net/minecraft/world/item/Rarity.COMMON:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: bipush        64
+      19: invokevirtual #163                // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      22: invokespecial #166                // Method net/minecraft/world/item/Item."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      25: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$57();
+    Code:
+       0: new           #9                  // class net/minecraft/world/item/Item
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #155                // Field net/minecraft/world/item/Rarity.COMMON:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: bipush        64
+      19: invokevirtual #163                // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      22: invokespecial #166                // Method net/minecraft/world/item/Item."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      25: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$56();
+    Code:
+       0: new           #170                // class reascer/wom/world/item/OverlyLargeCylindreItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #173                // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: iconst_1
+      18: invokevirtual #163                // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      21: invokespecial #174                // Method reascer/wom/world/item/OverlyLargeCylindreItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      24: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$55();
+    Code:
+       0: new           #177                // class reascer/wom/world/item/EternalFireArcaneItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #173                // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: iconst_1
+      18: invokevirtual #163                // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      21: invokespecial #178                // Method reascer/wom/world/item/EternalFireArcaneItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      24: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$54();
+    Code:
+       0: new           #181                // class reascer/wom/world/item/DemonSealItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #173                // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: iconst_1
+      18: invokevirtual #163                // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      21: invokespecial #182                // Method reascer/wom/world/item/DemonSealItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      24: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$53();
+    Code:
+       0: new           #185                // class reascer/wom/world/item/ObsidianBraceletItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #173                // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: sipush        1136
+      20: invokevirtual #188                // Method net/minecraft/world/item/Item$Properties.m_41499_:(I)Lnet/minecraft/world/item/Item$Properties;
+      23: sipush        1136
+      26: invokevirtual #191                // Method net/minecraft/world/item/Item$Properties.m_41503_:(I)Lnet/minecraft/world/item/Item$Properties;
+      29: invokespecial #192                // Method reascer/wom/world/item/ObsidianBraceletItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      32: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$52();
+    Code:
+       0: new           #195                // class reascer/wom/world/item/CelerityBraceletItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #173                // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: sipush        1136
+      20: invokevirtual #188                // Method net/minecraft/world/item/Item$Properties.m_41499_:(I)Lnet/minecraft/world/item/Item$Properties;
+      23: sipush        1136
+      26: invokevirtual #191                // Method net/minecraft/world/item/Item$Properties.m_41503_:(I)Lnet/minecraft/world/item/Item$Properties;
+      29: invokespecial #196                // Method reascer/wom/world/item/CelerityBraceletItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      32: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$51();
+    Code:
+       0: new           #199                // class reascer/wom/world/item/DemonBraceletItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #173                // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: sipush        1136
+      20: invokevirtual #188                // Method net/minecraft/world/item/Item$Properties.m_41499_:(I)Lnet/minecraft/world/item/Item$Properties;
+      23: sipush        1136
+      26: invokevirtual #191                // Method net/minecraft/world/item/Item$Properties.m_41503_:(I)Lnet/minecraft/world/item/Item$Properties;
+      29: invokespecial #200                // Method reascer/wom/world/item/DemonBraceletItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      32: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$50();
+    Code:
+       0: new           #203                // class reascer/wom/world/item/ArtefactsItem
+       3: dup
+       4: getstatic     #209                // Field reascer/wom/world/item/WomArmorMaterials.UNHOLY_MASK:Lreascer/wom/world/item/WomArmorMaterials;
+       7: getstatic     #213                // Field net/minecraft/world/item/ArmorItem$Type.HELMET:Lnet/minecraft/world/item/ArmorItem$Type;
+      10: new           #7                  // class net/minecraft/world/item/Item$Properties
+      13: dup
+      14: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      17: invokespecial #216                // Method reascer/wom/world/item/ArtefactsItem."<init>":(Lreascer/wom/world/item/WomArmorMaterials;Lnet/minecraft/world/item/ArmorItem$Type;Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$49();
+    Code:
+       0: new           #203                // class reascer/wom/world/item/ArtefactsItem
+       3: dup
+       4: getstatic     #219                // Field reascer/wom/world/item/WomArmorMaterials.CURSED_MASK:Lreascer/wom/world/item/WomArmorMaterials;
+       7: getstatic     #213                // Field net/minecraft/world/item/ArmorItem$Type.HELMET:Lnet/minecraft/world/item/ArmorItem$Type;
+      10: new           #7                  // class net/minecraft/world/item/Item$Properties
+      13: dup
+      14: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      17: invokespecial #216                // Method reascer/wom/world/item/ArtefactsItem."<init>":(Lreascer/wom/world/item/WomArmorMaterials;Lnet/minecraft/world/item/ArmorItem$Type;Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$48();
+    Code:
+       0: new           #203                // class reascer/wom/world/item/ArtefactsItem
+       3: dup
+       4: getstatic     #223                // Field reascer/wom/world/item/WomArmorMaterials.GOLD:Lreascer/wom/world/item/WomArmorMaterials;
+       7: getstatic     #226                // Field net/minecraft/world/item/ArmorItem$Type.BOOTS:Lnet/minecraft/world/item/ArmorItem$Type;
+      10: new           #7                  // class net/minecraft/world/item/Item$Properties
+      13: dup
+      14: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      17: invokespecial #216                // Method reascer/wom/world/item/ArtefactsItem."<init>":(Lreascer/wom/world/item/WomArmorMaterials;Lnet/minecraft/world/item/ArmorItem$Type;Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$47();
+    Code:
+       0: new           #203                // class reascer/wom/world/item/ArtefactsItem
+       3: dup
+       4: getstatic     #223                // Field reascer/wom/world/item/WomArmorMaterials.GOLD:Lreascer/wom/world/item/WomArmorMaterials;
+       7: getstatic     #230                // Field net/minecraft/world/item/ArmorItem$Type.LEGGINGS:Lnet/minecraft/world/item/ArmorItem$Type;
+      10: new           #7                  // class net/minecraft/world/item/Item$Properties
+      13: dup
+      14: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      17: invokespecial #216                // Method reascer/wom/world/item/ArtefactsItem."<init>":(Lreascer/wom/world/item/WomArmorMaterials;Lnet/minecraft/world/item/ArmorItem$Type;Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$46();
+    Code:
+       0: new           #203                // class reascer/wom/world/item/ArtefactsItem
+       3: dup
+       4: getstatic     #223                // Field reascer/wom/world/item/WomArmorMaterials.GOLD:Lreascer/wom/world/item/WomArmorMaterials;
+       7: getstatic     #234                // Field net/minecraft/world/item/ArmorItem$Type.CHESTPLATE:Lnet/minecraft/world/item/ArmorItem$Type;
+      10: new           #7                  // class net/minecraft/world/item/Item$Properties
+      13: dup
+      14: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      17: invokespecial #216                // Method reascer/wom/world/item/ArtefactsItem."<init>":(Lreascer/wom/world/item/WomArmorMaterials;Lnet/minecraft/world/item/ArmorItem$Type;Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$45();
+    Code:
+       0: new           #203                // class reascer/wom/world/item/ArtefactsItem
+       3: dup
+       4: getstatic     #223                // Field reascer/wom/world/item/WomArmorMaterials.GOLD:Lreascer/wom/world/item/WomArmorMaterials;
+       7: getstatic     #213                // Field net/minecraft/world/item/ArmorItem$Type.HELMET:Lnet/minecraft/world/item/ArmorItem$Type;
+      10: new           #7                  // class net/minecraft/world/item/Item$Properties
+      13: dup
+      14: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      17: invokespecial #216                // Method reascer/wom/world/item/ArtefactsItem."<init>":(Lreascer/wom/world/item/WomArmorMaterials;Lnet/minecraft/world/item/ArmorItem$Type;Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$44();
+    Code:
+       0: new           #203                // class reascer/wom/world/item/ArtefactsItem
+       3: dup
+       4: getstatic     #239                // Field reascer/wom/world/item/WomArmorMaterials.DIAMOND:Lreascer/wom/world/item/WomArmorMaterials;
+       7: getstatic     #226                // Field net/minecraft/world/item/ArmorItem$Type.BOOTS:Lnet/minecraft/world/item/ArmorItem$Type;
+      10: new           #7                  // class net/minecraft/world/item/Item$Properties
+      13: dup
+      14: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      17: invokespecial #216                // Method reascer/wom/world/item/ArtefactsItem."<init>":(Lreascer/wom/world/item/WomArmorMaterials;Lnet/minecraft/world/item/ArmorItem$Type;Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$43();
+    Code:
+       0: new           #203                // class reascer/wom/world/item/ArtefactsItem
+       3: dup
+       4: getstatic     #239                // Field reascer/wom/world/item/WomArmorMaterials.DIAMOND:Lreascer/wom/world/item/WomArmorMaterials;
+       7: getstatic     #230                // Field net/minecraft/world/item/ArmorItem$Type.LEGGINGS:Lnet/minecraft/world/item/ArmorItem$Type;
+      10: new           #7                  // class net/minecraft/world/item/Item$Properties
+      13: dup
+      14: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      17: invokespecial #216                // Method reascer/wom/world/item/ArtefactsItem."<init>":(Lreascer/wom/world/item/WomArmorMaterials;Lnet/minecraft/world/item/ArmorItem$Type;Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$42();
+    Code:
+       0: new           #203                // class reascer/wom/world/item/ArtefactsItem
+       3: dup
+       4: getstatic     #239                // Field reascer/wom/world/item/WomArmorMaterials.DIAMOND:Lreascer/wom/world/item/WomArmorMaterials;
+       7: getstatic     #234                // Field net/minecraft/world/item/ArmorItem$Type.CHESTPLATE:Lnet/minecraft/world/item/ArmorItem$Type;
+      10: new           #7                  // class net/minecraft/world/item/Item$Properties
+      13: dup
+      14: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      17: invokespecial #216                // Method reascer/wom/world/item/ArtefactsItem."<init>":(Lreascer/wom/world/item/WomArmorMaterials;Lnet/minecraft/world/item/ArmorItem$Type;Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$41();
+    Code:
+       0: new           #203                // class reascer/wom/world/item/ArtefactsItem
+       3: dup
+       4: getstatic     #239                // Field reascer/wom/world/item/WomArmorMaterials.DIAMOND:Lreascer/wom/world/item/WomArmorMaterials;
+       7: getstatic     #213                // Field net/minecraft/world/item/ArmorItem$Type.HELMET:Lnet/minecraft/world/item/ArmorItem$Type;
+      10: new           #7                  // class net/minecraft/world/item/Item$Properties
+      13: dup
+      14: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      17: invokespecial #216                // Method reascer/wom/world/item/ArtefactsItem."<init>":(Lreascer/wom/world/item/WomArmorMaterials;Lnet/minecraft/world/item/ArmorItem$Type;Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$40();
+    Code:
+       0: new           #203                // class reascer/wom/world/item/ArtefactsItem
+       3: dup
+       4: getstatic     #246                // Field reascer/wom/world/item/WomArmorMaterials.EMERALD:Lreascer/wom/world/item/WomArmorMaterials;
+       7: getstatic     #226                // Field net/minecraft/world/item/ArmorItem$Type.BOOTS:Lnet/minecraft/world/item/ArmorItem$Type;
+      10: new           #7                  // class net/minecraft/world/item/Item$Properties
+      13: dup
+      14: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      17: invokespecial #216                // Method reascer/wom/world/item/ArtefactsItem."<init>":(Lreascer/wom/world/item/WomArmorMaterials;Lnet/minecraft/world/item/ArmorItem$Type;Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$39();
+    Code:
+       0: new           #203                // class reascer/wom/world/item/ArtefactsItem
+       3: dup
+       4: getstatic     #246                // Field reascer/wom/world/item/WomArmorMaterials.EMERALD:Lreascer/wom/world/item/WomArmorMaterials;
+       7: getstatic     #230                // Field net/minecraft/world/item/ArmorItem$Type.LEGGINGS:Lnet/minecraft/world/item/ArmorItem$Type;
+      10: new           #7                  // class net/minecraft/world/item/Item$Properties
+      13: dup
+      14: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      17: invokespecial #216                // Method reascer/wom/world/item/ArtefactsItem."<init>":(Lreascer/wom/world/item/WomArmorMaterials;Lnet/minecraft/world/item/ArmorItem$Type;Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$38();
+    Code:
+       0: new           #203                // class reascer/wom/world/item/ArtefactsItem
+       3: dup
+       4: getstatic     #246                // Field reascer/wom/world/item/WomArmorMaterials.EMERALD:Lreascer/wom/world/item/WomArmorMaterials;
+       7: getstatic     #234                // Field net/minecraft/world/item/ArmorItem$Type.CHESTPLATE:Lnet/minecraft/world/item/ArmorItem$Type;
+      10: new           #7                  // class net/minecraft/world/item/Item$Properties
+      13: dup
+      14: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      17: invokespecial #216                // Method reascer/wom/world/item/ArtefactsItem."<init>":(Lreascer/wom/world/item/WomArmorMaterials;Lnet/minecraft/world/item/ArmorItem$Type;Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$37();
+    Code:
+       0: new           #203                // class reascer/wom/world/item/ArtefactsItem
+       3: dup
+       4: getstatic     #246                // Field reascer/wom/world/item/WomArmorMaterials.EMERALD:Lreascer/wom/world/item/WomArmorMaterials;
+       7: getstatic     #213                // Field net/minecraft/world/item/ArmorItem$Type.HELMET:Lnet/minecraft/world/item/ArmorItem$Type;
+      10: new           #7                  // class net/minecraft/world/item/Item$Properties
+      13: dup
+      14: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      17: invokespecial #216                // Method reascer/wom/world/item/ArtefactsItem."<init>":(Lreascer/wom/world/item/WomArmorMaterials;Lnet/minecraft/world/item/ArmorItem$Type;Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$36();
+    Code:
+       0: new           #203                // class reascer/wom/world/item/ArtefactsItem
+       3: dup
+       4: getstatic     #253                // Field reascer/wom/world/item/WomArmorMaterials.NETHERITE:Lreascer/wom/world/item/WomArmorMaterials;
+       7: getstatic     #226                // Field net/minecraft/world/item/ArmorItem$Type.BOOTS:Lnet/minecraft/world/item/ArmorItem$Type;
+      10: new           #7                  // class net/minecraft/world/item/Item$Properties
+      13: dup
+      14: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      17: invokespecial #216                // Method reascer/wom/world/item/ArtefactsItem."<init>":(Lreascer/wom/world/item/WomArmorMaterials;Lnet/minecraft/world/item/ArmorItem$Type;Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$35();
+    Code:
+       0: new           #203                // class reascer/wom/world/item/ArtefactsItem
+       3: dup
+       4: getstatic     #253                // Field reascer/wom/world/item/WomArmorMaterials.NETHERITE:Lreascer/wom/world/item/WomArmorMaterials;
+       7: getstatic     #230                // Field net/minecraft/world/item/ArmorItem$Type.LEGGINGS:Lnet/minecraft/world/item/ArmorItem$Type;
+      10: new           #7                  // class net/minecraft/world/item/Item$Properties
+      13: dup
+      14: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      17: invokespecial #216                // Method reascer/wom/world/item/ArtefactsItem."<init>":(Lreascer/wom/world/item/WomArmorMaterials;Lnet/minecraft/world/item/ArmorItem$Type;Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$34();
+    Code:
+       0: new           #203                // class reascer/wom/world/item/ArtefactsItem
+       3: dup
+       4: getstatic     #253                // Field reascer/wom/world/item/WomArmorMaterials.NETHERITE:Lreascer/wom/world/item/WomArmorMaterials;
+       7: getstatic     #234                // Field net/minecraft/world/item/ArmorItem$Type.CHESTPLATE:Lnet/minecraft/world/item/ArmorItem$Type;
+      10: new           #7                  // class net/minecraft/world/item/Item$Properties
+      13: dup
+      14: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      17: invokespecial #216                // Method reascer/wom/world/item/ArtefactsItem."<init>":(Lreascer/wom/world/item/WomArmorMaterials;Lnet/minecraft/world/item/ArmorItem$Type;Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$33();
+    Code:
+       0: new           #203                // class reascer/wom/world/item/ArtefactsItem
+       3: dup
+       4: getstatic     #253                // Field reascer/wom/world/item/WomArmorMaterials.NETHERITE:Lreascer/wom/world/item/WomArmorMaterials;
+       7: getstatic     #213                // Field net/minecraft/world/item/ArmorItem$Type.HELMET:Lnet/minecraft/world/item/ArmorItem$Type;
+      10: new           #7                  // class net/minecraft/world/item/Item$Properties
+      13: dup
+      14: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      17: invokespecial #216                // Method reascer/wom/world/item/ArtefactsItem."<init>":(Lreascer/wom/world/item/WomArmorMaterials;Lnet/minecraft/world/item/ArmorItem$Type;Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$32();
+    Code:
+       0: new           #259                // class reascer/wom/world/item/StaffItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #264                // Field net/minecraft/world/item/Tiers.NETHERITE:Lnet/minecraft/world/item/Tiers;
+      14: invokespecial #267                // Method reascer/wom/world/item/StaffItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lnet/minecraft/world/item/Tier;)V
+      17: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$31();
+    Code:
+       0: new           #259                // class reascer/wom/world/item/StaffItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #270                // Field net/minecraft/world/item/Tiers.DIAMOND:Lnet/minecraft/world/item/Tiers;
+      14: invokespecial #267                // Method reascer/wom/world/item/StaffItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lnet/minecraft/world/item/Tier;)V
+      17: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$30();
+    Code:
+       0: new           #259                // class reascer/wom/world/item/StaffItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #273                // Field net/minecraft/world/item/Tiers.GOLD:Lnet/minecraft/world/item/Tiers;
+      14: invokespecial #267                // Method reascer/wom/world/item/StaffItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lnet/minecraft/world/item/Tier;)V
+      17: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$29();
+    Code:
+       0: new           #259                // class reascer/wom/world/item/StaffItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #277                // Field net/minecraft/world/item/Tiers.IRON:Lnet/minecraft/world/item/Tiers;
+      14: invokespecial #267                // Method reascer/wom/world/item/StaffItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lnet/minecraft/world/item/Tier;)V
+      17: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$28();
+    Code:
+       0: new           #259                // class reascer/wom/world/item/StaffItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #281                // Field net/minecraft/world/item/Tiers.STONE:Lnet/minecraft/world/item/Tiers;
+      14: invokespecial #267                // Method reascer/wom/world/item/StaffItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lnet/minecraft/world/item/Tier;)V
+      17: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$27();
+    Code:
+       0: new           #259                // class reascer/wom/world/item/StaffItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #285                // Field net/minecraft/world/item/Tiers.WOOD:Lnet/minecraft/world/item/Tiers;
+      14: invokespecial #267                // Method reascer/wom/world/item/StaffItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lnet/minecraft/world/item/Tier;)V
+      17: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$26();
+    Code:
+       0: new           #288                // class reascer/wom/world/item/GreataxeItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #264                // Field net/minecraft/world/item/Tiers.NETHERITE:Lnet/minecraft/world/item/Tiers;
+      14: invokespecial #289                // Method reascer/wom/world/item/GreataxeItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lnet/minecraft/world/item/Tier;)V
+      17: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$25();
+    Code:
+       0: new           #288                // class reascer/wom/world/item/GreataxeItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #270                // Field net/minecraft/world/item/Tiers.DIAMOND:Lnet/minecraft/world/item/Tiers;
+      14: invokespecial #289                // Method reascer/wom/world/item/GreataxeItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lnet/minecraft/world/item/Tier;)V
+      17: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$24();
+    Code:
+       0: new           #288                // class reascer/wom/world/item/GreataxeItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #273                // Field net/minecraft/world/item/Tiers.GOLD:Lnet/minecraft/world/item/Tiers;
+      14: invokespecial #289                // Method reascer/wom/world/item/GreataxeItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lnet/minecraft/world/item/Tier;)V
+      17: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$23();
+    Code:
+       0: new           #288                // class reascer/wom/world/item/GreataxeItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #277                // Field net/minecraft/world/item/Tiers.IRON:Lnet/minecraft/world/item/Tiers;
+      14: invokespecial #289                // Method reascer/wom/world/item/GreataxeItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lnet/minecraft/world/item/Tier;)V
+      17: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$22();
+    Code:
+       0: new           #295                // class reascer/wom/world/item/BlackstarItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #173                // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: invokespecial #296                // Method reascer/wom/world/item/BlackstarItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$21();
+    Code:
+       0: new           #299                // class reascer/wom/world/item/OrbitItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #173                // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: invokespecial #300                // Method reascer/wom/world/item/OrbitItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$20();
+    Code:
+       0: new           #303                // class reascer/wom/world/item/NovaItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #173                // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: invokespecial #304                // Method reascer/wom/world/item/NovaItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$19();
+    Code:
+       0: new           #307                // class reascer/wom/world/item/JabberwockyItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #173                // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: sipush        1582
+      20: invokevirtual #188                // Method net/minecraft/world/item/Item$Properties.m_41499_:(I)Lnet/minecraft/world/item/Item$Properties;
+      23: sipush        1582
+      26: invokevirtual #191                // Method net/minecraft/world/item/Item$Properties.m_41503_:(I)Lnet/minecraft/world/item/Item$Properties;
+      29: invokespecial #308                // Method reascer/wom/world/item/JabberwockyItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      32: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$18();
+    Code:
+       0: new           #311                // class reascer/wom/world/item/HollowLongswordItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #173                // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: getstatic     #277                // Field net/minecraft/world/item/Tiers.IRON:Lnet/minecraft/world/item/Tiers;
+      20: invokespecial #312                // Method reascer/wom/world/item/HollowLongswordItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lnet/minecraft/world/item/Tier;)V
+      23: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$17();
+    Code:
+       0: new           #315                // class reascer/wom/world/item/EvilTachiItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #173                // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: getstatic     #264                // Field net/minecraft/world/item/Tiers.NETHERITE:Lnet/minecraft/world/item/Tiers;
+      20: invokespecial #316                // Method reascer/wom/world/item/EvilTachiItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lnet/minecraft/world/item/Tier;)V
+      23: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$16();
+    Code:
+       0: new           #319                // class reascer/wom/world/item/NapoleonItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #322                // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: invokespecial #323                // Method reascer/wom/world/item/NapoleonItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$15();
+    Code:
+       0: new           #9                  // class net/minecraft/world/item/Item
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #322                // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: invokespecial #166                // Method net/minecraft/world/item/Item."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$14();
+    Code:
+       0: new           #327                // class reascer/wom/world/item/SolarItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #322                // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: invokespecial #328                // Method reascer/wom/world/item/SolarItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$13();
+    Code:
+       0: new           #9                  // class net/minecraft/world/item/Item
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #322                // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: invokespecial #166                // Method net/minecraft/world/item/Item."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$12();
+    Code:
+       0: new           #332                // class reascer/wom/world/item/MoonlessItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #322                // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: invokespecial #333                // Method reascer/wom/world/item/MoonlessItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$11();
+    Code:
+       0: new           #9                  // class net/minecraft/world/item/Item
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #322                // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: invokespecial #166                // Method net/minecraft/world/item/Item."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$10();
+    Code:
+       0: new           #9                  // class net/minecraft/world/item/Item
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #322                // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: invokespecial #166                // Method net/minecraft/world/item/Item."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$9();
+    Code:
+       0: new           #338                // class reascer/wom/world/item/GesetzItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #173                // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: sipush        4157
+      20: invokevirtual #188                // Method net/minecraft/world/item/Item$Properties.m_41499_:(I)Lnet/minecraft/world/item/Item$Properties;
+      23: sipush        4157
+      26: invokevirtual #191                // Method net/minecraft/world/item/Item$Properties.m_41503_:(I)Lnet/minecraft/world/item/Item$Properties;
+      29: invokespecial #339                // Method reascer/wom/world/item/GesetzItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      32: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$8();
+    Code:
+       0: new           #9                  // class net/minecraft/world/item/Item
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #322                // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: invokespecial #166                // Method net/minecraft/world/item/Item."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$7();
+    Code:
+       0: new           #343                // class reascer/wom/world/item/HerscherItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #173                // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: sipush        1582
+      20: invokevirtual #188                // Method net/minecraft/world/item/Item$Properties.m_41499_:(I)Lnet/minecraft/world/item/Item$Properties;
+      23: sipush        1582
+      26: invokevirtual #191                // Method net/minecraft/world/item/Item$Properties.m_41503_:(I)Lnet/minecraft/world/item/Item$Properties;
+      29: invokespecial #344                // Method reascer/wom/world/item/HerscherItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      32: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$6();
+    Code:
+       0: new           #9                  // class net/minecraft/world/item/Item
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #322                // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: invokespecial #166                // Method net/minecraft/world/item/Item."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$5();
+    Code:
+       0: new           #348                // class reascer/wom/world/item/SatsujinItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #322                // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: invokespecial #349                // Method reascer/wom/world/item/SatsujinItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$4();
+    Code:
+       0: new           #352                // class reascer/wom/world/item/AntitheusItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #322                // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: invokespecial #353                // Method reascer/wom/world/item/AntitheusItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$3();
+    Code:
+       0: new           #356                // class reascer/wom/world/item/EnderBlasterItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #322                // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: invokespecial #357                // Method reascer/wom/world/item/EnderBlasterItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$2();
+    Code:
+       0: new           #360                // class reascer/wom/world/item/RuineItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #173                // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: invokespecial #361                // Method reascer/wom/world/item/RuineItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$1();
+    Code:
+       0: new           #364                // class reascer/wom/world/item/TormentedMindItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #173                // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: invokespecial #365                // Method reascer/wom/world/item/TormentedMindItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  private static net.minecraft.world.item.Item lambda$static$0();
+    Code:
+       0: new           #368                // class reascer/wom/world/item/AgonySpearItem
+       3: dup
+       4: new           #7                  // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #144                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: getstatic     #173                // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      14: invokevirtual #159                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      17: invokespecial #369                // Method reascer/wom/world/item/AgonySpearItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      20: areturn
+
+  static {};
+    Code:
+       0: getstatic     #375                // Field net/minecraftforge/registries/ForgeRegistries.ITEMS:Lnet/minecraftforge/registries/IForgeRegistry;
+       3: ldc_w         #377                // String wom
+       6: invokestatic  #381                // Method net/minecraftforge/registries/DeferredRegister.create:(Lnet/minecraftforge/registries/IForgeRegistry;Ljava/lang/String;)Lnet/minecraftforge/registries/DeferredRegister;
+       9: putstatic     #101                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+      12: ldc_w         #383                // String agony
+      15: invokedynamic #390,  0            // InvokeDynamic #1:get:()Ljava/util/function/Supplier;
+      20: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+      23: putstatic     #392                // Field AGONY:Ljava/util/function/Supplier;
+      26: ldc_w         #394                // String tormented_mind
+      29: invokedynamic #398,  0            // InvokeDynamic #2:get:()Ljava/util/function/Supplier;
+      34: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+      37: putstatic     #400                // Field TORMENTED_MIND:Ljava/util/function/Supplier;
+      40: ldc_w         #402                // String ruine
+      43: invokedynamic #406,  0            // InvokeDynamic #3:get:()Ljava/util/function/Supplier;
+      48: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+      51: putstatic     #408                // Field RUINE:Ljava/util/function/Supplier;
+      54: ldc_w         #410                // String ender_blaster
+      57: invokedynamic #414,  0            // InvokeDynamic #4:get:()Ljava/util/function/Supplier;
+      62: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+      65: putstatic     #416                // Field ENDER_BLASTER:Ljava/util/function/Supplier;
+      68: ldc_w         #418                // String antitheus
+      71: invokedynamic #422,  0            // InvokeDynamic #5:get:()Ljava/util/function/Supplier;
+      76: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+      79: putstatic     #424                // Field ANTITHEUS:Ljava/util/function/Supplier;
+      82: ldc_w         #426                // String satsujin
+      85: invokedynamic #430,  0            // InvokeDynamic #6:get:()Ljava/util/function/Supplier;
+      90: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+      93: putstatic     #432                // Field SATSUJIN:Ljava/util/function/Supplier;
+      96: ldc_w         #434                // String satsujin_sheath
+      99: invokedynamic #438,  0            // InvokeDynamic #7:get:()Ljava/util/function/Supplier;
+     104: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     107: putstatic     #440                // Field SATSUJIN_SHEATH:Ljava/util/function/Supplier;
+     110: ldc_w         #442                // String herrscher
+     113: invokedynamic #446,  0            // InvokeDynamic #8:get:()Ljava/util/function/Supplier;
+     118: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     121: putstatic     #448                // Field HERRSCHER:Ljava/util/function/Supplier;
+     124: ldc_w         #450                // String herrscher_aura
+     127: invokedynamic #454,  0            // InvokeDynamic #9:get:()Ljava/util/function/Supplier;
+     132: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     135: putstatic     #456                // Field HERRSCHER_AURA:Ljava/util/function/Supplier;
+     138: ldc_w         #458                // String gesetz
+     141: invokedynamic #462,  0            // InvokeDynamic #10:get:()Ljava/util/function/Supplier;
+     146: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     149: putstatic     #464                // Field GESETZ:Ljava/util/function/Supplier;
+     152: ldc_w         #466                // String gesetz_handle
+     155: invokedynamic #470,  0            // InvokeDynamic #11:get:()Ljava/util/function/Supplier;
+     160: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     163: putstatic     #472                // Field GESETZ_HANDLE:Ljava/util/function/Supplier;
+     166: ldc_w         #474                // String gesetz_aura
+     169: invokedynamic #478,  0            // InvokeDynamic #12:get:()Ljava/util/function/Supplier;
+     174: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     177: putstatic     #480                // Field GESETZ_AURA:Ljava/util/function/Supplier;
+     180: ldc_w         #482                // String moonless
+     183: invokedynamic #486,  0            // InvokeDynamic #13:get:()Ljava/util/function/Supplier;
+     188: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     191: putstatic     #488                // Field MOONLESS:Ljava/util/function/Supplier;
+     194: ldc_w         #490                // String moonless_handle
+     197: invokedynamic #494,  0            // InvokeDynamic #14:get:()Ljava/util/function/Supplier;
+     202: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     205: putstatic     #496                // Field MOONLESS_HANDLE:Ljava/util/function/Supplier;
+     208: ldc_w         #498                // String solar
+     211: invokedynamic #502,  0            // InvokeDynamic #15:get:()Ljava/util/function/Supplier;
+     216: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     219: putstatic     #504                // Field SOLAR:Ljava/util/function/Supplier;
+     222: ldc_w         #506                // String solar_obscuridad
+     225: invokedynamic #510,  0            // InvokeDynamic #16:get:()Ljava/util/function/Supplier;
+     230: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     233: putstatic     #512                // Field SOLAR_OBSCURIDAD:Ljava/util/function/Supplier;
+     236: ldc_w         #514                // String napoleon
+     239: invokedynamic #518,  0            // InvokeDynamic #17:get:()Ljava/util/function/Supplier;
+     244: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     247: putstatic     #520                // Field NAPOLEON:Ljava/util/function/Supplier;
+     250: ldc_w         #522                // String evil_tachi
+     253: invokedynamic #526,  0            // InvokeDynamic #18:get:()Ljava/util/function/Supplier;
+     258: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     261: putstatic     #528                // Field EVIL_TACHI:Ljava/util/function/Supplier;
+     264: ldc_w         #530                // String hollow_longsword
+     267: invokedynamic #534,  0            // InvokeDynamic #19:get:()Ljava/util/function/Supplier;
+     272: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     275: putstatic     #536                // Field HOLLOW_LONGSWORD:Ljava/util/function/Supplier;
+     278: ldc_w         #538                // String jabberwocky
+     281: invokedynamic #542,  0            // InvokeDynamic #20:get:()Ljava/util/function/Supplier;
+     286: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     289: putstatic     #544                // Field JABBERWOCKY:Ljava/util/function/Supplier;
+     292: ldc_w         #546                // String nova
+     295: invokedynamic #550,  0            // InvokeDynamic #21:get:()Ljava/util/function/Supplier;
+     300: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     303: putstatic     #552                // Field NOVA:Ljava/util/function/Supplier;
+     306: ldc_w         #554                // String orbit
+     309: invokedynamic #558,  0            // InvokeDynamic #22:get:()Ljava/util/function/Supplier;
+     314: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     317: putstatic     #560                // Field ORBIT:Ljava/util/function/Supplier;
+     320: ldc_w         #562                // String blackstar
+     323: invokedynamic #566,  0            // InvokeDynamic #23:get:()Ljava/util/function/Supplier;
+     328: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     331: putstatic     #568                // Field BLACKSTAR:Ljava/util/function/Supplier;
+     334: ldc_w         #570                // String iron_greataxe
+     337: invokedynamic #574,  0            // InvokeDynamic #24:get:()Ljava/util/function/Supplier;
+     342: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     345: putstatic     #576                // Field IRON_GREATAXE:Ljava/util/function/Supplier;
+     348: ldc_w         #578                // String golden_greataxe
+     351: invokedynamic #582,  0            // InvokeDynamic #25:get:()Ljava/util/function/Supplier;
+     356: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     359: putstatic     #584                // Field GOLDEN_GREATAXE:Ljava/util/function/Supplier;
+     362: ldc_w         #586                // String diamond_greataxe
+     365: invokedynamic #590,  0            // InvokeDynamic #26:get:()Ljava/util/function/Supplier;
+     370: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     373: putstatic     #592                // Field DIAMOND_GREATAXE:Ljava/util/function/Supplier;
+     376: ldc_w         #594                // String netherite_greataxe
+     379: invokedynamic #598,  0            // InvokeDynamic #27:get:()Ljava/util/function/Supplier;
+     384: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     387: putstatic     #600                // Field NETHERITE_GREATAXE:Ljava/util/function/Supplier;
+     390: ldc_w         #602                // String wooden_staff
+     393: invokedynamic #606,  0            // InvokeDynamic #28:get:()Ljava/util/function/Supplier;
+     398: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     401: putstatic     #608                // Field WOODEN_STAFF:Ljava/util/function/Supplier;
+     404: ldc_w         #610                // String stone_staff
+     407: invokedynamic #614,  0            // InvokeDynamic #29:get:()Ljava/util/function/Supplier;
+     412: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     415: putstatic     #616                // Field STONE_STAFF:Ljava/util/function/Supplier;
+     418: ldc_w         #618                // String iron_staff
+     421: invokedynamic #622,  0            // InvokeDynamic #30:get:()Ljava/util/function/Supplier;
+     426: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     429: putstatic     #624                // Field IRON_STAFF:Ljava/util/function/Supplier;
+     432: ldc_w         #626                // String golden_staff
+     435: invokedynamic #630,  0            // InvokeDynamic #31:get:()Ljava/util/function/Supplier;
+     440: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     443: putstatic     #632                // Field GOLDEN_STAFF:Ljava/util/function/Supplier;
+     446: ldc_w         #634                // String diamond_staff
+     449: invokedynamic #638,  0            // InvokeDynamic #32:get:()Ljava/util/function/Supplier;
+     454: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     457: putstatic     #640                // Field DIAMOND_STAFF:Ljava/util/function/Supplier;
+     460: ldc_w         #642                // String netherite_staff
+     463: invokedynamic #646,  0            // InvokeDynamic #33:get:()Ljava/util/function/Supplier;
+     468: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     471: putstatic     #648                // Field NETHERITE_STAFF:Ljava/util/function/Supplier;
+     474: ldc_w         #650                // String netherite_mask
+     477: invokedynamic #654,  0            // InvokeDynamic #34:get:()Ljava/util/function/Supplier;
+     482: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     485: putstatic     #656                // Field NETHERITE_MASK:Ljava/util/function/Supplier;
+     488: ldc_w         #658                // String netherite_manicle
+     491: invokedynamic #662,  0            // InvokeDynamic #35:get:()Ljava/util/function/Supplier;
+     496: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     499: putstatic     #664                // Field NETHERITE_MANICLE:Ljava/util/function/Supplier;
+     502: ldc_w         #666                // String netherite_belt
+     505: invokedynamic #670,  0            // InvokeDynamic #36:get:()Ljava/util/function/Supplier;
+     510: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     513: putstatic     #672                // Field NETHERITE_BELT:Ljava/util/function/Supplier;
+     516: ldc_w         #674                // String netherite_chains
+     519: invokedynamic #678,  0            // InvokeDynamic #37:get:()Ljava/util/function/Supplier;
+     524: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     527: putstatic     #680                // Field NETHERITE_CHAINS:Ljava/util/function/Supplier;
+     530: ldc_w         #682                // String emerald_earrings
+     533: invokedynamic #686,  0            // InvokeDynamic #38:get:()Ljava/util/function/Supplier;
+     538: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     541: putstatic     #688                // Field EMERALD_EARRINGS:Ljava/util/function/Supplier;
+     544: ldc_w         #690                // String emerald_chakra
+     547: invokedynamic #694,  0            // InvokeDynamic #39:get:()Ljava/util/function/Supplier;
+     552: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     555: putstatic     #696                // Field EMERALD_CHAKRA:Ljava/util/function/Supplier;
+     558: ldc_w         #698                // String emerald_tasset
+     561: invokedynamic #702,  0            // InvokeDynamic #40:get:()Ljava/util/function/Supplier;
+     566: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     569: putstatic     #704                // Field EMERALD_TASSET:Ljava/util/function/Supplier;
+     572: ldc_w         #706                // String emerald_anklebracelet
+     575: invokedynamic #710,  0            // InvokeDynamic #41:get:()Ljava/util/function/Supplier;
+     580: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     583: putstatic     #712                // Field EMERALD_ANKLEBRACELET:Ljava/util/function/Supplier;
+     586: ldc_w         #714                // String diamond_crown
+     589: invokedynamic #718,  0            // InvokeDynamic #42:get:()Ljava/util/function/Supplier;
+     594: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     597: putstatic     #720                // Field DIAMOND_CROWN:Ljava/util/function/Supplier;
+     600: ldc_w         #722                // String diamond_armbracelet
+     603: invokedynamic #726,  0            // InvokeDynamic #43:get:()Ljava/util/function/Supplier;
+     608: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     611: putstatic     #728                // Field DIAMOND_ARMBRACELET:Ljava/util/function/Supplier;
+     614: ldc_w         #730                // String diamond_legtopseal
+     617: invokedynamic #734,  0            // InvokeDynamic #44:get:()Ljava/util/function/Supplier;
+     622: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     625: putstatic     #736                // Field DIAMOND_LEGTOPSEAL:Ljava/util/function/Supplier;
+     628: ldc_w         #738                // String diamond_legbottomseal
+     631: invokedynamic #742,  0            // InvokeDynamic #45:get:()Ljava/util/function/Supplier;
+     636: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     639: putstatic     #744                // Field DIAMOND_LEGBOTTOMSEAL:Ljava/util/function/Supplier;
+     642: ldc_w         #746                // String golden_monocle
+     645: invokedynamic #750,  0            // InvokeDynamic #46:get:()Ljava/util/function/Supplier;
+     650: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     653: putstatic     #752                // Field GOLDEN_MONOCLE:Ljava/util/function/Supplier;
+     656: ldc_w         #754                // String golden_kit
+     659: invokedynamic #758,  0            // InvokeDynamic #47:get:()Ljava/util/function/Supplier;
+     664: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     667: putstatic     #760                // Field GOLDEN_KIT:Ljava/util/function/Supplier;
+     670: ldc_w         #762                // String golden_chrono
+     673: invokedynamic #766,  0            // InvokeDynamic #48:get:()Ljava/util/function/Supplier;
+     678: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     681: putstatic     #768                // Field GOLDEN_CHRONO:Ljava/util/function/Supplier;
+     684: ldc_w         #770                // String golden_mokassin
+     687: invokedynamic #774,  0            // InvokeDynamic #49:get:()Ljava/util/function/Supplier;
+     692: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     695: putstatic     #776                // Field GOLDEN_MOKASSIN:Ljava/util/function/Supplier;
+     698: ldc_w         #778                // String cursed_mask
+     701: invokedynamic #782,  0            // InvokeDynamic #50:get:()Ljava/util/function/Supplier;
+     706: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     709: putstatic     #784                // Field CURSED_MASK:Ljava/util/function/Supplier;
+     712: ldc_w         #786                // String unholy_cursed_mask
+     715: invokedynamic #790,  0            // InvokeDynamic #51:get:()Ljava/util/function/Supplier;
+     720: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     723: putstatic     #792                // Field UNHOLY_CURSED_MASK:Ljava/util/function/Supplier;
+     726: ldc_w         #794                // String demon_bracelet
+     729: invokedynamic #798,  0            // InvokeDynamic #52:get:()Ljava/util/function/Supplier;
+     734: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     737: putstatic     #800                // Field DEMON_BRACELET:Ljava/util/function/Supplier;
+     740: ldc_w         #802                // String celerity_bracelet
+     743: invokedynamic #806,  0            // InvokeDynamic #53:get:()Ljava/util/function/Supplier;
+     748: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     751: putstatic     #808                // Field CELERITY_BRACELET:Ljava/util/function/Supplier;
+     754: ldc_w         #810                // String obsidian_bracelet
+     757: invokedynamic #814,  0            // InvokeDynamic #54:get:()Ljava/util/function/Supplier;
+     762: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     765: putstatic     #816                // Field OBSIDIAN_BRACELET:Ljava/util/function/Supplier;
+     768: ldc_w         #818                // String demon_seal
+     771: invokedynamic #822,  0            // InvokeDynamic #55:get:()Ljava/util/function/Supplier;
+     776: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     779: putstatic     #824                // Field DEMON_SEAL:Ljava/util/function/Supplier;
+     782: ldc_w         #826                // String eternal_fire_arcane
+     785: invokedynamic #830,  0            // InvokeDynamic #56:get:()Ljava/util/function/Supplier;
+     790: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     793: putstatic     #832                // Field ETERNAL_FIRE_ARCANE:Ljava/util/function/Supplier;
+     796: ldc_w         #834                // String overly_large_cylinder
+     799: invokedynamic #838,  0            // InvokeDynamic #57:get:()Ljava/util/function/Supplier;
+     804: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     807: putstatic     #840                // Field OVERLY_LARGE_CYLINDER:Ljava/util/function/Supplier;
+     810: ldc_w         #842                // String fur
+     813: invokedynamic #846,  0            // InvokeDynamic #58:get:()Ljava/util/function/Supplier;
+     818: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     821: putstatic     #848                // Field FUR:Ljava/util/function/Supplier;
+     824: ldc_w         #850                // String claw
+     827: invokedynamic #854,  0            // InvokeDynamic #59:get:()Ljava/util/function/Supplier;
+     832: invokestatic  #136                // Method registerItem:(Ljava/lang/String;Ljava/util/function/Supplier;)Ljava/util/function/Supplier;
+     835: putstatic     #856                // Field ClAW:Ljava/util/function/Supplier;
+     838: ldc_w         #858                // String lycanth_spawn_egg
+     841: getstatic     #864                // Field reascer/wom/world/entity/WOMEntities.LYCANTH:Lnet/minecraftforge/registries/RegistryObject;
+     844: ldc_w         #865                // int 2829099
+     847: ldc_w         #866                // int 9342606
+     850: invokestatic  #868                // Method registerSpawnEggItem:(Ljava/lang/String;Ljava/util/function/Supplier;II)Ljava/util/function/Supplier;
+     853: putstatic     #870                // Field LYCANTH_SPAWN_EGG:Ljava/util/function/Supplier;
+     856: ldc_w         #872                // String saulomonk_spawn_egg
+     859: getstatic     #875                // Field reascer/wom/world/entity/WOMEntities.SAULOMONK:Lnet/minecraftforge/registries/RegistryObject;
+     862: ldc_w         #876                // int 15787730
+     865: ldc_w         #877                // int 13148746
+     868: invokestatic  #868                // Method registerSpawnEggItem:(Ljava/lang/String;Ljava/util/function/Supplier;II)Ljava/util/function/Supplier;
+     871: putstatic     #879                // Field SAULOMONK_SPAWN_EGG:Ljava/util/function/Supplier;
+     874: ldc_w         #881                // String hollow_spawn_egg
+     877: getstatic     #884                // Field reascer/wom/world/entity/WOMEntities.HOLLOW:Lnet/minecraftforge/registries/RegistryObject;
+     880: ldc_w         #885                // int 15592941
+     883: ldc_w         #886                // int 7237230
+     886: invokestatic  #868                // Method registerSpawnEggItem:(Ljava/lang/String;Ljava/util/function/Supplier;II)Ljava/util/function/Supplier;
+     889: putstatic     #888                // Field HOLLOW_SPAWN_EGG:Ljava/util/function/Supplier;
+     892: ldc_w         #890                // String evil_skeleton_spawn_egg
+     895: getstatic     #893                // Field reascer/wom/world/entity/WOMEntities.EVIL_SKELETON:Lnet/minecraftforge/registries/RegistryObject;
+     898: ldc_w         #894                // int 1710618
+     901: ldc_w         #895                // int 4915200
+     904: invokestatic  #868                // Method registerSpawnEggItem:(Ljava/lang/String;Ljava/util/function/Supplier;II)Ljava/util/function/Supplier;
+     907: putstatic     #897                // Field EVIL_SKELETON_SPAWN_EGG:Ljava/util/function/Supplier;
+     910: ldc_w         #899                // String lupus_rex_spawn_egg
+     913: getstatic     #902                // Field reascer/wom/world/entity/WOMEntities.LUPUS_REX:Lnet/minecraftforge/registries/RegistryObject;
+     916: ldc_w         #903                // int 16110919
+     919: ldc_w         #904                // int 16316664
+     922: invokestatic  #868                // Method registerSpawnEggItem:(Ljava/lang/String;Ljava/util/function/Supplier;II)Ljava/util/function/Supplier;
+     925: putstatic     #906                // Field LUPUS_REX_SPAWN_EGG:Ljava/util/function/Supplier;
+     928: return
+}

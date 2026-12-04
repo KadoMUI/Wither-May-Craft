@@ -1,0 +1,21 @@
+{
+  "preset_sha256": "27fe27e019513960972b147334994b6ea3508527ddfc72dc2ee315b85f9205dd",
+  "files": [
+    {
+      "source": "src/main/resources/data/wmc/capabilities/weapons/rebellion.json",
+      "sha256": "593287c159829fc753029d36ccd4a7ecd07c5409dea930d4101f13a1c6ebcb74"
+    },
+    {
+      "source": "src/main/resources/assets/wmc/item_skins/rebellion.json",
+      "sha256": "41cf7d42cb113968b77c76a1f1cf538d20d6e30cb33d8fe14907c69d02248b29"
+    },
+    {
+      "source": "src/main/java/com/voidjam/wmc/port/epicfight/rebellion/SoulSnatchSkill.java",
+      "sha256": "b0b62e8ba31d26968def4d303bf33046729f49657fa2283576271e50d8d11688"
+    },
+    {
+      "source": "src/main/java/com/voidjam/wmc/port/epicfight/rebellion/RebellionSkills.java",
+      "sha256": "3c296a9825fcc5ca1e2d5d1acabd4847cc5211912866aac20c15ff9882122d3b"
+    }
+  ]
+}

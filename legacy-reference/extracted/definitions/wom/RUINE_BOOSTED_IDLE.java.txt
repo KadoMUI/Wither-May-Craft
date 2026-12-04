@@ -1,0 +1,1 @@
+        RUINE_BOOSTED_IDLE = new StaticAnimation(0.2f, true, "biped/living/ruine_boosted_idle", (Armature)biped);

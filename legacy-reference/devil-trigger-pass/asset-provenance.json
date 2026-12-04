@@ -1,0 +1,12 @@
+[
+  {
+    "original": "assets/occ/textures/models/armor/dtarmor__layer_1.png",
+    "target": "src/main/resources/assets/wmc/textures/models/armor/dtarmor__layer_1.png",
+    "sha256": "e8b50e6db4b68acd0630c65869bddebc3e6a7683f7317ee32c35b89f80d08547"
+  },
+  {
+    "original": "assets/occ/textures/models/armor/dtarmor__layer_2.png",
+    "target": "src/main/resources/assets/wmc/textures/models/armor/dtarmor__layer_2.png",
+    "sha256": "55e30adf2e3e589232c331939a2b05aa2acd2fcc8188eca83138f356d1711077"
+  }
+]

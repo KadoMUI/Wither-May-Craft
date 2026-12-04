@@ -1,0 +1,1 @@
+        LONGSWORD_GUARD = new StaticAnimation(0.25f, true, "biped/skill/guard_longsword", biped);

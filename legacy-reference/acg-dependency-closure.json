@@ -1,0 +1,98 @@
+{
+  "battle_scythe": {
+    "original_skill": "epicacg:battle_scythe_sa",
+    "occ_skill": "occ:legacy_battle_scythe_sa",
+    "original_animation": "epicacg:biped/battle_scythe/battle_scythe_sa1",
+    "occ_animation": "occ:legacy/biped/battle_scythe/battle_scythe_sa1",
+    "effect_classes": [
+      "BasicAttackAnimationEx",
+      "MoveCoordFuncUtils",
+      "MyTextureSheetParticle.BlackKnightProvider",
+      "EntityAfterImgParticleEx",
+      "MixinAnimatedMesh.drawWithPoseNoTexture2",
+      "EpicACGRenderType.TRANSLUCENT"
+    ],
+    "status": "Archived outside runtime: Solar Brasero replaces Red Queen special; inactive ACG code/assets/particles removed from JAR.",
+    "modern_adaptations": [
+      "Global AnimationAccessor ID replaces namespace ID plus animation ID in afterimage payload",
+      "Public modern mesh accessors replace the legacy AnimatedMesh mixin",
+      "Explicit no-op skill property reload hook preserves seven phase-local property maps"
+    ],
+    "verification_limits": [
+      "No client visual comparison yet",
+      "Hit-dispatch test supplies a fixed collider result; does not verify actual weapon hit geometry",
+      "Full Red Queen capability is not bound until its remaining WoM combos and passive are migrated"
+    ]
+  },
+  "additional_non_yamato_acg_requirements": [
+    {
+      "item_skin": "assets/occ/item_skins/forceedge.json",
+      "original_sha256": "6162130a8eb8cc989c26a3efe65e60f5a36abbaaa72c4c3be3d6e9fd440cfd93",
+      "original_trail": {
+        "color": [
+          0,
+          190,
+          255
+        ],
+        "begin_pos": [
+          0.0,
+          0.0,
+          -0.2
+        ],
+        "end_pos": [
+          0.0,
+          0.1,
+          -2.5
+        ],
+        "lifetime": 10,
+        "interpolations": 7,
+        "texture_path": "epicacg:textures/trail/trail2.png",
+        "particle_type": "epicacg:bloom_trail"
+      },
+      "runtime_port_status": "Implemented AAA native dynamic-model trail plus OCC-owned original BloomMode 0 shaders. Full client visual parity pending; see FORCE_EDGE_AAA.md.",
+      "current_occ_item_exists": true
+    },
+    {
+      "item_skin": "assets/occ/item_skins/forceedgebossversion.json",
+      "original_sha256": "5deeaa4bbb326523d544f92a9631b1894e844c2f07e4173cc78c52383a7b6dd5",
+      "original_trail": {
+        "color": [
+          0,
+          239,
+          255
+        ],
+        "begin_pos": [
+          0.0,
+          0.0,
+          -0.2
+        ],
+        "end_pos": [
+          0.0,
+          0.1,
+          -2.5
+        ],
+        "lifetime": 10,
+        "interpolations": 7,
+        "texture_path": "epicacg:textures/trail/trail2.png",
+        "particle_type": "epicacg:bloom_trail"
+      },
+      "runtime_port_status": "Reference-only adapted skin in legacy-reference/forceedge-aaa/boss-item-skin.json; boss item not registered.",
+      "current_occ_item_exists": false
+    }
+  ],
+  "redqueen_replacement": {
+    "skill": "occ:redqueen_solar_brasero",
+    "source": "WeaponsOfMiracles-2.0.171-mc1.20.1-forge.jar",
+    "scope": "Base Brasero only; retain Red Queen cost 50 and planned original combos/Dodgemaster. Full Solar heat/passive system excluded."
+  },
+  "forceedge_replacement": {
+    "particle": "occ:forceedge_aaa_trail",
+    "backend": "AAA Particles Forge 2.2.3 native Effekseer",
+    "combat_changes": false,
+    "visual_limits": [
+      "Overlapping ribbon alpha is approximate after native alpha accumulation correction",
+      "Fog is reconstructed per pixel rather than original vertex interpolation",
+      "No in-game ACG/client comparison; no shaderpack/Fabulous/multiplayer visual verification"
+    ]
+  }
+}

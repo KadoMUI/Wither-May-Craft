@@ -1,0 +1,1779 @@
+{
+  "status": "Extracted reference; runtime port pending",
+  "animations": {
+    "wom": {
+      "AGONY_AUTO_4": {
+        "definition": "definitions/wom/AGONY_AUTO_4.java.txt",
+        "sha256": "f5d1eab819af8d465d33c22b2a84a768a9b40e761b76b03d8a8b44c3fa98c9a7",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/combat/agony_auto_4.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      },
+      "AGONY_CLAWSTRIKE": {
+        "definition": "definitions/wom/AGONY_CLAWSTRIKE.java.txt",
+        "sha256": "2b29bfd821ff3b8e499843a9af29597ad1221f1c3aeea9095539940523a386ba",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/combat/agony_clawstrike.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      },
+      "ENDERBLASTER_ONEHAND_AIMING": {
+        "definition": "definitions/wom/ENDERBLASTER_ONEHAND_AIMING.java.txt",
+        "sha256": "91f3f8199772be6b49a78c4aa0112dede256710d0db488329c1abacd376fb28c",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_aiming.json",
+          "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_aiming_down.json",
+          "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_aiming_layed.json",
+          "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_aiming_up.json"
+        ],
+        "constructors": [
+          "AimAnimation"
+        ]
+      },
+      "ENDERBLASTER_ONEHAND_AIRSHOOT": {
+        "definition": "definitions/wom/ENDERBLASTER_ONEHAND_AIRSHOOT.java.txt",
+        "sha256": "f54f84293cd7f49494a4b2fdce78d1c4c5f54f3d192a70f9ec2a94530af74624",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_airshoot.json"
+        ],
+        "constructors": [
+          "EnderblasterShootAttackAnimation"
+        ]
+      },
+      "ENDERBLASTER_ONEHAND_RUN": {
+        "definition": "definitions/wom/ENDERBLASTER_ONEHAND_RUN.java.txt",
+        "sha256": "ad2e3701721e3c5163c0c2d61e25570896c83f159e3b994da576ed5f717cea18",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/living/enderblaster_onehand_run.json"
+        ],
+        "constructors": [
+          "MovementAnimation"
+        ]
+      },
+      "ENDERBLASTER_ONEHAND_SHOOT": {
+        "definition": "definitions/wom/ENDERBLASTER_ONEHAND_SHOOT.java.txt",
+        "sha256": "523e6de4ccbfbc9b9bdd9fcfbcf4e2dcce7ba1969249adc24855671bfd1967ab",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_shoot.json"
+        ],
+        "constructors": [
+          "EnderblasterShootAttackAnimation"
+        ]
+      },
+      "ENDERBLASTER_ONEHAND_SHOOT_1": {
+        "definition": "definitions/wom/ENDERBLASTER_ONEHAND_SHOOT_1.java.txt",
+        "sha256": "e3d5a630a05c3ec2c9727c836ce9520cf2aa772903f2f04215e2656ae5752e2f",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_shoot_1.json"
+        ],
+        "constructors": [
+          "EnderblasterShootAttackAnimation"
+        ]
+      },
+      "ENDERBLASTER_ONEHAND_SHOOT_3": {
+        "definition": "definitions/wom/ENDERBLASTER_ONEHAND_SHOOT_3.java.txt",
+        "sha256": "2cffc851cacb8b7d16a6342085534e6ce8755e73fd380c9fbc9c68412c71253b",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_shoot_3.json"
+        ],
+        "constructors": [
+          "SpecialAttackAnimation"
+        ]
+      },
+      "ENDERBLASTER_ONEHAND_SHOOT_DASH": {
+        "definition": "definitions/wom/ENDERBLASTER_ONEHAND_SHOOT_DASH.java.txt",
+        "sha256": "f64ba20af2e5700840a08b39cd28bb60dc63ff005045ae9a75109239da37b868",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_shoot_dash.json"
+        ],
+        "constructors": [
+          "EnderblasterShootAttackAnimation"
+        ]
+      },
+      "ENDERBLASTER_ONEHAND_WALK": {
+        "definition": "definitions/wom/ENDERBLASTER_ONEHAND_WALK.java.txt",
+        "sha256": "01b3c964979db4d268815f2bd2f1f28fb2487cae4d6e1aa4b9a54d0015946d35",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/living/enderblaster_onehand_walk.json"
+        ],
+        "constructors": [
+          "MovementAnimation"
+        ]
+      },
+      "ENDERBLASTER_TWOHAND_AIMING": {
+        "definition": "definitions/wom/ENDERBLASTER_TWOHAND_AIMING.java.txt",
+        "sha256": "673709b97f2dadc66be41f4fd4a973420a6706c1a8738f1ef084679448a056c6",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_aiming.json",
+          "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_aiming_down.json",
+          "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_aiming_layed.json",
+          "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_aiming_up.json"
+        ],
+        "constructors": [
+          "AimAnimation"
+        ]
+      },
+      "ENDERBLASTER_TWOHAND_AIRSHOOT": {
+        "definition": "definitions/wom/ENDERBLASTER_TWOHAND_AIRSHOOT.java.txt",
+        "sha256": "8d54f43ea6c770d7b6415f50dba572540f9b52c7a41d119745d76c3df9daf914",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_airshoot.json"
+        ],
+        "constructors": [
+          "EnderblasterShootAttackAnimation"
+        ]
+      },
+      "ENDERBLASTER_TWOHAND_IDLE": {
+        "definition": "definitions/wom/ENDERBLASTER_TWOHAND_IDLE.java.txt",
+        "sha256": "747bffa8b78a8b80d86581c5ce7de0fb6448ed9d4e19ae9d6649d9494df81b9e",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/living/enderblaster_twohand_idle.json"
+        ],
+        "constructors": [
+          "StaticAnimation"
+        ]
+      },
+      "ENDERBLASTER_TWOHAND_PISTOLERO": {
+        "definition": "definitions/wom/ENDERBLASTER_TWOHAND_PISTOLERO.java.txt",
+        "sha256": "662adf0731874026e75cd24d0ba40e62e6130ac5dc6e6528b89989fed7dd3d45",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_shoot_dash.json"
+        ],
+        "constructors": [
+          "SpecialAttackAnimation"
+        ]
+      },
+      "ENDERBLASTER_TWOHAND_SHOOT_2": {
+        "definition": "definitions/wom/ENDERBLASTER_TWOHAND_SHOOT_2.java.txt",
+        "sha256": "998684e2d980b8184a39d615bbe405d5fbf5aeea622597a5d118557769e9bd81",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_shoot_2.json"
+        ],
+        "constructors": [
+          "EnderblasterShootAttackAnimation"
+        ]
+      },
+      "ENDERBLASTER_TWOHAND_SHOOT_3": {
+        "definition": "definitions/wom/ENDERBLASTER_TWOHAND_SHOOT_3.java.txt",
+        "sha256": "f4560e5ff0cca52ec3bda4e8c11121befb8d07b497aaade78f94e1325f4ad90d",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_shoot_3.json"
+        ],
+        "constructors": [
+          "EnderblasterShootAttackAnimation"
+        ]
+      },
+      "HERRSCHER_AUSROTTUNG": {
+        "definition": "definitions/wom/HERRSCHER_AUSROTTUNG.java.txt",
+        "sha256": "0b5338ffe8bf2f09dc331c038581a7e743f7ef57de8708efeabdef76fba632ea",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/combat/herrscher_ausrottung.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      },
+      "HERRSCHER_IDLE": {
+        "definition": "definitions/wom/HERRSCHER_IDLE.java.txt",
+        "sha256": "853b485edac0afbc2d79f55c3e9a8df8d139cb6af9b32b0311360c5ab0c33112",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/living/herrscher_idle.json"
+        ],
+        "constructors": [
+          "StaticAnimation"
+        ]
+      },
+      "HERRSCHER_RUN": {
+        "definition": "definitions/wom/HERRSCHER_RUN.java.txt",
+        "sha256": "9aa2729cac98c07e46696d43ebd6ebd3597627b1d573b9a4dc414ee65e08b403",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/living/herrscher_run.json"
+        ],
+        "constructors": [
+          "MovementAnimation"
+        ]
+      },
+      "HERRSCHER_WALK": {
+        "definition": "definitions/wom/HERRSCHER_WALK.java.txt",
+        "sha256": "a7904b6d387ea2f9334f0f05d7abe631488e9d366afef781e61fa167a4cba675",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/living/herrscher_walk.json"
+        ],
+        "constructors": [
+          "MovementAnimation"
+        ]
+      },
+      "KATANA_DASH": {
+        "definition": "definitions/wom/KATANA_DASH.java.txt",
+        "sha256": "2507c7a23044cf4b40174839fae75f9ea60cd0e1a82546297c65a58106f73627",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/combat/katana_dash.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      },
+      "RUINE_AUTO_2": {
+        "definition": "definitions/wom/RUINE_AUTO_2.java.txt",
+        "sha256": "9e0864acf9e657b16b728725b70a1de06ec0eef8ec4779ab2d1dce0bf5f27eb1",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/combat/ruine_auto_2.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      },
+      "RUINE_AUTO_3": {
+        "definition": "definitions/wom/RUINE_AUTO_3.java.txt",
+        "sha256": "9a6ff6ebc16817fd4017dec3f9b0a7858750c32d9b6bd3c3dbddc9785d2473f2",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/combat/ruine_auto_3.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      },
+      "RUINE_AUTO_4": {
+        "definition": "definitions/wom/RUINE_AUTO_4.java.txt",
+        "sha256": "8555dcaad8d0fe8157a0ca0cb35462ec0cd396d28925b97e1de044d3b917c19d",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/combat/ruine_auto_4.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      },
+      "RUINE_BLOCK": {
+        "definition": "definitions/wom/RUINE_BLOCK.java.txt",
+        "sha256": "f2b86e5cf624c9cd1d8673744156db53ed7f958642e125da34ffb3482cc1f36b",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/skill/ruine_block.json"
+        ],
+        "constructors": [
+          "StaticAnimation"
+        ]
+      },
+      "RUINE_BOOSTED_IDLE": {
+        "definition": "definitions/wom/RUINE_BOOSTED_IDLE.java.txt",
+        "sha256": "7294cc3e36f4c13488c2fedd64a85aabd6801f97113068c445e0c48b6de01418",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/living/ruine_boosted_idle.json"
+        ],
+        "constructors": [
+          "StaticAnimation"
+        ]
+      },
+      "RUINE_BOOSTED_WALK": {
+        "definition": "definitions/wom/RUINE_BOOSTED_WALK.java.txt",
+        "sha256": "5c37dd54c57ef2fa2b4c0140d1b2c84aeff5a22a00fb76674c4d403e8fc23fc8",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/living/ruine_boosted_walk.json"
+        ],
+        "constructors": [
+          "MovementAnimation"
+        ]
+      },
+      "RUINE_COMET": {
+        "definition": "definitions/wom/RUINE_COMET.java.txt",
+        "sha256": "867dffb8107682d0be1e0b090617c8f62daf5310341430c052a7b1f431896041",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/combat/ruine_comet.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      },
+      "RUINE_EXPIATION": {
+        "definition": "definitions/wom/RUINE_EXPIATION.java.txt",
+        "sha256": "966832e2ac3701a28e82fefb41544063c490b30e2fce752e75e9785eb520aae6",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/skill/ruine_expiation.json"
+        ],
+        "constructors": [
+          "SpecialAttackAnimation"
+        ]
+      },
+      "RUINE_PLUNDER": {
+        "definition": "definitions/wom/RUINE_PLUNDER.java.txt",
+        "sha256": "2636e42e1ae35eaf0c57136be7d6aef83774cac1ba411128166551e05382a403",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/skill/ruine_plunder.json"
+        ],
+        "constructors": [
+          "SpecialAttackAnimation"
+        ]
+      },
+      "RUINE_REDEMPTION": {
+        "definition": "definitions/wom/RUINE_REDEMPTION.java.txt",
+        "sha256": "1762b24912a5f4bc3f1aa0cb5461fe4fa8f69fb5431c09f2f7dbcf05acb293ba",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/skill/ruine_redemption.json"
+        ],
+        "constructors": [
+          "SpecialAttackAnimation"
+        ]
+      },
+      "RUINE_RUN": {
+        "definition": "definitions/wom/RUINE_RUN.java.txt",
+        "sha256": "52b249d1cbdc18d18c254c2b11845884c164868beb99420eeee077a6e80450ce",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/living/ruine_run.json"
+        ],
+        "constructors": [
+          "MovementAnimation"
+        ]
+      },
+      "SOLAR_AUTO_1": {
+        "definition": "definitions/wom/SOLAR_AUTO_1.java.txt",
+        "sha256": "8b8354f35cb6cd469003c83afa9a12341f1771047bd7683a722e240cb5fc1625",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/combat/solar_auto_1.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      },
+      "SOLAR_AUTO_2": {
+        "definition": "definitions/wom/SOLAR_AUTO_2.java.txt",
+        "sha256": "d4ba6a45f5a2610936ec1ea8d5a14b1a3901533350ece0493696248306abc558",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/combat/solar_auto_2.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      },
+      "SOLAR_AUTO_2_POLVORA": {
+        "definition": "definitions/wom/SOLAR_AUTO_2_POLVORA.java.txt",
+        "sha256": "0ba60abe8d31265a9b927b99fd648bfb5631ce38b64dfd0530a8eef251f0bb5c",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/skill/solar_auto_2_polvora.json"
+        ],
+        "constructors": [
+          "BasicAttackNoAntiStunAnimation"
+        ]
+      },
+      "SOLAR_AUTO_4": {
+        "definition": "definitions/wom/SOLAR_AUTO_4.java.txt",
+        "sha256": "64b28a2500653467f3732814894514d343349491f3ed058d2432947e5015427e",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/combat/solar_auto_4.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      },
+      "SOLAR_AUTO_4_POLVORA": {
+        "definition": "definitions/wom/SOLAR_AUTO_4_POLVORA.java.txt",
+        "sha256": "9c9810314e72e91b39036d4ca5f64d88f69fffc5bc6a3419a64d4eb0684937c9",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/skill/solar_auto_4_polvora.json"
+        ],
+        "constructors": [
+          "BasicAttackNoAntiStunAnimation"
+        ]
+      },
+      "SOLAR_HORNO": {
+        "definition": "definitions/wom/SOLAR_HORNO.java.txt",
+        "sha256": "bc6a4971649abdafc16e731b85c3fae1fa6d1d4d97e7ef51d71e0d6d7e858b89",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/combat/solar_horno.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      },
+      "TORMENT_AUTO_1": {
+        "definition": "definitions/wom/TORMENT_AUTO_1.java.txt",
+        "sha256": "4e96de334ec23d9501f39a6dc26ba2d40d4e907c4883c7e81cdf0f6840c62f5b",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/combat/torment_auto_1.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      },
+      "TORMENT_AUTO_2": {
+        "definition": "definitions/wom/TORMENT_AUTO_2.java.txt",
+        "sha256": "6bb75807d43b53285702abed59436a9b1f35c8ee020466c500eb5cd0dc644c98",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/combat/torment_auto_2.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      },
+      "TORMENT_AUTO_4": {
+        "definition": "definitions/wom/TORMENT_AUTO_4.java.txt",
+        "sha256": "6b5aad2fcae22de558e60a41f13dbca5b0a222c752715f03dcfc24b58c745717",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/combat/torment_auto_4.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      },
+      "TORMENT_BERSERK_AIRSLAM": {
+        "definition": "definitions/wom/TORMENT_BERSERK_AIRSLAM.java.txt",
+        "sha256": "96fc0e74fd0d982871c9d6a7045b4acb192ca2235cd8f0455d5802bfcc9da33e",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/skill/torment_berserk_airslam.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      },
+      "TORMENT_BERSERK_AUTO_1": {
+        "definition": "definitions/wom/TORMENT_BERSERK_AUTO_1.java.txt",
+        "sha256": "a4283a88fca11df06264840d22cc7b52a0fb8999e668067badaf5ef196a4c5a3",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/skill/torment_berserk_auto_1.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      },
+      "TORMENT_BERSERK_AUTO_2": {
+        "definition": "definitions/wom/TORMENT_BERSERK_AUTO_2.java.txt",
+        "sha256": "33ed6d87a4bbf4a1cf460e237bb1b45df5fa818c71aaa7f52cfb0edce99c1480",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/skill/torment_berserk_auto_2.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      },
+      "TORMENT_BERSERK_CONVERT": {
+        "definition": "definitions/wom/TORMENT_BERSERK_CONVERT.java.txt",
+        "sha256": "0865ca71aaba7240902afa756f97235d6c5d0a8d8d9356dace85285d066c6fb8",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/skill/torment_berserk_convert.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      },
+      "TORMENT_BERSERK_DASH": {
+        "definition": "definitions/wom/TORMENT_BERSERK_DASH.java.txt",
+        "sha256": "a49446c0b5d22b35354c3d3c680ac439633a454d081f824e8d9d5999dc8860ea",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/skill/torment_berserk_dash.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      },
+      "TORMENT_BERSERK_IDLE": {
+        "definition": "definitions/wom/TORMENT_BERSERK_IDLE.java.txt",
+        "sha256": "05c6e7a17633388396e850a458eca94dd2fbc3671830be3d5f404cd28252942b",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/living/torment_berserk_idle.json"
+        ],
+        "constructors": [
+          "StaticAnimation"
+        ]
+      },
+      "TORMENT_BERSERK_RUN": {
+        "definition": "definitions/wom/TORMENT_BERSERK_RUN.java.txt",
+        "sha256": "a7f72553035b63dc76bc9fe1bc39468fe09e7df65ad91987c9bd96b48fa333b2",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/living/torment_berserk_run.json"
+        ],
+        "constructors": [
+          "MovementAnimation"
+        ]
+      },
+      "TORMENT_BERSERK_WALK": {
+        "definition": "definitions/wom/TORMENT_BERSERK_WALK.java.txt",
+        "sha256": "c839fddf636d55ec155ad60b26754ebc74e7d24174938d3855e941d98bb1df75",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/living/torment_berserk_walk.json"
+        ],
+        "constructors": [
+          "MovementAnimation"
+        ]
+      },
+      "TORMENT_CHARGED_ATTACK_1": {
+        "definition": "definitions/wom/TORMENT_CHARGED_ATTACK_1.java.txt",
+        "sha256": "2e4088a41f3567a6163f0302b4f3a83d3726dfce71ffaec469d919f3ca680286",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/combat/torment_charged_attack_1.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      },
+      "TORMENT_CHARGED_ATTACK_2": {
+        "definition": "definitions/wom/TORMENT_CHARGED_ATTACK_2.java.txt",
+        "sha256": "2ab8914b85ab8de698600bfb1ab720e85a177cf8837f2002dce480383f50bb6e",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/combat/torment_charged_attack_2.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      },
+      "TORMENT_CHARGED_ATTACK_3": {
+        "definition": "definitions/wom/TORMENT_CHARGED_ATTACK_3.java.txt",
+        "sha256": "d0cc059b6fc1ddde279a88528320e339ef18aed33218797d88f3a1bf16ff6067",
+        "clips": [
+          "assets/wom/animmodels/animations/biped/combat/torment_charged_attack_3.json"
+        ],
+        "constructors": [
+          "BasicMultipleAttackAnimation"
+        ]
+      }
+    },
+    "epicfight": {
+      "BIPED_HOLD_GREATSWORD": {
+        "definition": "definitions/epicfight/BIPED_HOLD_GREATSWORD.java.txt",
+        "sha256": "7a3a32a0f5b50f596c416ff6cb11777537c5f8231f97d31a2d16e5e7305184fa",
+        "clips": [
+          "assets/epicfight/animmodels/animations/biped/living/hold_greatsword.json"
+        ],
+        "constructors": [
+          "StaticAnimation"
+        ]
+      },
+      "BIPED_HOLD_LONGSWORD": {
+        "definition": "definitions/epicfight/BIPED_HOLD_LONGSWORD.java.txt",
+        "sha256": "78c9a21211c9509cc993dda84bfef6dcf69b4722331b44c821a8a752837f6423",
+        "clips": [
+          "assets/epicfight/animmodels/animations/biped/living/hold_longsword.json"
+        ],
+        "constructors": [
+          "StaticAnimation"
+        ]
+      },
+      "BIPED_SWIM": {
+        "definition": "definitions/epicfight/BIPED_SWIM.java.txt",
+        "sha256": "b1e71a3a3fffbc314a3f6695ccae6e18f8a2e940f79c108fc1b4205349cec133",
+        "clips": [
+          "assets/epicfight/animmodels/animations/biped/living/swim.json"
+        ],
+        "constructors": [
+          "MovementAnimation"
+        ]
+      },
+      "BIPED_WALK_LONGSWORD": {
+        "definition": "definitions/epicfight/BIPED_WALK_LONGSWORD.java.txt",
+        "sha256": "b9527f9cdd6846d24383687fc186653078bd2713d6a00599dd81dc25cbf65d33",
+        "clips": [
+          "assets/epicfight/animmodels/animations/biped/living/walk_longsword.json"
+        ],
+        "constructors": [
+          "MovementAnimation"
+        ]
+      },
+      "GREATSWORD_AUTO2": {
+        "definition": "definitions/epicfight/GREATSWORD_AUTO2.java.txt",
+        "sha256": "de6a93e5f45a340dd08e7f3c0d9da16c9d05a79935d388a8c99c17ed56ce1d80",
+        "clips": [
+          "assets/epicfight/animmodels/animations/biped/combat/greatsword_auto2.json"
+        ],
+        "constructors": [
+          "BasicAttackAnimation"
+        ]
+      },
+      "LONGSWORD_AUTO1": {
+        "definition": "definitions/epicfight/LONGSWORD_AUTO1.java.txt",
+        "sha256": "3c58fb88fc7ad5cf9bb60c2ba4f07b510ea511910006ca67fa4fc62308251fa5",
+        "clips": [
+          "assets/epicfight/animmodels/animations/biped/combat/longsword_auto1.json"
+        ],
+        "constructors": [
+          "BasicAttackAnimation"
+        ]
+      },
+      "LONGSWORD_AUTO2": {
+        "definition": "definitions/epicfight/LONGSWORD_AUTO2.java.txt",
+        "sha256": "5e213d7a2415a8a0f68ac7231ede982e1317c57b4c3926bc790096b11a43f115",
+        "clips": [
+          "assets/epicfight/animmodels/animations/biped/combat/longsword_auto2.json"
+        ],
+        "constructors": [
+          "BasicAttackAnimation"
+        ]
+      },
+      "LONGSWORD_GUARD": {
+        "definition": "definitions/epicfight/LONGSWORD_GUARD.java.txt",
+        "sha256": "55ea34bea0a27ad53a7fec04a3406ae9c42d41977239591e6e32b2466117f1fd",
+        "clips": [
+          "assets/epicfight/animmodels/animations/biped/skill/guard_longsword.json"
+        ],
+        "constructors": [
+          "StaticAnimation"
+        ]
+      },
+      "SWORD_DUAL_DASH": {
+        "definition": "definitions/epicfight/SWORD_DUAL_DASH.java.txt",
+        "sha256": "552aa24f0c223fe5dc0d2e3071755e4df744937a8c1d8940b76613179b14ed03",
+        "clips": [
+          "assets/epicfight/animmodels/animations/biped/combat/sword_dual_dash.json"
+        ],
+        "constructors": [
+          "DashAttackAnimation"
+        ]
+      },
+      "SWORD_MOUNT_ATTACK": {
+        "definition": "definitions/epicfight/SWORD_MOUNT_ATTACK.java.txt",
+        "sha256": "97557c9ec27eb1a6da7f098525550056bf4006ed7e2d6ca7142253f960153125",
+        "clips": [
+          "assets/epicfight/animmodels/animations/biped/combat/sword_mount_attack.json"
+        ],
+        "constructors": [
+          "MountAttackAnimation"
+        ]
+      },
+      "TACHI_AUTO1": {
+        "definition": "definitions/epicfight/TACHI_AUTO1.java.txt",
+        "sha256": "053e050207a6afac39a30b6818259d9cd045da19ae74ed0579d7f125356e5215",
+        "clips": [
+          "assets/epicfight/animmodels/animations/biped/combat/tachi_auto1.json"
+        ],
+        "constructors": [
+          "BasicAttackAnimation"
+        ]
+      },
+      "TACHI_AUTO2": {
+        "definition": "definitions/epicfight/TACHI_AUTO2.java.txt",
+        "sha256": "728922585a20a4b862b171ac34646a376af350e60e8e4fbe9f76200a5963cda0",
+        "clips": [
+          "assets/epicfight/animmodels/animations/biped/combat/tachi_auto2.json"
+        ],
+        "constructors": [
+          "BasicAttackAnimation"
+        ]
+      },
+      "TSUNAMI_REINFORCED": {
+        "definition": "definitions/epicfight/TSUNAMI_REINFORCED.java.txt",
+        "sha256": "16a2c88bb47d5e8e03498f0e1e04981b40b178a4ea23480708d1e7eb1a89b27d",
+        "clips": [
+          "assets/epicfight/animmodels/animations/biped/skill/tsunami_reinforced.json"
+        ],
+        "constructors": [
+          "AttackAnimation"
+        ]
+      }
+    },
+    "epicacg": {
+      "BATTLE_SCYTHE_SA1": {
+        "definition": "definitions/epicacg/BATTLE_SCYTHE_SA1.java.txt",
+        "sha256": "0ac7f1c111804219acdb9963af725bf8b7c3ee8b07577edcb3fd0a0e0a701b93",
+        "clips": [
+          "assets/epicacg/animmodels/animations/biped/battle_scythe/battle_scythe_sa1.json"
+        ],
+        "constructors": []
+      }
+    }
+  },
+  "assets": [
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/agony_auto_4.json",
+      "sha256": "416e3f720fd15107cfcb7bb2dc6f87bce4b2f0cbcda7146644e333a87ef997d9",
+      "bytes": 124552
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/data/agony_auto_4.json",
+      "sha256": "ab6e505c7d7a30e8c430a0711b869331bb7d48194514c66cc91d21d8a0381bb9",
+      "bytes": 809
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/agony_clawstrike.json",
+      "sha256": "bee5064700ae63b903fe2bd3c1959b0dfda1cebab4837aaf294f708b86a98a9a",
+      "bytes": 91734
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/data/agony_clawstrike.json",
+      "sha256": "4bdb4943d32ced6e8d7954151e69e6386ed9eea1a2d839ab04ede5a963ea22fc",
+      "bytes": 141
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_aiming.json",
+      "sha256": "e834cfc5eab5bde9016a982ed54b766b952379d9d43d9a4227b0378ed2d1f961",
+      "bytes": 52713
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/data/enderblaster_onehand_aiming.json",
+      "sha256": "ae61a348157205de6428f737096447ef1a996606c92fd653594df0fe444e7f3f",
+      "bytes": 255
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_aiming_down.json",
+      "sha256": "a149d6eb0dc9a488ff86e104d3fc8b4f198cb851b84a636f01b1376820aa2ec8",
+      "bytes": 52898
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_aiming_layed.json",
+      "sha256": "261f655d63b6262762c1e2921e0a577ee24b3f643be76a693496c9a7a24de775",
+      "bytes": 52151
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_aiming_up.json",
+      "sha256": "b457360e450017f82006925253cd53d415e618902b61143f7846a133a183cacd",
+      "bytes": 52837
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_airshoot.json",
+      "sha256": "3f14465f37bd0c4f10df5c5871c726664a7371ad041d7038213e2c40992605dd",
+      "bytes": 71936
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/enderblaster_onehand_run.json",
+      "sha256": "55760dd810aa03313b8bd255081557341b3679ac20ad8d2943bad1b6b1a28334",
+      "bytes": 59944
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/data/enderblaster_onehand_run.json",
+      "sha256": "fad5389fe5355beac14db3b0426accdd4f9338577ba4184033c0ffa77fc754a8",
+      "bytes": 502
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_shoot.json",
+      "sha256": "dd9af0409bd018f01352b955ea219561480991889397d50dc26a9276576651c3",
+      "bytes": 63932
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_shoot_1.json",
+      "sha256": "39711c83ce01077999fd44ab8963920768986c97d772d02f8eeefc120d8cea79",
+      "bytes": 70261
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_shoot_3.json",
+      "sha256": "f015db5213f1fbbf9f0dadca5cbc99fbcb29260e5be4949e8911dc97fc2b2971",
+      "bytes": 70965
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/enderblaster_onehand_shoot_dash.json",
+      "sha256": "cd1d8702c7ee9f5bfac0af54363c10b7b47b7da9d950289291ba80033fdcb011",
+      "bytes": 86561
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/enderblaster_onehand_walk.json",
+      "sha256": "b849d6e0e08955e5f0b62049d6681f8f35af23f31e5558f42de386a1531ddac7",
+      "bytes": 58971
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/data/enderblaster_onehand_walk.json",
+      "sha256": "fad5389fe5355beac14db3b0426accdd4f9338577ba4184033c0ffa77fc754a8",
+      "bytes": 502
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_aiming.json",
+      "sha256": "eece63b26b609722d093a7c89d9cd9bb4719296044d22e8a9d05808a5d35b664",
+      "bytes": 52761
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/data/enderblaster_twohand_aiming.json",
+      "sha256": "ae61a348157205de6428f737096447ef1a996606c92fd653594df0fe444e7f3f",
+      "bytes": 255
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_aiming_down.json",
+      "sha256": "1422142766982f7a63fcc474fc223dae8e606bc5236b02cdf4f876988a60d89e",
+      "bytes": 52676
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_aiming_layed.json",
+      "sha256": "9d7bc98ac201a67cd391285de628be511d4d3716ef08349976d11e561f73c337",
+      "bytes": 52393
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_aiming_up.json",
+      "sha256": "62d130fcbed907583333b769696a624a7cc069b110b541cb74a1fc89f7ef82f1",
+      "bytes": 52578
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_airshoot.json",
+      "sha256": "803b20d46f8d2fd303e9dbaeef8ffb65465017fa1f6e8ee045d5f7a4ecb98b57",
+      "bytes": 93053
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/enderblaster_twohand_idle.json",
+      "sha256": "1097bc39a26e9461c1e22b2dbb19a3f9e0837de1e6309472f4f2d584980c1932",
+      "bytes": 53344
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/data/enderblaster_twohand_idle.json",
+      "sha256": "9967e86c6210c34f9b91e3b8ebb20c7d14be355483f2b5f9fd174b57e308d2f1",
+      "bytes": 372
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_shoot_dash.json",
+      "sha256": "07503ec745d27591782a54e574a06e99e83e282fd880b760390edff5c1cc527f",
+      "bytes": 97497
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_shoot_2.json",
+      "sha256": "2430319522ee20957ce94835c016df74575657eef355fb6552a7abf42c98bd4b",
+      "bytes": 89104
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/enderblaster_twohand_shoot_3.json",
+      "sha256": "1f57675d67e2d7858b12fc4c68fc9391d4a5832874e202aa705c3e076d493265",
+      "bytes": 129030
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/herrscher_ausrottung.json",
+      "sha256": "5b130e95df2961361d3369bfe61f200a54607af119011a85d5fdf2403f7b9e99",
+      "bytes": 90968
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/data/herrscher_ausrottung.json",
+      "sha256": "30da8071f3216469d889e2c45ea46d2a3fec608aa3faeb786981476b4dc07c40",
+      "bytes": 142
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/herrscher_idle.json",
+      "sha256": "da7a6be1fce56aef28216bf63f382c74a56b07aa1595740e59519c100354901e",
+      "bytes": 54306
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/data/herrscher_idle.json",
+      "sha256": "b9a2fbf4dbf7010db95ce77d79ab6e3a2698848006dedb2893a18c8c775df179",
+      "bytes": 254
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/herrscher_run.json",
+      "sha256": "8d2bc09abcd46e8b157f2622376d04b019a8a541d5fc91556f2dcc89f7bd202f",
+      "bytes": 61204
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/data/herrscher_run.json",
+      "sha256": "fad5389fe5355beac14db3b0426accdd4f9338577ba4184033c0ffa77fc754a8",
+      "bytes": 502
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/herrscher_walk.json",
+      "sha256": "baa4323985e1066f1313de2203f429842faa416c13ba6feb835aa16dbdb44c57",
+      "bytes": 57320
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/data/herrscher_walk.json",
+      "sha256": "fad5389fe5355beac14db3b0426accdd4f9338577ba4184033c0ffa77fc754a8",
+      "bytes": 502
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/katana_dash.json",
+      "sha256": "03063e732681ed670b82579d548d0c2677ffeacad3599b6427d3e4069c021988",
+      "bytes": 104530
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/data/katana_dash.json",
+      "sha256": "771a631d11841b3da31a65de458cd12bd43a504c26265b276c26b22fc48be5d6",
+      "bytes": 140
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/ruine_auto_2.json",
+      "sha256": "8d8a4ff7724eaa7efde2828e963a098f8e90389e8099917d531c90a027753022",
+      "bytes": 102710
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/data/ruine_auto_2.json",
+      "sha256": "f42d09e8f64cedc246a17db8f26db18f5b529aa537928424b105b4c0c90c2a7d",
+      "bytes": 142
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/ruine_auto_3.json",
+      "sha256": "01fbd45254144a4935d344ccd448e2705fe6b953a9db60f1a241f13d84ef1ab1",
+      "bytes": 109609
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/data/ruine_auto_3.json",
+      "sha256": "8694970874ec4c351f136acfc4f6f3d9e45b9f4f97d39eb13fb5d4e5a2ddd881",
+      "bytes": 141
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/ruine_auto_4.json",
+      "sha256": "c9d748a06ea1d238901a63008184b6c14151288e4be598901a5b089b7e514f2e",
+      "bytes": 80136
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/data/ruine_auto_4.json",
+      "sha256": "b0a6323df280dfbd74fac2dca8c958f3e73c0cc22f6ffe7b2a6a4a686bb0df31",
+      "bytes": 141
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/ruine_block.json",
+      "sha256": "c4d59c7bffa131db916e34b7cf9ea0cd7616b40c8b4f9345558e777a9c29566f",
+      "bytes": 53741
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/data/ruine_block.json",
+      "sha256": "ae61a348157205de6428f737096447ef1a996606c92fd653594df0fe444e7f3f",
+      "bytes": 255
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/ruine_boosted_idle.json",
+      "sha256": "a1f94c6f087e7fd4d5d5d2104d775f28f03e583074648443cd4146d16f62c08b",
+      "bytes": 53436
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/data/ruine_boosted_idle.json",
+      "sha256": "b9a2fbf4dbf7010db95ce77d79ab6e3a2698848006dedb2893a18c8c775df179",
+      "bytes": 254
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/ruine_boosted_walk.json",
+      "sha256": "7c2527e8baeeca8059b50b60f7519638a38c87745c87cbfd4b14d4af77fd3fec",
+      "bytes": 60654
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/data/ruine_boosted_walk.json",
+      "sha256": "5ad16aaf6d6767649c7e289f3f93e40858e3fe921da14060bab0b8a46d0c3a81",
+      "bytes": 510
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/ruine_comet.json",
+      "sha256": "8378f84ceb11eeb25fd06ea670111bd77e8d396ebf3b2ef3f29a8c2c33a7335c",
+      "bytes": 89807
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/data/ruine_comet.json",
+      "sha256": "69065d65fd622fcb99c7821ffe55675c05b494ce7b5fce0a13bab35bd852df5c",
+      "bytes": 140
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/ruine_expiation.json",
+      "sha256": "691cfbf79be6acaf57b99ebd97f702ffead21e7130b61b967a4d2be624fafdf9",
+      "bytes": 137297
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/data/ruine_expiation.json",
+      "sha256": "362d69580a6acab98cd86e265b615a8444f85c829172f89b249761c29467476c",
+      "bytes": 141
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/ruine_plunder.json",
+      "sha256": "021356f479f865253a41a703ab0c21dcccfcd7e11a4b35f7db02c35868c282d7",
+      "bytes": 85654
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/ruine_redemption.json",
+      "sha256": "657a6d38cc4cd1ba18e7f31390fbd68c9b2140e505ae37ed1ba47511ede580ce",
+      "bytes": 96712
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/ruine_run.json",
+      "sha256": "d6443823a4015261fe7d6bc6dd42e799b1c90b05a1a3cb62bb14211bf90508bd",
+      "bytes": 66088
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/data/ruine_run.json",
+      "sha256": "fad5389fe5355beac14db3b0426accdd4f9338577ba4184033c0ffa77fc754a8",
+      "bytes": 502
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/solar_auto_1.json",
+      "sha256": "2686239e9f4919805ede2fbaca26b9c4b31fb6b87eff5a9c34787f07865e71ad",
+      "bytes": 125929
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/data/solar_auto_1.json",
+      "sha256": "771a631d11841b3da31a65de458cd12bd43a504c26265b276c26b22fc48be5d6",
+      "bytes": 140
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/solar_auto_2.json",
+      "sha256": "16aaa3a48417e2e2ac0542881dccd46d49f908652a5dfdc544965ac588c54346",
+      "bytes": 91292
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/data/solar_auto_2.json",
+      "sha256": "a643139031d50f321b2ef5ca058cc1d19a81d3bd41c84dd353e75ddbe358af59",
+      "bytes": 141
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/solar_auto_2_polvora.json",
+      "sha256": "b8181667cf1ed4a823ed2644c7d77f8b090f0fcfa689a00e1b234dcfe7486dbd",
+      "bytes": 85432
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/solar_auto_4.json",
+      "sha256": "13c15aabb735cac8319d9e91fc4a5b415018745e471c9e6da6bce90a6b7d5799",
+      "bytes": 106461
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/data/solar_auto_4.json",
+      "sha256": "381d9b3d583beb850720a238190eab08d364ff4cd10f7400ff293844752352d7",
+      "bytes": 142
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/solar_auto_4_polvora.json",
+      "sha256": "f0117ad84c4d501d2d31d79f7398f89f6ee11a2902ad4c449a109e7587a43b5c",
+      "bytes": 100633
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/data/solar_auto_4_polvora.json",
+      "sha256": "c23704e820ae36ed6fe17108978be3149e557396b1cd48470353d1098dfccf86",
+      "bytes": 142
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/solar_horno.json",
+      "sha256": "fa4fde20be38a23c8a1a10ce12b37074c655bc184d71ffdf6abe2198082b2b70",
+      "bytes": 74049
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/torment_auto_1.json",
+      "sha256": "208a8160880cce6af1499d7d34a1b48d46e93747c45e5cfa9c559770d154f135",
+      "bytes": 82697
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/data/torment_auto_1.json",
+      "sha256": "b06fd52278736044a3fda7db7bf9696dd523631dce8374a9202cc55987f2d231",
+      "bytes": 141
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/torment_auto_2.json",
+      "sha256": "da13c6f19d468da93edae5a1383899146d1555223e36f9499b2cd291d549d641",
+      "bytes": 91177
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/data/torment_auto_2.json",
+      "sha256": "69065d65fd622fcb99c7821ffe55675c05b494ce7b5fce0a13bab35bd852df5c",
+      "bytes": 140
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/torment_auto_4.json",
+      "sha256": "e070d83608e7469319b8f36604e92146d8a45bdf14b32026dffbb6ffa1a439c3",
+      "bytes": 94452
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/data/torment_auto_4.json",
+      "sha256": "3e4b50daf7441823dee50671a230468cc7e2417a993381cec4c6bdfeb6245adb",
+      "bytes": 142
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/torment_berserk_airslam.json",
+      "sha256": "5297f831e87af2a5344f19c19740c3b6f6b36fac6caff557c2becddd76b70c4d",
+      "bytes": 91731
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/data/torment_berserk_airslam.json",
+      "sha256": "4b0aeaeca73e223a17a0fa1c32ae465f4c7cc38ea7603ca29e4bdb7cd666fb54",
+      "bytes": 140
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/torment_berserk_auto_1.json",
+      "sha256": "7087b1863923aff65ec7e91c0e54b6b72c741990ec1e0eda60eb6242827b8794",
+      "bytes": 92845
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/data/torment_berserk_auto_1.json",
+      "sha256": "525997d0c48edace9c801f5b009a4c13f047cba4d9dabde840912df77982063a",
+      "bytes": 141
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/torment_berserk_auto_2.json",
+      "sha256": "dae2ac6f860bf9c11f13756d258b3357b5c7bb2988ef5c34b13dddd1cc15bb21",
+      "bytes": 80980
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/data/torment_berserk_auto_2.json",
+      "sha256": "3441cd8df0d4f2c5e9d0033ab23986b14096de30b80e32629c0d4f56ceedf477",
+      "bytes": 141
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/torment_berserk_convert.json",
+      "sha256": "c1fc03fd0a44385a3bd910564bed7d54e95167e2603ba5e084ce467ff53c5c6c",
+      "bytes": 507576
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/torment_berserk_dash.json",
+      "sha256": "e0cadafcf4927bb9513ac9d9eba816bbecc64600f34347817a57ff5c2323f0ab",
+      "bytes": 89379
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/skill/data/torment_berserk_dash.json",
+      "sha256": "cfa10b787d384caed46ac103d40a7101d3b57959362c6f5efebce98411ccfeb5",
+      "bytes": 140
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/torment_berserk_idle.json",
+      "sha256": "06b358f2203f3944f1c2a711de3645049f2158c8999bcd9d336f0e317d6bfc7b",
+      "bytes": 84298
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/data/torment_berserk_idle.json",
+      "sha256": "b9a2fbf4dbf7010db95ce77d79ab6e3a2698848006dedb2893a18c8c775df179",
+      "bytes": 254
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/torment_berserk_run.json",
+      "sha256": "66203b9261a7bced02392e9187d9abd63203a9327a6dea2afd881d5cdb42c082",
+      "bytes": 137667
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/data/torment_berserk_run.json",
+      "sha256": "fad5389fe5355beac14db3b0426accdd4f9338577ba4184033c0ffa77fc754a8",
+      "bytes": 502
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/torment_berserk_walk.json",
+      "sha256": "061e654fa922d70d77af659eb08f1910dfc34e48ff59ee9455c0dd3b0df71538",
+      "bytes": 197385
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/living/data/torment_berserk_walk.json",
+      "sha256": "fad5389fe5355beac14db3b0426accdd4f9338577ba4184033c0ffa77fc754a8",
+      "bytes": 502
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/torment_charged_attack_1.json",
+      "sha256": "aaa41677e02c9ea552e2a38d9be60686bfb9001f68e2f914d7f701f8d80b52e4",
+      "bytes": 158016
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/data/torment_charged_attack_1.json",
+      "sha256": "3009ac9ccc4adafc6554324e582dc8220443b5f719ee45e97143af53de7cef5b",
+      "bytes": 140
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/torment_charged_attack_2.json",
+      "sha256": "c3301ebe1535c4afec07953afc0c6707ad6ae8b2cbf217a9f9d9b4f0cac5ff71",
+      "bytes": 105427
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/data/torment_charged_attack_2.json",
+      "sha256": "381d9b3d583beb850720a238190eab08d364ff4cd10f7400ff293844752352d7",
+      "bytes": 142
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/torment_charged_attack_3.json",
+      "sha256": "4247f24a72d0ff3a08e5137e230f69e2050ae771b187ef7501f5785c1152db36",
+      "bytes": 104678
+    },
+    {
+      "path": "assets/wom/animmodels/animations/biped/combat/data/torment_charged_attack_3.json",
+      "sha256": "c91e479188439e7ddfbcc30f759d58e59c5abfd851212dcfb4a87f287811d275",
+      "bytes": 142
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/living/hold_greatsword.json",
+      "sha256": "1beb14ce754a7d0aff43909cf7eb9203f1ccc2d1936e30872ea95a372014f58d",
+      "bytes": 9985
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/living/data/hold_greatsword.json",
+      "sha256": "e754db8d3e74b7b47695f54cf0f41110c3faa4879c038c48ce7b1df29aa07023",
+      "bytes": 185
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/living/hold_longsword.json",
+      "sha256": "856238ff1364f0a68f12be1fb1bffdd4274e580a456f09db422b74ef2acc2fa2",
+      "bytes": 11300
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/living/data/hold_longsword.json",
+      "sha256": "2a0d7ab0c4ddf1442b5bb503a87eb38a9399181b6b359488b5f72f4d8d385a20",
+      "bytes": 247
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/living/swim.json",
+      "sha256": "381b04e92fd2959ef5ef02c06aec1cad43c7f9bdf0bcdd772b743aabe19e1f84",
+      "bytes": 13924
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/living/walk_longsword.json",
+      "sha256": "e858bfbc4e1a463d5112cfc953afd6b56ee7f6cb0f248a5cc26c1b3610634c48",
+      "bytes": 16767
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/living/data/walk_longsword.json",
+      "sha256": "25f9b2f27347a3a26d3e2aaeb975edbedd15b51e8381d12bcba9071fe7cbf2e7",
+      "bytes": 292
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/greatsword_auto2.json",
+      "sha256": "8fd26e6f95ebc0d71203f14a89bffc2cf73d57219e924a2d65c35f78b5828aef",
+      "bytes": 33619
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/data/greatsword_auto2.json",
+      "sha256": "abdd46072f3ab652b14a1708de120f4836d55d84e567c51aca5f7562b37516f8",
+      "bytes": 142
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/longsword_auto1.json",
+      "sha256": "251a3a3551f67bd53b2b3596f68cb102a6eeed3576ac637ded6581bc279eed6c",
+      "bytes": 27012
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/data/longsword_auto1.json",
+      "sha256": "a8294f30d2e8eba7604e1d61b17cc52b5ca6cd802483c2b523f6c65a0ec570bf",
+      "bytes": 141
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/longsword_auto2.json",
+      "sha256": "a539b1d5751a46fb07a4cac3f5470b7ff9d40e602a64d49439eb6b5a96a312af",
+      "bytes": 26262
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/data/longsword_auto2.json",
+      "sha256": "a5f632b16660f88ce073c291a9604033faff208d7b709e6e029481c72b294d34",
+      "bytes": 142
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/skill/guard_longsword.json",
+      "sha256": "41574da3ebdaecb669e3a6dba25ea8cc9f8c29ab4308dcf424a62812bb3cddac",
+      "bytes": 8986
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/skill/data/guard_longsword.json",
+      "sha256": "16c6a920c8c24553a7bd4bad71c728607f92b20333b6c4cd804dacd9afd2d9eb",
+      "bytes": 143
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/sword_dual_dash.json",
+      "sha256": "84361a085185b44320b1c242350711ace3b4164277757ab85bdad852b7bcd47c",
+      "bytes": 15995
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/data/sword_dual_dash.json",
+      "sha256": "c8e6db0d254a473f66d1dd20ac17b27f5d5bddecd01117a4f1c66bab57873aae",
+      "bytes": 343
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/sword_mount_attack.json",
+      "sha256": "ad85b6c093ef52d17ef50b359514f76ffaaccbd38ca4cdff900b1b4c57ca4afa",
+      "bytes": 13450
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/tachi_auto1.json",
+      "sha256": "d3b96857f02eb52ccffd331f8b410820acf258cdc5eac80de9486c8d94dd04c8",
+      "bytes": 27305
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/data/tachi_auto1.json",
+      "sha256": "d6d3674af840dfd6bb4de19fd4f2cb7e539afa86a211816c3cf8a4be09803bfb",
+      "bytes": 140
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/tachi_auto2.json",
+      "sha256": "95eb70798359226542097b1fbc4306b2b3a23a722a67b57b79929702a1c0e88e",
+      "bytes": 24598
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/data/tachi_auto2.json",
+      "sha256": "592d62324257bc200b250212d2ea1184e3b6d2731a080c6d613c06cfe6d489df",
+      "bytes": 140
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/skill/tsunami_reinforced.json",
+      "sha256": "fe3b4df7b8e09176d08eb0cbd16124416ceb61a602c03600abbcf6b11fe9ab5a",
+      "bytes": 23230
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/skill/data/tsunami_reinforced.json",
+      "sha256": "4cc71286649c64cc912f9be5aba75c117261b101445f821134798d23bca3ccc4",
+      "bytes": 1632
+    },
+    {
+      "path": "assets/epicacg/animmodels/animations/biped/battle_scythe/battle_scythe_sa1.json",
+      "sha256": "300f62aaef1eb2c6d04d84b0738d48caa8c118517623d98f42353fccccd698ae",
+      "bytes": 137454
+    },
+    {
+      "path": "assets/epicacg/animmodels/animations/biped/battle_scythe/data/battle_scythe_sa1.json",
+      "sha256": "eebd8d3cb3a00b94d2cbf8d79373fb5094e5be8c40305db9c9fafc33858cdd08",
+      "bytes": 994
+    }
+  ],
+  "classes": [
+    {
+      "path": "com/dfdyz/epicacg/EpicACG.class",
+      "source": "source-reference/com/dfdyz/epicacg/EpicACG.java",
+      "sha256": "fe42e387933911c03ee35d8c1a4a7f1f75bb3d4c2092cf55bbda4d17d3c26dd4"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/model/item/BakedModelWithISTER.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/model/item/BakedModelWithISTER.java",
+      "sha256": "5d38f36a21945d6480e9fa9fd979531e5ca01a14e18a37de479b4a6b7c49461c"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/particle/BloomTrailParticle.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/particle/BloomTrailParticle.java",
+      "sha256": "480d13458e96ec2b6c3f86714e76b3e251972c172b01a9d0f0882ffb893d0186"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/particle/DMC/JCBladeTrail.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/particle/DMC/JCBladeTrail.java",
+      "sha256": "69ad3179688194b8e706decf09bb62300addfcd0569ae47a739e41c029179cb1"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/particle/DMC/JudgementCutParticle.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/particle/DMC/JudgementCutParticle.java",
+      "sha256": "7ad2a0862fe2d71ddda3f58c8353970fd7fb4daf17d34a318e7df21bee22e9ea"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/particle/DMC/SpaceBrokenEndParticle.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/particle/DMC/SpaceBrokenEndParticle.java",
+      "sha256": "5bb42d855894a72960635b7adde8b1a63a847e31dc1111aabdbd0f404259c719"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/particle/DMC/SpaceBrokenParticle.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/particle/DMC/SpaceBrokenParticle.java",
+      "sha256": "c3b930b728ca6488348ecaa434ed2c545d4ba2375f9328b5bad44fbbaf8e7f69"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/particle/EntityAfterImgParticleEx.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/particle/EntityAfterImgParticleEx.java",
+      "sha256": "e4e33f18e4168143daddc34b334b7c47255bc561eb95b7305363b06de544a92c"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/particle/GenshinImpact/GenShinBowLandingParticle.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/particle/GenshinImpact/GenShinBowLandingParticle.java",
+      "sha256": "f5e724709b48f0bb1e0f276fd87c2503a414e922ab71450246a46ec1ba29b09c"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/particle/GenshinImpact/GenShinBowLandingParticle2.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/particle/GenshinImpact/GenShinBowLandingParticle2.java",
+      "sha256": "bfe39638a30859f373aaf91836c6c2866f257b46eb4aa41f3711efde53dc59d4"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/particle/GenshinImpact/GenShinBowLandingParticle3.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/particle/GenshinImpact/GenShinBowLandingParticle3.java",
+      "sha256": "82e2e63b9cda022760a8085ae0712943fbdebd03a6cf5d7fc34c15d52eb231e8"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/particle/GenshinImpact/GenShinBowShootParticle.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/particle/GenshinImpact/GenShinBowShootParticle.java",
+      "sha256": "698f573c61118021e771e57835107eb5d31788527b4866d13a8a67a6210830d6"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/particle/GenshinImpact/YoimiyaSA/GsYoimiyaFirework.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/particle/GenshinImpact/YoimiyaSA/GsYoimiyaFirework.java",
+      "sha256": "f6f7bb033afd65aa3919758220db5e196c8105b2642704add68cc4cd2e80cc7f"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/particle/MyTextureSheetParticle.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/particle/MyTextureSheetParticle.java",
+      "sha256": "731f0325bd2024b3020a5f18cbe9c817af0750f0ec2aba8b9b9a4acaaf7613aa"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/particle/SAO/KiritoWingParticle.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/particle/SAO/KiritoWingParticle.java",
+      "sha256": "b263a7cc93e4c3bf4a75c4c02c02365c37e30fb8de83bd279869537bdbabb17a"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/particle/SAO/PhotonTrailingParticle.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/particle/SAO/PhotonTrailingParticle.java",
+      "sha256": "388192ee061127a12a8a662f8df9faa04b78a330f19810346debbae9339a1af3"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/particle/SAO/SAODeathParticle.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/particle/SAO/SAODeathParticle.java",
+      "sha256": "7aed274b8b72915250c69484a3ea94e88b4f3b57c2d6ec233311f3da1d28b89e"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/particle/SAO/SAODeathParticleInternal.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/particle/SAO/SAODeathParticleInternal.java",
+      "sha256": "5794a62a95f329b14488d399dd9e7f19b65e00845e9d0e88066f307564108e1b"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/particle/SAO/SparksSplashHitParticle.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/particle/SAO/SparksSplashHitParticle.java",
+      "sha256": "12291ef29693bd0e2515be69000cb13ab350fc8f3b6c18d8549469189cc3631c"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/particle/SAO/SparksSplashParticle.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/particle/SAO/SparksSplashParticle.java",
+      "sha256": "958207ec5b938f8da838ece0b6345268f0c5a5d00ba69d7af1f3b95bf3021a41"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/particle/SAO/StarFlashParticle.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/particle/SAO/StarFlashParticle.java",
+      "sha256": "ae86e15a2ea40046d638932bc5f1b1de78698c8f299062f149848a39eb64f000"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/render/EpicACGRenderType.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/render/EpicACGRenderType.java",
+      "sha256": "5df3d4f0670cde5b296be9a712ec5983224f511e9049ea8c7aed0a32e25729ee"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/render/IPatchedAnimatedMesh.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/render/IPatchedAnimatedMesh.java",
+      "sha256": "a77ad826f9a4d0bbb4760d03eda8b390ddd280e7a0c8647cf1d15c067f68bec5"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/render/custom/BloomParticleRenderType.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/render/custom/BloomParticleRenderType.java",
+      "sha256": "22a547059a0ba5fec17154fe18e92fe2df1aa9628ea15adfb247326cd3266fbc"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/render/custom/SpaceBrokenRenderType.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/render/custom/SpaceBrokenRenderType.java",
+      "sha256": "83221d0a57699676968f0f99ffd12dfe75e6653426411f4c0114f26e187e5051"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/render/item/FireFlySwordRenderer.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/render/item/FireFlySwordRenderer.java",
+      "sha256": "3b2db10c65a2c4d975aa1a3682d9ddc3712b31c3a7ae89d05af33dcdb08ddcaf"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/render/item/ItemRenderProperties.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/render/item/ItemRenderProperties.java",
+      "sha256": "42f586551e90a7474efa223df50fc1181b6346233460a1378d3c3be7d7afff3f"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/render/item/MyISTER.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/render/item/MyISTER.java",
+      "sha256": "e5acec42bcfc93c8c3468140d2c6fbefdf9c087f3f8ceb105206cce2d55e21f4"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/render/pipeline/PostEffectPipelines.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/render/pipeline/PostEffectPipelines.java",
+      "sha256": "1a337c1e55aedc09e7c27be60833379239af69aaed82fe1270e93c6cf3267fc9"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/render/pipeline/PostParticleRenderType.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/render/pipeline/PostParticleRenderType.java",
+      "sha256": "61fedeb1416286a4965e2c88f646d94f89e30cbd78deff532d052815b9e928f2"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/render/targets/ScaledTarget.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/render/targets/ScaledTarget.java",
+      "sha256": "57e59075d46abd77d8fb99f4a6ddca585fcb8c84e192bc5f34af99fc76347593"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/render/targets/TargetManager.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/render/targets/TargetManager.java",
+      "sha256": "9ff0af52e0c0028c7019e57454c13957f9f042d30131a240bddcbb3b46a7eb29"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/shaderpasses/Blur.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/shaderpasses/Blur.java",
+      "sha256": "d65431e0fa8130943659c867e09dad81e060f1fb8cc5eb52968aa2a4f26ca6a5"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/shaderpasses/ColorDispersion.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/shaderpasses/ColorDispersion.java",
+      "sha256": "a2479e716667c833a7aaf2d4ab289f60ce0c5832056f007212434a65153d1496"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/shaderpasses/DepthCull.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/shaderpasses/DepthCull.java",
+      "sha256": "9095374c4503cdd72ad929865fd164a73903400cb95c6f5114aedba8013519e9"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/shaderpasses/DownSampling.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/shaderpasses/DownSampling.java",
+      "sha256": "5cc11eea19cbd786c3f8b3bc734b50654cca350fea5d163ea8a88819f7fca189"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/shaderpasses/PostPassBase.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/shaderpasses/PostPassBase.java",
+      "sha256": "3bab6f5067ae73c098de7d112439bd7eb3bf32edd689f2c7bc064ac11f9879d4"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/shaderpasses/SpaceBroken.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/shaderpasses/SpaceBroken.java",
+      "sha256": "3945459db327b2e83a5d8597c115c14454b8865e798eb1870835fa2fd2893f4d"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/shaderpasses/UEComposite.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/shaderpasses/UEComposite.java",
+      "sha256": "c2fad4ff4dfd970d0b739c09dcfc810d04c36cd73eed2ffc1aa9b78180bc8820"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/shaderpasses/UnityComposite.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/shaderpasses/UnityComposite.java",
+      "sha256": "9f66b8398d867f3fc1b6b020e2c3f3b81371846fa017873ef0cf973e28df4029"
+    },
+    {
+      "path": "com/dfdyz/epicacg/client/shaderpasses/UpSampling.class",
+      "source": "source-reference/com/dfdyz/epicacg/client/shaderpasses/UpSampling.java",
+      "sha256": "e2c21c84684846bfb87c6271944a5cf0176ea8c934511748e6d5376521cdd011"
+    },
+    {
+      "path": "com/dfdyz/epicacg/command/ClientCommands.class",
+      "source": "source-reference/com/dfdyz/epicacg/command/ClientCommands.java",
+      "sha256": "45b3262a2e6332ff3fcae725d8bd49be17dee55d27bc0bccb94f64e12cbff41f"
+    },
+    {
+      "path": "com/dfdyz/epicacg/config/ClientConfig.class",
+      "source": "source-reference/com/dfdyz/epicacg/config/ClientConfig.java",
+      "sha256": "0eb04b1e28205d8d08df5f4bd763b8881bca02af7d8d40d652205118160c402d"
+    },
+    {
+      "path": "com/dfdyz/epicacg/config/ClientConfigValue.class",
+      "source": "source-reference/com/dfdyz/epicacg/config/ClientConfigValue.java",
+      "sha256": "82675c16fb8de805f69d3c8bf4dd454299a525875be4a19ac628b55e92f936bd"
+    },
+    {
+      "path": "com/dfdyz/epicacg/config/CommonConfig.class",
+      "source": "source-reference/com/dfdyz/epicacg/config/CommonConfig.java",
+      "sha256": "34ec73aa85703e8755018aa2696e49c5629454b059edbed0fecd2bb5ee744392"
+    },
+    {
+      "path": "com/dfdyz/epicacg/config/CommonConfigValue.class",
+      "source": "source-reference/com/dfdyz/epicacg/config/CommonConfigValue.java",
+      "sha256": "44efae02f7bb74b47e3957942c888d60088d215eb410bcf9c4270e109d420035"
+    },
+    {
+      "path": "com/dfdyz/epicacg/efmextra/anims/BasicAttackAnimationEx.class",
+      "source": "source-reference/com/dfdyz/epicacg/efmextra/anims/BasicAttackAnimationEx.java",
+      "sha256": "e97a859704a2d59b261f7fcf1ab6cb564638efd2d2340626e4019bb770e88dcc"
+    },
+    {
+      "path": "com/dfdyz/epicacg/efmextra/skills/EpicACGSkillCategories.class",
+      "source": "source-reference/com/dfdyz/epicacg/efmextra/skills/EpicACGSkillCategories.java",
+      "sha256": "3a69a3b284dc87e9dc0dcb7c70ad7c5fa23e5ad1f8a5c0cc4df6945af1ed9502"
+    },
+    {
+      "path": "com/dfdyz/epicacg/efmextra/skills/EpicACGSkillSlot.class",
+      "source": "source-reference/com/dfdyz/epicacg/efmextra/skills/EpicACGSkillSlot.java",
+      "sha256": "ffc0d4ee23c4874905b90db9256d6e54ca1289ee3d6e773e0fedd6fb52a6f864"
+    },
+    {
+      "path": "com/dfdyz/epicacg/efmextra/skills/IMutiSpecialSkill.class",
+      "source": "source-reference/com/dfdyz/epicacg/efmextra/skills/IMutiSpecialSkill.java",
+      "sha256": "34ca91d7865516f2cf00f25bd2add84541a34a7ee291a2a6d679917551b21974"
+    },
+    {
+      "path": "com/dfdyz/epicacg/efmextra/skills/MutiSpecialSkill.class",
+      "source": "source-reference/com/dfdyz/epicacg/efmextra/skills/MutiSpecialSkill.java",
+      "sha256": "78f64c78ebe7503106c6bcdcd295a2c0d244c9f45365e0a3a8922aa3814a7b90"
+    },
+    {
+      "path": "com/dfdyz/epicacg/efmextra/skills/SimpleWeaponSASkill.class",
+      "source": "source-reference/com/dfdyz/epicacg/efmextra/skills/SimpleWeaponSASkill.java",
+      "sha256": "e111bddab80dd891fc99e201f1e10e14ec29ec38f11ebda9b63263bbf79d234a"
+    },
+    {
+      "path": "com/dfdyz/epicacg/efmextra/weapon/GenShinBow.class",
+      "source": "source-reference/com/dfdyz/epicacg/efmextra/weapon/GenShinBow.java",
+      "sha256": "cfcfde0245aa712bd0fb3899dfb4ca1de6fbf6cdd4e025e0a5b89401c6058f16"
+    },
+    {
+      "path": "com/dfdyz/epicacg/efmextra/weapon/WeaponCollider.class",
+      "source": "source-reference/com/dfdyz/epicacg/efmextra/weapon/WeaponCollider.java",
+      "sha256": "b5bc6527759f29be0ce91ed46a03b15e9c08c23bd59215200ee3dda2b5f9adbb"
+    },
+    {
+      "path": "com/dfdyz/epicacg/event/ControllerEvent.class",
+      "source": "source-reference/com/dfdyz/epicacg/event/ControllerEvent.java",
+      "sha256": "ad95b4fac26511898dc002b694715aba564daf1315799e41b24f59d619413f11"
+    },
+    {
+      "path": "com/dfdyz/epicacg/event/LoadingEvents.class",
+      "source": "source-reference/com/dfdyz/epicacg/event/LoadingEvents.java",
+      "sha256": "6126259a3f77e4dff7d66e93c9e4d27504641b5ef71a247907bcd23381d73809"
+    },
+    {
+      "path": "com/dfdyz/epicacg/models/mesh/TrashBinMasterMesh.class",
+      "source": "source-reference/com/dfdyz/epicacg/models/mesh/TrashBinMasterMesh.java",
+      "sha256": "6c80c57aef76f337025d9a74e717a081188cb7e1b4923735f8a30263fbda9ea0"
+    },
+    {
+      "path": "com/dfdyz/epicacg/network/Client/C_RollSkillSelect.class",
+      "source": "source-reference/com/dfdyz/epicacg/network/Client/C_RollSkillSelect.java",
+      "sha256": "11be413b39498223a1e9b0c6ee7744592bb1e56d90532825d65d66491373fd0c"
+    },
+    {
+      "path": "com/dfdyz/epicacg/network/Netmgr.class",
+      "source": "source-reference/com/dfdyz/epicacg/network/Netmgr.java",
+      "sha256": "25ce529c0aecc5e2de7a02db4c7c56ea07c6bcd5712af13b08667cad08b4774c"
+    },
+    {
+      "path": "com/dfdyz/epicacg/registry/Blocks.class",
+      "source": "source-reference/com/dfdyz/epicacg/registry/Blocks.java",
+      "sha256": "ddb57f3d077ad8a4f118acc60e43e3a4771e9de8d726adb2295d15bb6ff187c0"
+    },
+    {
+      "path": "com/dfdyz/epicacg/registry/Entities.class",
+      "source": "source-reference/com/dfdyz/epicacg/registry/Entities.java",
+      "sha256": "848b78327e127b3f5056d62a106371119bf82a8e2868cc2159cc10031a257aab"
+    },
+    {
+      "path": "com/dfdyz/epicacg/registry/Items.class",
+      "source": "source-reference/com/dfdyz/epicacg/registry/Items.java",
+      "sha256": "c0ef6fcadda6389c111f372767981b40f5270f3637ffb8ea6c9d812c60a65f74"
+    },
+    {
+      "path": "com/dfdyz/epicacg/registry/MobEffects.class",
+      "source": "source-reference/com/dfdyz/epicacg/registry/MobEffects.java",
+      "sha256": "b3c0cb6324db6f90772e14a20500b64151826587618696c0a9cbc1aa2baa8f09"
+    },
+    {
+      "path": "com/dfdyz/epicacg/registry/MyModels.class",
+      "source": "source-reference/com/dfdyz/epicacg/registry/MyModels.java",
+      "sha256": "e1cbdee96d964720839f326c645a2e36bd27b0929dd086f636d5ebc61362e417"
+    },
+    {
+      "path": "com/dfdyz/epicacg/registry/Particles.class",
+      "source": "source-reference/com/dfdyz/epicacg/registry/Particles.java",
+      "sha256": "4bf9cb993c73414fa36416b713dcda016df96ec6e461bec53896e13eba3c94fd"
+    },
+    {
+      "path": "com/dfdyz/epicacg/registry/PostEffects.class",
+      "source": "source-reference/com/dfdyz/epicacg/registry/PostEffects.java",
+      "sha256": "c8a5a498604492f0824a56a343715195cd0b5936e572e23a68a10a04d69f4a1d"
+    },
+    {
+      "path": "com/dfdyz/epicacg/registry/WeaponTypes.class",
+      "source": "source-reference/com/dfdyz/epicacg/registry/WeaponTypes.java",
+      "sha256": "b9fa35985e9ddb7de71e8c3800b48b5100debbf5824b38b6b039a5b69c6815dc"
+    },
+    {
+      "path": "com/dfdyz/epicacg/utils/DeathParticleHandler.class",
+      "source": "source-reference/com/dfdyz/epicacg/utils/DeathParticleHandler.java",
+      "sha256": "f782498a6590c9401b695148d8a98e445bebe3b5e410313963778b895d030e56"
+    },
+    {
+      "path": "com/dfdyz/epicacg/utils/FireworkUtils.class",
+      "source": "source-reference/com/dfdyz/epicacg/utils/FireworkUtils.java",
+      "sha256": "cd921ef5a60fa73aa2e6caefc743f91753e66982bdf8ce3ef8d126c13024dfec"
+    },
+    {
+      "path": "com/dfdyz/epicacg/utils/Function/ScreenResizeEventHandler.class",
+      "source": "source-reference/com/dfdyz/epicacg/utils/Function/ScreenResizeEventHandler.java",
+      "sha256": "13b4ff69b540af17ed7805f65a3eab558b80e8b1c1f32b3ba0aa4d1c45cd906b"
+    },
+    {
+      "path": "com/dfdyz/epicacg/utils/GlobalVal.class",
+      "source": "source-reference/com/dfdyz/epicacg/utils/GlobalVal.java",
+      "sha256": "857144ee9bdf8da9a2e43ec3aaf7679824a75dddd8dc5f7acf35d18f7a2b416b"
+    },
+    {
+      "path": "com/dfdyz/epicacg/utils/MoveCoordFuncUtils.class",
+      "source": "source-reference/com/dfdyz/epicacg/utils/MoveCoordFuncUtils.java",
+      "sha256": "ee8a6860b6e1469c9fa5f8c2b2b77764e0c3f99dcd290f9f618671bc5e7e337f"
+    },
+    {
+      "path": "com/dfdyz/epicacg/utils/MyHitParticleType.class",
+      "source": "source-reference/com/dfdyz/epicacg/utils/MyHitParticleType.java",
+      "sha256": "a348c6cf9fdb3a8cfed21c80aea77377a6cff6d6e599d63bcf02a0f7698723c6"
+    },
+    {
+      "path": "com/dfdyz/epicacg/utils/RenderUtils.class",
+      "source": "source-reference/com/dfdyz/epicacg/utils/RenderUtils.java",
+      "sha256": "bfb78f959bae65d95812b9673b19adc5a72ef538a4e08671009f753641762bd8"
+    },
+    {
+      "path": "com/dfdyz/epicacg/world/entity/projectile/GenShinArrow.class",
+      "source": "source-reference/com/dfdyz/epicacg/world/entity/projectile/GenShinArrow.java",
+      "sha256": "fee43ec7e3327d2691794fda131487919e2bf03c72a4a01b889cf36a45a215fc"
+    },
+    {
+      "path": "com/dfdyz/epicacg/world/entity/projectile/YoimiyaSAArrow.class",
+      "source": "source-reference/com/dfdyz/epicacg/world/entity/projectile/YoimiyaSAArrow.java",
+      "sha256": "14a2578fed799da6d6065044173b35d39361220ab8a669d3579456106b5df3fa"
+    },
+    {
+      "path": "com/dfdyz/epicacg/world/item/FireFlySwordItem.class",
+      "source": "source-reference/com/dfdyz/epicacg/world/item/FireFlySwordItem.java",
+      "sha256": "78e76639602b665604c42a556f3a3350da42f73ff07d1b3a0d002b2018f36255"
+    },
+    {
+      "path": "com/dfdyz/epicacg/world/item/GenShinImpact/BowWeaponItem.class",
+      "source": "source-reference/com/dfdyz/epicacg/world/item/GenShinImpact/BowWeaponItem.java",
+      "sha256": "32e2ff8ff86282398a09b17cb241b291c574006815e81459cb5d4ffff6cb27c3"
+    },
+    {
+      "path": "com/dfdyz/epicacg/world/item/SimpleWeaponItem.class",
+      "source": "source-reference/com/dfdyz/epicacg/world/item/SimpleWeaponItem.java",
+      "sha256": "9bf7bc79bc3fe54c81dde515a8cd3e8d563318ca64508aafd13114d09a5628aa"
+    },
+    {
+      "path": "com/dfdyz/epicacg/world/item/SpecialWeaponItem.class",
+      "source": "source-reference/com/dfdyz/epicacg/world/item/SpecialWeaponItem.java",
+      "sha256": "fdff45c26d8d990be820e09cfa44244b222b6c6e22dc4c8880ce0028de71bd35"
+    },
+    {
+      "path": "com/dfdyz/epicacg/world/mobeffects/NoGravity.class",
+      "source": "source-reference/com/dfdyz/epicacg/world/mobeffects/NoGravity.java",
+      "sha256": "33ee05a0f54645e4b00ab470e81bbaecc3bf35f1c20b1a770d557b987c15e22e"
+    },
+    {
+      "path": "com/dfdyz/epicacg/world/mobeffects/StopEffect.class",
+      "source": "source-reference/com/dfdyz/epicacg/world/mobeffects/StopEffect.java",
+      "sha256": "710de95aebbbd958e688f5fe4c6de65a686e9559ec55cc6fd8590461891bc4c4"
+    },
+    {
+      "path": "com/dfdyz/epicacg/world/mobeffects/WoundEffect.class",
+      "source": "source-reference/com/dfdyz/epicacg/world/mobeffects/WoundEffect.java",
+      "sha256": "15b4d8869ace385404e4d825466179202963a4a398831f007840c32bb8e9da0e"
+    },
+    {
+      "path": "reascer/wom/animation/attacks/BasicAttackNoAntiStunAnimation.class",
+      "source": "source-reference/reascer/wom/animation/attacks/BasicAttackNoAntiStunAnimation.java",
+      "sha256": "06510be0011a85e96622bd97d5305718c633644ca0752bd741ac69985da4436a"
+    },
+    {
+      "path": "reascer/wom/animation/attacks/BasicMultipleAttackAnimation.class",
+      "source": "source-reference/reascer/wom/animation/attacks/BasicMultipleAttackAnimation.java",
+      "sha256": "886a0d89295c4b230cb3eb3dd33fa8750586a1fc0e8dbeaa1d4b8ced667b92c0"
+    },
+    {
+      "path": "reascer/wom/animation/attacks/EnderblasterShootAttackAnimation.class",
+      "source": "source-reference/reascer/wom/animation/attacks/EnderblasterShootAttackAnimation.java",
+      "sha256": "f5aa7607b99b48297a30f71e64628c9c8c0ffc795535e42aa886a308458e2e09"
+    },
+    {
+      "path": "reascer/wom/animation/attacks/SpecialAttackAnimation.class",
+      "source": "source-reference/reascer/wom/animation/attacks/SpecialAttackAnimation.java",
+      "sha256": "0ab7909712a0d99ad275b99620967155c2f806033d5ce1c6413b02ca63e7d6c4"
+    },
+    {
+      "path": "reascer/wom/gameasset/WOMColliders.class",
+      "source": "source-reference/reascer/wom/gameasset/WOMColliders.java",
+      "sha256": "b7731b508e8644e63e62a5f8a476e88b04691ec034fa91f30e6a48f7b31025c3"
+    },
+    {
+      "path": "reascer/wom/gameasset/WOMSounds.class",
+      "source": "source-reference/reascer/wom/gameasset/WOMSounds.java",
+      "sha256": "905afde703782df3af4b125d648b6840a8362ec72577ebae0787b00735757b29"
+    },
+    {
+      "path": "reascer/wom/particle/WOMParticles.class",
+      "source": "source-reference/reascer/wom/particle/WOMParticles.java",
+      "sha256": "48e2f4ab3ade74cbcb3a764a8ed2bdee9de9388fd76e64df16e66d84363af117"
+    },
+    {
+      "path": "reascer/wom/skill/dodges/DodgeMasterSkill.class",
+      "source": "source-reference/reascer/wom/skill/dodges/DodgeMasterSkill.java",
+      "sha256": "1cb1e2ba42573d7d755e7c0b217f55f1c7cd8fc87a0f7f1c0d75b70861bdc104"
+    },
+    {
+      "path": "reascer/wom/skill/weaponinnate/SoulSnatchSkill.class",
+      "source": "source-reference/reascer/wom/skill/weaponinnate/SoulSnatchSkill.java",
+      "sha256": "18fc7c67d86f950da4b89f1b4be20b01f5d997a254ef570eb13a02545f366a3d"
+    },
+    {
+      "path": "reascer/wom/skill/weaponinnate/TrueBerserkSkill.class",
+      "source": "source-reference/reascer/wom/skill/weaponinnate/TrueBerserkSkill.java",
+      "sha256": "e8a88dca2e7ff7886ea308e6daaf963d48cd7c2155553efe480c806df2aab901"
+    },
+    {
+      "path": "reascer/wom/skill/weaponpassive/RuinePassive.class",
+      "source": "source-reference/reascer/wom/skill/weaponpassive/RuinePassive.java",
+      "sha256": "5ab59c06e80ae1fcce11a247489c1f6e54ccd0e53af3a620101cf26f7d076707"
+    },
+    {
+      "path": "reascer/wom/world/damagesources/WOMExtraDamageInstance.class",
+      "source": "source-reference/reascer/wom/world/damagesources/WOMExtraDamageInstance.java",
+      "sha256": "46341e70c939beaaff427a2d963b480d4f34251e0493805956bf8196c1eadacf"
+    },
+    {
+      "path": "reascer/wom/world/entity/projectile/AntitheusDarkness.class",
+      "source": "source-reference/reascer/wom/world/entity/projectile/AntitheusDarkness.java",
+      "sha256": "e572a9f43ef819198a3d32fad5b7ef387564c776bb51ae8f4819fc9aef34d751"
+    },
+    {
+      "path": "reascer/wom/world/entity/projectile/EnderBullet.class",
+      "source": "source-reference/reascer/wom/world/entity/projectile/EnderBullet.java",
+      "sha256": "a47a25df74a540ad99e1518c166e5cc89674ef973b44d02ebad81f89b0c002d9"
+    },
+    {
+      "path": "reascer/wom/world/entity/projectile/WOMEntities.class",
+      "source": "source-reference/reascer/wom/world/entity/projectile/WOMEntities.java",
+      "sha256": "8cbeaf5a728b609aeefd6e32537a98bb583c232cdce2ce6ab46fd5992b709aaa"
+    }
+  ]
+}

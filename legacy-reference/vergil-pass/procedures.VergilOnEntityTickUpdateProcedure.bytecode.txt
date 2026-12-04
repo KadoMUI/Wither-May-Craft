@@ -1,0 +1,189 @@
+Compiled from "VergilOnEntityTickUpdateProcedure.java"
+public class com.voidjam.occ.procedures.VergilOnEntityTickUpdateProcedure {
+  public com.voidjam.occ.procedures.VergilOnEntityTickUpdateProcedure();
+    Code:
+       0: aload_0
+       1: invokespecial #22                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void execute(net.minecraft.world.level.LevelAccessor, double, double, double, net.minecraft.world.entity.Entity);
+    Code:
+       0: aload         7
+       2: ifnonnull     6
+       5: return
+       6: invokestatic  #32                 // Method java/lang/Math.random:()D
+       9: ldc2_w        #33                 // double 0.2d
+      12: dcmpl
+      13: ifne          414
+      16: new           #36                 // class net/minecraft/world/phys/Vec3
+      19: dup
+      20: dload_1
+      21: dload_3
+      22: dload         5
+      24: invokespecial #39                 // Method net/minecraft/world/phys/Vec3."<init>":(DDD)V
+      27: astore        8
+      29: aload_0
+      30: ldc           #41                 // class net/minecraft/world/entity/Entity
+      32: new           #43                 // class net/minecraft/world/phys/AABB
+      35: dup
+      36: aload         8
+      38: aload         8
+      40: invokespecial #46                 // Method net/minecraft/world/phys/AABB."<init>":(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)V
+      43: ldc2_w        #47                 // double 2.0d
+      46: invokevirtual #52                 // Method net/minecraft/world/phys/AABB.m_82400_:(D)Lnet/minecraft/world/phys/AABB;
+      49: invokedynamic #71,  0             // InvokeDynamic #0:test:()Ljava/util/function/Predicate;
+      54: invokeinterface #77,  4           // InterfaceMethod net/minecraft/world/level/LevelAccessor.m_6443_:(Ljava/lang/Class;Lnet/minecraft/world/phys/AABB;Ljava/util/function/Predicate;)Ljava/util/List;
+      59: invokeinterface #83,  1           // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+      64: aload         8
+      66: invokedynamic #96,  0             // InvokeDynamic #1:applyAsDouble:(Lnet/minecraft/world/phys/Vec3;)Ljava/util/function/ToDoubleFunction;
+      71: invokestatic  #102                // InterfaceMethod java/util/Comparator.comparingDouble:(Ljava/util/function/ToDoubleFunction;)Ljava/util/Comparator;
+      74: invokeinterface #108,  2          // InterfaceMethod java/util/stream/Stream.sorted:(Ljava/util/Comparator;)Ljava/util/stream/Stream;
+      79: invokestatic  #114                // Method java/util/stream/Collectors.toList:()Ljava/util/stream/Collector;
+      82: invokeinterface #118,  2          // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+      87: checkcast     #79                 // class java/util/List
+      90: astore        9
+      92: aload         9
+      94: invokeinterface #122,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      99: astore        10
+     101: aload         10
+     103: invokeinterface #128,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     108: ifeq          414
+     111: aload         10
+     113: invokeinterface #132,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     118: checkcast     #41                 // class net/minecraft/world/entity/Entity
+     121: astore        11
+     123: aload         11
+     125: instanceof    #134                // class net/minecraft/world/entity/player/Player
+     128: ifeq          411
+     131: aload         7
+     133: astore        12
+     135: aload         12
+     137: aload         11
+     139: getfield      #138                // Field net/minecraft/world/entity/Entity.f_19853_:Lnet/minecraft/world/level/Level;
+     142: new           #9                  // class net/minecraft/world/level/ClipContext
+     145: dup
+     146: aload         11
+     148: fconst_1
+     149: invokevirtual #142                // Method net/minecraft/world/entity/Entity.m_20299_:(F)Lnet/minecraft/world/phys/Vec3;
+     152: aload         11
+     154: fconst_1
+     155: invokevirtual #142                // Method net/minecraft/world/entity/Entity.m_20299_:(F)Lnet/minecraft/world/phys/Vec3;
+     158: aload         11
+     160: fconst_1
+     161: invokevirtual #145                // Method net/minecraft/world/entity/Entity.m_20252_:(F)Lnet/minecraft/world/phys/Vec3;
+     164: ldc2_w        #146                // double 3.0d
+     167: invokevirtual #151                // Method net/minecraft/world/phys/Vec3.m_82490_:(D)Lnet/minecraft/world/phys/Vec3;
+     170: invokevirtual #155                // Method net/minecraft/world/phys/Vec3.m_82549_:(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+     173: getstatic     #159                // Field net/minecraft/world/level/ClipContext$Block.OUTLINE:Lnet/minecraft/world/level/ClipContext$Block;
+     176: getstatic     #163                // Field net/minecraft/world/level/ClipContext$Fluid.NONE:Lnet/minecraft/world/level/ClipContext$Fluid;
+     179: aload         11
+     181: invokespecial #166                // Method net/minecraft/world/level/ClipContext."<init>":(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/level/ClipContext$Block;Lnet/minecraft/world/level/ClipContext$Fluid;Lnet/minecraft/world/entity/Entity;)V
+     184: invokevirtual #172                // Method net/minecraft/world/level/Level.m_45547_:(Lnet/minecraft/world/level/ClipContext;)Lnet/minecraft/world/phys/BlockHitResult;
+     187: invokevirtual #178                // Method net/minecraft/world/phys/BlockHitResult.m_82425_:()Lnet/minecraft/core/BlockPos;
+     190: invokevirtual #184                // Method net/minecraft/core/BlockPos.m_123341_:()I
+     193: i2d
+     194: aload         11
+     196: invokevirtual #187                // Method net/minecraft/world/entity/Entity.m_20186_:()D
+     199: aload         11
+     201: getfield      #138                // Field net/minecraft/world/entity/Entity.f_19853_:Lnet/minecraft/world/level/Level;
+     204: new           #9                  // class net/minecraft/world/level/ClipContext
+     207: dup
+     208: aload         11
+     210: fconst_1
+     211: invokevirtual #142                // Method net/minecraft/world/entity/Entity.m_20299_:(F)Lnet/minecraft/world/phys/Vec3;
+     214: aload         11
+     216: fconst_1
+     217: invokevirtual #142                // Method net/minecraft/world/entity/Entity.m_20299_:(F)Lnet/minecraft/world/phys/Vec3;
+     220: aload         11
+     222: fconst_1
+     223: invokevirtual #145                // Method net/minecraft/world/entity/Entity.m_20252_:(F)Lnet/minecraft/world/phys/Vec3;
+     226: ldc2_w        #146                // double 3.0d
+     229: invokevirtual #151                // Method net/minecraft/world/phys/Vec3.m_82490_:(D)Lnet/minecraft/world/phys/Vec3;
+     232: invokevirtual #155                // Method net/minecraft/world/phys/Vec3.m_82549_:(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+     235: getstatic     #159                // Field net/minecraft/world/level/ClipContext$Block.OUTLINE:Lnet/minecraft/world/level/ClipContext$Block;
+     238: getstatic     #163                // Field net/minecraft/world/level/ClipContext$Fluid.NONE:Lnet/minecraft/world/level/ClipContext$Fluid;
+     241: aload         11
+     243: invokespecial #166                // Method net/minecraft/world/level/ClipContext."<init>":(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/level/ClipContext$Block;Lnet/minecraft/world/level/ClipContext$Fluid;Lnet/minecraft/world/entity/Entity;)V
+     246: invokevirtual #172                // Method net/minecraft/world/level/Level.m_45547_:(Lnet/minecraft/world/level/ClipContext;)Lnet/minecraft/world/phys/BlockHitResult;
+     249: invokevirtual #178                // Method net/minecraft/world/phys/BlockHitResult.m_82425_:()Lnet/minecraft/core/BlockPos;
+     252: invokevirtual #190                // Method net/minecraft/core/BlockPos.m_123343_:()I
+     255: i2d
+     256: invokevirtual #193                // Method net/minecraft/world/entity/Entity.m_6021_:(DDD)V
+     259: aload         12
+     261: instanceof    #195                // class net/minecraft/server/level/ServerPlayer
+     264: ifeq          411
+     267: aload         12
+     269: checkcast     #195                // class net/minecraft/server/level/ServerPlayer
+     272: astore        13
+     274: aload         13
+     276: getfield      #199                // Field net/minecraft/server/level/ServerPlayer.f_8906_:Lnet/minecraft/server/network/ServerGamePacketListenerImpl;
+     279: aload         11
+     281: getfield      #138                // Field net/minecraft/world/entity/Entity.f_19853_:Lnet/minecraft/world/level/Level;
+     284: new           #9                  // class net/minecraft/world/level/ClipContext
+     287: dup
+     288: aload         11
+     290: fconst_1
+     291: invokevirtual #142                // Method net/minecraft/world/entity/Entity.m_20299_:(F)Lnet/minecraft/world/phys/Vec3;
+     294: aload         11
+     296: fconst_1
+     297: invokevirtual #142                // Method net/minecraft/world/entity/Entity.m_20299_:(F)Lnet/minecraft/world/phys/Vec3;
+     300: aload         11
+     302: fconst_1
+     303: invokevirtual #145                // Method net/minecraft/world/entity/Entity.m_20252_:(F)Lnet/minecraft/world/phys/Vec3;
+     306: ldc2_w        #146                // double 3.0d
+     309: invokevirtual #151                // Method net/minecraft/world/phys/Vec3.m_82490_:(D)Lnet/minecraft/world/phys/Vec3;
+     312: invokevirtual #155                // Method net/minecraft/world/phys/Vec3.m_82549_:(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+     315: getstatic     #159                // Field net/minecraft/world/level/ClipContext$Block.OUTLINE:Lnet/minecraft/world/level/ClipContext$Block;
+     318: getstatic     #163                // Field net/minecraft/world/level/ClipContext$Fluid.NONE:Lnet/minecraft/world/level/ClipContext$Fluid;
+     321: aload         11
+     323: invokespecial #166                // Method net/minecraft/world/level/ClipContext."<init>":(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/level/ClipContext$Block;Lnet/minecraft/world/level/ClipContext$Fluid;Lnet/minecraft/world/entity/Entity;)V
+     326: invokevirtual #172                // Method net/minecraft/world/level/Level.m_45547_:(Lnet/minecraft/world/level/ClipContext;)Lnet/minecraft/world/phys/BlockHitResult;
+     329: invokevirtual #178                // Method net/minecraft/world/phys/BlockHitResult.m_82425_:()Lnet/minecraft/core/BlockPos;
+     332: invokevirtual #184                // Method net/minecraft/core/BlockPos.m_123341_:()I
+     335: i2d
+     336: aload         11
+     338: invokevirtual #187                // Method net/minecraft/world/entity/Entity.m_20186_:()D
+     341: aload         11
+     343: getfield      #138                // Field net/minecraft/world/entity/Entity.f_19853_:Lnet/minecraft/world/level/Level;
+     346: new           #9                  // class net/minecraft/world/level/ClipContext
+     349: dup
+     350: aload         11
+     352: fconst_1
+     353: invokevirtual #142                // Method net/minecraft/world/entity/Entity.m_20299_:(F)Lnet/minecraft/world/phys/Vec3;
+     356: aload         11
+     358: fconst_1
+     359: invokevirtual #142                // Method net/minecraft/world/entity/Entity.m_20299_:(F)Lnet/minecraft/world/phys/Vec3;
+     362: aload         11
+     364: fconst_1
+     365: invokevirtual #145                // Method net/minecraft/world/entity/Entity.m_20252_:(F)Lnet/minecraft/world/phys/Vec3;
+     368: ldc2_w        #146                // double 3.0d
+     371: invokevirtual #151                // Method net/minecraft/world/phys/Vec3.m_82490_:(D)Lnet/minecraft/world/phys/Vec3;
+     374: invokevirtual #155                // Method net/minecraft/world/phys/Vec3.m_82549_:(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+     377: getstatic     #159                // Field net/minecraft/world/level/ClipContext$Block.OUTLINE:Lnet/minecraft/world/level/ClipContext$Block;
+     380: getstatic     #163                // Field net/minecraft/world/level/ClipContext$Fluid.NONE:Lnet/minecraft/world/level/ClipContext$Fluid;
+     383: aload         11
+     385: invokespecial #166                // Method net/minecraft/world/level/ClipContext."<init>":(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/level/ClipContext$Block;Lnet/minecraft/world/level/ClipContext$Fluid;Lnet/minecraft/world/entity/Entity;)V
+     388: invokevirtual #172                // Method net/minecraft/world/level/Level.m_45547_:(Lnet/minecraft/world/level/ClipContext;)Lnet/minecraft/world/phys/BlockHitResult;
+     391: invokevirtual #178                // Method net/minecraft/world/phys/BlockHitResult.m_82425_:()Lnet/minecraft/core/BlockPos;
+     394: invokevirtual #190                // Method net/minecraft/core/BlockPos.m_123343_:()I
+     397: i2d
+     398: aload         12
+     400: invokevirtual #203                // Method net/minecraft/world/entity/Entity.m_146908_:()F
+     403: aload         12
+     405: invokevirtual #206                // Method net/minecraft/world/entity/Entity.m_146909_:()F
+     408: invokevirtual #212                // Method net/minecraft/server/network/ServerGamePacketListenerImpl.m_9774_:(DDDFF)V
+     411: goto          101
+     414: return
+
+  private static double lambda$execute$1(net.minecraft.world.phys.Vec3, net.minecraft.world.entity.Entity);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: invokevirtual #233                // Method net/minecraft/world/entity/Entity.m_20238_:(Lnet/minecraft/world/phys/Vec3;)D
+       5: dreturn
+
+  private static boolean lambda$execute$0(net.minecraft.world.entity.Entity);
+    Code:
+       0: iconst_1
+       1: ireturn
+}

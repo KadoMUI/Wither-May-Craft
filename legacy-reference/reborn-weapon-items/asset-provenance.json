@@ -1,0 +1,103 @@
+{
+  "source_jar_sha256": "e95b6daa971ca57c5c1cce62f4e4bbcae7cbfe0fdc9896bc4502472272f19a4a",
+  "assets": [
+    {
+      "source": "assets/devil_may_cry_weapons_reborn/models/item/kalina_ann_i.json",
+      "target": "assets/occ/models/item/kalina_ann.json",
+      "original_sha256": "2559703488b2db90f75fd629cee041f5bd53654775869c7eccee8207caaca53a",
+      "output_sha256": "0c997516f0784b1155a8c811e6105a4af0762dae1ca14963e8e765c0de4373eb",
+      "adaptation": "Namespace remap and removal of legacy forge_marker/forge:item/default parent; display transforms preserved."
+    },
+    {
+      "source": "assets/devil_may_cry_weapons_reborn/models/item/kalinaann1.obj",
+      "target": "assets/occ/models/item/kalinaann1.obj",
+      "original_sha256": "9f790d4d7e029ca4f75aca20f783a5bd57206fd99c0bf419d044c7d016979fdd",
+      "output_sha256": "9f790d4d7e029ca4f75aca20f783a5bd57206fd99c0bf419d044c7d016979fdd",
+      "adaptation": "byte-identical"
+    },
+    {
+      "source": "assets/devil_may_cry_weapons_reborn/models/item/kalinaann1.mtl",
+      "target": "assets/occ/models/item/kalinaann1.mtl",
+      "original_sha256": "d922ae5732ef7558731c711f33f27fe7f817d7b855c0103efc4a854add6b3d12",
+      "output_sha256": "ec36aa8c35e0241e0a8161f83b28a181ff19ab4afeed336073c9f55cb3227220",
+      "adaptation": "Material texture namespace remap only"
+    },
+    {
+      "source": "assets/devil_may_cry_weapons_reborn/models/item/kalina_ann_ii.json",
+      "target": "assets/occ/models/item/kalina_ann_ii.json",
+      "original_sha256": "20f2d9bdc130380ba5377ac2760054066bc55f47b7cd690d25d7f96bde6ca3d4",
+      "output_sha256": "ef32998f0c8db7f144435318b767dfe591cf40a633ffc1b48c380c02d0a3c9fa",
+      "adaptation": "Namespace remap and removal of legacy forge_marker/forge:item/default parent; display transforms preserved."
+    },
+    {
+      "source": "assets/devil_may_cry_weapons_reborn/models/item/kalinaann2.obj",
+      "target": "assets/occ/models/item/kalinaann2.obj",
+      "original_sha256": "d64c6a9b2428f4e18826643eed1d92a96255a7460a72c10b739a9fbbc16f128f",
+      "output_sha256": "d64c6a9b2428f4e18826643eed1d92a96255a7460a72c10b739a9fbbc16f128f",
+      "adaptation": "byte-identical"
+    },
+    {
+      "source": "assets/devil_may_cry_weapons_reborn/models/item/kalinaann2.mtl",
+      "target": "assets/occ/models/item/kalinaann2.mtl",
+      "original_sha256": "b7320240e6dc0c98efc98098efd80c189fe86e8fe5ef1bb03653845ca0324354",
+      "output_sha256": "bb33aab0c133293faff1c7393f8079d6c2f06e661609d81d40cea8f9fe0fe817",
+      "adaptation": "Material texture namespace remap only"
+    },
+    {
+      "source": "assets/devil_may_cry_weapons_reborn/models/item/devil_sword_dante_sword.json",
+      "target": "assets/occ/models/item/devil_sword_dante.json",
+      "original_sha256": "8232932b26cc9169ec2b6bb6ce25f9a2bdf6ec2d64e3fa37a11502a7bea5d924",
+      "output_sha256": "bfc2b7342a98fb22b2ff82ddfeec3360e9cbdb86eac574ca8c0623ca3205a216",
+      "adaptation": "Namespace remap and removal of legacy forge_marker/forge:item/default parent; display transforms preserved."
+    },
+    {
+      "source": "assets/devil_may_cry_weapons_reborn/models/item/devilsworddante.obj",
+      "target": "assets/occ/models/item/devilsworddante.obj",
+      "original_sha256": "8b5bf0869c0731823ce0fd35ce614ca36da1eecbe056f9884eba82e5664c93d8",
+      "output_sha256": "8b5bf0869c0731823ce0fd35ce614ca36da1eecbe056f9884eba82e5664c93d8",
+      "adaptation": "byte-identical"
+    },
+    {
+      "source": "assets/devil_may_cry_weapons_reborn/models/item/devilsworddante.mtl",
+      "target": "assets/occ/models/item/devilsworddante.mtl",
+      "original_sha256": "61cd436e856a075b2c7990dfaaaa9f8ac4c1eb42c92359e519d258b8d7312d7e",
+      "output_sha256": "4ee2302ee903d1285a9cb7cfef48fb19aebc081afbfcb79afa8aee574d01774f",
+      "adaptation": "Material texture namespace remap only"
+    },
+    {
+      "source": "assets/devil_may_cry_weapons_reborn/textures/block/kalinaann1.png",
+      "target": "assets/occ/textures/block/kalinaann1.png",
+      "original_sha256": "04ce4ad6d62ee3688c5d6082ca5498ce33c9dff80f8bf9c39c3eeca4d13fa072",
+      "output_sha256": "04ce4ad6d62ee3688c5d6082ca5498ce33c9dff80f8bf9c39c3eeca4d13fa072",
+      "adaptation": "byte-identical"
+    },
+    {
+      "source": "assets/devil_may_cry_weapons_reborn/textures/block/kalinaann1_23.png",
+      "target": "assets/occ/textures/block/kalinaann1_23.png",
+      "original_sha256": "1916131a39c663cbc6f6fc3c41ac345fd345e9b5eac11f1353c8d8f1ae7cf155",
+      "output_sha256": "1916131a39c663cbc6f6fc3c41ac345fd345e9b5eac11f1353c8d8f1ae7cf155",
+      "adaptation": "byte-identical"
+    },
+    {
+      "source": "assets/devil_may_cry_weapons_reborn/textures/block/kalinaann1_4.png",
+      "target": "assets/occ/textures/block/kalinaann1_4.png",
+      "original_sha256": "b16e78b47cbbf65b50535308cfb1866cc735fb931d6b13dacda1d5c8a573dc91",
+      "output_sha256": "b16e78b47cbbf65b50535308cfb1866cc735fb931d6b13dacda1d5c8a573dc91",
+      "adaptation": "byte-identical"
+    },
+    {
+      "source": "assets/devil_may_cry_weapons_reborn/textures/block/kalinaann2.png",
+      "target": "assets/occ/textures/block/kalinaann2.png",
+      "original_sha256": "6c604cc0ab726975587742204be9ab85b53acca699e0e701271df3c852bab762",
+      "output_sha256": "6c604cc0ab726975587742204be9ab85b53acca699e0e701271df3c852bab762",
+      "adaptation": "byte-identical"
+    },
+    {
+      "source": "assets/devil_may_cry_weapons_reborn/textures/block/dante.png",
+      "target": "assets/occ/textures/block/dante.png",
+      "original_sha256": "b3e4a11660d8e2c3f740261f8a792269a2659c5b132383d5993ae8a884b13fdd",
+      "output_sha256": "b3e4a11660d8e2c3f740261f8a792269a2659c5b132383d5993ae8a884b13fdd",
+      "adaptation": "byte-identical"
+    }
+  ]
+}

@@ -1,0 +1,571 @@
+BootstrapMethods:
+  0: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #172 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$summonJudgementCutPerfect$1:(FFLyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  1: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #202 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$summonJudgementCutNormal$2:(FFLyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  2: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #209 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$shootFireballDownward$3:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  3: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #297 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$8:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      #298 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+  4: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #315 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$9:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/merlin204/avalon/epicfight/animations/AvalonMovementAnimation;
+      #316 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/merlin204/avalon/epicfight/animations/AvalonMovementAnimation;
+  5: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #325 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$10:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/merlin204/avalon/epicfight/animations/AvalonMovementAnimation;
+      #316 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/merlin204/avalon/epicfight/animations/AvalonMovementAnimation;
+  6: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #334 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$11:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      #298 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+  7: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #343 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$12:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      #298 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+  8: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #352 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$13:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      #298 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+  9: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #362 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$15:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  10: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #372 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$17:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  11: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #381 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$19:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  12: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #390 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$21:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  13: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #399 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$23:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  14: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #408 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$25:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  15: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #417 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$28:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  16: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #426 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$30:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  17: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #435 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$32:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  18: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #444 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$35:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  19: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #453 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$38:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  20: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #462 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$41:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  21: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #471 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$44:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  22: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #480 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$47:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  23: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #489 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$50:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  24: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #498 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$52:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  25: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #507 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$54:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  26: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #516 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$57:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  27: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #525 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$59:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  28: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #534 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$61:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  29: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #543 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$64:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  30: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #552 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$66:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  31: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #561 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$70:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  32: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #570 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$74:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  33: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #579 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$78:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  34: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #588 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$81:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  35: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #597 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$85:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  36: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #606 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$88:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  37: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #615 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$92:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  38: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #624 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$98:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  39: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #633 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$103:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  40: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #642 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$105:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  41: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #651 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$107:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  42: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #660 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$109:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  43: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #669 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$111:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  44: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #292 (Ljava/lang/Object;)Ljava/lang/Object;
+      #678 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$113:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+      #363 (Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/animations/types/yamato/YamatoAttackAnimation;
+  45: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #952 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$112:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  46: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1047 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$110:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  47: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1055 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$108:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  48: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1074 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$106:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  49: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1080 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$104:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  50: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1098 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$99:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  51: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1104 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$100:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  52: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1127 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$101:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  53: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1135 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$102:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  54: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1228 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$93:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  55: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1236 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$94:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  56: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1242 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$95:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  57: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1248 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$96:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  58: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1253 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$97:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  59: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1263 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$89:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  60: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1270 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$90:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  61: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1275 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$91:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  62: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1302 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$86:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  63: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1308 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$87:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  64: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1325 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$82:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  65: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1331 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$83:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  66: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1337 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$84:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  67: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1384 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$79:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  68: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1390 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$80:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  69: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1398 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$75:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  70: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1408 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$76:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  71: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1415 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$77:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  72: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1426 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$71:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  73: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1436 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$72:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  74: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1441 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$73:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  75: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1452 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$67:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  76: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1458 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$68:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  77: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1467 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$69:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  78: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1493 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$65:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  79: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1504 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$62:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  80: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1515 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$63:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  81: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1524 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$60:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  82: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1534 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$58:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  83: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1539 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$55:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  84: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1545 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$56:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  85: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1551 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$53:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  86: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1565 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$51:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  87: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1598 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$48:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  88: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1618 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$49:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  89: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1665 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$45:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  90: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1671 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$46:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  91: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1679 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$42:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  92: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1685 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$43:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  93: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1691 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$39:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  94: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1696 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$40:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  95: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1720 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$36:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  96: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1725 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$37:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  97: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1733 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$33:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  98: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1739 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$34:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  99: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1747 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$31:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  100: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1756 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$29:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  101: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1770 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$26:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  102: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #1776 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$27:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  103: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1805 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$24:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  104: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1814 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$22:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  105: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1823 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$20:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  106: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1829 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$18:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  107: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1843 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$16:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  108: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #1848 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$build$14:(Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+      #948 (Lyesman/epicfight/api/animation/types/DynamicAnimation;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFF)F
+  109: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #2212 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$static$0:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  110: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #2216 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$static$4:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  111: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #2220 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$static$5:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  112: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #2224 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$static$6:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+  113: #179 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #2228 REF_invokeStatic com/hm/efn/gameasset/animations/EFNYamatoAnimations.lambda$static$7:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V
+      #167 (Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/asset/AssetAccessor;Lyesman/epicfight/api/animation/property/AnimationParameters;)V

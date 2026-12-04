@@ -1,0 +1,697 @@
+Compiled from "CancelableDodgeAnimation.java"
+public class reascer.wom.animation.dodges.CancelableDodgeAnimation extends yesman.epicfight.api.animation.types.ActionAnimation {
+  public reascer.wom.animation.dodges.CancelableDodgeAnimation(float, java.lang.String, float, float, yesman.epicfight.api.model.Armature);
+    Code:
+       0: aload_0
+       1: fload_1
+       2: fconst_0
+       3: aload_2
+       4: fload_3
+       5: fload         4
+       7: aload         5
+       9: invokespecial #51                 // Method "<init>":(FFLjava/lang/String;FFLyesman/epicfight/api/model/Armature;)V
+      12: return
+
+  public reascer.wom.animation.dodges.CancelableDodgeAnimation(float, float, java.lang.String, float, float, yesman.epicfight.api.model.Armature);
+    Code:
+       0: aload_0
+       1: fload_1
+       2: fload_2
+       3: aload_3
+       4: aload         6
+       6: invokespecial #64                 // Method yesman/epicfight/api/animation/types/ActionAnimation."<init>":(FFLjava/lang/String;Lyesman/epicfight/api/model/Armature;)V
+       9: aload_0
+      10: getfield      #68                 // Field stateSpectrumBlueprint:Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      13: invokevirtual #72                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.clear:()Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      16: fconst_0
+      17: ldc           #73                 // float 10.0f
+      19: invokevirtual #77                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.newTimePair:(FF)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      22: getstatic     #81                 // Field yesman/epicfight/api/animation/types/EntityState.PHASE_LEVEL:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      25: iconst_1
+      26: invokestatic  #87                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      29: invokevirtual #91                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      32: getstatic     #94                 // Field yesman/epicfight/api/animation/types/EntityState.TURNING_LOCKED:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      35: iconst_0
+      36: invokestatic  #99                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      39: invokevirtual #91                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      42: getstatic     #102                // Field yesman/epicfight/api/animation/types/EntityState.MOVEMENT_LOCKED:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      45: iconst_1
+      46: invokestatic  #99                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      49: invokevirtual #91                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      52: getstatic     #105                // Field yesman/epicfight/api/animation/types/EntityState.UPDATE_LIVING_MOTION:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      55: iconst_0
+      56: invokestatic  #99                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      59: invokevirtual #91                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      62: getstatic     #108                // Field yesman/epicfight/api/animation/types/EntityState.CAN_BASIC_ATTACK:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      65: iconst_1
+      66: invokestatic  #99                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      69: invokevirtual #91                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      72: getstatic     #111                // Field yesman/epicfight/api/animation/types/EntityState.CAN_SKILL_EXECUTION:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      75: iconst_1
+      76: invokestatic  #99                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      79: invokevirtual #91                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      82: getstatic     #114                // Field yesman/epicfight/api/animation/types/EntityState.INACTION:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      85: iconst_1
+      86: invokestatic  #99                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      89: invokevirtual #91                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      92: fload_2
+      93: ldc           #115                // float 3.4028235E38f
+      95: invokevirtual #77                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.newTimePair:(FF)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      98: getstatic     #118                // Field yesman/epicfight/api/animation/types/EntityState.ATTACK_RESULT:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+     101: invokedynamic #137,  0            // InvokeDynamic #0:apply:()Ljava/util/function/Function;
+     106: invokevirtual #91                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+     109: pop
+     110: aload_0
+     111: getstatic     #141                // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.AFFECT_SPEED:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+     114: iconst_1
+     115: invokestatic  #99                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     118: invokevirtual #145                // Method addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/ActionAnimation;
+     121: pop
+     122: aload_0
+     123: getstatic     #149                // Field yesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty.ON_END_EVENTS:Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;
+     126: iconst_1
+     127: anewarray     #32                 // class yesman/epicfight/api/animation/property/AnimationEvent
+     130: dup
+     131: iconst_0
+     132: getstatic     #153                // Field yesman/epicfight/gameasset/Animations$ReusableSources.RESTORE_BOUNDING_BOX:Lyesman/epicfight/api/animation/property/AnimationEvent$AnimationEventConsumer;
+     135: getstatic     #157                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.BOTH:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     138: invokestatic  #161                // Method yesman/epicfight/api/animation/property/AnimationEvent.create:(Lyesman/epicfight/api/animation/property/AnimationEvent$AnimationEventConsumer;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent;
+     141: aastore
+     142: invokevirtual #165                // Method addEvents:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;[Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     145: pop
+     146: aload_0
+     147: getstatic     #168                // Field yesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty.EVENTS:Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;
+     150: iconst_1
+     151: anewarray     #32                 // class yesman/epicfight/api/animation/property/AnimationEvent
+     154: dup
+     155: iconst_0
+     156: getstatic     #171                // Field yesman/epicfight/gameasset/Animations$ReusableSources.RESIZE_BOUNDING_BOX:Lyesman/epicfight/api/animation/property/AnimationEvent$AnimationEventConsumer;
+     159: getstatic     #157                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.BOTH:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     162: invokestatic  #161                // Method yesman/epicfight/api/animation/property/AnimationEvent.create:(Lyesman/epicfight/api/animation/property/AnimationEvent$AnimationEventConsumer;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent;
+     165: iconst_1
+     166: anewarray     #173                // class java/lang/Object
+     169: dup
+     170: iconst_0
+     171: fload         4
+     173: fload         5
+     175: invokestatic  #179                // Method net/minecraft/world/entity/EntityDimensions.m_20395_:(FF)Lnet/minecraft/world/entity/EntityDimensions;
+     178: aastore
+     179: invokevirtual #183                // Method yesman/epicfight/api/animation/property/AnimationEvent.params:([Ljava/lang/Object;)Lyesman/epicfight/api/animation/property/AnimationEvent;
+     182: aastore
+     183: invokevirtual #165                // Method addEvents:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;[Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     186: pop
+     187: return
+
+  public reascer.wom.animation.dodges.CancelableDodgeAnimation(float, float, float, java.lang.String, float, float, yesman.epicfight.api.model.Armature);
+    Code:
+       0: aload_0
+       1: fload_1
+       2: fconst_0
+       3: aload         4
+       5: aload         7
+       7: invokespecial #64                 // Method yesman/epicfight/api/animation/types/ActionAnimation."<init>":(FFLjava/lang/String;Lyesman/epicfight/api/model/Armature;)V
+      10: aload_0
+      11: getfield      #68                 // Field stateSpectrumBlueprint:Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      14: invokevirtual #72                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.clear:()Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      17: fconst_0
+      18: ldc           #115                // float 3.4028235E38f
+      20: invokevirtual #77                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.newTimePair:(FF)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      23: getstatic     #81                 // Field yesman/epicfight/api/animation/types/EntityState.PHASE_LEVEL:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      26: iconst_1
+      27: invokestatic  #87                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      30: invokevirtual #91                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      33: getstatic     #94                 // Field yesman/epicfight/api/animation/types/EntityState.TURNING_LOCKED:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      36: iconst_0
+      37: invokestatic  #99                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      40: invokevirtual #91                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      43: getstatic     #102                // Field yesman/epicfight/api/animation/types/EntityState.MOVEMENT_LOCKED:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      46: iconst_1
+      47: invokestatic  #99                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      50: invokevirtual #91                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      53: getstatic     #108                // Field yesman/epicfight/api/animation/types/EntityState.CAN_BASIC_ATTACK:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      56: iconst_1
+      57: invokestatic  #99                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      60: invokevirtual #91                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      63: getstatic     #111                // Field yesman/epicfight/api/animation/types/EntityState.CAN_SKILL_EXECUTION:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      66: iconst_1
+      67: invokestatic  #99                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      70: invokevirtual #91                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      73: getstatic     #114                // Field yesman/epicfight/api/animation/types/EntityState.INACTION:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      76: iconst_1
+      77: invokestatic  #99                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      80: invokevirtual #91                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      83: fconst_0
+      84: ldc           #115                // float 3.4028235E38f
+      86: invokevirtual #77                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.newTimePair:(FF)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      89: getstatic     #118                // Field yesman/epicfight/api/animation/types/EntityState.ATTACK_RESULT:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      92: invokedynamic #190,  0            // InvokeDynamic #1:apply:()Ljava/util/function/Function;
+      97: invokevirtual #91                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+     100: fconst_0
+     101: fload_3
+     102: invokevirtual #77                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.newTimePair:(FF)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+     105: getstatic     #81                 // Field yesman/epicfight/api/animation/types/EntityState.PHASE_LEVEL:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+     108: iconst_2
+     109: invokestatic  #87                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     112: invokevirtual #91                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+     115: getstatic     #94                 // Field yesman/epicfight/api/animation/types/EntityState.TURNING_LOCKED:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+     118: iconst_0
+     119: invokestatic  #99                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     122: invokevirtual #91                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+     125: getstatic     #102                // Field yesman/epicfight/api/animation/types/EntityState.MOVEMENT_LOCKED:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+     128: iconst_1
+     129: invokestatic  #99                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     132: invokevirtual #91                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+     135: getstatic     #108                // Field yesman/epicfight/api/animation/types/EntityState.CAN_BASIC_ATTACK:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+     138: iconst_0
+     139: invokestatic  #99                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     142: invokevirtual #91                 // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+     145: pop
+     146: aload_0
+     147: getstatic     #141                // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.AFFECT_SPEED:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+     150: iconst_1
+     151: invokestatic  #99                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     154: invokevirtual #145                // Method addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/ActionAnimation;
+     157: pop
+     158: aload_0
+     159: getstatic     #149                // Field yesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty.ON_END_EVENTS:Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;
+     162: iconst_1
+     163: anewarray     #32                 // class yesman/epicfight/api/animation/property/AnimationEvent
+     166: dup
+     167: iconst_0
+     168: getstatic     #153                // Field yesman/epicfight/gameasset/Animations$ReusableSources.RESTORE_BOUNDING_BOX:Lyesman/epicfight/api/animation/property/AnimationEvent$AnimationEventConsumer;
+     171: getstatic     #157                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.BOTH:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     174: invokestatic  #161                // Method yesman/epicfight/api/animation/property/AnimationEvent.create:(Lyesman/epicfight/api/animation/property/AnimationEvent$AnimationEventConsumer;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent;
+     177: aastore
+     178: invokevirtual #165                // Method addEvents:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;[Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     181: pop
+     182: aload_0
+     183: getstatic     #168                // Field yesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty.EVENTS:Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;
+     186: iconst_1
+     187: anewarray     #32                 // class yesman/epicfight/api/animation/property/AnimationEvent
+     190: dup
+     191: iconst_0
+     192: getstatic     #171                // Field yesman/epicfight/gameasset/Animations$ReusableSources.RESIZE_BOUNDING_BOX:Lyesman/epicfight/api/animation/property/AnimationEvent$AnimationEventConsumer;
+     195: getstatic     #157                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.BOTH:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     198: invokestatic  #161                // Method yesman/epicfight/api/animation/property/AnimationEvent.create:(Lyesman/epicfight/api/animation/property/AnimationEvent$AnimationEventConsumer;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent;
+     201: iconst_1
+     202: anewarray     #173                // class java/lang/Object
+     205: dup
+     206: iconst_0
+     207: fload         5
+     209: fload         6
+     211: invokestatic  #179                // Method net/minecraft/world/entity/EntityDimensions.m_20395_:(FF)Lnet/minecraft/world/entity/EntityDimensions;
+     214: aastore
+     215: invokevirtual #183                // Method yesman/epicfight/api/animation/property/AnimationEvent.params:([Ljava/lang/Object;)Lyesman/epicfight/api/animation/property/AnimationEvent;
+     218: aastore
+     219: invokevirtual #165                // Method addEvents:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;[Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     222: pop
+     223: return
+
+  public void end(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch<?>, yesman.epicfight.api.animation.types.DynamicAnimation, boolean);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: iload_3
+       4: invokespecial #196                // Method yesman/epicfight/api/animation/types/ActionAnimation.end:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/animation/types/DynamicAnimation;Z)V
+       7: aload_1
+       8: invokevirtual #202                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.isLogicalClient:()Z
+      11: ifeq          40
+      14: aload_1
+      15: instanceof    #204                // class yesman/epicfight/client/world/capabilites/entitypatch/player/LocalPlayerPatch
+      18: ifeq          40
+      21: aload_1
+      22: checkcast     #204                // class yesman/epicfight/client/world/capabilites/entitypatch/player/LocalPlayerPatch
+      25: fconst_0
+      26: invokevirtual #208                // Method yesman/epicfight/client/world/capabilites/entitypatch/player/LocalPlayerPatch.changeModelYRot:(F)V
+      29: new           #210                // class yesman/epicfight/network/client/CPRotateEntityModelYRot
+      32: dup
+      33: fconst_0
+      34: invokespecial #212                // Method yesman/epicfight/network/client/CPRotateEntityModelYRot."<init>":(F)V
+      37: invokestatic  #218                // Method yesman/epicfight/network/EpicFightNetworkManager.sendToServer:(Ljava/lang/Object;)V
+      40: return
+
+  private static yesman.epicfight.api.utils.AttackResult$ResultType lambda$new$1(net.minecraft.world.damagesource.DamageSource);
+    Code:
+       0: aload_0
+       1: instanceof    #227                // class net/minecraft/world/damagesource/EntityDamageSource
+       4: ifeq          39
+       7: aload_0
+       8: invokevirtual #232                // Method net/minecraft/world/damagesource/DamageSource.m_19372_:()Z
+      11: ifne          39
+      14: aload_0
+      15: invokevirtual #235                // Method net/minecraft/world/damagesource/DamageSource.m_19387_:()Z
+      18: ifne          39
+      21: aload_0
+      22: invokevirtual #238                // Method net/minecraft/world/damagesource/DamageSource.m_19376_:()Z
+      25: ifne          39
+      28: aload_0
+      29: invokevirtual #241                // Method net/minecraft/world/damagesource/DamageSource.m_19378_:()Z
+      32: ifne          39
+      35: getstatic     #245                // Field yesman/epicfight/api/utils/AttackResult$ResultType.MISSED:Lyesman/epicfight/api/utils/AttackResult$ResultType;
+      38: areturn
+      39: getstatic     #248                // Field yesman/epicfight/api/utils/AttackResult$ResultType.SUCCESS:Lyesman/epicfight/api/utils/AttackResult$ResultType;
+      42: areturn
+
+  private static yesman.epicfight.api.utils.AttackResult$ResultType lambda$new$0(net.minecraft.world.damagesource.DamageSource);
+    Code:
+       0: aload_0
+       1: instanceof    #227                // class net/minecraft/world/damagesource/EntityDamageSource
+       4: ifeq          39
+       7: aload_0
+       8: invokevirtual #232                // Method net/minecraft/world/damagesource/DamageSource.m_19372_:()Z
+      11: ifne          39
+      14: aload_0
+      15: invokevirtual #235                // Method net/minecraft/world/damagesource/DamageSource.m_19387_:()Z
+      18: ifne          39
+      21: aload_0
+      22: invokevirtual #238                // Method net/minecraft/world/damagesource/DamageSource.m_19376_:()Z
+      25: ifne          39
+      28: aload_0
+      29: invokevirtual #241                // Method net/minecraft/world/damagesource/DamageSource.m_19378_:()Z
+      32: ifne          39
+      35: getstatic     #245                // Field yesman/epicfight/api/utils/AttackResult$ResultType.MISSED:Lyesman/epicfight/api/utils/AttackResult$ResultType;
+      38: areturn
+      39: getstatic     #248                // Field yesman/epicfight/api/utils/AttackResult$ResultType.SUCCESS:Lyesman/epicfight/api/utils/AttackResult$ResultType;
+      42: areturn
+}
+Compiled from "SolarHitParticle.java"
+public class reascer.wom.client.particle.SolarHitParticle extends net.minecraft.client.particle.NoRenderParticle {
+  public reascer.wom.client.particle.SolarHitParticle(net.minecraft.client.multiplayer.ClientLevel, double, double, double, double, double, double);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: dload_2
+       3: dload         4
+       5: dload         6
+       7: invokespecial #17                 // Method net/minecraft/client/particle/NoRenderParticle."<init>":(Lnet/minecraft/client/multiplayer/ClientLevel;DDD)V
+      10: aload_0
+      11: dload_2
+      12: aload_0
+      13: getfield      #21                 // Field f_107223_:Ljava/util/Random;
+      16: invokevirtual #27                 // Method java/util/Random.nextDouble:()D
+      19: ldc2_w        #28                 // double 0.5d
+      22: dsub
+      23: dload         8
+      25: dmul
+      26: dadd
+      27: putfield      #33                 // Field f_107212_:D
+      30: aload_0
+      31: dload         4
+      33: aload_0
+      34: getfield      #21                 // Field f_107223_:Ljava/util/Random;
+      37: invokevirtual #27                 // Method java/util/Random.nextDouble:()D
+      40: dload         10
+      42: dadd
+      43: ldc2_w        #28                 // double 0.5d
+      46: dmul
+      47: dadd
+      48: putfield      #36                 // Field f_107213_:D
+      51: aload_0
+      52: dload         6
+      54: aload_0
+      55: getfield      #21                 // Field f_107223_:Ljava/util/Random;
+      58: invokevirtual #27                 // Method java/util/Random.nextDouble:()D
+      61: ldc2_w        #28                 // double 0.5d
+      64: dsub
+      65: dload         8
+      67: dmul
+      68: dadd
+      69: putfield      #39                 // Field f_107214_:D
+      72: aload_0
+      73: getfield      #43                 // Field f_107208_:Lnet/minecraft/client/multiplayer/ClientLevel;
+      76: getstatic     #49                 // Field reascer/wom/particle/WOMParticles.SOLAR_CUT:Lnet/minecraftforge/registries/RegistryObject;
+      79: invokevirtual #55                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      82: checkcast     #57                 // class net/minecraft/core/particles/ParticleOptions
+      85: aload_0
+      86: getfield      #33                 // Field f_107212_:D
+      89: aload_0
+      90: getfield      #36                 // Field f_107213_:D
+      93: aload_0
+      94: getfield      #39                 // Field f_107214_:D
+      97: dconst_0
+      98: dconst_0
+      99: dconst_0
+     100: invokevirtual #63                 // Method net/minecraft/client/multiplayer/ClientLevel.m_7106_:(Lnet/minecraft/core/particles/ParticleOptions;DDDDDD)V
+     103: ldc2_w        #64                 // double 0.20000000298023224d
+     106: dstore        14
+     108: iconst_0
+     109: istore        16
+     111: iload         16
+     113: bipush        6
+     115: if_icmpge     225
+     118: aload_0
+     119: getfield      #21                 // Field f_107223_:Ljava/util/Random;
+     122: invokevirtual #27                 // Method java/util/Random.nextDouble:()D
+     125: dload         14
+     127: dmul
+     128: dstore        17
+     130: dload         14
+     132: aload_0
+     133: getfield      #21                 // Field f_107223_:Ljava/util/Random;
+     136: invokevirtual #69                 // Method java/util/Random.nextBoolean:()Z
+     139: ifeq          146
+     142: dconst_1
+     143: goto          149
+     146: ldc2_w        #70                 // double -1.0d
+     149: dmul
+     150: dstore        14
+     152: aload_0
+     153: getfield      #21                 // Field f_107223_:Ljava/util/Random;
+     156: invokevirtual #27                 // Method java/util/Random.nextDouble:()D
+     159: dload         14
+     161: dmul
+     162: dstore        19
+     164: dload         14
+     166: aload_0
+     167: getfield      #21                 // Field f_107223_:Ljava/util/Random;
+     170: invokevirtual #69                 // Method java/util/Random.nextBoolean:()Z
+     173: ifeq          180
+     176: dconst_1
+     177: goto          183
+     180: ldc2_w        #70                 // double -1.0d
+     183: dmul
+     184: dstore        14
+     186: aload_0
+     187: getfield      #43                 // Field f_107208_:Lnet/minecraft/client/multiplayer/ClientLevel;
+     190: getstatic     #76                 // Field yesman/epicfight/particle/EpicFightParticles.BLOOD:Lnet/minecraftforge/registries/RegistryObject;
+     193: invokevirtual #55                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     196: checkcast     #57                 // class net/minecraft/core/particles/ParticleOptions
+     199: aload_0
+     200: getfield      #33                 // Field f_107212_:D
+     203: aload_0
+     204: getfield      #36                 // Field f_107213_:D
+     207: aload_0
+     208: getfield      #39                 // Field f_107214_:D
+     211: dload         17
+     213: dconst_0
+     214: dload         19
+     216: invokevirtual #63                 // Method net/minecraft/client/multiplayer/ClientLevel.m_7106_:(Lnet/minecraft/core/particles/ParticleOptions;DDDDDD)V
+     219: iinc          16, 1
+     222: goto          111
+     225: return
+}
+Compiled from "SolarHitUpParticle.java"
+public class reascer.wom.client.particle.SolarHitUpParticle extends net.minecraft.client.particle.NoRenderParticle {
+  public reascer.wom.client.particle.SolarHitUpParticle(net.minecraft.client.multiplayer.ClientLevel, double, double, double, double, double, double);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: dload_2
+       3: dload         4
+       5: dload         6
+       7: invokespecial #17                 // Method net/minecraft/client/particle/NoRenderParticle."<init>":(Lnet/minecraft/client/multiplayer/ClientLevel;DDD)V
+      10: aload_0
+      11: dload_2
+      12: aload_0
+      13: getfield      #21                 // Field f_107223_:Ljava/util/Random;
+      16: invokevirtual #27                 // Method java/util/Random.nextDouble:()D
+      19: ldc2_w        #28                 // double 0.5d
+      22: dsub
+      23: dload         8
+      25: dmul
+      26: dadd
+      27: putfield      #33                 // Field f_107212_:D
+      30: aload_0
+      31: dload         4
+      33: aload_0
+      34: getfield      #21                 // Field f_107223_:Ljava/util/Random;
+      37: invokevirtual #27                 // Method java/util/Random.nextDouble:()D
+      40: dload         10
+      42: dadd
+      43: ldc2_w        #28                 // double 0.5d
+      46: dmul
+      47: dadd
+      48: putfield      #36                 // Field f_107213_:D
+      51: aload_0
+      52: dload         6
+      54: aload_0
+      55: getfield      #21                 // Field f_107223_:Ljava/util/Random;
+      58: invokevirtual #27                 // Method java/util/Random.nextDouble:()D
+      61: ldc2_w        #28                 // double 0.5d
+      64: dsub
+      65: dload         8
+      67: dmul
+      68: dadd
+      69: putfield      #39                 // Field f_107214_:D
+      72: aload_0
+      73: getfield      #43                 // Field f_107208_:Lnet/minecraft/client/multiplayer/ClientLevel;
+      76: getstatic     #49                 // Field reascer/wom/particle/WOMParticles.SOLAR_CUT:Lnet/minecraftforge/registries/RegistryObject;
+      79: invokevirtual #55                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      82: checkcast     #57                 // class net/minecraft/core/particles/ParticleOptions
+      85: aload_0
+      86: getfield      #33                 // Field f_107212_:D
+      89: aload_0
+      90: getfield      #36                 // Field f_107213_:D
+      93: aload_0
+      94: getfield      #39                 // Field f_107214_:D
+      97: ldc2_w        #58                 // double 90.0d
+     100: dconst_0
+     101: dconst_0
+     102: invokevirtual #65                 // Method net/minecraft/client/multiplayer/ClientLevel.m_7106_:(Lnet/minecraft/core/particles/ParticleOptions;DDDDDD)V
+     105: ldc2_w        #66                 // double 0.20000000298023224d
+     108: dstore        14
+     110: iconst_0
+     111: istore        16
+     113: iload         16
+     115: bipush        6
+     117: if_icmpge     227
+     120: aload_0
+     121: getfield      #21                 // Field f_107223_:Ljava/util/Random;
+     124: invokevirtual #27                 // Method java/util/Random.nextDouble:()D
+     127: dload         14
+     129: dmul
+     130: dstore        17
+     132: dload         14
+     134: aload_0
+     135: getfield      #21                 // Field f_107223_:Ljava/util/Random;
+     138: invokevirtual #71                 // Method java/util/Random.nextBoolean:()Z
+     141: ifeq          148
+     144: dconst_1
+     145: goto          151
+     148: ldc2_w        #72                 // double -1.0d
+     151: dmul
+     152: dstore        14
+     154: aload_0
+     155: getfield      #21                 // Field f_107223_:Ljava/util/Random;
+     158: invokevirtual #27                 // Method java/util/Random.nextDouble:()D
+     161: dload         14
+     163: dmul
+     164: dstore        19
+     166: dload         14
+     168: aload_0
+     169: getfield      #21                 // Field f_107223_:Ljava/util/Random;
+     172: invokevirtual #71                 // Method java/util/Random.nextBoolean:()Z
+     175: ifeq          182
+     178: dconst_1
+     179: goto          185
+     182: ldc2_w        #72                 // double -1.0d
+     185: dmul
+     186: dstore        14
+     188: aload_0
+     189: getfield      #43                 // Field f_107208_:Lnet/minecraft/client/multiplayer/ClientLevel;
+     192: getstatic     #78                 // Field yesman/epicfight/particle/EpicFightParticles.BLOOD:Lnet/minecraftforge/registries/RegistryObject;
+     195: invokevirtual #55                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     198: checkcast     #57                 // class net/minecraft/core/particles/ParticleOptions
+     201: aload_0
+     202: getfield      #33                 // Field f_107212_:D
+     205: aload_0
+     206: getfield      #36                 // Field f_107213_:D
+     209: aload_0
+     210: getfield      #39                 // Field f_107214_:D
+     213: dload         17
+     215: dconst_0
+     216: dload         19
+     218: invokevirtual #65                 // Method net/minecraft/client/multiplayer/ClientLevel.m_7106_:(Lnet/minecraft/core/particles/ParticleOptions;DDDDDD)V
+     221: iinc          16, 1
+     224: goto          113
+     227: return
+}
+Compiled from "SolarPolvoraHitParticle.java"
+public class reascer.wom.client.particle.SolarPolvoraHitParticle extends net.minecraft.client.particle.NoRenderParticle {
+  public reascer.wom.client.particle.SolarPolvoraHitParticle(net.minecraft.client.multiplayer.ClientLevel, double, double, double, double, double, double);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: dload_2
+       3: dload         4
+       5: dload         6
+       7: invokespecial #17                 // Method net/minecraft/client/particle/NoRenderParticle."<init>":(Lnet/minecraft/client/multiplayer/ClientLevel;DDD)V
+      10: aload_0
+      11: dload_2
+      12: aload_0
+      13: getfield      #21                 // Field f_107223_:Ljava/util/Random;
+      16: invokevirtual #27                 // Method java/util/Random.nextDouble:()D
+      19: ldc2_w        #28                 // double 0.5d
+      22: dsub
+      23: dload         8
+      25: dmul
+      26: dadd
+      27: putfield      #33                 // Field f_107212_:D
+      30: aload_0
+      31: dload         4
+      33: aload_0
+      34: getfield      #21                 // Field f_107223_:Ljava/util/Random;
+      37: invokevirtual #27                 // Method java/util/Random.nextDouble:()D
+      40: dload         10
+      42: dadd
+      43: ldc2_w        #28                 // double 0.5d
+      46: dmul
+      47: dadd
+      48: putfield      #36                 // Field f_107213_:D
+      51: aload_0
+      52: dload         6
+      54: aload_0
+      55: getfield      #21                 // Field f_107223_:Ljava/util/Random;
+      58: invokevirtual #27                 // Method java/util/Random.nextDouble:()D
+      61: ldc2_w        #28                 // double 0.5d
+      64: dsub
+      65: dload         8
+      67: dmul
+      68: dadd
+      69: putfield      #39                 // Field f_107214_:D
+      72: aload_0
+      73: getfield      #43                 // Field f_107208_:Lnet/minecraft/client/multiplayer/ClientLevel;
+      76: getstatic     #49                 // Field reascer/wom/particle/WOMParticles.SOLAR_POLVORA:Lnet/minecraftforge/registries/RegistryObject;
+      79: invokevirtual #55                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      82: checkcast     #57                 // class net/minecraft/core/particles/ParticleOptions
+      85: aload_0
+      86: getfield      #33                 // Field f_107212_:D
+      89: aload_0
+      90: getfield      #36                 // Field f_107213_:D
+      93: aload_0
+      94: getfield      #39                 // Field f_107214_:D
+      97: dconst_0
+      98: dconst_0
+      99: dconst_0
+     100: invokevirtual #63                 // Method net/minecraft/client/multiplayer/ClientLevel.m_7106_:(Lnet/minecraft/core/particles/ParticleOptions;DDDDDD)V
+     103: ldc2_w        #64                 // double 0.20000000298023224d
+     106: dstore        14
+     108: iconst_0
+     109: istore        16
+     111: iload         16
+     113: bipush        6
+     115: if_icmpge     225
+     118: aload_0
+     119: getfield      #21                 // Field f_107223_:Ljava/util/Random;
+     122: invokevirtual #27                 // Method java/util/Random.nextDouble:()D
+     125: dload         14
+     127: dmul
+     128: dstore        17
+     130: dload         14
+     132: aload_0
+     133: getfield      #21                 // Field f_107223_:Ljava/util/Random;
+     136: invokevirtual #69                 // Method java/util/Random.nextBoolean:()Z
+     139: ifeq          146
+     142: dconst_1
+     143: goto          149
+     146: ldc2_w        #70                 // double -1.0d
+     149: dmul
+     150: dstore        14
+     152: aload_0
+     153: getfield      #21                 // Field f_107223_:Ljava/util/Random;
+     156: invokevirtual #27                 // Method java/util/Random.nextDouble:()D
+     159: dload         14
+     161: dmul
+     162: dstore        19
+     164: dload         14
+     166: aload_0
+     167: getfield      #21                 // Field f_107223_:Ljava/util/Random;
+     170: invokevirtual #69                 // Method java/util/Random.nextBoolean:()Z
+     173: ifeq          180
+     176: dconst_1
+     177: goto          183
+     180: ldc2_w        #70                 // double -1.0d
+     183: dmul
+     184: dstore        14
+     186: aload_0
+     187: getfield      #43                 // Field f_107208_:Lnet/minecraft/client/multiplayer/ClientLevel;
+     190: getstatic     #76                 // Field yesman/epicfight/particle/EpicFightParticles.BLOOD:Lnet/minecraftforge/registries/RegistryObject;
+     193: invokevirtual #55                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     196: checkcast     #57                 // class net/minecraft/core/particles/ParticleOptions
+     199: aload_0
+     200: getfield      #33                 // Field f_107212_:D
+     203: aload_0
+     204: getfield      #36                 // Field f_107213_:D
+     207: aload_0
+     208: getfield      #39                 // Field f_107214_:D
+     211: dload         17
+     213: dconst_0
+     214: dload         19
+     216: invokevirtual #63                 // Method net/minecraft/client/multiplayer/ClientLevel.m_7106_:(Lnet/minecraft/core/particles/ParticleOptions;DDDDDD)V
+     219: iinc          16, 1
+     222: goto          111
+     225: return
+}
+Compiled from "SolarPolvoraParticle.java"
+public class reascer.wom.client.particle.SolarPolvoraParticle extends yesman.epicfight.client.particle.HitParticle {
+  public reascer.wom.client.particle.SolarPolvoraParticle(net.minecraft.client.multiplayer.ClientLevel, double, double, double, net.minecraft.client.particle.SpriteSet);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: dload_2
+       3: dload         4
+       5: dload         6
+       7: aload         8
+       9: invokespecial #16                 // Method yesman/epicfight/client/particle/HitParticle."<init>":(Lnet/minecraft/client/multiplayer/ClientLevel;DDDLnet/minecraft/client/particle/SpriteSet;)V
+      12: aload_0
+      13: fconst_1
+      14: putfield      #20                 // Field f_107227_:F
+      17: aload_0
+      18: fconst_1
+      19: putfield      #23                 // Field f_107228_:F
+      22: aload_0
+      23: fconst_1
+      24: putfield      #26                 // Field f_107229_:F
+      27: aload_0
+      28: fconst_2
+      29: putfield      #29                 // Field f_107663_:F
+      32: aload_0
+      33: bipush        7
+      35: putfield      #33                 // Field f_107225_:I
+      38: aload_0
+      39: aload         8
+      41: invokevirtual #37                 // Method m_108339_:(Lnet/minecraft/client/particle/SpriteSet;)V
+      44: fconst_0
+      45: fstore        9
+      47: aload_0
+      48: fload         9
+      50: putfield      #40                 // Field f_107204_:F
+      53: aload_0
+      54: fload         9
+      56: putfield      #43                 // Field f_107231_:F
+      59: return
+
+  public void m_5989_();
+    Code:
+       0: aload_0
+       1: aload_0
+       2: getfield      #59                 // Field f_107212_:D
+       5: putfield      #62                 // Field f_107209_:D
+       8: aload_0
+       9: aload_0
+      10: getfield      #65                 // Field f_107213_:D
+      13: putfield      #68                 // Field f_107210_:D
+      16: aload_0
+      17: aload_0
+      18: getfield      #71                 // Field f_107214_:D
+      21: putfield      #74                 // Field f_107211_:D
+      24: aload_0
+      25: dup
+      26: getfield      #77                 // Field f_107224_:I
+      29: dup_x1
+      30: iconst_1
+      31: iadd
+      32: putfield      #77                 // Field f_107224_:I
+      35: aload_0
+      36: getfield      #33                 // Field f_107225_:I
+      39: if_icmplt     49
+      42: aload_0
+      43: invokevirtual #80                 // Method m_107274_:()V
+      46: goto          57
+      49: aload_0
+      50: aload_0
+      51: getfield      #82                 // Field animatedSprite:Lnet/minecraft/client/particle/SpriteSet;
+      54: invokevirtual #37                 // Method m_108339_:(Lnet/minecraft/client/particle/SpriteSet;)V
+      57: return
+}

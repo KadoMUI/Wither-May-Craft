@@ -1,0 +1,1180 @@
+{
+  "nightfall": "3.4.2",
+  "nodes": [
+    {
+      "id": "Judgement_Cut",
+      "animation": "YAMATO_JUDEMENCUT_ALL",
+      "offset": 13,
+      "conditions": [
+        "EFNKeyLongPressCondition"
+      ],
+      "damage": 1,
+      "convert": 0,
+      "events": []
+    },
+    {
+      "id": "Flare_Rise",
+      "animation": "YAMATO_FLARECUT_RISING",
+      "offset": 40,
+      "conditions": [
+        "EFNKeyLongPressCondition"
+      ],
+      "damage": 0.9,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "summonHeavyRainLite",
+          "values": [
+            0.15
+          ],
+          "node": null
+        }
+      ]
+    },
+    {
+      "id": "Flare_Rise_Rapid",
+      "animation": "YAMATO_FLARECUT_RISING",
+      "offset": 78,
+      "conditions": [
+        "EFNJumpKeyCondition",
+        "EFNOnGroundCondition",
+        "EFNStaminaCondition"
+      ],
+      "damage": 0.9,
+      "convert": -0.05,
+      "events": [
+        {
+          "kind": "timeConsumeStamina",
+          "values": [
+            0.2,
+            2.0
+          ],
+          "node": null
+        }
+      ]
+    },
+    {
+      "id": "Volcano_hold",
+      "animation": "YAMATO_VOLCANOL_CHARGE",
+      "offset": 146,
+      "conditions": [
+        "EFNKeyLongPressCondition"
+      ],
+      "damage": 2.5,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "summonBlastSwordMid",
+          "values": [
+            0.1
+          ],
+          "node": null
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            0.45
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    },
+    {
+      "id": "Volcano_hold_Rapid",
+      "animation": "YAMATO_VOLCANOL_CHARGE",
+      "offset": 195,
+      "conditions": [
+        "EFNDownKeyCondition"
+      ],
+      "damage": 1.5,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            0.45
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    },
+    {
+      "id": "Orbit_Ex",
+      "animation": "YAMATO_ORBIT_2",
+      "offset": 238,
+      "conditions": [
+        "EFNAirborneCondition",
+        "EFNKeyLongPressCondition"
+      ],
+      "damage": 1.0,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "summonHeavyRainLite",
+          "values": [
+            0.1
+          ],
+          "node": null
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "animation": "YAMATO_AERIALRAVE_AUTO1",
+      "offset": 288,
+      "conditions": [
+        "EFNAirborneCondition"
+      ],
+      "damage": 0.65,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            0.5
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "animation": "YAMATO_AERIALRAVE_AUTO2",
+      "offset": 329,
+      "conditions": [],
+      "damage": 0.8,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            0.5
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    },
+    {
+      "id": "v4",
+      "animation": "YAMATO_AERIALRAVE_AUTO3",
+      "offset": 360,
+      "conditions": [],
+      "damage": 1.0,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "timeConsumeStamina",
+          "values": [
+            0.2,
+            -3.0
+          ],
+          "node": null
+        },
+        {
+          "kind": "summonBlastSwordMid",
+          "values": [
+            0.15
+          ],
+          "node": null
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            0.7
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    },
+    {
+      "id": "v5",
+      "animation": "YAMATO_NORMAL_AUTO1",
+      "offset": 409,
+      "conditions": [
+        "EFNOnGroundCondition"
+      ],
+      "damage": 0.5,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            0.6
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    },
+    {
+      "id": "v6",
+      "animation": "YAMATO_NORMAL_AUTO2",
+      "offset": 450,
+      "conditions": [
+        "EFNOnGroundCondition"
+      ],
+      "damage": 0.5,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            0.6
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    },
+    {
+      "id": "v7",
+      "animation": "YAMATO_NORMAL_AUTO3",
+      "offset": 487,
+      "conditions": [
+        "EFNOnGroundCondition"
+      ],
+      "damage": 1.2,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "summonBlastSwordMid",
+          "values": [
+            0.05
+          ],
+          "node": null
+        },
+        {
+          "kind": "timeConsumeStamina",
+          "values": [
+            0.2,
+            -3.0
+          ],
+          "node": null
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            0.6
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    },
+    {
+      "id": "v8",
+      "animation": "YAMATO_EXTEND_AUTO3",
+      "offset": 546,
+      "conditions": [
+        "EFNOnGroundCondition",
+        "PressIntervalCondition"
+      ],
+      "damage": 0.85,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "summonHeavyRainLite",
+          "values": [
+            0.15
+          ],
+          "node": null
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            0.7
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    },
+    {
+      "id": "v9",
+      "animation": "YAMATO_EXTEND_AUTO4",
+      "offset": 611,
+      "conditions": [
+        "EFNOnGroundCondition"
+      ],
+      "damage": 1.0,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            0.85
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    },
+    {
+      "id": "v10",
+      "animation": "YAMATO_EXTEND_AUTO5",
+      "offset": 647,
+      "conditions": [
+        "EFNOnGroundCondition"
+      ],
+      "damage": 1.5,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "summonBlastSwordMid",
+          "values": [
+            0.15
+          ],
+          "node": null
+        },
+        {
+          "kind": "timeConsumeStamina",
+          "values": [
+            0.2,
+            -3.0
+          ],
+          "node": null
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            0.7
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    },
+    {
+      "id": "v11",
+      "animation": "YAMATO_DIVORCE_AUTO1",
+      "offset": 702,
+      "conditions": [
+        "EFNDemonKeyCondition",
+        "EFNOnGroundCondition"
+      ],
+      "damage": 2.0,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "summonBlastSwordLite",
+          "values": [
+            0.2
+          ],
+          "node": null
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            0.7
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    },
+    {
+      "id": "v12",
+      "animation": "YAMATO_DIVORCE_AUTO2",
+      "offset": 761,
+      "conditions": [
+        "EFNDemonKeyCondition",
+        "EFNOnGroundCondition"
+      ],
+      "damage": 2.5,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "summonHeavyRainLite",
+          "values": [
+            0.15
+          ],
+          "node": null
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            1.0
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    },
+    {
+      "id": "v13",
+      "animation": "YAMATO_DIVORCE_AUTO3",
+      "offset": 820,
+      "conditions": [
+        "EFNDemonKeyCondition",
+        "EFNOnGroundCondition"
+      ],
+      "damage": 3.0,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "timeConsumeStamina",
+          "values": [
+            0.2,
+            -3.0
+          ],
+          "node": null
+        },
+        {
+          "kind": "summonDamoclesSword",
+          "values": [
+            0.15
+          ],
+          "node": null
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            1.0
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    },
+    {
+      "id": "v14",
+      "animation": "YAMATO_VOLCANOL",
+      "offset": 890,
+      "conditions": [
+        "EFNDemonKeyCondition",
+        "EFNStaminaCondition"
+      ],
+      "damage": 1.5,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "timeConsumeStamina",
+          "values": [
+            0.2,
+            3.0
+          ],
+          "node": null
+        },
+        {
+          "kind": "summonHeavyRainLite",
+          "values": [
+            0.15
+          ],
+          "node": null
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            1.0
+          ],
+          "node": "Judgement_Cut"
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            0.7
+          ],
+          "node": "Volcano_hold"
+        }
+      ]
+    },
+    {
+      "id": "v15",
+      "animation": "YAMATO_HELMBREAKER",
+      "offset": 975,
+      "conditions": [
+        "EFNAirborneCondition",
+        "EFNAngelKeyCondition",
+        "EFNDemonKeyCondition"
+      ],
+      "damage": 0.8,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "summonHeavyRainLite",
+          "values": [
+            0.1
+          ],
+          "node": null
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            0.5
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    },
+    {
+      "id": "v16",
+      "animation": "YAMATO_KILLERBEE",
+      "offset": 1079,
+      "conditions": [
+        "EFNAirborneCondition",
+        "EFNDemonKeyCondition"
+      ],
+      "damage": 1.2,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "summonBlastSwordLite",
+          "values": [
+            0.05
+          ],
+          "node": null
+        }
+      ]
+    },
+    {
+      "id": "v17",
+      "animation": "YAMATO_ORBIT_1",
+      "offset": 1160,
+      "conditions": [
+        "EFNAirborneCondition",
+        "EFNAngelKeyCondition",
+        "EFNStaminaCondition"
+      ],
+      "damage": 0.7,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "timeConsumeStamina",
+          "values": [
+            0.2,
+            2.0
+          ],
+          "node": null
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            0.55
+          ],
+          "node": "Orbit_Ex"
+        }
+      ]
+    },
+    {
+      "id": "v18",
+      "animation": "YAMATO_DRIVE",
+      "offset": 1234,
+      "conditions": [
+        "EFNAirborneCondition",
+        "EFNDemonKeyCondition"
+      ],
+      "damage": 1.0,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "summonHeavyRainLite",
+          "values": [
+            0.1
+          ],
+          "node": null
+        }
+      ]
+    },
+    {
+      "id": "v19",
+      "animation": "YAMATO_STOMP",
+      "offset": 1282,
+      "conditions": [
+        "EFNDemonKeyCondition"
+      ],
+      "damage": 1.0,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "timeConsumeStamina",
+          "values": [
+            0.2,
+            -2.0
+          ],
+          "node": null
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            0.6
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    },
+    {
+      "id": "v20",
+      "animation": "YAMATO_AIRFLUSH",
+      "offset": 1334,
+      "conditions": [
+        "EFNAirborneCondition",
+        "EFNAngelKeyCondition"
+      ],
+      "damage": 0.3,
+      "convert": 0,
+      "events": []
+    },
+    {
+      "id": "v21",
+      "animation": "YAMATO_FLARECUT",
+      "offset": 1379,
+      "conditions": [
+        "EFNAngelKeyCondition",
+        "EFNOnGroundCondition"
+      ],
+      "damage": 0.8,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "summonHeavyRainLite",
+          "values": [
+            0.25
+          ],
+          "node": null
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            0.23
+          ],
+          "node": "Flare_Rise"
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            1.1
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    },
+    {
+      "id": "v22",
+      "animation": "YAMATO_FLARECUT",
+      "offset": 1464,
+      "conditions": [
+        "EFNOnGroundCondition",
+        "EFNUpKeyCondition"
+      ],
+      "damage": 0.9,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            0.29
+          ],
+          "node": "Flare_Rise"
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            1.0
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    },
+    {
+      "id": "v23",
+      "animation": "YAMATO_FLARECUT",
+      "offset": 1538,
+      "conditions": [
+        "EFNOnGroundCondition",
+        "EFNUpKeyCondition"
+      ],
+      "damage": 0.9,
+      "convert": -0.15,
+      "events": [
+        {
+          "kind": "summonHeavyRainLite",
+          "values": [
+            0.35
+          ],
+          "node": null
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            0.29
+          ],
+          "node": "Flare_Rise"
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            1.0
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    },
+    {
+      "id": "v24",
+      "animation": "YAMATO_VOLCANOL",
+      "offset": 1627,
+      "conditions": [
+        "EFNDownKeyCondition",
+        "EFNStaminaCondition"
+      ],
+      "damage": 1.0,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "timeConsumeStamina",
+          "values": [
+            0.2,
+            3.0
+          ],
+          "node": null
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            1.0
+          ],
+          "node": "Judgement_Cut"
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            0.7
+          ],
+          "node": "Volcano_hold_Rapid"
+        }
+      ]
+    },
+    {
+      "id": "v25",
+      "animation": "YAMATO_UPPERSLASH",
+      "offset": 1703,
+      "conditions": [
+        "EFNOnGroundCondition"
+      ],
+      "damage": 1,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "summonBlastSwordLite",
+          "values": [
+            0.1
+          ],
+          "node": null
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            0.35
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    },
+    {
+      "id": "v26",
+      "animation": "YAMATO_UPPERSLASH_HOLD",
+      "offset": 1758,
+      "conditions": [
+        "EFNOnGroundCondition",
+        "EFNUpKeyCondition"
+      ],
+      "damage": 1,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "summonBlastSwordLite",
+          "values": [
+            0.1
+          ],
+          "node": null
+        }
+      ]
+    },
+    {
+      "id": "v27",
+      "animation": "YAMATO_UPPERSLASH",
+      "offset": 1799,
+      "conditions": [
+        "EFNKeyLongPressCondition"
+      ],
+      "damage": 1,
+      "convert": 0,
+      "events": []
+    },
+    {
+      "id": "v28",
+      "animation": "YAMATO_DIVORCE_AUTO1",
+      "offset": 1825,
+      "conditions": [
+        "EFNDemonKeyCondition"
+      ],
+      "damage": 1.3,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "summonBlastSwordLite",
+          "values": [
+            0.2
+          ],
+          "node": null
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            0.7
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    },
+    {
+      "id": "v29",
+      "animation": "YAMATO_REPAIDSLASH",
+      "offset": 1952,
+      "conditions": [
+        "EFNAngelKeyCondition"
+      ],
+      "damage": 1,
+      "convert": 0,
+      "events": [
+        {
+          "kind": "applyEffectAtTime",
+          "values": [
+            30.0,
+            1.0,
+            0.0
+          ],
+          "node": null
+        },
+        {
+          "kind": "summonHeavyRainLite",
+          "values": [
+            0.15
+          ],
+          "node": null
+        },
+        {
+          "kind": "TimePeriodSimulationComboNodeEvent",
+          "values": [
+            0.2,
+            0.6
+          ],
+          "node": "RepaidSlashCombo"
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            1.1
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    },
+    {
+      "id": "v30",
+      "animation": "YAMATO_REPAIDSLASH",
+      "offset": 2021,
+      "conditions": [
+        "EFNAngelKeyCondition",
+        "EFNStaminaCondition"
+      ],
+      "damage": 1,
+      "convert": -0.15,
+      "events": [
+        {
+          "kind": "timeConsumeStamina",
+          "values": [
+            0.2,
+            2.0
+          ],
+          "node": null
+        },
+        {
+          "kind": "applyEffectAtTime",
+          "values": [
+            30.0,
+            1.0,
+            0.0
+          ],
+          "node": null
+        },
+        {
+          "kind": "TimePeriodSimulationComboNodeEvent",
+          "values": [
+            0.2,
+            0.6
+          ],
+          "node": "RepaidSlashCombo_Re"
+        },
+        {
+          "kind": "TimeSimulationComboNodeEvent",
+          "values": [
+            1.1
+          ],
+          "node": "Judgement_Cut"
+        }
+      ]
+    }
+  ],
+  "groups": {
+    "Yamato_root": [],
+    "RepaidSlashCombo": [
+      "Judgement_Cut",
+      "v22",
+      "Flare_Rise_Rapid",
+      "v24",
+      "v27",
+      "v28"
+    ],
+    "RepaidSlashCombo_Re": [
+      "Judgement_Cut",
+      "v23",
+      "Flare_Rise_Rapid",
+      "v24",
+      "v27",
+      "v28"
+    ],
+    "v31": [
+      "v2",
+      "v17",
+      "v16",
+      "v11",
+      "v29",
+      "v5",
+      "Judgement_Cut"
+    ],
+    "v32": [
+      "v30",
+      "v11",
+      "v5",
+      "Judgement_Cut"
+    ],
+    "v33": [
+      "v17",
+      "v16",
+      "v11",
+      "v29",
+      "v6"
+    ],
+    "v34": [
+      "v3",
+      "v17",
+      "v16",
+      "v11",
+      "v29"
+    ],
+    "v35": [
+      "v17",
+      "v16",
+      "v11",
+      "v29",
+      "v7",
+      "v8"
+    ],
+    "v36": [
+      "v4",
+      "v17",
+      "v16",
+      "v11",
+      "v29"
+    ],
+    "v37": [
+      "v17",
+      "v16",
+      "v12",
+      "v5",
+      "v29"
+    ],
+    "v38": [
+      "v17",
+      "v16",
+      "v13",
+      "v5",
+      "v29"
+    ],
+    "v39": [
+      "v29",
+      "v17",
+      "v16",
+      "v11",
+      "v9"
+    ],
+    "v40": [
+      "v29",
+      "v17",
+      "v16",
+      "v11",
+      "v10"
+    ],
+    "v41": [
+      "v21",
+      "v25",
+      "v26",
+      "v18",
+      "v20",
+      "v15",
+      "v14"
+    ],
+    "v42": [
+      "v21",
+      "v25",
+      "v26",
+      "v18",
+      "v19",
+      "v20",
+      "v15",
+      "v14"
+    ]
+  },
+  "links": {
+    "Yamato_root": {
+      "key1": "v31",
+      "key3": "v41",
+      "key1_3": "v41"
+    },
+    "v2": {
+      "key1": "v34",
+      "key3": "v41",
+      "key1_3": "v41"
+    },
+    "v3": {
+      "key1": "v36",
+      "key3": "v41",
+      "key1_3": "v41"
+    },
+    "v4": {
+      "key1": "v31",
+      "key3": "v41",
+      "key1_3": "v15"
+    },
+    "v17": {
+      "key1": "v31",
+      "key3": "v41",
+      "key1_3": "v41"
+    },
+    "Orbit_Ex": {
+      "key1": "v31",
+      "key3": "v41",
+      "key1_3": "v41"
+    },
+    "v16": {
+      "key1": "v31",
+      "key3": "v41",
+      "key1_3": "v41"
+    },
+    "v11": {
+      "key1": "v37",
+      "key3": "v41",
+      "key1_3": "v41"
+    },
+    "v28": {
+      "key1": "v37",
+      "key3": "v41",
+      "key1_3": "v41"
+    },
+    "v12": {
+      "key1": "v38",
+      "key3": "v41",
+      "key1_3": "v41"
+    },
+    "v13": {
+      "key1": "v31",
+      "key3": "v41"
+    },
+    "v18": {
+      "key1": "v31",
+      "key3": "v42"
+    },
+    "v19": {
+      "key1": "v39",
+      "key3": "v41"
+    },
+    "v15": {
+      "key1": "v39",
+      "key3": "v41"
+    },
+    "v20": {
+      "key1": "v33",
+      "key3": "v41"
+    },
+    "v29": {
+      "key1": "v32",
+      "key3": "v41"
+    },
+    "v30": {
+      "key1": "v32",
+      "key3": "v41"
+    },
+    "v21": {
+      "key1": "v31",
+      "key3": "v41"
+    },
+    "v22": {
+      "key1": "v31",
+      "key3": "v41"
+    },
+    "v23": {
+      "key1": "v31",
+      "key3": "v41"
+    },
+    "Flare_Rise_Rapid": {
+      "key1": "v31",
+      "key3": "v41"
+    },
+    "Flare_Rise": {
+      "key1": "v31",
+      "key3": "v41"
+    },
+    "v25": {
+      "key1": "v31",
+      "key3": "v41"
+    },
+    "v27": {
+      "key1": "v31",
+      "key3": "v41"
+    },
+    "v26": {
+      "key1": "v31",
+      "key3": "v41"
+    },
+    "Judgement_Cut": {
+      "key1": "v31",
+      "key3": "v41"
+    },
+    "v14": {
+      "key1": "v39",
+      "key3": "v41"
+    },
+    "Volcano_hold": {
+      "key1": "v39",
+      "key3": "v41"
+    },
+    "v24": {
+      "key1": "v39",
+      "key3": "v41"
+    },
+    "Volcano_hold_Rapid": {
+      "key1": "v39",
+      "key3": "v41"
+    },
+    "v5": {
+      "key1": "v33",
+      "key3": "v41"
+    },
+    "v7": {
+      "key1_3": "v41",
+      "key1": "v31",
+      "key3": "v41"
+    },
+    "v6": {
+      "key1": "v35",
+      "key3": "v41"
+    },
+    "v8": {
+      "key1": "v39",
+      "key3": "v41",
+      "key1_3": "v41"
+    },
+    "v9": {
+      "key1": "v40",
+      "key3": "v41",
+      "key1_3": "v41"
+    },
+    "v10": {
+      "key1": "v31",
+      "key3": "v41",
+      "key1_3": "v41"
+    }
+  }
+}

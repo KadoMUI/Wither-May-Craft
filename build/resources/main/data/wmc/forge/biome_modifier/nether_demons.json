@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#minecraft:is_nether",
+  "spawners": [
+    {"type":"wmc:stygian","weight":20,"minCount":1,"maxCount":3},
+    {"type":"wmc:proto_angelo","weight":5,"minCount":1,"maxCount":1}
+  ]
+}

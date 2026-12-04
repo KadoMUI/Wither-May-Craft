@@ -1,0 +1,50 @@
+[
+  {
+    "source": "legacy-reference/solar-special/retired-LegacyACGGameTests.java.txt",
+    "sha256": "35e938c8dac95f3ed7ba67461592b03d66bae72f086709b6084984e8703abe2d"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/WMCContentPort.java",
+    "sha256": "d767f19524a2a69d431d88ba845da94d7a7e6129db5143bf2750bd7ae3341860"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/LegacyLivingAnimations.java",
+    "sha256": "2d93f832299f64dda61031c19468c72e5038ffae34b4a0e2e9ab8d79ff89447d"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/LegacyParticles.java",
+    "sha256": "134e1f092fee2b5be958df24006bab330cc16a84158d503930b5fbbc52116664"
+  },
+  {
+    "source": "legacy-reference/retired-acg/src/main/java/com/voidjam/wmc/port/epicfight/acg/LegacyACGAnimations.java",
+    "sha256": "9fedb2750d144838246e736556d055e307c4b47588b266fc9dab483c8cdc28df"
+  },
+  {
+    "source": "legacy-reference/retired-acg/src/main/java/com/voidjam/wmc/port/epicfight/acg/LegacyACGBasicAttackAnimation.java",
+    "sha256": "ed188c6987d3aff7327ade19eb55e84fd3c0df5703bd1e30fa378a4bb35e3b14"
+  },
+  {
+    "source": "legacy-reference/retired-acg/src/main/java/com/voidjam/wmc/port/epicfight/acg/LegacyACGMoveCoord.java",
+    "sha256": "be8f11de8a7c6413794474d3753783a343edfbfb97dad5d976360660de15820c"
+  },
+  {
+    "source": "legacy-reference/retired-acg/src/main/java/com/voidjam/wmc/port/epicfight/acg/LegacyACGSkill.java",
+    "sha256": "6f5d900ae4da0aca7b456457d5da9d3e0d0d2a03f3671d3a14718b216088534a"
+  },
+  {
+    "source": "legacy-reference/retired-acg/src/main/java/com/voidjam/wmc/port/epicfight/client/LegacyACGAfterImageParticle.java",
+    "sha256": "4debf17a24348868da42601dd3c9f61f347d6e6ebd24162138f69a8f68355d40"
+  },
+  {
+    "source": "legacy-reference/retired-acg/src/main/java/com/voidjam/wmc/port/epicfight/client/LegacyACGBlackKnightParticle.java",
+    "sha256": "6e7a7716cbf2e06b3a11e43e8e533c65fc7cf60e621a77122e841db81407019e"
+  },
+  {
+    "source": "legacy-reference/retired-acg/src/main/java/com/voidjam/wmc/port/epicfight/client/LegacyACGRenderTypes.java",
+    "sha256": "fc8dc2c2fd3d69d38e4919e9f660ed26d0c7a9b8479b6b3dba9f5172056489ff"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/LegacyShootingClient.java",
+    "sha256": "76d2e51f061d9160ff226db1b02d5e186cddf51c0da462f93a4c0578897cc710"
+  }
+]

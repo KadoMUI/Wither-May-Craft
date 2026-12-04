@@ -1,0 +1,1898 @@
+Compiled from "BlastSummonedSwordEntity.java"
+public class com.hm.efn.entity.effect.BlastSummonedSwordEntity extends net.minecraft.world.entity.Entity {
+  private static final net.minecraft.network.syncher.EntityDataAccessor<java.lang.Integer> OWNER_ID;
+
+  private static final net.minecraft.network.syncher.EntityDataAccessor<java.lang.Byte> CONTROLLER_STATE;
+
+  private static final net.minecraft.network.syncher.EntityDataAccessor<java.lang.Integer> TOTAL_SWORDS;
+
+  private int standbyTicks;
+
+  private int launchInterval;
+
+  private int spawnsPerTick;
+
+  private java.util.UUID ownerUUID;
+
+  private java.util.UUID targetUUID;
+
+  private final java.util.List<java.util.UUID> childSwords;
+
+  private final java.util.Queue<java.util.UUID> launchQueue;
+
+  private final java.util.Map<java.util.UUID, java.lang.Integer> swordFormationIndices;
+
+  private final java.util.Queue<com.hm.efn.entity.effect.BlastSummonedSwordEntity$PendingSpawnData> spawnQueue;
+
+  private int launchTickCounter;
+
+  private com.hm.efn.entity.effect.BlastSummonedSwordEntity$State currentState;
+
+  private boolean isRegisteredToBus;
+
+  private final java.lang.Object eventBusLock;
+
+  private final java.util.Map<java.lang.Integer, java.lang.Integer> clientSwordBinding;
+
+  public com.hm.efn.entity.effect.BlastSummonedSwordEntity(net.minecraft.world.entity.EntityType<?>, net.minecraft.world.level.Level);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokespecial #72                 // Method net/minecraft/world/entity/Entity."<init>":(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V
+       6: aload_0
+       7: bipush        10
+       9: putfield      #74                 // Field standbyTicks:I
+      12: aload_0
+      13: iconst_2
+      14: putfield      #76                 // Field launchInterval:I
+      17: aload_0
+      18: iconst_4
+      19: putfield      #78                 // Field spawnsPerTick:I
+      22: aload_0
+      23: new           #80                 // class java/util/ArrayList
+      26: dup
+      27: invokespecial #83                 // Method java/util/ArrayList."<init>":()V
+      30: putfield      #85                 // Field childSwords:Ljava/util/List;
+      33: aload_0
+      34: new           #87                 // class java/util/LinkedList
+      37: dup
+      38: invokespecial #88                 // Method java/util/LinkedList."<init>":()V
+      41: putfield      #90                 // Field launchQueue:Ljava/util/Queue;
+      44: aload_0
+      45: new           #92                 // class java/util/HashMap
+      48: dup
+      49: invokespecial #93                 // Method java/util/HashMap."<init>":()V
+      52: putfield      #95                 // Field swordFormationIndices:Ljava/util/Map;
+      55: aload_0
+      56: new           #87                 // class java/util/LinkedList
+      59: dup
+      60: invokespecial #88                 // Method java/util/LinkedList."<init>":()V
+      63: putfield      #97                 // Field spawnQueue:Ljava/util/Queue;
+      66: aload_0
+      67: iconst_0
+      68: putfield      #99                 // Field launchTickCounter:I
+      71: aload_0
+      72: getstatic     #102                // Field com/hm/efn/entity/effect/BlastSummonedSwordEntity$State.STANDBY:Lcom/hm/efn/entity/effect/BlastSummonedSwordEntity$State;
+      75: putfield      #104                // Field currentState:Lcom/hm/efn/entity/effect/BlastSummonedSwordEntity$State;
+      78: aload_0
+      79: iconst_0
+      80: putfield      #106                // Field isRegisteredToBus:Z
+      83: aload_0
+      84: new           #108                // class java/lang/Object
+      87: dup
+      88: invokespecial #109                // Method java/lang/Object."<init>":()V
+      91: putfield      #111                // Field eventBusLock:Ljava/lang/Object;
+      94: aload_0
+      95: new           #92                 // class java/util/HashMap
+      98: dup
+      99: invokespecial #93                 // Method java/util/HashMap."<init>":()V
+     102: putfield      #113                // Field clientSwordBinding:Ljava/util/Map;
+     105: aload_0
+     106: iconst_1
+     107: putfield      #116                // Field f_19811_:Z
+     110: aload_0
+     111: iconst_1
+     112: putfield      #119                // Field f_19794_:Z
+     115: return
+
+  public com.hm.efn.entity.effect.BlastSummonedSwordEntity(net.minecraft.world.level.Level, net.minecraft.world.entity.LivingEntity);
+    Code:
+       0: aload_0
+       1: getstatic     #133                // Field com/hm/efn/entity/EFNEntity.BLAST_SUMMONED_SWORD:Lnet/minecraftforge/registries/RegistryObject;
+       4: invokevirtual #139                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+       7: checkcast     #141                // class net/minecraft/world/entity/EntityType
+      10: aload_1
+      11: invokespecial #142                // Method "<init>":(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V
+      14: aload_0
+      15: aload_2
+      16: invokevirtual #146                // Method setOwner:(Lnet/minecraft/world/entity/LivingEntity;)V
+      19: aload_0
+      20: iconst_1
+      21: putfield      #119                // Field f_19794_:Z
+      24: aload_0
+      25: iconst_1
+      26: putfield      #116                // Field f_19811_:Z
+      29: aload_0
+      30: aload_2
+      31: invokevirtual #152                // Method net/minecraft/world/entity/LivingEntity.m_20185_:()D
+      34: aload_2
+      35: invokevirtual #155                // Method net/minecraft/world/entity/LivingEntity.m_20188_:()D
+      38: aload_2
+      39: invokevirtual #158                // Method net/minecraft/world/entity/LivingEntity.m_20189_:()D
+      42: invokevirtual #162                // Method m_6034_:(DDD)V
+      45: return
+
+  public static void summon(net.minecraft.world.level.Level, net.minecraft.world.entity.LivingEntity);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: bipush        8
+       4: bipush        10
+       6: iconst_2
+       7: iconst_4
+       8: invokestatic  #169                // Method summon:(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;IIII)V
+      11: return
+
+  public static void summon(net.minecraft.world.level.Level, net.minecraft.world.entity.LivingEntity, int, int, int, int);
+    Code:
+       0: aload_0
+       1: getfield      #174                // Field net/minecraft/world/level/Level.f_46443_:Z
+       4: ifeq          8
+       7: return
+       8: new           #2                  // class com/hm/efn/entity/effect/BlastSummonedSwordEntity
+      11: dup
+      12: aload_0
+      13: aload_1
+      14: invokespecial #176                // Method "<init>":(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;)V
+      17: astore        6
+      19: aload         6
+      21: iload_2
+      22: iload_3
+      23: iload         4
+      25: iload         5
+      27: invokevirtual #180                // Method setConfig:(IIII)V
+      30: aload_0
+      31: aload         6
+      33: invokevirtual #184                // Method net/minecraft/world/level/Level.m_7967_:(Lnet/minecraft/world/entity/Entity;)Z
+      36: pop
+      37: aload         6
+      39: invokevirtual #187                // Method spawnChildSwords:()V
+      42: return
+
+  public void setConfig(int, int, int, int);
+    Code:
+       0: aload_0
+       1: getfield      #193                // Field f_19804_:Lnet/minecraft/network/syncher/SynchedEntityData;
+       4: getstatic     #195                // Field TOTAL_SWORDS:Lnet/minecraft/network/syncher/EntityDataAccessor;
+       7: iload_1
+       8: invokestatic  #201                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      11: invokevirtual #207                // Method net/minecraft/network/syncher/SynchedEntityData.m_135381_:(Lnet/minecraft/network/syncher/EntityDataAccessor;Ljava/lang/Object;)V
+      14: aload_0
+      15: iload_2
+      16: putfield      #74                 // Field standbyTicks:I
+      19: aload_0
+      20: iload_3
+      21: putfield      #76                 // Field launchInterval:I
+      24: aload_0
+      25: iload         4
+      27: putfield      #78                 // Field spawnsPerTick:I
+      30: return
+
+  public int getTotalSwords();
+    Code:
+       0: aload_0
+       1: getfield      #193                // Field f_19804_:Lnet/minecraft/network/syncher/SynchedEntityData;
+       4: getstatic     #195                // Field TOTAL_SWORDS:Lnet/minecraft/network/syncher/EntityDataAccessor;
+       7: invokevirtual #213                // Method net/minecraft/network/syncher/SynchedEntityData.m_135370_:(Lnet/minecraft/network/syncher/EntityDataAccessor;)Ljava/lang/Object;
+      10: checkcast     #197                // class java/lang/Integer
+      13: invokevirtual #216                // Method java/lang/Integer.intValue:()I
+      16: ireturn
+
+  protected void m_8097_();
+    Code:
+       0: aload_0
+       1: getfield      #193                // Field f_19804_:Lnet/minecraft/network/syncher/SynchedEntityData;
+       4: getstatic     #219                // Field OWNER_ID:Lnet/minecraft/network/syncher/EntityDataAccessor;
+       7: iconst_m1
+       8: invokestatic  #201                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      11: invokevirtual #222                // Method net/minecraft/network/syncher/SynchedEntityData.m_135372_:(Lnet/minecraft/network/syncher/EntityDataAccessor;Ljava/lang/Object;)V
+      14: aload_0
+      15: getfield      #193                // Field f_19804_:Lnet/minecraft/network/syncher/SynchedEntityData;
+      18: getstatic     #224                // Field CONTROLLER_STATE:Lnet/minecraft/network/syncher/EntityDataAccessor;
+      21: getstatic     #102                // Field com/hm/efn/entity/effect/BlastSummonedSwordEntity$State.STANDBY:Lcom/hm/efn/entity/effect/BlastSummonedSwordEntity$State;
+      24: invokevirtual #227                // Method com/hm/efn/entity/effect/BlastSummonedSwordEntity$State.ordinal:()I
+      27: i2b
+      28: invokestatic  #232                // Method java/lang/Byte.valueOf:(B)Ljava/lang/Byte;
+      31: invokevirtual #222                // Method net/minecraft/network/syncher/SynchedEntityData.m_135372_:(Lnet/minecraft/network/syncher/EntityDataAccessor;Ljava/lang/Object;)V
+      34: aload_0
+      35: getfield      #193                // Field f_19804_:Lnet/minecraft/network/syncher/SynchedEntityData;
+      38: getstatic     #195                // Field TOTAL_SWORDS:Lnet/minecraft/network/syncher/EntityDataAccessor;
+      41: bipush        8
+      43: invokestatic  #201                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      46: invokevirtual #222                // Method net/minecraft/network/syncher/SynchedEntityData.m_135372_:(Lnet/minecraft/network/syncher/EntityDataAccessor;Ljava/lang/Object;)V
+      49: return
+
+  public void setOwner(net.minecraft.world.entity.LivingEntity);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #236                // Method net/minecraft/world/entity/LivingEntity.m_20148_:()Ljava/util/UUID;
+       5: putfield      #238                // Field ownerUUID:Ljava/util/UUID;
+       8: aload_0
+       9: getfield      #193                // Field f_19804_:Lnet/minecraft/network/syncher/SynchedEntityData;
+      12: getstatic     #219                // Field OWNER_ID:Lnet/minecraft/network/syncher/EntityDataAccessor;
+      15: aload_1
+      16: invokevirtual #241                // Method net/minecraft/world/entity/LivingEntity.m_19879_:()I
+      19: invokestatic  #201                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      22: invokevirtual #207                // Method net/minecraft/network/syncher/SynchedEntityData.m_135381_:(Lnet/minecraft/network/syncher/EntityDataAccessor;Ljava/lang/Object;)V
+      25: return
+
+  public net.minecraft.world.entity.LivingEntity getOwner();
+    Code:
+       0: aload_0
+       1: invokevirtual #248                // Method m_9236_:()Lnet/minecraft/world/level/Level;
+       4: getfield      #174                // Field net/minecraft/world/level/Level.f_46443_:Z
+       7: ifne          89
+      10: aload_0
+      11: getfield      #238                // Field ownerUUID:Ljava/util/UUID;
+      14: ifnull        89
+      17: aload_0
+      18: invokevirtual #248                // Method m_9236_:()Lnet/minecraft/world/level/Level;
+      21: checkcast     #250                // class net/minecraft/server/level/ServerLevel
+      24: aload_0
+      25: getfield      #238                // Field ownerUUID:Ljava/util/UUID;
+      28: invokevirtual #254                // Method net/minecraft/server/level/ServerLevel.m_8791_:(Ljava/util/UUID;)Lnet/minecraft/world/entity/Entity;
+      31: astore_1
+      32: aload_1
+      33: instanceof    #148                // class net/minecraft/world/entity/LivingEntity
+      36: ifeq          86
+      39: aload_1
+      40: checkcast     #148                // class net/minecraft/world/entity/LivingEntity
+      43: astore_2
+      44: aload_0
+      45: getfield      #193                // Field f_19804_:Lnet/minecraft/network/syncher/SynchedEntityData;
+      48: getstatic     #219                // Field OWNER_ID:Lnet/minecraft/network/syncher/EntityDataAccessor;
+      51: invokevirtual #213                // Method net/minecraft/network/syncher/SynchedEntityData.m_135370_:(Lnet/minecraft/network/syncher/EntityDataAccessor;)Ljava/lang/Object;
+      54: checkcast     #197                // class java/lang/Integer
+      57: invokevirtual #216                // Method java/lang/Integer.intValue:()I
+      60: aload_2
+      61: invokevirtual #241                // Method net/minecraft/world/entity/LivingEntity.m_19879_:()I
+      64: if_icmpeq     84
+      67: aload_0
+      68: getfield      #193                // Field f_19804_:Lnet/minecraft/network/syncher/SynchedEntityData;
+      71: getstatic     #219                // Field OWNER_ID:Lnet/minecraft/network/syncher/EntityDataAccessor;
+      74: aload_2
+      75: invokevirtual #241                // Method net/minecraft/world/entity/LivingEntity.m_19879_:()I
+      78: invokestatic  #201                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      81: invokevirtual #207                // Method net/minecraft/network/syncher/SynchedEntityData.m_135381_:(Lnet/minecraft/network/syncher/EntityDataAccessor;Ljava/lang/Object;)V
+      84: aload_2
+      85: areturn
+      86: goto          144
+      89: aload_0
+      90: invokevirtual #248                // Method m_9236_:()Lnet/minecraft/world/level/Level;
+      93: getfield      #174                // Field net/minecraft/world/level/Level.f_46443_:Z
+      96: ifeq          144
+      99: aload_0
+     100: getfield      #193                // Field f_19804_:Lnet/minecraft/network/syncher/SynchedEntityData;
+     103: getstatic     #219                // Field OWNER_ID:Lnet/minecraft/network/syncher/EntityDataAccessor;
+     106: invokevirtual #213                // Method net/minecraft/network/syncher/SynchedEntityData.m_135370_:(Lnet/minecraft/network/syncher/EntityDataAccessor;)Ljava/lang/Object;
+     109: checkcast     #197                // class java/lang/Integer
+     112: invokevirtual #216                // Method java/lang/Integer.intValue:()I
+     115: istore_1
+     116: iload_1
+     117: iconst_m1
+     118: if_icmpeq     144
+     121: aload_0
+     122: invokevirtual #248                // Method m_9236_:()Lnet/minecraft/world/level/Level;
+     125: iload_1
+     126: invokevirtual #258                // Method net/minecraft/world/level/Level.m_6815_:(I)Lnet/minecraft/world/entity/Entity;
+     129: astore_2
+     130: aload_2
+     131: instanceof    #148                // class net/minecraft/world/entity/LivingEntity
+     134: ifeq          144
+     137: aload_2
+     138: checkcast     #148                // class net/minecraft/world/entity/LivingEntity
+     141: astore_3
+     142: aload_3
+     143: areturn
+     144: aconst_null
+     145: areturn
+
+  public com.hm.efn.entity.effect.BlastSummonedSwordEntity$State getCurrentState();
+    Code:
+       0: invokestatic  #268                // Method com/hm/efn/entity/effect/BlastSummonedSwordEntity$State.values:()[Lcom/hm/efn/entity/effect/BlastSummonedSwordEntity$State;
+       3: aload_0
+       4: getfield      #193                // Field f_19804_:Lnet/minecraft/network/syncher/SynchedEntityData;
+       7: getstatic     #224                // Field CONTROLLER_STATE:Lnet/minecraft/network/syncher/EntityDataAccessor;
+      10: invokevirtual #213                // Method net/minecraft/network/syncher/SynchedEntityData.m_135370_:(Lnet/minecraft/network/syncher/EntityDataAccessor;)Ljava/lang/Object;
+      13: checkcast     #229                // class java/lang/Byte
+      16: invokevirtual #272                // Method java/lang/Byte.byteValue:()B
+      19: aaload
+      20: areturn
+
+  private void setCurrentState(com.hm.efn.entity.effect.BlastSummonedSwordEntity$State);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #104                // Field currentState:Lcom/hm/efn/entity/effect/BlastSummonedSwordEntity$State;
+       5: aload_0
+       6: getfield      #193                // Field f_19804_:Lnet/minecraft/network/syncher/SynchedEntityData;
+       9: getstatic     #224                // Field CONTROLLER_STATE:Lnet/minecraft/network/syncher/EntityDataAccessor;
+      12: aload_1
+      13: invokevirtual #227                // Method com/hm/efn/entity/effect/BlastSummonedSwordEntity$State.ordinal:()I
+      16: i2b
+      17: invokestatic  #232                // Method java/lang/Byte.valueOf:(B)Ljava/lang/Byte;
+      20: invokevirtual #207                // Method net/minecraft/network/syncher/SynchedEntityData.m_135381_:(Lnet/minecraft/network/syncher/EntityDataAccessor;Ljava/lang/Object;)V
+      23: return
+
+  public net.minecraft.world.entity.LivingEntity getTarget();
+    Code:
+       0: aload_0
+       1: getfield      #278                // Field targetUUID:Ljava/util/UUID;
+       4: ifnull        17
+       7: aload_0
+       8: invokevirtual #248                // Method m_9236_:()Lnet/minecraft/world/level/Level;
+      11: instanceof    #250                // class net/minecraft/server/level/ServerLevel
+      14: ifne          19
+      17: aconst_null
+      18: areturn
+      19: aload_0
+      20: invokevirtual #248                // Method m_9236_:()Lnet/minecraft/world/level/Level;
+      23: checkcast     #250                // class net/minecraft/server/level/ServerLevel
+      26: aload_0
+      27: getfield      #278                // Field targetUUID:Ljava/util/UUID;
+      30: invokevirtual #254                // Method net/minecraft/server/level/ServerLevel.m_8791_:(Ljava/util/UUID;)Lnet/minecraft/world/entity/Entity;
+      33: checkcast     #148                // class net/minecraft/world/entity/LivingEntity
+      36: areturn
+
+  private void spawnChildSwords();
+    Code:
+       0: aload_0
+       1: invokevirtual #280                // Method getOwner:()Lnet/minecraft/world/entity/LivingEntity;
+       4: astore_1
+       5: aload_1
+       6: ifnonnull     14
+       9: aload_0
+      10: invokevirtual #283                // Method m_146870_:()V
+      13: return
+      14: aload_0
+      15: invokevirtual #248                // Method m_9236_:()Lnet/minecraft/world/level/Level;
+      18: instanceof    #250                // class net/minecraft/server/level/ServerLevel
+      21: ifne          25
+      24: return
+      25: aload_0
+      26: invokevirtual #285                // Method getTotalSwords:()I
+      29: istore_2
+      30: iload_2
+      31: i2d
+      32: ldc2_w        #286                // double 2.0d
+      35: ddiv
+      36: invokestatic  #293                // Method java/lang/Math.ceil:(D)D
+      39: d2i
+      40: istore_3
+      41: iconst_0
+      42: istore        4
+      44: iload         4
+      46: iload_2
+      47: if_icmpge     98
+      50: iload         4
+      52: iload_3
+      53: if_icmpge     60
+      56: iconst_1
+      57: goto          61
+      60: iconst_0
+      61: istore        5
+      63: iload         4
+      65: iload_3
+      66: irem
+      67: istore        6
+      69: aload_0
+      70: getfield      #97                 // Field spawnQueue:Ljava/util/Queue;
+      73: new           #9                  // class com/hm/efn/entity/effect/BlastSummonedSwordEntity$PendingSpawnData
+      76: dup
+      77: iload         4
+      79: iload         5
+      81: iload         6
+      83: invokespecial #296                // Method com/hm/efn/entity/effect/BlastSummonedSwordEntity$PendingSpawnData."<init>":(IZI)V
+      86: invokeinterface #302,  2          // InterfaceMethod java/util/Queue.add:(Ljava/lang/Object;)Z
+      91: pop
+      92: iinc          4, 1
+      95: goto          44
+      98: return
+
+  private void processSpawnQueue();
+    Code:
+       0: aload_0
+       1: getfield      #97                 // Field spawnQueue:Ljava/util/Queue;
+       4: invokeinterface #312,  1          // InterfaceMethod java/util/Queue.isEmpty:()Z
+       9: ifeq          13
+      12: return
+      13: aload_0
+      14: invokevirtual #280                // Method getOwner:()Lnet/minecraft/world/entity/LivingEntity;
+      17: astore_1
+      18: aload_1
+      19: ifnull        42
+      22: aload_0
+      23: invokevirtual #248                // Method m_9236_:()Lnet/minecraft/world/level/Level;
+      26: astore_3
+      27: aload_3
+      28: instanceof    #250                // class net/minecraft/server/level/ServerLevel
+      31: ifeq          42
+      34: aload_3
+      35: checkcast     #250                // class net/minecraft/server/level/ServerLevel
+      38: astore_2
+      39: goto          43
+      42: return
+      43: aload_0
+      44: getfield      #78                 // Field spawnsPerTick:I
+      47: istore_3
+      48: aload_0
+      49: invokevirtual #285                // Method getTotalSwords:()I
+      52: i2d
+      53: ldc2_w        #286                // double 2.0d
+      56: ddiv
+      57: invokestatic  #293                // Method java/lang/Math.ceil:(D)D
+      60: d2i
+      61: istore        4
+      63: iload_3
+      64: ifle          289
+      67: aload_0
+      68: getfield      #97                 // Field spawnQueue:Ljava/util/Queue;
+      71: invokeinterface #312,  1          // InterfaceMethod java/util/Queue.isEmpty:()Z
+      76: ifne          289
+      79: aload_0
+      80: getfield      #97                 // Field spawnQueue:Ljava/util/Queue;
+      83: invokeinterface #315,  1          // InterfaceMethod java/util/Queue.poll:()Ljava/lang/Object;
+      88: checkcast     #9                  // class com/hm/efn/entity/effect/BlastSummonedSwordEntity$PendingSpawnData
+      91: astore        5
+      93: new           #317                // class com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity
+      96: dup
+      97: getstatic     #320                // Field com/hm/efn/entity/EFNEntity.SIN_SUMMONED_SWORD:Lnet/minecraftforge/registries/RegistryObject;
+     100: invokevirtual #139                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     103: checkcast     #141                // class net/minecraft/world/entity/EntityType
+     106: aload_1
+     107: ldc_w         #321                // float 1.35f
+     110: aload_0
+     111: invokevirtual #248                // Method m_9236_:()Lnet/minecraft/world/level/Level;
+     114: iconst_1
+     115: invokespecial #324                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity."<init>":(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/entity/LivingEntity;FLnet/minecraft/world/level/Level;Z)V
+     118: astore        6
+     120: aload_0
+     121: getfield      #95                 // Field swordFormationIndices:Ljava/util/Map;
+     124: aload         6
+     126: invokevirtual #325                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.m_20148_:()Ljava/util/UUID;
+     129: aload         5
+     131: getfield      #328                // Field com/hm/efn/entity/effect/BlastSummonedSwordEntity$PendingSpawnData.index:I
+     134: invokestatic  #201                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     137: invokeinterface #332,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     142: pop
+     143: aload_0
+     144: aload_1
+     145: aload         5
+     147: getfield      #334                // Field com/hm/efn/entity/effect/BlastSummonedSwordEntity$PendingSpawnData.isLeft:Z
+     150: aload         5
+     152: getfield      #336                // Field com/hm/efn/entity/effect/BlastSummonedSwordEntity$PendingSpawnData.verticalIndex:I
+     155: iload         4
+     157: aload_1
+     158: invokevirtual #340                // Method net/minecraft/world/entity/LivingEntity.m_20182_:()Lnet/minecraft/world/phys/Vec3;
+     161: aload_1
+     162: invokevirtual #344                // Method net/minecraft/world/entity/LivingEntity.m_6080_:()F
+     165: aload_1
+     166: invokevirtual #347                // Method net/minecraft/world/entity/LivingEntity.m_146909_:()F
+     169: invokevirtual #351                // Method calculateStandbyPosition:(Lnet/minecraft/world/entity/LivingEntity;ZIILnet/minecraft/world/phys/Vec3;FF)Lnet/minecraft/world/phys/Vec3;
+     172: astore        7
+     174: aload         6
+     176: aload         7
+     178: invokevirtual #355                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.m_146884_:(Lnet/minecraft/world/phys/Vec3;)V
+     181: aload         6
+     183: aload_1
+     184: invokevirtual #344                // Method net/minecraft/world/entity/LivingEntity.m_6080_:()F
+     187: invokevirtual #359                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.m_146922_:(F)V
+     190: aload         6
+     192: aload_1
+     193: invokevirtual #347                // Method net/minecraft/world/entity/LivingEntity.m_146909_:()F
+     196: invokevirtual #362                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.m_146926_:(F)V
+     199: aload         6
+     201: iconst_1
+     202: invokevirtual #366                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.setBlast:(Z)V
+     205: aload         6
+     207: iconst_4
+     208: invokevirtual #370                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.setShootSpeed:(I)V
+     211: aload_2
+     212: getstatic     #376                // Field net/minecraft/core/particles/ParticleTypes.f_235898_:Lnet/minecraft/core/particles/SimpleParticleType;
+     215: aload         7
+     217: getfield      #382                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+     220: aload         7
+     222: getfield      #385                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+     225: aload         7
+     227: getfield      #388                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+     230: iconst_5
+     231: ldc2_w        #389                // double 0.1d
+     234: ldc2_w        #389                // double 0.1d
+     237: ldc2_w        #389                // double 0.1d
+     240: ldc2_w        #391                // double 0.02d
+     243: invokevirtual #396                // Method net/minecraft/server/level/ServerLevel.m_8767_:(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I
+     246: pop
+     247: aload_1
+     248: getstatic     #402                // Field net/minecraft/sounds/SoundEvents.f_11852_:Lnet/minecraft/sounds/SoundEvent;
+     251: ldc_w         #403                // float 0.5f
+     254: fconst_1
+     255: invokevirtual #407                // Method net/minecraft/world/entity/LivingEntity.m_5496_:(Lnet/minecraft/sounds/SoundEvent;FF)V
+     258: aload_0
+     259: invokevirtual #248                // Method m_9236_:()Lnet/minecraft/world/level/Level;
+     262: aload         6
+     264: invokevirtual #184                // Method net/minecraft/world/level/Level.m_7967_:(Lnet/minecraft/world/entity/Entity;)Z
+     267: pop
+     268: aload_0
+     269: getfield      #85                 // Field childSwords:Ljava/util/List;
+     272: aload         6
+     274: invokevirtual #325                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.m_20148_:()Ljava/util/UUID;
+     277: invokeinterface #410,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     282: pop
+     283: iinc          3, -1
+     286: goto          63
+     289: return
+
+  public void m_8119_();
+    Code:
+       0: aload_0
+       1: invokespecial #422                // Method net/minecraft/world/entity/Entity.m_8119_:()V
+       4: aload_0
+       5: invokevirtual #280                // Method getOwner:()Lnet/minecraft/world/entity/LivingEntity;
+       8: astore_1
+       9: aload_1
+      10: ifnonnull     14
+      13: return
+      14: aload_0
+      15: aload_1
+      16: invokevirtual #425                // Method net/minecraft/world/entity/LivingEntity.m_146892_:()Lnet/minecraft/world/phys/Vec3;
+      19: invokevirtual #426                // Method m_146884_:(Lnet/minecraft/world/phys/Vec3;)V
+      22: aload_0
+      23: invokevirtual #248                // Method m_9236_:()Lnet/minecraft/world/level/Level;
+      26: getfield      #174                // Field net/minecraft/world/level/Level.f_46443_:Z
+      29: ifeq          78
+      32: aload_0
+      33: getfield      #111                // Field eventBusLock:Ljava/lang/Object;
+      36: dup
+      37: astore_2
+      38: monitorenter
+      39: aload_0
+      40: getfield      #106                // Field isRegisteredToBus:Z
+      43: ifne          67
+      46: aload_0
+      47: invokevirtual #429                // Method m_213877_:()Z
+      50: ifne          67
+      53: getstatic     #435                // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/eventbus/api/IEventBus;
+      56: aload_0
+      57: invokeinterface #441,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.register:(Ljava/lang/Object;)V
+      62: aload_0
+      63: iconst_1
+      64: putfield      #106                // Field isRegisteredToBus:Z
+      67: aload_2
+      68: monitorexit
+      69: goto          77
+      72: astore_3
+      73: aload_2
+      74: monitorexit
+      75: aload_3
+      76: athrow
+      77: return
+      78: aload_1
+      79: invokevirtual #446                // Method net/minecraft/world/entity/LivingEntity.m_21224_:()Z
+      82: ifeq          90
+      85: aload_0
+      86: invokevirtual #449                // Method cleanup:()V
+      89: return
+      90: aload_0
+      91: invokevirtual #452                // Method findSharedTarget:()V
+      94: getstatic     #456                // Field com/hm/efn/entity/effect/BlastSummonedSwordEntity$1.$SwitchMap$com$hm$efn$entity$effect$BlastSummonedSwordEntity$State:[I
+      97: aload_0
+      98: invokevirtual #458                // Method getCurrentState:()Lcom/hm/efn/entity/effect/BlastSummonedSwordEntity$State;
+     101: invokevirtual #227                // Method com/hm/efn/entity/effect/BlastSummonedSwordEntity$State.ordinal:()I
+     104: iaload
+     105: tableswitch   { // 1 to 3
+                     1: 132
+                     2: 139
+                     3: 146
+               default: 146
+          }
+     132: aload_0
+     133: invokevirtual #461                // Method tickStandby:()V
+     136: goto          146
+     139: aload_0
+     140: invokevirtual #464                // Method tickLaunching:()V
+     143: goto          146
+     146: return
+    Exception table:
+       from    to  target type
+          39    69    72   any
+          72    75    72   any
+
+  public void onClientTick(net.minecraftforge.event.TickEvent$ClientTickEvent);
+    Code:
+       0: aload_1
+       1: getfield      #471                // Field net/minecraftforge/event/TickEvent$ClientTickEvent.phase:Lnet/minecraftforge/event/TickEvent$Phase;
+       4: getstatic     #474                // Field net/minecraftforge/event/TickEvent$Phase.END:Lnet/minecraftforge/event/TickEvent$Phase;
+       7: if_acmpeq     11
+      10: return
+      11: aload_0
+      12: invokevirtual #429                // Method m_213877_:()Z
+      15: ifne          28
+      18: aload_0
+      19: invokevirtual #248                // Method m_9236_:()Lnet/minecraft/world/level/Level;
+      22: getfield      #174                // Field net/minecraft/world/level/Level.f_46443_:Z
+      25: ifne          67
+      28: aload_0
+      29: getfield      #111                // Field eventBusLock:Ljava/lang/Object;
+      32: dup
+      33: astore_2
+      34: monitorenter
+      35: aload_0
+      36: getfield      #106                // Field isRegisteredToBus:Z
+      39: ifeq          56
+      42: getstatic     #435                // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/eventbus/api/IEventBus;
+      45: aload_0
+      46: invokeinterface #477,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.unregister:(Ljava/lang/Object;)V
+      51: aload_0
+      52: iconst_0
+      53: putfield      #106                // Field isRegisteredToBus:Z
+      56: aload_2
+      57: monitorexit
+      58: goto          66
+      61: astore_3
+      62: aload_2
+      63: monitorexit
+      64: aload_3
+      65: athrow
+      66: return
+      67: aload_0
+      68: invokevirtual #280                // Method getOwner:()Lnet/minecraft/world/entity/LivingEntity;
+      71: astore_2
+      72: aload_2
+      73: ifnonnull     77
+      76: return
+      77: aconst_null
+      78: astore_3
+      79: aload_2
+      80: ldc_w         #479                // class yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch
+      83: invokestatic  #485                // Method yesman/epicfight/world/capabilities/EpicFightCapabilities.getEntityPatch:(Lnet/minecraft/world/entity/Entity;Ljava/lang/Class;)Lyesman/epicfight/world/capabilities/entitypatch/EntityPatch;
+      86: checkcast     #479                // class yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch
+      89: astore        4
+      91: aload         4
+      93: ifnull        102
+      96: aload         4
+      98: invokevirtual #487                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getTarget:()Lnet/minecraft/world/entity/LivingEntity;
+     101: astore_3
+     102: aload_0
+     103: invokevirtual #248                // Method m_9236_:()Lnet/minecraft/world/level/Level;
+     106: ldc_w         #317                // class com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity
+     109: aload_2
+     110: invokevirtual #491                // Method net/minecraft/world/entity/LivingEntity.m_20191_:()Lnet/minecraft/world/phys/AABB;
+     113: ldc2_w        #492                // double 10.0d
+     116: invokevirtual #499                // Method net/minecraft/world/phys/AABB.m_82400_:(D)Lnet/minecraft/world/phys/AABB;
+     119: aload_2
+     120: invokedynamic #518,  0            // InvokeDynamic #0:test:(Lnet/minecraft/world/entity/LivingEntity;)Ljava/util/function/Predicate;
+     125: invokevirtual #522                // Method net/minecraft/world/level/Level.m_6443_:(Ljava/lang/Class;Lnet/minecraft/world/phys/AABB;Ljava/util/function/Predicate;)Ljava/util/List;
+     128: astore        5
+     130: aload_0
+     131: getfield      #113                // Field clientSwordBinding:Ljava/util/Map;
+     134: invokeinterface #526,  1          // InterfaceMethod java/util/Map.entrySet:()Ljava/util/Set;
+     139: aload_0
+     140: invokedynamic #535,  0            // InvokeDynamic #1:test:(Lcom/hm/efn/entity/effect/BlastSummonedSwordEntity;)Ljava/util/function/Predicate;
+     145: invokeinterface #541,  2          // InterfaceMethod java/util/Set.removeIf:(Ljava/util/function/Predicate;)Z
+     150: pop
+     151: aload_0
+     152: invokevirtual #285                // Method getTotalSwords:()I
+     155: istore        6
+     157: iload         6
+     159: i2d
+     160: ldc2_w        #286                // double 2.0d
+     163: ddiv
+     164: invokestatic  #293                // Method java/lang/Math.ceil:(D)D
+     167: d2i
+     168: istore        7
+     170: aload         5
+     172: invokeinterface #545,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     177: astore        8
+     179: aload         8
+     181: invokeinterface #550,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     186: ifeq          283
+     189: aload         8
+     191: invokeinterface #553,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     196: checkcast     #317                // class com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity
+     199: astore        9
+     201: aload_0
+     202: getfield      #113                // Field clientSwordBinding:Ljava/util/Map;
+     205: aload         9
+     207: invokevirtual #554                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.m_19879_:()I
+     210: invokestatic  #201                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     213: invokeinterface #557,  2          // InterfaceMethod java/util/Map.containsValue:(Ljava/lang/Object;)Z
+     218: ifne          280
+     221: iconst_0
+     222: istore        10
+     224: iload         10
+     226: iload         6
+     228: if_icmpge     280
+     231: aload_0
+     232: getfield      #113                // Field clientSwordBinding:Ljava/util/Map;
+     235: iload         10
+     237: invokestatic  #201                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     240: invokeinterface #560,  2          // InterfaceMethod java/util/Map.containsKey:(Ljava/lang/Object;)Z
+     245: ifne          274
+     248: aload_0
+     249: getfield      #113                // Field clientSwordBinding:Ljava/util/Map;
+     252: iload         10
+     254: invokestatic  #201                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     257: aload         9
+     259: invokevirtual #554                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.m_19879_:()I
+     262: invokestatic  #201                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     265: invokeinterface #332,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     270: pop
+     271: goto          280
+     274: iinc          10, 1
+     277: goto          224
+     280: goto          179
+     283: aload_0
+     284: getfield      #113                // Field clientSwordBinding:Ljava/util/Map;
+     287: invokeinterface #526,  1          // InterfaceMethod java/util/Map.entrySet:()Ljava/util/Set;
+     292: invokeinterface #561,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+     297: astore        8
+     299: aload         8
+     301: invokeinterface #550,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     306: ifeq          768
+     309: aload         8
+     311: invokeinterface #553,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     316: checkcast     #23                 // class java/util/Map$Entry
+     319: astore        9
+     321: aload         9
+     323: invokeinterface #564,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+     328: checkcast     #197                // class java/lang/Integer
+     331: invokevirtual #216                // Method java/lang/Integer.intValue:()I
+     334: istore        10
+     336: aload_0
+     337: invokevirtual #248                // Method m_9236_:()Lnet/minecraft/world/level/Level;
+     340: aload         9
+     342: invokeinterface #567,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+     347: checkcast     #197                // class java/lang/Integer
+     350: invokevirtual #216                // Method java/lang/Integer.intValue:()I
+     353: invokevirtual #258                // Method net/minecraft/world/level/Level.m_6815_:(I)Lnet/minecraft/world/entity/Entity;
+     356: astore        11
+     358: aload         11
+     360: instanceof    #317                // class com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity
+     363: ifeq          765
+     366: aload         11
+     368: checkcast     #317                // class com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity
+     371: astore        12
+     373: iload         10
+     375: iload         7
+     377: if_icmpge     384
+     380: iconst_1
+     381: goto          385
+     384: iconst_0
+     385: istore        13
+     387: iload         10
+     389: iload         7
+     391: irem
+     392: istore        14
+     394: aload_0
+     395: aload_2
+     396: iload         13
+     398: iload         14
+     400: iload         7
+     402: aload_2
+     403: invokevirtual #340                // Method net/minecraft/world/entity/LivingEntity.m_20182_:()Lnet/minecraft/world/phys/Vec3;
+     406: aload_2
+     407: invokevirtual #344                // Method net/minecraft/world/entity/LivingEntity.m_6080_:()F
+     410: aload_2
+     411: invokevirtual #347                // Method net/minecraft/world/entity/LivingEntity.m_146909_:()F
+     414: invokevirtual #351                // Method calculateStandbyPosition:(Lnet/minecraft/world/entity/LivingEntity;ZIILnet/minecraft/world/phys/Vec3;FF)Lnet/minecraft/world/phys/Vec3;
+     417: astore        15
+     419: aload_0
+     420: aload_2
+     421: iload         13
+     423: iload         14
+     425: iload         7
+     427: new           #378                // class net/minecraft/world/phys/Vec3
+     430: dup
+     431: aload_2
+     432: getfield      #570                // Field net/minecraft/world/entity/LivingEntity.f_19854_:D
+     435: aload_2
+     436: getfield      #573                // Field net/minecraft/world/entity/LivingEntity.f_19855_:D
+     439: aload_2
+     440: getfield      #576                // Field net/minecraft/world/entity/LivingEntity.f_19856_:D
+     443: invokespecial #578                // Method net/minecraft/world/phys/Vec3."<init>":(DDD)V
+     446: aload_2
+     447: getfield      #582                // Field net/minecraft/world/entity/LivingEntity.f_20886_:F
+     450: aload_2
+     451: getfield      #585                // Field net/minecraft/world/entity/LivingEntity.f_19860_:F
+     454: invokevirtual #351                // Method calculateStandbyPosition:(Lnet/minecraft/world/entity/LivingEntity;ZIILnet/minecraft/world/phys/Vec3;FF)Lnet/minecraft/world/phys/Vec3;
+     457: astore        16
+     459: aload         12
+     461: aload         15
+     463: getfield      #382                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+     466: aload         15
+     468: getfield      #385                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+     471: aload         15
+     473: getfield      #388                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+     476: invokevirtual #588                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.m_20343_:(DDD)V
+     479: aload         12
+     481: aload         16
+     483: getfield      #382                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+     486: putfield      #589                // Field com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.f_19854_:D
+     489: aload         12
+     491: aload         16
+     493: getfield      #385                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+     496: putfield      #590                // Field com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.f_19855_:D
+     499: aload         12
+     501: aload         16
+     503: getfield      #388                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+     506: putfield      #591                // Field com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.f_19856_:D
+     509: aload_3
+     510: ifnull        699
+     513: aload_3
+     514: invokevirtual #594                // Method net/minecraft/world/entity/LivingEntity.m_6084_:()Z
+     517: ifeq          699
+     520: new           #378                // class net/minecraft/world/phys/Vec3
+     523: dup
+     524: aload_3
+     525: invokevirtual #152                // Method net/minecraft/world/entity/LivingEntity.m_20185_:()D
+     528: aload_3
+     529: invokevirtual #597                // Method net/minecraft/world/entity/LivingEntity.m_20186_:()D
+     532: aload_3
+     533: invokevirtual #600                // Method net/minecraft/world/entity/LivingEntity.m_20206_:()F
+     536: f2d
+     537: ldc2_w        #601                // double 0.7d
+     540: dmul
+     541: dadd
+     542: aload_3
+     543: invokevirtual #158                // Method net/minecraft/world/entity/LivingEntity.m_20189_:()D
+     546: invokespecial #578                // Method net/minecraft/world/phys/Vec3."<init>":(DDD)V
+     549: astore        21
+     551: aload         21
+     553: aload         15
+     555: invokevirtual #606                // Method net/minecraft/world/phys/Vec3.m_82546_:(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+     558: invokevirtual #609                // Method net/minecraft/world/phys/Vec3.m_82541_:()Lnet/minecraft/world/phys/Vec3;
+     561: astore        22
+     563: aload         22
+     565: getfield      #388                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+     568: aload         22
+     570: getfield      #382                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+     573: invokestatic  #615                // Method net/minecraft/util/Mth.m_14136_:(DD)D
+     576: ldc2_w        #616                // double 57.29577951308232d
+     579: dmul
+     580: d2f
+     581: ldc_w         #618                // float 90.0f
+     584: fsub
+     585: fstore        17
+     587: aload         22
+     589: getfield      #385                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+     592: aload         22
+     594: invokevirtual #621                // Method net/minecraft/world/phys/Vec3.m_165924_:()D
+     597: invokestatic  #615                // Method net/minecraft/util/Mth.m_14136_:(DD)D
+     600: ldc2_w        #616                // double 57.29577951308232d
+     603: dmul
+     604: dneg
+     605: d2f
+     606: fstore        18
+     608: new           #378                // class net/minecraft/world/phys/Vec3
+     611: dup
+     612: aload_3
+     613: getfield      #570                // Field net/minecraft/world/entity/LivingEntity.f_19854_:D
+     616: aload_3
+     617: getfield      #573                // Field net/minecraft/world/entity/LivingEntity.f_19855_:D
+     620: aload_3
+     621: invokevirtual #600                // Method net/minecraft/world/entity/LivingEntity.m_20206_:()F
+     624: f2d
+     625: ldc2_w        #601                // double 0.7d
+     628: dmul
+     629: dadd
+     630: aload_3
+     631: getfield      #576                // Field net/minecraft/world/entity/LivingEntity.f_19856_:D
+     634: invokespecial #578                // Method net/minecraft/world/phys/Vec3."<init>":(DDD)V
+     637: astore        23
+     639: aload         23
+     641: aload         16
+     643: invokevirtual #606                // Method net/minecraft/world/phys/Vec3.m_82546_:(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+     646: invokevirtual #609                // Method net/minecraft/world/phys/Vec3.m_82541_:()Lnet/minecraft/world/phys/Vec3;
+     649: astore        24
+     651: aload         24
+     653: getfield      #388                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+     656: aload         24
+     658: getfield      #382                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+     661: invokestatic  #615                // Method net/minecraft/util/Mth.m_14136_:(DD)D
+     664: ldc2_w        #616                // double 57.29577951308232d
+     667: dmul
+     668: d2f
+     669: ldc_w         #618                // float 90.0f
+     672: fsub
+     673: fstore        19
+     675: aload         24
+     677: getfield      #385                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+     680: aload         24
+     682: invokevirtual #621                // Method net/minecraft/world/phys/Vec3.m_165924_:()D
+     685: invokestatic  #615                // Method net/minecraft/util/Mth.m_14136_:(DD)D
+     688: ldc2_w        #616                // double 57.29577951308232d
+     691: dmul
+     692: dneg
+     693: d2f
+     694: fstore        20
+     696: goto          723
+     699: aload_2
+     700: invokevirtual #344                // Method net/minecraft/world/entity/LivingEntity.m_6080_:()F
+     703: fstore        17
+     705: aload_2
+     706: invokevirtual #347                // Method net/minecraft/world/entity/LivingEntity.m_146909_:()F
+     709: fstore        18
+     711: aload_2
+     712: getfield      #582                // Field net/minecraft/world/entity/LivingEntity.f_20886_:F
+     715: fstore        19
+     717: aload_2
+     718: getfield      #585                // Field net/minecraft/world/entity/LivingEntity.f_19860_:F
+     721: fstore        20
+     723: aload         12
+     725: fload         17
+     727: invokevirtual #359                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.m_146922_:(F)V
+     730: aload         12
+     732: fload         18
+     734: invokevirtual #362                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.m_146926_:(F)V
+     737: aload         12
+     739: fload         19
+     741: putfield      #624                // Field com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.f_19859_:F
+     744: aload         12
+     746: fload         20
+     748: putfield      #625                // Field com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.f_19860_:F
+     751: aload         12
+     753: fload         17
+     755: invokevirtual #628                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.m_5618_:(F)V
+     758: aload         12
+     760: fload         17
+     762: invokevirtual #631                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.m_5616_:(F)V
+     765: goto          299
+     768: return
+    Exception table:
+       from    to  target type
+          35    58    61   any
+          61    64    61   any
+
+  public void m_142687_(net.minecraft.world.entity.Entity$RemovalReason);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #657                // Method net/minecraft/world/entity/Entity.m_142687_:(Lnet/minecraft/world/entity/Entity$RemovalReason;)V
+       5: aload_0
+       6: getfield      #111                // Field eventBusLock:Ljava/lang/Object;
+       9: dup
+      10: astore_2
+      11: monitorenter
+      12: aload_0
+      13: invokevirtual #248                // Method m_9236_:()Lnet/minecraft/world/level/Level;
+      16: getfield      #174                // Field net/minecraft/world/level/Level.f_46443_:Z
+      19: ifeq          43
+      22: aload_0
+      23: getfield      #106                // Field isRegisteredToBus:Z
+      26: ifeq          43
+      29: getstatic     #435                // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/eventbus/api/IEventBus;
+      32: aload_0
+      33: invokeinterface #477,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.unregister:(Ljava/lang/Object;)V
+      38: aload_0
+      39: iconst_0
+      40: putfield      #106                // Field isRegisteredToBus:Z
+      43: aload_2
+      44: monitorexit
+      45: goto          53
+      48: astore_3
+      49: aload_2
+      50: monitorexit
+      51: aload_3
+      52: athrow
+      53: return
+    Exception table:
+       from    to  target type
+          12    45    48   any
+          48    51    48   any
+
+  private void tickStandby();
+    Code:
+       0: aload_0
+       1: invokevirtual #661                // Method processSpawnQueue:()V
+       4: aload_0
+       5: invokevirtual #664                // Method updateAllChildSwordsPosition:()V
+       8: aload_0
+       9: getfield      #97                 // Field spawnQueue:Ljava/util/Queue;
+      12: invokeinterface #312,  1          // InterfaceMethod java/util/Queue.isEmpty:()Z
+      17: ifeq          35
+      20: aload_0
+      21: getfield      #667                // Field f_19797_:I
+      24: aload_0
+      25: getfield      #74                 // Field standbyTicks:I
+      28: if_icmplt     35
+      31: aload_0
+      32: invokevirtual #670                // Method prepareToLaunch:()V
+      35: return
+
+  private void tickLaunching();
+    Code:
+       0: aload_0
+       1: invokevirtual #664                // Method updateAllChildSwordsPosition:()V
+       4: aload_0
+       5: dup
+       6: getfield      #99                 // Field launchTickCounter:I
+       9: iconst_1
+      10: iadd
+      11: putfield      #99                 // Field launchTickCounter:I
+      14: aload_0
+      15: getfield      #99                 // Field launchTickCounter:I
+      18: aload_0
+      19: getfield      #76                 // Field launchInterval:I
+      22: if_icmplt     34
+      25: aload_0
+      26: iconst_0
+      27: putfield      #99                 // Field launchTickCounter:I
+      30: aload_0
+      31: invokevirtual #673                // Method launchNextSword:()V
+      34: aload_0
+      35: getfield      #90                 // Field launchQueue:Ljava/util/Queue;
+      38: invokeinterface #312,  1          // InterfaceMethod java/util/Queue.isEmpty:()Z
+      43: ifeq          69
+      46: aload_0
+      47: getfield      #85                 // Field childSwords:Ljava/util/List;
+      50: invokeinterface #674,  1          // InterfaceMethod java/util/List.isEmpty:()Z
+      55: ifeq          69
+      58: aload_0
+      59: getstatic     #677                // Field com/hm/efn/entity/effect/BlastSummonedSwordEntity$State.FINISHED:Lcom/hm/efn/entity/effect/BlastSummonedSwordEntity$State;
+      62: invokevirtual #679                // Method setCurrentState:(Lcom/hm/efn/entity/effect/BlastSummonedSwordEntity$State;)V
+      65: aload_0
+      66: invokevirtual #283                // Method m_146870_:()V
+      69: return
+
+  private void findSharedTarget();
+    Code:
+       0: aload_0
+       1: invokevirtual #280                // Method getOwner:()Lnet/minecraft/world/entity/LivingEntity;
+       4: astore_1
+       5: aload_1
+       6: ifnonnull     10
+       9: return
+      10: aload_1
+      11: ldc_w         #479                // class yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch
+      14: invokestatic  #485                // Method yesman/epicfight/world/capabilities/EpicFightCapabilities.getEntityPatch:(Lnet/minecraft/world/entity/Entity;Ljava/lang/Class;)Lyesman/epicfight/world/capabilities/entitypatch/EntityPatch;
+      17: checkcast     #479                // class yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch
+      20: astore_2
+      21: aload_2
+      22: ifnull        60
+      25: aload_2
+      26: invokevirtual #487                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getTarget:()Lnet/minecraft/world/entity/LivingEntity;
+      29: astore_3
+      30: aload_3
+      31: ifnull        52
+      34: aload_3
+      35: invokevirtual #594                // Method net/minecraft/world/entity/LivingEntity.m_6084_:()Z
+      38: ifeq          52
+      41: aload_0
+      42: aload_3
+      43: invokevirtual #236                // Method net/minecraft/world/entity/LivingEntity.m_20148_:()Ljava/util/UUID;
+      46: putfield      #278                // Field targetUUID:Ljava/util/UUID;
+      49: goto          57
+      52: aload_0
+      53: aconst_null
+      54: putfield      #278                // Field targetUUID:Ljava/util/UUID;
+      57: goto          65
+      60: aload_0
+      61: aconst_null
+      62: putfield      #278                // Field targetUUID:Ljava/util/UUID;
+      65: return
+
+  private void prepareToLaunch();
+    Code:
+       0: new           #80                 // class java/util/ArrayList
+       3: dup
+       4: aload_0
+       5: getfield      #85                 // Field childSwords:Ljava/util/List;
+       8: invokespecial #682                // Method java/util/ArrayList."<init>":(Ljava/util/Collection;)V
+      11: astore_1
+      12: aload_1
+      13: invokestatic  #688                // Method java/util/Collections.shuffle:(Ljava/util/List;)V
+      16: aload_0
+      17: getfield      #90                 // Field launchQueue:Ljava/util/Queue;
+      20: aload_1
+      21: invokeinterface #692,  2          // InterfaceMethod java/util/Queue.addAll:(Ljava/util/Collection;)Z
+      26: pop
+      27: aload_0
+      28: getstatic     #695                // Field com/hm/efn/entity/effect/BlastSummonedSwordEntity$State.LAUNCHING:Lcom/hm/efn/entity/effect/BlastSummonedSwordEntity$State;
+      31: invokevirtual #679                // Method setCurrentState:(Lcom/hm/efn/entity/effect/BlastSummonedSwordEntity$State;)V
+      34: return
+
+  private void launchNextSword();
+    Code:
+       0: aload_0
+       1: getfield      #90                 // Field launchQueue:Ljava/util/Queue;
+       4: invokeinterface #312,  1          // InterfaceMethod java/util/Queue.isEmpty:()Z
+       9: ifeq          13
+      12: return
+      13: aload_0
+      14: getfield      #90                 // Field launchQueue:Ljava/util/Queue;
+      17: invokeinterface #315,  1          // InterfaceMethod java/util/Queue.poll:()Ljava/lang/Object;
+      22: checkcast     #698                // class java/util/UUID
+      25: astore_1
+      26: aload_1
+      27: ifnonnull     31
+      30: return
+      31: aload_0
+      32: invokevirtual #248                // Method m_9236_:()Lnet/minecraft/world/level/Level;
+      35: checkcast     #250                // class net/minecraft/server/level/ServerLevel
+      38: aload_1
+      39: invokevirtual #254                // Method net/minecraft/server/level/ServerLevel.m_8791_:(Ljava/util/UUID;)Lnet/minecraft/world/entity/Entity;
+      42: astore_2
+      43: aload_2
+      44: instanceof    #317                // class com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity
+      47: ifeq          154
+      50: aload_2
+      51: checkcast     #317                // class com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity
+      54: astore_3
+      55: aload_0
+      56: getfield      #85                 // Field childSwords:Ljava/util/List;
+      59: aload_1
+      60: invokeinterface #701,  2          // InterfaceMethod java/util/List.remove:(Ljava/lang/Object;)Z
+      65: pop
+      66: aload_0
+      67: invokevirtual #702                // Method getTarget:()Lnet/minecraft/world/entity/LivingEntity;
+      70: astore        4
+      72: aload         4
+      74: ifnull        94
+      77: aload         4
+      79: invokevirtual #594                // Method net/minecraft/world/entity/LivingEntity.m_6084_:()Z
+      82: ifeq          94
+      85: aload_3
+      86: aload         4
+      88: invokevirtual #706                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.aimAtEntity:(Lnet/minecraft/world/entity/Entity;)V
+      91: goto          137
+      94: aload_0
+      95: invokevirtual #280                // Method getOwner:()Lnet/minecraft/world/entity/LivingEntity;
+      98: astore        5
+     100: aload         5
+     102: ifnull        137
+     105: aload         5
+     107: invokevirtual #344                // Method net/minecraft/world/entity/LivingEntity.m_6080_:()F
+     110: fstore        6
+     112: aload         5
+     114: invokevirtual #347                // Method net/minecraft/world/entity/LivingEntity.m_146909_:()F
+     117: fstore        7
+     119: aload_3
+     120: fload         6
+     122: invokevirtual #359                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.m_146922_:(F)V
+     125: aload_3
+     126: fload         7
+     128: invokevirtual #362                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.m_146926_:(F)V
+     131: aload_3
+     132: fload         7
+     134: invokevirtual #709                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.setSyncXRot:(F)V
+     137: aload_3
+     138: aload         4
+     140: invokevirtual #712                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.launch:(Lnet/minecraft/world/entity/LivingEntity;)V
+     143: aload_3
+     144: getstatic     #715                // Field net/minecraft/sounds/SoundEvents.f_11874_:Lnet/minecraft/sounds/SoundEvent;
+     147: ldc_w         #716                // float 0.8f
+     150: fconst_1
+     151: invokevirtual #717                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.m_5496_:(Lnet/minecraft/sounds/SoundEvent;FF)V
+     154: return
+
+  private net.minecraft.world.phys.Vec3 calculateStandbyPosition(net.minecraft.world.entity.LivingEntity, boolean, int, int, net.minecraft.world.phys.Vec3, float, float);
+    Code:
+       0: iload_2
+       1: ifeq          10
+       4: ldc2_w        #721                // double -0.95d
+       7: goto          13
+      10: ldc2_w        #723                // double 0.95d
+      13: dstore        8
+      15: iload         4
+      17: iconst_1
+      18: isub
+      19: i2d
+      20: ldc2_w        #286                // double 2.0d
+      23: ddiv
+      24: dstore        10
+      26: iload_3
+      27: i2d
+      28: dload         10
+      30: dsub
+      31: ldc2_w        #725                // double 0.35d
+      34: dmul
+      35: dstore        12
+      37: dload         10
+      39: iload_3
+      40: i2d
+      41: dsub
+      42: ldc2_w        #727                // double 0.2d
+      45: dmul
+      46: dstore        14
+      48: fload         6
+      50: ldc_w         #729                // float 0.017453292f
+      53: fmul
+      54: fstore        16
+      56: new           #378                // class net/minecraft/world/phys/Vec3
+      59: dup
+      60: fload         16
+      62: f2d
+      63: invokestatic  #732                // Method java/lang/Math.cos:(D)D
+      66: dneg
+      67: dconst_0
+      68: fload         16
+      70: f2d
+      71: invokestatic  #735                // Method java/lang/Math.sin:(D)D
+      74: dneg
+      75: invokespecial #578                // Method net/minecraft/world/phys/Vec3."<init>":(DDD)V
+      78: astore        17
+      80: fload         7
+      82: ldc_w         #729                // float 0.017453292f
+      85: fmul
+      86: fstore        18
+      88: fload         16
+      90: f2d
+      91: invokestatic  #735                // Method java/lang/Math.sin:(D)D
+      94: dneg
+      95: fload         18
+      97: f2d
+      98: invokestatic  #732                // Method java/lang/Math.cos:(D)D
+     101: dmul
+     102: d2f
+     103: fstore        19
+     105: fload         18
+     107: f2d
+     108: invokestatic  #735                // Method java/lang/Math.sin:(D)D
+     111: dneg
+     112: d2f
+     113: fstore        20
+     115: fload         16
+     117: f2d
+     118: invokestatic  #732                // Method java/lang/Math.cos:(D)D
+     121: fload         18
+     123: f2d
+     124: invokestatic  #732                // Method java/lang/Math.cos:(D)D
+     127: dmul
+     128: d2f
+     129: fstore        21
+     131: new           #378                // class net/minecraft/world/phys/Vec3
+     134: dup
+     135: fload         19
+     137: f2d
+     138: fload         20
+     140: f2d
+     141: fload         21
+     143: f2d
+     144: invokespecial #578                // Method net/minecraft/world/phys/Vec3."<init>":(DDD)V
+     147: astore        22
+     149: aload         5
+     151: aload         17
+     153: dload         8
+     155: invokevirtual #739                // Method net/minecraft/world/phys/Vec3.m_82490_:(D)Lnet/minecraft/world/phys/Vec3;
+     158: invokevirtual #742                // Method net/minecraft/world/phys/Vec3.m_82549_:(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+     161: dconst_0
+     162: aload_1
+     163: invokevirtual #745                // Method net/minecraft/world/entity/LivingEntity.m_20192_:()F
+     166: f2d
+     167: dload         12
+     169: dadd
+     170: ldc2_w        #746                // double 0.4d
+     173: dsub
+     174: dconst_0
+     175: invokevirtual #751                // Method net/minecraft/world/phys/Vec3.m_82520_:(DDD)Lnet/minecraft/world/phys/Vec3;
+     178: aload         22
+     180: dload         14
+     182: invokevirtual #739                // Method net/minecraft/world/phys/Vec3.m_82490_:(D)Lnet/minecraft/world/phys/Vec3;
+     185: invokevirtual #742                // Method net/minecraft/world/phys/Vec3.m_82549_:(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+     188: aload         22
+     190: ldc2_w        #752                // double 0.85d
+     193: invokevirtual #739                // Method net/minecraft/world/phys/Vec3.m_82490_:(D)Lnet/minecraft/world/phys/Vec3;
+     196: invokevirtual #606                // Method net/minecraft/world/phys/Vec3.m_82546_:(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+     199: areturn
+
+  private void updateAllChildSwordsPosition();
+    Code:
+       0: aload_0
+       1: invokevirtual #280                // Method getOwner:()Lnet/minecraft/world/entity/LivingEntity;
+       4: astore_1
+       5: aload_0
+       6: invokevirtual #702                // Method getTarget:()Lnet/minecraft/world/entity/LivingEntity;
+       9: astore_2
+      10: aload_1
+      11: ifnonnull     15
+      14: return
+      15: aload_0
+      16: invokevirtual #248                // Method m_9236_:()Lnet/minecraft/world/level/Level;
+      19: checkcast     #250                // class net/minecraft/server/level/ServerLevel
+      22: astore_3
+      23: new           #80                 // class java/util/ArrayList
+      26: dup
+      27: invokespecial #83                 // Method java/util/ArrayList."<init>":()V
+      30: astore        4
+      32: aload_0
+      33: invokevirtual #285                // Method getTotalSwords:()I
+      36: istore        5
+      38: iload         5
+      40: i2d
+      41: ldc2_w        #286                // double 2.0d
+      44: ddiv
+      45: invokestatic  #293                // Method java/lang/Math.ceil:(D)D
+      48: d2i
+      49: istore        6
+      51: aload_0
+      52: getfield      #85                 // Field childSwords:Ljava/util/List;
+      55: invokeinterface #545,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      60: astore        7
+      62: aload         7
+      64: invokeinterface #550,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      69: ifeq          316
+      72: aload         7
+      74: invokeinterface #553,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      79: checkcast     #698                // class java/util/UUID
+      82: astore        8
+      84: aload_3
+      85: aload         8
+      87: invokevirtual #254                // Method net/minecraft/server/level/ServerLevel.m_8791_:(Ljava/util/UUID;)Lnet/minecraft/world/entity/Entity;
+      90: astore        9
+      92: aload         9
+      94: instanceof    #317                // class com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity
+      97: ifeq          278
+     100: aload         9
+     102: checkcast     #317                // class com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity
+     105: astore        10
+     107: aload         10
+     109: invokevirtual #770                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.isInStandby:()Z
+     112: ifeq          278
+     115: aload_0
+     116: getfield      #95                 // Field swordFormationIndices:Ljava/util/Map;
+     119: aload         8
+     121: invokeinterface #773,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+     126: checkcast     #197                // class java/lang/Integer
+     129: astore        11
+     131: aload         11
+     133: ifnull        275
+     136: aload         11
+     138: invokevirtual #216                // Method java/lang/Integer.intValue:()I
+     141: iload         6
+     143: if_icmpge     150
+     146: iconst_1
+     147: goto          151
+     150: iconst_0
+     151: istore        12
+     153: aload         11
+     155: invokevirtual #216                // Method java/lang/Integer.intValue:()I
+     158: iload         6
+     160: irem
+     161: istore        13
+     163: aload_0
+     164: aload_1
+     165: iload         12
+     167: iload         13
+     169: iload         6
+     171: aload_1
+     172: invokevirtual #340                // Method net/minecraft/world/entity/LivingEntity.m_20182_:()Lnet/minecraft/world/phys/Vec3;
+     175: aload_1
+     176: invokevirtual #344                // Method net/minecraft/world/entity/LivingEntity.m_6080_:()F
+     179: aload_1
+     180: invokevirtual #347                // Method net/minecraft/world/entity/LivingEntity.m_146909_:()F
+     183: invokevirtual #351                // Method calculateStandbyPosition:(Lnet/minecraft/world/entity/LivingEntity;ZIILnet/minecraft/world/phys/Vec3;FF)Lnet/minecraft/world/phys/Vec3;
+     186: astore        14
+     188: aload         10
+     190: aload         14
+     192: getfield      #382                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+     195: aload         14
+     197: getfield      #385                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+     200: aload         14
+     202: getfield      #388                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+     205: invokevirtual #774                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.m_6034_:(DDD)V
+     208: aload_2
+     209: ifnull        228
+     212: aload_2
+     213: invokevirtual #594                // Method net/minecraft/world/entity/LivingEntity.m_6084_:()Z
+     216: ifeq          228
+     219: aload         10
+     221: aload_2
+     222: invokevirtual #706                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.aimAtEntity:(Lnet/minecraft/world/entity/Entity;)V
+     225: goto          275
+     228: aload_1
+     229: invokevirtual #344                // Method net/minecraft/world/entity/LivingEntity.m_6080_:()F
+     232: fstore        15
+     234: aload_1
+     235: invokevirtual #347                // Method net/minecraft/world/entity/LivingEntity.m_146909_:()F
+     238: fstore        16
+     240: aload         10
+     242: fload         15
+     244: invokevirtual #359                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.m_146922_:(F)V
+     247: aload         10
+     249: fload         16
+     251: invokevirtual #362                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.m_146926_:(F)V
+     254: aload         10
+     256: fload         16
+     258: invokevirtual #709                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.setSyncXRot:(F)V
+     261: aload         10
+     263: fload         15
+     265: invokevirtual #628                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.m_5618_:(F)V
+     268: aload         10
+     270: fload         15
+     272: invokevirtual #631                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.m_5616_:(F)V
+     275: goto          313
+     278: aload         9
+     280: ifnull        291
+     283: aload         9
+     285: invokevirtual #775                // Method net/minecraft/world/entity/Entity.m_6084_:()Z
+     288: ifne          313
+     291: aload         4
+     293: aload         8
+     295: invokeinterface #410,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     300: pop
+     301: aload_0
+     302: getfield      #95                 // Field swordFormationIndices:Ljava/util/Map;
+     305: aload         8
+     307: invokeinterface #777,  2          // InterfaceMethod java/util/Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;
+     312: pop
+     313: goto          62
+     316: aload_0
+     317: getfield      #85                 // Field childSwords:Ljava/util/List;
+     320: aload         4
+     322: invokeinterface #780,  2          // InterfaceMethod java/util/List.removeAll:(Ljava/util/Collection;)Z
+     327: pop
+     328: aload_0
+     329: getfield      #90                 // Field launchQueue:Ljava/util/Queue;
+     332: aload         4
+     334: invokeinterface #781,  2          // InterfaceMethod java/util/Queue.removeAll:(Ljava/util/Collection;)Z
+     339: pop
+     340: return
+
+  private void cleanup();
+    Code:
+       0: aload_0
+       1: invokevirtual #248                // Method m_9236_:()Lnet/minecraft/world/level/Level;
+       4: astore_2
+       5: aload_2
+       6: instanceof    #250                // class net/minecraft/server/level/ServerLevel
+       9: ifeq          88
+      12: aload_2
+      13: checkcast     #250                // class net/minecraft/server/level/ServerLevel
+      16: astore_1
+      17: new           #80                 // class java/util/ArrayList
+      20: dup
+      21: aload_0
+      22: getfield      #85                 // Field childSwords:Ljava/util/List;
+      25: invokespecial #682                // Method java/util/ArrayList."<init>":(Ljava/util/Collection;)V
+      28: astore_2
+      29: aload_2
+      30: aload_0
+      31: getfield      #90                 // Field launchQueue:Ljava/util/Queue;
+      34: invokeinterface #785,  2          // InterfaceMethod java/util/List.addAll:(Ljava/util/Collection;)Z
+      39: pop
+      40: aload_2
+      41: invokeinterface #545,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      46: astore_3
+      47: aload_3
+      48: invokeinterface #550,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      53: ifeq          88
+      56: aload_3
+      57: invokeinterface #553,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      62: checkcast     #698                // class java/util/UUID
+      65: astore        4
+      67: aload_1
+      68: aload         4
+      70: invokevirtual #254                // Method net/minecraft/server/level/ServerLevel.m_8791_:(Ljava/util/UUID;)Lnet/minecraft/world/entity/Entity;
+      73: astore        5
+      75: aload         5
+      77: ifnull        85
+      80: aload         5
+      82: invokevirtual #786                // Method net/minecraft/world/entity/Entity.m_146870_:()V
+      85: goto          47
+      88: aload_0
+      89: invokevirtual #283                // Method m_146870_:()V
+      92: return
+
+  public java.util.UUID getOwnerUUID();
+    Code:
+       0: aload_0
+       1: getfield      #238                // Field ownerUUID:Ljava/util/UUID;
+       4: areturn
+
+  public void setOwnerUUID(java.util.UUID);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #238                // Field ownerUUID:Ljava/util/UUID;
+       5: return
+
+  public java.util.UUID getTargetUUID();
+    Code:
+       0: aload_0
+       1: getfield      #278                // Field targetUUID:Ljava/util/UUID;
+       4: areturn
+
+  public void setTargetUUID(java.util.UUID);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #278                // Field targetUUID:Ljava/util/UUID;
+       5: return
+
+  public boolean m_6094_();
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public boolean m_6087_();
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public boolean m_20068_();
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public boolean m_5829_();
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public boolean m_6469_(net.minecraft.world.damagesource.DamageSource, float);
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  protected void m_7378_(net.minecraft.nbt.CompoundTag);
+    Code:
+       0: aload_1
+       1: ldc_w         #807                // String Owner
+       4: invokevirtual #813                // Method net/minecraft/nbt/CompoundTag.m_128403_:(Ljava/lang/String;)Z
+       7: ifeq          21
+      10: aload_0
+      11: aload_1
+      12: ldc_w         #807                // String Owner
+      15: invokevirtual #817                // Method net/minecraft/nbt/CompoundTag.m_128342_:(Ljava/lang/String;)Ljava/util/UUID;
+      18: putfield      #238                // Field ownerUUID:Ljava/util/UUID;
+      21: aload_1
+      22: ldc_w         #819                // String Target
+      25: invokevirtual #813                // Method net/minecraft/nbt/CompoundTag.m_128403_:(Ljava/lang/String;)Z
+      28: ifeq          42
+      31: aload_0
+      32: aload_1
+      33: ldc_w         #819                // String Target
+      36: invokevirtual #817                // Method net/minecraft/nbt/CompoundTag.m_128342_:(Ljava/lang/String;)Ljava/util/UUID;
+      39: putfield      #278                // Field targetUUID:Ljava/util/UUID;
+      42: aload_1
+      43: ldc_w         #820                // String State
+      46: bipush        8
+      48: invokevirtual #824                // Method net/minecraft/nbt/CompoundTag.m_128425_:(Ljava/lang/String;I)Z
+      51: ifeq          79
+      54: aload_0
+      55: aload_1
+      56: ldc_w         #820                // String State
+      59: invokevirtual #828                // Method net/minecraft/nbt/CompoundTag.m_128461_:(Ljava/lang/String;)Ljava/lang/String;
+      62: invokestatic  #831                // Method com/hm/efn/entity/effect/BlastSummonedSwordEntity$State.valueOf:(Ljava/lang/String;)Lcom/hm/efn/entity/effect/BlastSummonedSwordEntity$State;
+      65: invokevirtual #679                // Method setCurrentState:(Lcom/hm/efn/entity/effect/BlastSummonedSwordEntity$State;)V
+      68: goto          79
+      71: astore_2
+      72: aload_0
+      73: getstatic     #677                // Field com/hm/efn/entity/effect/BlastSummonedSwordEntity$State.FINISHED:Lcom/hm/efn/entity/effect/BlastSummonedSwordEntity$State;
+      76: invokevirtual #679                // Method setCurrentState:(Lcom/hm/efn/entity/effect/BlastSummonedSwordEntity$State;)V
+      79: aload_1
+      80: ldc_w         #833                // String TotalSwords
+      83: invokevirtual #836                // Method net/minecraft/nbt/CompoundTag.m_128441_:(Ljava/lang/String;)Z
+      86: ifeq          109
+      89: aload_0
+      90: getfield      #193                // Field f_19804_:Lnet/minecraft/network/syncher/SynchedEntityData;
+      93: getstatic     #195                // Field TOTAL_SWORDS:Lnet/minecraft/network/syncher/EntityDataAccessor;
+      96: aload_1
+      97: ldc_w         #833                // String TotalSwords
+     100: invokevirtual #840                // Method net/minecraft/nbt/CompoundTag.m_128451_:(Ljava/lang/String;)I
+     103: invokestatic  #201                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     106: invokevirtual #207                // Method net/minecraft/network/syncher/SynchedEntityData.m_135381_:(Lnet/minecraft/network/syncher/EntityDataAccessor;Ljava/lang/Object;)V
+     109: aload_1
+     110: ldc_w         #842                // String StandbyTicks
+     113: invokevirtual #836                // Method net/minecraft/nbt/CompoundTag.m_128441_:(Ljava/lang/String;)Z
+     116: ifeq          130
+     119: aload_0
+     120: aload_1
+     121: ldc_w         #842                // String StandbyTicks
+     124: invokevirtual #840                // Method net/minecraft/nbt/CompoundTag.m_128451_:(Ljava/lang/String;)I
+     127: putfield      #74                 // Field standbyTicks:I
+     130: aload_1
+     131: ldc_w         #844                // String LaunchInterval
+     134: invokevirtual #836                // Method net/minecraft/nbt/CompoundTag.m_128441_:(Ljava/lang/String;)Z
+     137: ifeq          151
+     140: aload_0
+     141: aload_1
+     142: ldc_w         #844                // String LaunchInterval
+     145: invokevirtual #840                // Method net/minecraft/nbt/CompoundTag.m_128451_:(Ljava/lang/String;)I
+     148: putfield      #76                 // Field launchInterval:I
+     151: aload_1
+     152: ldc_w         #846                // String SpawnsPerTick
+     155: invokevirtual #836                // Method net/minecraft/nbt/CompoundTag.m_128441_:(Ljava/lang/String;)Z
+     158: ifeq          172
+     161: aload_0
+     162: aload_1
+     163: ldc_w         #846                // String SpawnsPerTick
+     166: invokevirtual #840                // Method net/minecraft/nbt/CompoundTag.m_128451_:(Ljava/lang/String;)I
+     169: putfield      #78                 // Field spawnsPerTick:I
+     172: aload_0
+     173: aload_1
+     174: ldc_w         #848                // String LaunchTicker
+     177: invokevirtual #840                // Method net/minecraft/nbt/CompoundTag.m_128451_:(Ljava/lang/String;)I
+     180: putfield      #99                 // Field launchTickCounter:I
+     183: aload_0
+     184: getfield      #85                 // Field childSwords:Ljava/util/List;
+     187: invokeinterface #851,  1          // InterfaceMethod java/util/List.clear:()V
+     192: aload_1
+     193: ldc_w         #853                // String ChildSwords
+     196: bipush        8
+     198: invokevirtual #857                // Method net/minecraft/nbt/CompoundTag.m_128437_:(Ljava/lang/String;I)Lnet/minecraft/nbt/ListTag;
+     201: astore_2
+     202: aload_2
+     203: aload_0
+     204: invokedynamic #868,  0            // InvokeDynamic #2:accept:(Lcom/hm/efn/entity/effect/BlastSummonedSwordEntity;)Ljava/util/function/Consumer;
+     209: invokevirtual #874                // Method net/minecraft/nbt/ListTag.forEach:(Ljava/util/function/Consumer;)V
+     212: aload_0
+     213: getfield      #90                 // Field launchQueue:Ljava/util/Queue;
+     216: invokeinterface #875,  1          // InterfaceMethod java/util/Queue.clear:()V
+     221: aload_1
+     222: ldc_w         #877                // String LaunchQueue
+     225: bipush        8
+     227: invokevirtual #857                // Method net/minecraft/nbt/CompoundTag.m_128437_:(Ljava/lang/String;I)Lnet/minecraft/nbt/ListTag;
+     230: astore_3
+     231: aload_3
+     232: aload_0
+     233: invokedynamic #882,  0            // InvokeDynamic #3:accept:(Lcom/hm/efn/entity/effect/BlastSummonedSwordEntity;)Ljava/util/function/Consumer;
+     238: invokevirtual #874                // Method net/minecraft/nbt/ListTag.forEach:(Ljava/util/function/Consumer;)V
+     241: aload_0
+     242: getfield      #95                 // Field swordFormationIndices:Ljava/util/Map;
+     245: invokeinterface #883,  1          // InterfaceMethod java/util/Map.clear:()V
+     250: aload_1
+     251: ldc_w         #885                // String FormationIndices
+     254: bipush        10
+     256: invokevirtual #857                // Method net/minecraft/nbt/CompoundTag.m_128437_:(Ljava/lang/String;I)Lnet/minecraft/nbt/ListTag;
+     259: astore        4
+     261: aload         4
+     263: aload_0
+     264: invokedynamic #890,  0            // InvokeDynamic #4:accept:(Lcom/hm/efn/entity/effect/BlastSummonedSwordEntity;)Ljava/util/function/Consumer;
+     269: invokevirtual #874                // Method net/minecraft/nbt/ListTag.forEach:(Ljava/util/function/Consumer;)V
+     272: return
+    Exception table:
+       from    to  target type
+          54    68    71   Class java/lang/IllegalArgumentException
+
+  protected void m_7380_(net.minecraft.nbt.CompoundTag);
+    Code:
+       0: aload_0
+       1: getfield      #238                // Field ownerUUID:Ljava/util/UUID;
+       4: ifnull        18
+       7: aload_1
+       8: ldc_w         #807                // String Owner
+      11: aload_0
+      12: getfield      #238                // Field ownerUUID:Ljava/util/UUID;
+      15: invokevirtual #903                // Method net/minecraft/nbt/CompoundTag.m_128362_:(Ljava/lang/String;Ljava/util/UUID;)V
+      18: aload_0
+      19: getfield      #278                // Field targetUUID:Ljava/util/UUID;
+      22: ifnull        36
+      25: aload_1
+      26: ldc_w         #819                // String Target
+      29: aload_0
+      30: getfield      #278                // Field targetUUID:Ljava/util/UUID;
+      33: invokevirtual #903                // Method net/minecraft/nbt/CompoundTag.m_128362_:(Ljava/lang/String;Ljava/util/UUID;)V
+      36: aload_1
+      37: ldc_w         #820                // String State
+      40: aload_0
+      41: invokevirtual #458                // Method getCurrentState:()Lcom/hm/efn/entity/effect/BlastSummonedSwordEntity$State;
+      44: invokevirtual #907                // Method com/hm/efn/entity/effect/BlastSummonedSwordEntity$State.name:()Ljava/lang/String;
+      47: invokevirtual #911                // Method net/minecraft/nbt/CompoundTag.m_128359_:(Ljava/lang/String;Ljava/lang/String;)V
+      50: aload_1
+      51: ldc_w         #848                // String LaunchTicker
+      54: aload_0
+      55: getfield      #99                 // Field launchTickCounter:I
+      58: invokevirtual #915                // Method net/minecraft/nbt/CompoundTag.m_128405_:(Ljava/lang/String;I)V
+      61: aload_1
+      62: ldc_w         #833                // String TotalSwords
+      65: aload_0
+      66: invokevirtual #285                // Method getTotalSwords:()I
+      69: invokevirtual #915                // Method net/minecraft/nbt/CompoundTag.m_128405_:(Ljava/lang/String;I)V
+      72: aload_1
+      73: ldc_w         #842                // String StandbyTicks
+      76: aload_0
+      77: getfield      #74                 // Field standbyTicks:I
+      80: invokevirtual #915                // Method net/minecraft/nbt/CompoundTag.m_128405_:(Ljava/lang/String;I)V
+      83: aload_1
+      84: ldc_w         #844                // String LaunchInterval
+      87: aload_0
+      88: getfield      #76                 // Field launchInterval:I
+      91: invokevirtual #915                // Method net/minecraft/nbt/CompoundTag.m_128405_:(Ljava/lang/String;I)V
+      94: aload_1
+      95: ldc_w         #846                // String SpawnsPerTick
+      98: aload_0
+      99: getfield      #78                 // Field spawnsPerTick:I
+     102: invokevirtual #915                // Method net/minecraft/nbt/CompoundTag.m_128405_:(Ljava/lang/String;I)V
+     105: new           #870                // class net/minecraft/nbt/ListTag
+     108: dup
+     109: invokespecial #916                // Method net/minecraft/nbt/ListTag."<init>":()V
+     112: astore_2
+     113: aload_0
+     114: getfield      #85                 // Field childSwords:Ljava/util/List;
+     117: aload_2
+     118: invokedynamic #925,  0            // InvokeDynamic #5:accept:(Lnet/minecraft/nbt/ListTag;)Ljava/util/function/Consumer;
+     123: invokeinterface #926,  2          // InterfaceMethod java/util/List.forEach:(Ljava/util/function/Consumer;)V
+     128: aload_1
+     129: ldc_w         #853                // String ChildSwords
+     132: aload_2
+     133: invokevirtual #930                // Method net/minecraft/nbt/CompoundTag.m_128365_:(Ljava/lang/String;Lnet/minecraft/nbt/Tag;)Lnet/minecraft/nbt/Tag;
+     136: pop
+     137: new           #870                // class net/minecraft/nbt/ListTag
+     140: dup
+     141: invokespecial #916                // Method net/minecraft/nbt/ListTag."<init>":()V
+     144: astore_3
+     145: aload_0
+     146: getfield      #90                 // Field launchQueue:Ljava/util/Queue;
+     149: aload_3
+     150: invokedynamic #935,  0            // InvokeDynamic #6:accept:(Lnet/minecraft/nbt/ListTag;)Ljava/util/function/Consumer;
+     155: invokeinterface #936,  2          // InterfaceMethod java/util/Queue.forEach:(Ljava/util/function/Consumer;)V
+     160: aload_1
+     161: ldc_w         #877                // String LaunchQueue
+     164: aload_3
+     165: invokevirtual #930                // Method net/minecraft/nbt/CompoundTag.m_128365_:(Ljava/lang/String;Lnet/minecraft/nbt/Tag;)Lnet/minecraft/nbt/Tag;
+     168: pop
+     169: new           #870                // class net/minecraft/nbt/ListTag
+     172: dup
+     173: invokespecial #916                // Method net/minecraft/nbt/ListTag."<init>":()V
+     176: astore        4
+     178: aload_0
+     179: getfield      #95                 // Field swordFormationIndices:Ljava/util/Map;
+     182: aload         4
+     184: invokedynamic #948,  0            // InvokeDynamic #7:accept:(Lnet/minecraft/nbt/ListTag;)Ljava/util/function/BiConsumer;
+     189: invokeinterface #951,  2          // InterfaceMethod java/util/Map.forEach:(Ljava/util/function/BiConsumer;)V
+     194: aload_1
+     195: ldc_w         #885                // String FormationIndices
+     198: aload         4
+     200: invokevirtual #930                // Method net/minecraft/nbt/CompoundTag.m_128365_:(Ljava/lang/String;Lnet/minecraft/nbt/Tag;)Lnet/minecraft/nbt/Tag;
+     203: pop
+     204: return
+
+  public net.minecraft.network.protocol.Packet<net.minecraft.network.protocol.game.ClientGamePacketListener> m_5654_();
+    Code:
+       0: aload_0
+       1: invokestatic  #960                // Method net/minecraftforge/network/NetworkHooks.getEntitySpawningPacket:(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/network/protocol/Packet;
+       4: areturn
+
+  private static void lambda$addAdditionalSaveData$7(net.minecraft.nbt.ListTag, java.util.UUID, java.lang.Integer);
+    Code:
+       0: new           #809                // class net/minecraft/nbt/CompoundTag
+       3: dup
+       4: invokespecial #961                // Method net/minecraft/nbt/CompoundTag."<init>":()V
+       7: astore_3
+       8: aload_3
+       9: ldc_w         #963                // String UUID
+      12: aload_1
+      13: invokevirtual #903                // Method net/minecraft/nbt/CompoundTag.m_128362_:(Ljava/lang/String;Ljava/util/UUID;)V
+      16: aload_3
+      17: ldc_w         #965                // String Index
+      20: aload_2
+      21: invokevirtual #216                // Method java/lang/Integer.intValue:()I
+      24: invokevirtual #915                // Method net/minecraft/nbt/CompoundTag.m_128405_:(Ljava/lang/String;I)V
+      27: aload_0
+      28: aload_3
+      29: invokevirtual #966                // Method net/minecraft/nbt/ListTag.add:(Ljava/lang/Object;)Z
+      32: pop
+      33: return
+
+  private static void lambda$addAdditionalSaveData$6(net.minecraft.nbt.ListTag, java.util.UUID);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #971                // Method java/util/UUID.toString:()Ljava/lang/String;
+       5: invokestatic  #977                // Method net/minecraft/nbt/StringTag.m_129297_:(Ljava/lang/String;)Lnet/minecraft/nbt/StringTag;
+       8: invokevirtual #966                // Method net/minecraft/nbt/ListTag.add:(Ljava/lang/Object;)Z
+      11: pop
+      12: return
+
+  private static void lambda$addAdditionalSaveData$5(net.minecraft.nbt.ListTag, java.util.UUID);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #971                // Method java/util/UUID.toString:()Ljava/lang/String;
+       5: invokestatic  #977                // Method net/minecraft/nbt/StringTag.m_129297_:(Ljava/lang/String;)Lnet/minecraft/nbt/StringTag;
+       8: invokevirtual #966                // Method net/minecraft/nbt/ListTag.add:(Ljava/lang/Object;)Z
+      11: pop
+      12: return
+
+  private void lambda$readAdditionalSaveData$4(net.minecraft.nbt.Tag);
+    Code:
+       0: aload_1
+       1: checkcast     #809                // class net/minecraft/nbt/CompoundTag
+       4: astore_2
+       5: aload_2
+       6: ldc_w         #963                // String UUID
+       9: invokevirtual #813                // Method net/minecraft/nbt/CompoundTag.m_128403_:(Ljava/lang/String;)Z
+      12: ifeq          42
+      15: aload_0
+      16: getfield      #95                 // Field swordFormationIndices:Ljava/util/Map;
+      19: aload_2
+      20: ldc_w         #963                // String UUID
+      23: invokevirtual #817                // Method net/minecraft/nbt/CompoundTag.m_128342_:(Ljava/lang/String;)Ljava/util/UUID;
+      26: aload_2
+      27: ldc_w         #965                // String Index
+      30: invokevirtual #840                // Method net/minecraft/nbt/CompoundTag.m_128451_:(Ljava/lang/String;)I
+      33: invokestatic  #201                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      36: invokeinterface #332,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      41: pop
+      42: return
+
+  private void lambda$readAdditionalSaveData$3(net.minecraft.nbt.Tag);
+    Code:
+       0: aload_0
+       1: getfield      #90                 // Field launchQueue:Ljava/util/Queue;
+       4: aload_1
+       5: invokeinterface #984,  1          // InterfaceMethod net/minecraft/nbt/Tag.m_7916_:()Ljava/lang/String;
+      10: invokestatic  #987                // Method java/util/UUID.fromString:(Ljava/lang/String;)Ljava/util/UUID;
+      13: invokeinterface #302,  2          // InterfaceMethod java/util/Queue.add:(Ljava/lang/Object;)Z
+      18: pop
+      19: return
+
+  private void lambda$readAdditionalSaveData$2(net.minecraft.nbt.Tag);
+    Code:
+       0: aload_0
+       1: getfield      #85                 // Field childSwords:Ljava/util/List;
+       4: aload_1
+       5: invokeinterface #984,  1          // InterfaceMethod net/minecraft/nbt/Tag.m_7916_:()Ljava/lang/String;
+      10: invokestatic  #987                // Method java/util/UUID.fromString:(Ljava/lang/String;)Ljava/util/UUID;
+      13: invokeinterface #410,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      18: pop
+      19: return
+
+  private boolean lambda$onClientTick$1(java.util.Map$Entry);
+    Code:
+       0: aload_0
+       1: invokevirtual #248                // Method m_9236_:()Lnet/minecraft/world/level/Level;
+       4: aload_1
+       5: invokeinterface #567,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+      10: checkcast     #197                // class java/lang/Integer
+      13: invokevirtual #216                // Method java/lang/Integer.intValue:()I
+      16: invokevirtual #258                // Method net/minecraft/world/level/Level.m_6815_:(I)Lnet/minecraft/world/entity/Entity;
+      19: astore_2
+      20: aload_2
+      21: instanceof    #317                // class com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity
+      24: ifeq          37
+      27: aload_2
+      28: checkcast     #317                // class com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity
+      31: invokevirtual #770                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.isInStandby:()Z
+      34: ifne          41
+      37: iconst_1
+      38: goto          42
+      41: iconst_0
+      42: ireturn
+
+  private static boolean lambda$onClientTick$0(net.minecraft.world.entity.LivingEntity, com.hm.efn.entity.effect.SinSummonedSwordEntity.SinSummonedSwordEntity);
+    Code:
+       0: aload_1
+       1: invokevirtual #770                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.isInStandby:()Z
+       4: ifeq          26
+       7: aload_1
+       8: invokevirtual #988                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.getOwner:()Lnet/minecraft/world/entity/LivingEntity;
+      11: aload_0
+      12: if_acmpne     26
+      15: aload_1
+      16: invokevirtual #991                // Method com/hm/efn/entity/effect/SinSummonedSwordEntity/SinSummonedSwordEntity.isBlast:()Z
+      19: ifeq          26
+      22: iconst_1
+      23: goto          27
+      26: iconst_0
+      27: ireturn
+
+  static {};
+    Code:
+       0: ldc           #2                  // class com/hm/efn/entity/effect/BlastSummonedSwordEntity
+       2: getstatic     #998                // Field net/minecraft/network/syncher/EntityDataSerializers.f_135028_:Lnet/minecraft/network/syncher/EntityDataSerializer;
+       5: invokestatic  #1002               // Method net/minecraft/network/syncher/SynchedEntityData.m_135353_:(Ljava/lang/Class;Lnet/minecraft/network/syncher/EntityDataSerializer;)Lnet/minecraft/network/syncher/EntityDataAccessor;
+       8: putstatic     #219                // Field OWNER_ID:Lnet/minecraft/network/syncher/EntityDataAccessor;
+      11: ldc           #2                  // class com/hm/efn/entity/effect/BlastSummonedSwordEntity
+      13: getstatic     #1005               // Field net/minecraft/network/syncher/EntityDataSerializers.f_135027_:Lnet/minecraft/network/syncher/EntityDataSerializer;
+      16: invokestatic  #1002               // Method net/minecraft/network/syncher/SynchedEntityData.m_135353_:(Ljava/lang/Class;Lnet/minecraft/network/syncher/EntityDataSerializer;)Lnet/minecraft/network/syncher/EntityDataAccessor;
+      19: putstatic     #224                // Field CONTROLLER_STATE:Lnet/minecraft/network/syncher/EntityDataAccessor;
+      22: ldc           #2                  // class com/hm/efn/entity/effect/BlastSummonedSwordEntity
+      24: getstatic     #998                // Field net/minecraft/network/syncher/EntityDataSerializers.f_135028_:Lnet/minecraft/network/syncher/EntityDataSerializer;
+      27: invokestatic  #1002               // Method net/minecraft/network/syncher/SynchedEntityData.m_135353_:(Ljava/lang/Class;Lnet/minecraft/network/syncher/EntityDataSerializer;)Lnet/minecraft/network/syncher/EntityDataAccessor;
+      30: putstatic     #195                // Field TOTAL_SWORDS:Lnet/minecraft/network/syncher/EntityDataAccessor;
+      33: return
+}

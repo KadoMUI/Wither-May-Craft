@@ -1,0 +1,23 @@
+{
+  "trail": {
+    "color": [
+      0,
+      239,
+      255
+    ],
+    "begin_pos": [
+      0.0,
+      0.0,
+      -0.2
+    ],
+    "end_pos": [
+      0.0,
+      0.1,
+      -2.5
+    ],
+    "lifetime": 10,
+    "interpolations": 7,
+    "texture_path": "occ:textures/trail/trail2.png",
+    "particle_type": "occ:forceedge_aaa_trail"
+  }
+}

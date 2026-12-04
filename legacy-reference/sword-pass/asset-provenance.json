@@ -1,0 +1,188 @@
+[
+  {
+    "original": "assets/wom/animmodels/animations/biped/combat/torment_auto_4.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/torment_auto_4.json",
+    "sha256": "e070d83608e7469319b8f36604e92146d8a45bdf14b32026dffbb6ffa1a439c3",
+    "target_sha256": "e070d83608e7469319b8f36604e92146d8a45bdf14b32026dffbb6ffa1a439c3"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/combat/data/torment_auto_4.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/data/torment_auto_4.json",
+    "sha256": "3e4b50daf7441823dee50671a230468cc7e2417a993381cec4c6bdfeb6245adb",
+    "target_sha256": "3e4b50daf7441823dee50671a230468cc7e2417a993381cec4c6bdfeb6245adb"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/combat/torment_charged_attack_1.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/torment_charged_attack_1.json",
+    "sha256": "aaa41677e02c9ea552e2a38d9be60686bfb9001f68e2f914d7f701f8d80b52e4",
+    "target_sha256": "aaa41677e02c9ea552e2a38d9be60686bfb9001f68e2f914d7f701f8d80b52e4"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/combat/data/torment_charged_attack_1.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/data/torment_charged_attack_1.json",
+    "sha256": "3009ac9ccc4adafc6554324e582dc8220443b5f719ee45e97143af53de7cef5b",
+    "target_sha256": "3009ac9ccc4adafc6554324e582dc8220443b5f719ee45e97143af53de7cef5b"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/combat/torment_charged_attack_3.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/torment_charged_attack_3.json",
+    "sha256": "4247f24a72d0ff3a08e5137e230f69e2050ae771b187ef7501f5785c1152db36",
+    "target_sha256": "4247f24a72d0ff3a08e5137e230f69e2050ae771b187ef7501f5785c1152db36"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/combat/data/torment_charged_attack_3.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/combat/data/torment_charged_attack_3.json",
+    "sha256": "c91e479188439e7ddfbcc30f759d58e59c5abfd851212dcfb4a87f287811d275",
+    "target_sha256": "c91e479188439e7ddfbcc30f759d58e59c5abfd851212dcfb4a87f287811d275"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/torment_berserk_auto_1.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/torment_berserk_auto_1.json",
+    "sha256": "7087b1863923aff65ec7e91c0e54b6b72c741990ec1e0eda60eb6242827b8794",
+    "target_sha256": "7087b1863923aff65ec7e91c0e54b6b72c741990ec1e0eda60eb6242827b8794"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/data/torment_berserk_auto_1.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/data/torment_berserk_auto_1.json",
+    "sha256": "525997d0c48edace9c801f5b009a4c13f047cba4d9dabde840912df77982063a",
+    "target_sha256": "525997d0c48edace9c801f5b009a4c13f047cba4d9dabde840912df77982063a"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/torment_berserk_auto_2.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/torment_berserk_auto_2.json",
+    "sha256": "dae2ac6f860bf9c11f13756d258b3357b5c7bb2988ef5c34b13dddd1cc15bb21",
+    "target_sha256": "dae2ac6f860bf9c11f13756d258b3357b5c7bb2988ef5c34b13dddd1cc15bb21"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/data/torment_berserk_auto_2.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/data/torment_berserk_auto_2.json",
+    "sha256": "3441cd8df0d4f2c5e9d0033ab23986b14096de30b80e32629c0d4f56ceedf477",
+    "target_sha256": "3441cd8df0d4f2c5e9d0033ab23986b14096de30b80e32629c0d4f56ceedf477"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/torment_berserk_dash.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/torment_berserk_dash.json",
+    "sha256": "e0cadafcf4927bb9513ac9d9eba816bbecc64600f34347817a57ff5c2323f0ab",
+    "target_sha256": "e0cadafcf4927bb9513ac9d9eba816bbecc64600f34347817a57ff5c2323f0ab"
+  },
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/data/torment_berserk_dash.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/data/torment_berserk_dash.json",
+    "sha256": "cfa10b787d384caed46ac103d40a7101d3b57959362c6f5efebce98411ccfeb5",
+    "target_sha256": "cfa10b787d384caed46ac103d40a7101d3b57959362c6f5efebce98411ccfeb5"
+  },
+  {
+    "original": "assets/epicfight/animmodels/animations/biped/skill/tsunami.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/tsunami.json",
+    "sha256": "312cd95a49ce9aa98a67e069eb7cdf9660fce8b403d75a98c40c19c2456dffb7",
+    "target_sha256": "312cd95a49ce9aa98a67e069eb7cdf9660fce8b403d75a98c40c19c2456dffb7"
+  },
+  {
+    "original": "assets/epicfight/animmodels/animations/biped/skill/data/tsunami.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/data/tsunami.json",
+    "sha256": "c7a5420ef6726321168c6dedb2a1a97878738d259b866a385a7009f5b459ed08",
+    "target_sha256": "456f196e830ab3d457bd2ce682d62655ada1078261a047f2ecdbbc0bd934e1cd"
+  },
+  {
+    "original": "assets/epicfight/animmodels/animations/biped/skill/tsunami_reinforced.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/tsunami_reinforced.json",
+    "sha256": "fe3b4df7b8e09176d08eb0cbd16124416ceb61a602c03600abbcf6b11fe9ab5a",
+    "target_sha256": "fe3b4df7b8e09176d08eb0cbd16124416ceb61a602c03600abbcf6b11fe9ab5a"
+  },
+  {
+    "original": "assets/epicfight/animmodels/animations/biped/skill/data/tsunami_reinforced.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/skill/data/tsunami_reinforced.json",
+    "sha256": "4cc71286649c64cc912f9be5aba75c117261b101445f821134798d23bca3ccc4",
+    "target_sha256": "28e5cdba91a9c30183525ed05f55816f211b56b3355e67f1c167c7c6adda6962"
+  },
+  {
+    "original": "assets/wom/particles/overblood_cut.json",
+    "ported": "src/main/resources/assets/wmc/particles/overblood_cut.json",
+    "sha256": "6b85e859a6c52f5710c02550149e44d5cd4c8f0d5ff2b8b1e991250bc02fd294",
+    "target_sha256": "e31c4a451dc27fdd98ea49aa17f914bca45d06f1628b75315f863371eb7e4d54"
+  },
+  {
+    "original": "assets/wom/textures/gui/overlay/true_berserk.png",
+    "ported": "src/main/resources/assets/wmc/textures/gui/overlay/true_berserk.png",
+    "sha256": "ddbec948fcb4b9e57f6f863e18e82022dfb761ceab0fb6c6a1f72b50ebe68df0",
+    "target_sha256": "ddbec948fcb4b9e57f6f863e18e82022dfb761ceab0fb6c6a1f72b50ebe68df0"
+  },
+  {
+    "original": "assets/wom/textures/gui/skills/true_berserk.png",
+    "ported": "src/main/resources/assets/wmc/textures/gui/skills/true_berserk.png",
+    "sha256": "d4187f4d5f56a51b2dd2cde7fa21024c1607179e8aedb0d029defc191ea62296",
+    "target_sha256": "d4187f4d5f56a51b2dd2cde7fa21024c1607179e8aedb0d029defc191ea62296"
+  },
+  {
+    "original": "assets/wom/textures/particle/overblood_cut1.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/overblood_cut1.png",
+    "sha256": "0f72b0e6930d79f4bee02f28dad92369e1ba44b34765ddfe1aa7d6e3f1e75bea",
+    "target_sha256": "0f72b0e6930d79f4bee02f28dad92369e1ba44b34765ddfe1aa7d6e3f1e75bea"
+  },
+  {
+    "original": "assets/wom/textures/particle/overblood_cut2.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/overblood_cut2.png",
+    "sha256": "c95ef52939d3a9f880096cd172b77be319a9c9898f2a131100b2db0df952eb99",
+    "target_sha256": "c95ef52939d3a9f880096cd172b77be319a9c9898f2a131100b2db0df952eb99"
+  },
+  {
+    "original": "assets/wom/textures/particle/overblood_cut3.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/overblood_cut3.png",
+    "sha256": "9598c6f1a34314ca0f9d1b0d8dbd80cb5135bcf33ac19910018126a57b463aed",
+    "target_sha256": "9598c6f1a34314ca0f9d1b0d8dbd80cb5135bcf33ac19910018126a57b463aed"
+  },
+  {
+    "original": "assets/wom/textures/particle/overblood_cut4.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/overblood_cut4.png",
+    "sha256": "034310eda5263916ef315f45f89169bfb6768558c36a65af54bd66e8c5721fd8",
+    "target_sha256": "034310eda5263916ef315f45f89169bfb6768558c36a65af54bd66e8c5721fd8"
+  },
+  {
+    "original": "assets/wom/textures/particle/overblood_cut5.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/overblood_cut5.png",
+    "sha256": "2cbe34197a3b0bbaf215679e9691f2a7ac7aa4548ace31e226546a6b1f8e4f1c",
+    "target_sha256": "2cbe34197a3b0bbaf215679e9691f2a7ac7aa4548ace31e226546a6b1f8e4f1c"
+  },
+  {
+    "original": "assets/wom/textures/particle/overblood_cut6.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/overblood_cut6.png",
+    "sha256": "1d21060e7e3b7e0cf36443b6c373ae6d5b72edf6f111caf650cec374ce2b3350",
+    "target_sha256": "1d21060e7e3b7e0cf36443b6c373ae6d5b72edf6f111caf650cec374ce2b3350"
+  },
+  {
+    "original": "data/wom/skill_parameters/true_berserk.json",
+    "ported": "src/main/resources/data/wmc/skill_parameters/true_berserk.json",
+    "sha256": "5af80f8bdb30e187f5816e182e55d9f5475a396649fdbfc26bf056ddaaa3400e",
+    "target_sha256": "5af80f8bdb30e187f5816e182e55d9f5475a396649fdbfc26bf056ddaaa3400e"
+  },
+  {
+    "original": "data/epicfight/skill_parameters/tsunami.json",
+    "ported": "src/main/resources/data/wmc/skill_parameters/tsunami.json",
+    "sha256": "4634ce40cdb90f558f4d279755a2702b6620101570040aa576942a42d9f361b3",
+    "target_sha256": "4634ce40cdb90f558f4d279755a2702b6620101570040aa576942a42d9f361b3"
+  },
+  {
+    "original": "assets/epicfight/textures/gui/skills/tsunami.png",
+    "ported": "src/main/resources/assets/wmc/textures/gui/skills/tsunami.png",
+    "sha256": "02f03dae0c01b9a9ef6f30e0759c9098fc189ce191f81f6eb79bc9f89530d260",
+    "target_sha256": "02f03dae0c01b9a9ef6f30e0759c9098fc189ce191f81f6eb79bc9f89530d260"
+  },
+  {
+    "original": "assets/epicfight/sounds/sfx/ground_slam.ogg",
+    "ported": "src/main/resources/assets/wmc/sounds/legacy/ground_slam.ogg",
+    "sha256": "99d938b39ac8dc83ce75ec0fb6919795465b54b050000ae2a7653e1bbd507310",
+    "target_sha256": "99d938b39ac8dc83ce75ec0fb6919795465b54b050000ae2a7653e1bbd507310"
+  },
+  {
+    "original": "assets/occ/item_skins/sparda.json",
+    "ported": "src/main/resources/assets/wmc/item_skins/sparda.json",
+    "sha256": "29810f5aa14524a1e9bf92c1f39312000ec320c86c2b617e89f79258666f0092",
+    "target_sha256": "01719f7e3f17f19e3517d0344351cd7855b1f4a03f37fb81f5ed8d0c47270413"
+  },
+  {
+    "original": "assets/epicfight/textures/particle/swing_trail.png",
+    "ported": "src/main/resources/assets/wmc/textures/legacy/ef/swing_trail.png",
+    "sha256": "852026af2c3d6d85ed1b53906ba3af499d0769d44fb6d382cd3c26d78d73848d",
+    "target_sha256": "852026af2c3d6d85ed1b53906ba3af499d0769d44fb6d382cd3c26d78d73848d"
+  }
+]

@@ -1,0 +1,280 @@
+Compiled from "YamatoAnimationUtils.java"
+public class com.hm.efn.animations.types.yamato.YamatoAnimationUtils {
+  public com.hm.efn.animations.types.yamato.YamatoAnimationUtils();
+    Code:
+       0: aload_0
+       1: invokespecial #14                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static com.hm.efn.animations.types.yamato.YamatoPhase createCustomStunPhase(int, int, int, net.minecraft.world.InteractionHand, yesman.epicfight.api.animation.Joint, yesman.epicfight.api.collider.Collider, java.util.function.Supplier<? extends yesman.epicfight.api.animation.types.StaticAnimation>, java.util.function.Supplier<? extends yesman.epicfight.api.animation.types.StaticAnimation>);
+    Code:
+       0: iload_0
+       1: i2f
+       2: ldc           #20                 // float 60.0f
+       4: fdiv
+       5: fstore        8
+       7: iload_1
+       8: i2f
+       9: ldc           #20                 // float 60.0f
+      11: fdiv
+      12: fstore        9
+      14: iload_2
+      15: i2f
+      16: ldc           #20                 // float 60.0f
+      18: fdiv
+      19: fstore        10
+      21: new           #22                 // class com/hm/efn/animations/types/yamato/YamatoPhase
+      24: dup
+      25: fconst_0
+      26: fload         8
+      28: fload         8
+      30: fload         9
+      32: fload         10
+      34: ldc           #23                 // float 3.4028235E38f
+      36: aload_3
+      37: aload         4
+      39: aload         5
+      41: aload         6
+      43: aload         7
+      45: invokespecial #26                 // Method com/hm/efn/animations/types/yamato/YamatoPhase."<init>":(FFFFFFLnet/minecraft/world/InteractionHand;Lyesman/epicfight/api/animation/Joint;Lyesman/epicfight/api/collider/Collider;Ljava/util/function/Supplier;Ljava/util/function/Supplier;)V
+      48: areturn
+
+  public static com.hm.efn.animations.types.yamato.YamatoPhase createCustomStunPhase(int, int, int, net.minecraft.world.InteractionHand, float, yesman.epicfight.api.animation.Joint, yesman.epicfight.api.collider.Collider, java.util.function.Supplier<? extends yesman.epicfight.api.animation.types.StaticAnimation>, java.util.function.Supplier<? extends yesman.epicfight.api.animation.types.StaticAnimation>);
+    Code:
+       0: iload_0
+       1: i2f
+       2: ldc           #20                 // float 60.0f
+       4: fdiv
+       5: fstore        9
+       7: iload_1
+       8: i2f
+       9: ldc           #20                 // float 60.0f
+      11: fdiv
+      12: fstore        10
+      14: iload_2
+      15: i2f
+      16: ldc           #20                 // float 60.0f
+      18: fdiv
+      19: fstore        11
+      21: new           #22                 // class com/hm/efn/animations/types/yamato/YamatoPhase
+      24: dup
+      25: fconst_0
+      26: fload         9
+      28: fload         9
+      30: fload         10
+      32: fload         11
+      34: ldc           #23                 // float 3.4028235E38f
+      36: aload_3
+      37: fload         4
+      39: aload         5
+      41: aload         6
+      43: aload         7
+      45: aload         8
+      47: invokespecial #49                 // Method com/hm/efn/animations/types/yamato/YamatoPhase."<init>":(FFFFFFLnet/minecraft/world/InteractionHand;FLyesman/epicfight/api/animation/Joint;Lyesman/epicfight/api/collider/Collider;Ljava/util/function/Supplier;Ljava/util/function/Supplier;)V
+      50: areturn
+
+  public static com.hm.efn.animations.types.yamato.YamatoPhase createCustomStunPhase(int, int, int, net.minecraft.world.InteractionHand, float, float, yesman.epicfight.api.animation.Joint, yesman.epicfight.api.collider.Collider, java.util.function.Supplier<? extends yesman.epicfight.api.animation.types.StaticAnimation>, java.util.function.Supplier<? extends yesman.epicfight.api.animation.types.StaticAnimation>);
+    Code:
+       0: iload_0
+       1: i2f
+       2: ldc           #20                 // float 60.0f
+       4: fdiv
+       5: fstore        10
+       7: iload_1
+       8: i2f
+       9: ldc           #20                 // float 60.0f
+      11: fdiv
+      12: fstore        11
+      14: iload_2
+      15: i2f
+      16: ldc           #20                 // float 60.0f
+      18: fdiv
+      19: fstore        12
+      21: new           #22                 // class com/hm/efn/animations/types/yamato/YamatoPhase
+      24: dup
+      25: fconst_0
+      26: fload         10
+      28: fload         10
+      30: fload         11
+      32: fload         12
+      34: ldc           #23                 // float 3.4028235E38f
+      36: aload_3
+      37: fload         4
+      39: fload         5
+      41: aload         6
+      43: aload         7
+      45: aload         8
+      47: aload         9
+      49: invokespecial #55                 // Method com/hm/efn/animations/types/yamato/YamatoPhase."<init>":(FFFFFFLnet/minecraft/world/InteractionHand;FFLyesman/epicfight/api/animation/Joint;Lyesman/epicfight/api/collider/Collider;Ljava/util/function/Supplier;Ljava/util/function/Supplier;)V
+      52: areturn
+
+  public static com.hm.efn.animations.types.yamato.YamatoPhase createCustomStunPhase(int, int, int, net.minecraft.world.InteractionHand, float, float, float, yesman.epicfight.api.animation.Joint, yesman.epicfight.api.collider.Collider, java.util.function.Supplier<? extends yesman.epicfight.api.animation.types.StaticAnimation>, java.util.function.Supplier<? extends yesman.epicfight.api.animation.types.StaticAnimation>);
+    Code:
+       0: iload_0
+       1: i2f
+       2: ldc           #20                 // float 60.0f
+       4: fdiv
+       5: fstore        11
+       7: iload_1
+       8: i2f
+       9: ldc           #20                 // float 60.0f
+      11: fdiv
+      12: fstore        12
+      14: iload_2
+      15: i2f
+      16: ldc           #20                 // float 60.0f
+      18: fdiv
+      19: fstore        13
+      21: new           #22                 // class com/hm/efn/animations/types/yamato/YamatoPhase
+      24: dup
+      25: fconst_0
+      26: fload         11
+      28: fload         11
+      30: fload         12
+      32: fload         13
+      34: ldc           #23                 // float 3.4028235E38f
+      36: aload_3
+      37: fload         4
+      39: fload         5
+      41: fload         6
+      43: aload         7
+      45: aload         8
+      47: aload         9
+      49: aload         10
+      51: invokespecial #61                 // Method com/hm/efn/animations/types/yamato/YamatoPhase."<init>":(FFFFFFLnet/minecraft/world/InteractionHand;FFFLyesman/epicfight/api/animation/Joint;Lyesman/epicfight/api/collider/Collider;Ljava/util/function/Supplier;Ljava/util/function/Supplier;)V
+      54: areturn
+
+  public static com.hm.efn.animations.types.yamato.YamatoPhase createCustomStunPhase(int, int, int, net.minecraft.world.InteractionHand, yesman.epicfight.api.animation.types.AttackAnimation$JointColliderPair[], java.util.function.Supplier<? extends yesman.epicfight.api.animation.types.StaticAnimation>, java.util.function.Supplier<? extends yesman.epicfight.api.animation.types.StaticAnimation>);
+    Code:
+       0: iload_0
+       1: i2f
+       2: ldc           #20                 // float 60.0f
+       4: fdiv
+       5: fstore        7
+       7: iload_1
+       8: i2f
+       9: ldc           #20                 // float 60.0f
+      11: fdiv
+      12: fstore        8
+      14: iload_2
+      15: i2f
+      16: ldc           #20                 // float 60.0f
+      18: fdiv
+      19: fstore        9
+      21: new           #22                 // class com/hm/efn/animations/types/yamato/YamatoPhase
+      24: dup
+      25: fconst_0
+      26: fload         7
+      28: fload         7
+      30: fload         8
+      32: fload         9
+      34: ldc           #23                 // float 3.4028235E38f
+      36: aload_3
+      37: aload         4
+      39: aload         5
+      41: aload         6
+      43: invokespecial #67                 // Method com/hm/efn/animations/types/yamato/YamatoPhase."<init>":(FFFFFFLnet/minecraft/world/InteractionHand;[Lyesman/epicfight/api/animation/types/AttackAnimation$JointColliderPair;Ljava/util/function/Supplier;Ljava/util/function/Supplier;)V
+      46: areturn
+
+  public static com.hm.efn.animations.types.yamato.YamatoPhase createCustomStunPhase(int, int, int, net.minecraft.world.InteractionHand, float, yesman.epicfight.api.animation.types.AttackAnimation$JointColliderPair[], java.util.function.Supplier<? extends yesman.epicfight.api.animation.types.StaticAnimation>, java.util.function.Supplier<? extends yesman.epicfight.api.animation.types.StaticAnimation>);
+    Code:
+       0: iload_0
+       1: i2f
+       2: ldc           #20                 // float 60.0f
+       4: fdiv
+       5: fstore        8
+       7: iload_1
+       8: i2f
+       9: ldc           #20                 // float 60.0f
+      11: fdiv
+      12: fstore        9
+      14: iload_2
+      15: i2f
+      16: ldc           #20                 // float 60.0f
+      18: fdiv
+      19: fstore        10
+      21: new           #22                 // class com/hm/efn/animations/types/yamato/YamatoPhase
+      24: dup
+      25: fconst_0
+      26: fload         8
+      28: fload         8
+      30: fload         9
+      32: fload         10
+      34: ldc           #23                 // float 3.4028235E38f
+      36: aload_3
+      37: fload         4
+      39: aload         5
+      41: aload         6
+      43: aload         7
+      45: invokespecial #74                 // Method com/hm/efn/animations/types/yamato/YamatoPhase."<init>":(FFFFFFLnet/minecraft/world/InteractionHand;F[Lyesman/epicfight/api/animation/types/AttackAnimation$JointColliderPair;Ljava/util/function/Supplier;Ljava/util/function/Supplier;)V
+      48: areturn
+
+  public static com.hm.efn.animations.types.yamato.YamatoPhase createCustomStunPhase(int, int, int, net.minecraft.world.InteractionHand, float, float, yesman.epicfight.api.animation.types.AttackAnimation$JointColliderPair[], java.util.function.Supplier<? extends yesman.epicfight.api.animation.types.StaticAnimation>, java.util.function.Supplier<? extends yesman.epicfight.api.animation.types.StaticAnimation>);
+    Code:
+       0: iload_0
+       1: i2f
+       2: ldc           #20                 // float 60.0f
+       4: fdiv
+       5: fstore        9
+       7: iload_1
+       8: i2f
+       9: ldc           #20                 // float 60.0f
+      11: fdiv
+      12: fstore        10
+      14: iload_2
+      15: i2f
+      16: ldc           #20                 // float 60.0f
+      18: fdiv
+      19: fstore        11
+      21: new           #22                 // class com/hm/efn/animations/types/yamato/YamatoPhase
+      24: dup
+      25: fconst_0
+      26: fload         9
+      28: fload         9
+      30: fload         10
+      32: fload         11
+      34: ldc           #23                 // float 3.4028235E38f
+      36: aload_3
+      37: fload         4
+      39: fload         5
+      41: aload         6
+      43: aload         7
+      45: aload         8
+      47: invokespecial #79                 // Method com/hm/efn/animations/types/yamato/YamatoPhase."<init>":(FFFFFFLnet/minecraft/world/InteractionHand;FF[Lyesman/epicfight/api/animation/types/AttackAnimation$JointColliderPair;Ljava/util/function/Supplier;Ljava/util/function/Supplier;)V
+      50: areturn
+
+  public static com.hm.efn.animations.types.yamato.YamatoPhase createCustomStunPhase(int, int, int, net.minecraft.world.InteractionHand, float, float, float, yesman.epicfight.api.animation.types.AttackAnimation$JointColliderPair[], java.util.function.Supplier<? extends yesman.epicfight.api.animation.types.StaticAnimation>, java.util.function.Supplier<? extends yesman.epicfight.api.animation.types.StaticAnimation>);
+    Code:
+       0: iload_0
+       1: i2f
+       2: ldc           #20                 // float 60.0f
+       4: fdiv
+       5: fstore        10
+       7: iload_1
+       8: i2f
+       9: ldc           #20                 // float 60.0f
+      11: fdiv
+      12: fstore        11
+      14: iload_2
+      15: i2f
+      16: ldc           #20                 // float 60.0f
+      18: fdiv
+      19: fstore        12
+      21: new           #22                 // class com/hm/efn/animations/types/yamato/YamatoPhase
+      24: dup
+      25: fconst_0
+      26: fload         10
+      28: fload         10
+      30: fload         11
+      32: fload         12
+      34: ldc           #23                 // float 3.4028235E38f
+      36: aload_3
+      37: fload         4
+      39: fload         5
+      41: fload         6
+      43: aload         7
+      45: aload         8
+      47: aload         9
+      49: invokespecial #84                 // Method com/hm/efn/animations/types/yamato/YamatoPhase."<init>":(FFFFFFLnet/minecraft/world/InteractionHand;FFF[Lyesman/epicfight/api/animation/types/AttackAnimation$JointColliderPair;Ljava/util/function/Supplier;Ljava/util/function/Supplier;)V
+      52: areturn
+}

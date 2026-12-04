@@ -1,0 +1,164 @@
+Compiled from "SummonedSwordPatch_Out.java"
+public class com.hm.efn.entity.effect.SummonedSwordPatch_Out extends com.merlin204.avalon.entity.vfx.VFXEntityPatch<com.hm.efn.entity.effect.SummonedSwordEntity_Out> {
+  private float rotationX;
+
+  private float rotationY;
+
+  private float rotationZ;
+
+  public com.hm.efn.entity.effect.SummonedSwordPatch_Out();
+    Code:
+       0: aload_0
+       1: invokespecial #14                 // Method com/merlin204/avalon/entity/vfx/VFXEntityPatch."<init>":()V
+       4: aload_0
+       5: fconst_0
+       6: putfield      #16                 // Field rotationX:F
+       9: aload_0
+      10: fconst_0
+      11: putfield      #18                 // Field rotationY:F
+      14: aload_0
+      15: fconst_0
+      16: putfield      #20                 // Field rotationZ:F
+      19: return
+
+  public boolean applyStun(yesman.epicfight.world.damagesource.StunType, float);
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public yesman.epicfight.api.utils.AttackResult attack(yesman.epicfight.world.damagesource.EpicFightDamageSource, net.minecraft.world.entity.Entity, net.minecraft.world.InteractionHand);
+    Code:
+       0: aload_2
+       1: instanceof    #31                 // class yesman/epicfight/world/entity/DodgeLocationIndicator
+       4: ifeq          12
+       7: fconst_0
+       8: invokestatic  #37                 // Method yesman/epicfight/api/utils/AttackResult.missed:(F)Lyesman/epicfight/api/utils/AttackResult;
+      11: areturn
+      12: aload_0
+      13: getfield      #41                 // Field original:Lnet/minecraft/world/entity/Entity;
+      16: checkcast     #43                 // class com/hm/efn/entity/effect/SummonedSwordEntity_Out
+      19: invokevirtual #47                 // Method com/hm/efn/entity/effect/SummonedSwordEntity_Out.getOwner:()Lnet/minecraft/world/entity/LivingEntity;
+      22: ifnull        44
+      25: aload_2
+      26: aload_0
+      27: getfield      #41                 // Field original:Lnet/minecraft/world/entity/Entity;
+      30: checkcast     #43                 // class com/hm/efn/entity/effect/SummonedSwordEntity_Out
+      33: invokevirtual #47                 // Method com/hm/efn/entity/effect/SummonedSwordEntity_Out.getOwner:()Lnet/minecraft/world/entity/LivingEntity;
+      36: if_acmpne     44
+      39: fconst_0
+      40: invokestatic  #37                 // Method yesman/epicfight/api/utils/AttackResult.missed:(F)Lyesman/epicfight/api/utils/AttackResult;
+      43: areturn
+      44: aload_2
+      45: instanceof    #43                 // class com/hm/efn/entity/effect/SummonedSwordEntity_Out
+      48: ifeq          88
+      51: aload_2
+      52: checkcast     #43                 // class com/hm/efn/entity/effect/SummonedSwordEntity_Out
+      55: astore        4
+      57: aload         4
+      59: invokevirtual #47                 // Method com/hm/efn/entity/effect/SummonedSwordEntity_Out.getOwner:()Lnet/minecraft/world/entity/LivingEntity;
+      62: ifnull        88
+      65: aload         4
+      67: invokevirtual #47                 // Method com/hm/efn/entity/effect/SummonedSwordEntity_Out.getOwner:()Lnet/minecraft/world/entity/LivingEntity;
+      70: aload_0
+      71: getfield      #41                 // Field original:Lnet/minecraft/world/entity/Entity;
+      74: checkcast     #43                 // class com/hm/efn/entity/effect/SummonedSwordEntity_Out
+      77: invokevirtual #47                 // Method com/hm/efn/entity/effect/SummonedSwordEntity_Out.getOwner:()Lnet/minecraft/world/entity/LivingEntity;
+      80: if_acmpne     88
+      83: fconst_0
+      84: invokestatic  #37                 // Method yesman/epicfight/api/utils/AttackResult.missed:(F)Lyesman/epicfight/api/utils/AttackResult;
+      87: areturn
+      88: aload_2
+      89: instanceof    #49                 // class com/hm/efn/entity/effect/BlastSummonedSwordEntity
+      92: ifeq          132
+      95: aload_2
+      96: checkcast     #49                 // class com/hm/efn/entity/effect/BlastSummonedSwordEntity
+      99: astore        4
+     101: aload         4
+     103: invokevirtual #50                 // Method com/hm/efn/entity/effect/BlastSummonedSwordEntity.getOwner:()Lnet/minecraft/world/entity/LivingEntity;
+     106: ifnull        132
+     109: aload         4
+     111: invokevirtual #50                 // Method com/hm/efn/entity/effect/BlastSummonedSwordEntity.getOwner:()Lnet/minecraft/world/entity/LivingEntity;
+     114: aload_0
+     115: getfield      #41                 // Field original:Lnet/minecraft/world/entity/Entity;
+     118: checkcast     #43                 // class com/hm/efn/entity/effect/SummonedSwordEntity_Out
+     121: invokevirtual #47                 // Method com/hm/efn/entity/effect/SummonedSwordEntity_Out.getOwner:()Lnet/minecraft/world/entity/LivingEntity;
+     124: if_acmpne     132
+     127: fconst_0
+     128: invokestatic  #37                 // Method yesman/epicfight/api/utils/AttackResult.missed:(F)Lyesman/epicfight/api/utils/AttackResult;
+     131: areturn
+     132: aload_0
+     133: invokevirtual #54                 // Method getOwnerPatch:()Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;
+     136: ifnull        157
+     139: aload_0
+     140: invokevirtual #58                 // Method shouldUseOwnerAttack:()Z
+     143: ifeq          157
+     146: aload_0
+     147: invokevirtual #54                 // Method getOwnerPatch:()Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;
+     150: aload_1
+     151: aload_2
+     152: aload_3
+     153: invokevirtual #62                 // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.attack:(Lyesman/epicfight/world/damagesource/EpicFightDamageSource;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/InteractionHand;)Lyesman/epicfight/api/utils/AttackResult;
+     156: areturn
+     157: aload_0
+     158: aload_1
+     159: aload_2
+     160: aload_3
+     161: invokespecial #63                 // Method com/merlin204/avalon/entity/vfx/VFXEntityPatch.attack:(Lyesman/epicfight/world/damagesource/EpicFightDamageSource;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/InteractionHand;)Lyesman/epicfight/api/utils/AttackResult;
+     164: areturn
+
+  public net.minecraft.sounds.SoundEvent getSwingSound(net.minecraft.world.InteractionHand);
+    Code:
+       0: getstatic     #80                 // Field com/hm/efn/client/sound/EFNSounds.NOSOUND:Lnet/minecraftforge/registries/RegistryObject;
+       3: invokevirtual #86                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+       6: checkcast     #88                 // class net/minecraft/sounds/SoundEvent
+       9: areturn
+
+  public net.minecraft.sounds.SoundEvent getWeaponHitSound(net.minecraft.world.InteractionHand);
+    Code:
+       0: getstatic     #80                 // Field com/hm/efn/client/sound/EFNSounds.NOSOUND:Lnet/minecraftforge/registries/RegistryObject;
+       3: invokevirtual #86                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+       6: checkcast     #88                 // class net/minecraft/sounds/SoundEvent
+       9: areturn
+
+  public yesman.epicfight.world.capabilities.entitypatch.Faction getFaction();
+    Code:
+       0: getstatic     #97                 // Field com/merlin204/avalon/epicfight/AvalonFctions.EMPTY:Lcom/merlin204/avalon/epicfight/AvalonFctions;
+       3: areturn
+
+  public void setRotation(float, float, float);
+    Code:
+       0: aload_0
+       1: fload_1
+       2: ldc           #100                // float 360.0f
+       4: frem
+       5: putfield      #16                 // Field rotationX:F
+       8: aload_0
+       9: fload_2
+      10: ldc           #100                // float 360.0f
+      12: frem
+      13: putfield      #18                 // Field rotationY:F
+      16: aload_0
+      17: fload_3
+      18: ldc           #100                // float 360.0f
+      20: frem
+      21: putfield      #20                 // Field rotationZ:F
+      24: return
+
+  public float getRotationX();
+    Code:
+       0: aload_0
+       1: getfield      #16                 // Field rotationX:F
+       4: freturn
+
+  public float getRotationY();
+    Code:
+       0: aload_0
+       1: getfield      #18                 // Field rotationY:F
+       4: freturn
+
+  public float getRotationZ();
+    Code:
+       0: aload_0
+       1: getfield      #20                 // Field rotationZ:F
+       4: freturn
+}

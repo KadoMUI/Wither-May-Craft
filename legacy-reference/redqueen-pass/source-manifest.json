@@ -1,0 +1,114 @@
+[
+  {
+    "source": "build.gradle",
+    "sha256": "e881ca58e64d2292986c762677af0714e1c7340766f090e15981513c2dfa9edd"
+  },
+  {
+    "source": "src/clientaudit/java/com/voidjam/wmc/port/epicfight/TextureClientAudit.java",
+    "sha256": "8737b5df2ab27b696a84bf03054e03d5e9df5592f08f3e32899caad8beafde07"
+  },
+  {
+    "source": "src/combatgametest/java/com/voidjam/wmc/port/epicfight/RedQueenMovesetGameTests.java",
+    "sha256": "0467f0bbabd2501ab5d4a5b68a6bc7351c35c002a7ef897d1f8722c81a0cb41d"
+  },
+  {
+    "source": "src/combatgametest/java/com/voidjam/wmc/port/epicfight/RedQueenSolarGameTests.java",
+    "sha256": "4e017e996caf29347f0770878132d30b893b10a44899105c2b737405c38bca92"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/LegacyWeaponItem.java",
+    "sha256": "1d0e6b73d7265d6cc07458660ba7d07fceaaaa722dc61ef323e23998f00f5e1b"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/WMCContentPort.java",
+    "sha256": "d767f19524a2a69d431d88ba845da94d7a7e6129db5143bf2750bd7ae3341860"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/LegacyLivingAnimations.java",
+    "sha256": "2d93f832299f64dda61031c19468c72e5038ffae34b4a0e2e9ab8d79ff89447d"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/LegacyParticles.java",
+    "sha256": "134e1f092fee2b5be958df24006bab330cc16a84158d503930b5fbbc52116664"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/LegacySwordSounds.java",
+    "sha256": "82cd18cbf5956c0a248b689c7353b3eba9fbd333230424d7cbc0dd258b3d2e7a"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/LegacyWeaponPresets.java",
+    "sha256": "c0f6c6ca77d337bc2818ca68e4d4a5c0018476e556123dee9ba91c1dd86166c6"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/RedQueenAnimations.java",
+    "sha256": "4a0b7eed04b86d3f6418a08442c9095cd14732214b9aca74d28f4c6392b10594"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/RedQueenEvents.java",
+    "sha256": "92e3846c9829e817884b023b970f946f9fe21bb0788f6b2c9c86c6fb8104aeb3"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/LegacyShootingClient.java",
+    "sha256": "76d2e51f061d9160ff226db1b02d5e186cddf51c0da462f93a4c0578897cc710"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/RedQueenDodgeInput.java",
+    "sha256": "56e2023a40678fe3050b6ced30f8416397cc39913a9e8f8bb72d266c2fc99f48"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/SolarBraseroHitParticle.java",
+    "sha256": "61c3d160bc3052d1a385eaba5701ec450303ea9c2cf6a0a51f035b744237eafe"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/SolarBraseroParticle.java",
+    "sha256": "c5cebfa6aaea54cce40dd86263491df3073bab3cf83a060f9de861418dd9beeb"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/SolarCutParticle.java",
+    "sha256": "7aac466c9ea3f7f3f61d14a730f9151928714f764e3ad476d6c4346abafa0ed8"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/SolarHitParticle.java",
+    "sha256": "06535800f15a99a94323f49361d5da966b8b581ed02a175134a425def65ce5e6"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/SolarHitUpParticle.java",
+    "sha256": "a1dd16e6c81fa500de20a0a6099cff79c3fb9086ec88debb3a8bfaf30cbc4cda"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/SolarPolvoraHitParticle.java",
+    "sha256": "0964794730622b5248cd39554cdd7f4ffa2badf8087c1fd3b6566dcff66d11af"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/SolarPolvoraParticle.java",
+    "sha256": "95fa45805338b042b615334433589712aa09ef239407e9c2e0e6013b7988a356"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/redqueen/CancelableDodgeAnimation.java",
+    "sha256": "4fdd0f6a0eba9beb3526f3111b4cfb8ea265d63e757bc745a21637c619f9e526"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/redqueen/DodgeMasterSkill.java",
+    "sha256": "9b91ed634ca7636fe9ffac5ee11b31b201dd708de7656c8bb333b9e630d5604f"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/redqueen/DodgeMasterWindow.java",
+    "sha256": "5f59821086d7c09d985815157d5d731aab828d2d15d0f03f4ca739de0c119f85"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/redqueen/RedQueenSkills.java",
+    "sha256": "6b1fa1a7882d3db83f5e2647a90d21abe8b5f20855e5b363b89cac8b8ae1f5e4"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/solar/RedQueenSolarSpecial.java",
+    "sha256": "a22db33102a38ed8fcf55daeabe1da3cbbe838da880ff33508e24af161ef8a03"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/mixin/RedQueenDodgeControlMixin.java",
+    "sha256": "aa6ad665f5f14193e9eb0f95eba0822dc1366866302b26c0487afc0903d5172e"
+  },
+  {
+    "source": "src/main/resources/occ.mixins.json",
+    "sha256": "571f47c91068a5f2fd2efdee626ac7232d255a7aebf99ed0394d1b407150bffb"
+  }
+]

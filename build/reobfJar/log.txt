@@ -1,0 +1,1339 @@
+Java Launcher: C:\Program Files\Eclipse Adoptium\jdk-17.0.19.10-hotspot\bin\java.exe
+Arguments: '--input, C:\Users\Administrator\Desktop\modmaking\DMC\build\libs\wmc-1.20.1-0.13.22-beta.jar, --output, C:\Users\Administrator\Desktop\modmaking\DMC\build\reobfJar\output.jar, --names, C:\Users\Administrator\Desktop\modmaking\DMC\build\reobfJar\mappings.tsrg, --lib, C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\maven\modrinth\vu3NZ5Ma\KEBfkBat_mapped_official_1.20.1\vu3NZ5Ma-KEBfkBat_mapped_official_1.20.1.jar, --lib, C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\epicfight-nightfall-1307848\9015395_mapped_official_1.20.1\epicfight-nightfall-1307848-9015395_mapped_official_1.20.1.jar, --lib, C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\epic-fight-avalon-1268823\8849430_mapped_official_1.20.1\epic-fight-avalon-1268823-8849430_mapped_official_1.20.1.jar, --lib, C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\epic-fight-invincible-1184379\7437492_mapped_official_1.20.1\epic-fight-invincible-1184379-7437492_mapped_official_1.20.1.jar, --lib, C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\weapons-of-miracles-epicfight-918614\8632596_mapped_official_1.20.1\weapons-of-miracles-epicfight-918614-8632596_mapped_official_1.20.1.jar, --lib, C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\maven\modrinth\aaa-particles\forge-1.20.1-2.2.3_mapped_official_1.20.1\aaa-particles-forge-1.20.1-2.2.3_mapped_official_1.20.1.jar, --lib, C:\Users\Administrator\.gradle\caches\forge_gradle\minecraft_user_repo\net\minecraftforge\forge\1.20.1-47.4.4_mapped_official_1.20.1\forge-1.20.1-47.4.4_mapped_official_1.20.1.jar, --lib, C:\Users\Administrator\.gradle\caches\forge_gradle\minecraft_repo\versions\1.20.1\client-extra.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlloader\1.20.1-47.4.4\8d7112d3f79555f4d6a801b53ab24c8a94bb24c0\fmlloader-1.20.1-47.4.4.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\JarJarSelector\0.3.19\376cc9c8ea60720cf027c01fc033de915699801c\JarJarSelector-0.3.19.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\JarJarMetadata\0.3.19\83feaa9b770e6ac0e96ee4fc23fa89325c5fe2\JarJarMetadata-0.3.19.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.google.guava\guava\31.1-jre\60458f877d055d0c9114d9e1a2efb737b4bc282c\guava-31.1-jre.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.google.code.findbugs\jsr305\3.0.2\25ea2e8b0c338a877313bd4672d3fe056ea78f0d\jsr305-3.0.2.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\ca.weblite\java-objc-bridge\1.1\1227f9e0666314f9de41477e3ec277e542ed7f7b\java-objc-bridge-1.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\forgespi\7.0.1\3b4972a0cdb135853dba219be61a79b22cff1309\forgespi-7.0.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mergetool\1.1.5\f3da18e12c696d35a47c82cbb2cc8b5aa15e1154\mergetool-1.1.5-api.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.jetbrains\annotations\24.0.1\13c5c75c4206580aa4d683bffee658caae6c9f43\annotations-24.0.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\cpw.mods\securejarhandler\2.1.10\51e6a22c6c716beb11e244bf5b8be480f51dd6b5\securejarhandler-2.1.10.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\coremods\5.2.4\e30bab269d896613e38396274711410b3a0e4b87\coremods-5.2.4.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\cpw.mods\modlauncher\10.0.9\6d9443f56f50bb85cea383686ff9c867391458b\modlauncher-10.0.9.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.openjdk.nashorn\nashorn-core\15.4\f67f5ffaa5f5130cf6fb9b133da00c7df3b532a5\nashorn-core-15.4.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.ow2.asm\asm-commons\9.7.1\406c6a2225cfe1819f102a161e54cc16a5c24f75\asm-commons-9.7.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.ow2.asm\asm-util\9.7.1\9e23359b598ec6b74b23e53110dd5c577adf2243\asm-util-9.7.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.ow2.asm\asm-analysis\9.7.1\f97a3b319f0ed6a8cd944dc79060d3912a28985f\asm-analysis-9.7.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.ow2.asm\asm-tree\9.7.1\3a53139787663b139de76b627fca0084ab60d32c\asm-tree-9.7.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.ow2.asm\asm\9.7.1\f0ed132a49244b042cd0e15702ab9f2ce3cc8436\asm-9.7.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\accesstransformers\8.0.4\272d240aa73f42195b2a68e2ebd8b701ecf41f63\accesstransformers-8.0.4.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.antlr\antlr4\4.9.1\e92af8ab33e428461927b484e90bb155a4f3a052\antlr4-4.9.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.antlr\antlr4-runtime\4.9.1\428664f05d2b7f7b7610204b5aa7c1763f62011a\antlr4-runtime-4.9.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.4\55a693260a8a7b851c3531972ef997294c191b3e\fmlcore-1.20.1-47.4.4.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\eventbus\6.0.5\699143dd438431d06b57416944f7cedbe52e1475\eventbus-6.0.5.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\unsafe\0.2.0\54d7a0a5e8fdb71b973025caa46f341ae5904f39\unsafe-0.2.0.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.electronwill.night-config\toml\3.6.4\51d6cefb2b55ee55ee26b16391212fb2c7dfb4f4\toml-3.6.4.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.electronwill.night-config\core\3.6.4\510f174abbf1c947494db50ef2445683bd52c230\core-3.6.4.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.apache.maven\maven-artifact\3.8.5\4433f50c07debefaed0553bd0068f4f48d449313\maven-artifact-3.8.5.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.jodah\typetools\0.6.3\a01aaa6ddaea9ec07ec4f209487b7a46a526283a\typetools-0.6.3.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecrell\terminalconsoleappender\1.2.0\96d02cd3b384ff015a8fef4223bcb4ccf1717c95\terminalconsoleappender-1.2.0.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.jline\jline-reader\3.12.1\4382ab1382c7b6f379377ed5f665dc2f6e1218bc\jline-reader-3.12.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.jline\jline-terminal\3.12.1\c777448314e050d980a6b697c140f3bfe9eb7416\jline-terminal-3.12.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.spongepowered\mixin\0.8.5\9d1c0c3a304ae6697ecd477218fa61b850bf57fc\mixin-0.8.5.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\cpw.mods\bootstraplauncher\1.1.2\c546e00443d8432cda6baa1c860346980742628\bootstraplauncher-1.1.2.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\JarJarFileSystems\0.3.19\2464eb7d6b9ddb9db36a82cf8a95193e5c6fe020\JarJarFileSystems-0.3.19.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlearlydisplay\1.20.1-47.4.4\2b323ecae7cc6ca7ccb466a63100790d59521dbc\fmlearlydisplay-1.20.1-47.4.4.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.4\c05c04093d241dea1d0f54782d19cfe5db9d0aac\javafmllanguage-1.20.1-47.4.4.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.4\8a8bd6d44f3f0e6a1145b9066eac84fdcfbe7108\lowcodelanguage-1.20.1-47.4.4.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.4\a8876f0a1a04237fc48a4a73692ea08e0443d2ba\mclanguage-1.20.1-47.4.4.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.github.oshi\oshi-core\6.2.2\54f5efc19bca95d709d9a37d19ffcbba3d21c1a6\oshi-core-6.2.2.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.google.code.gson\gson\2.10\dd9b193aef96e973d5a11ab13cd17430c2e4306b\gson-2.10.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.google.guava\failureaccess\1.0.1\1dcf1de382a0bf95a3d8b0849546c88bac1292c9\failureaccess-1.0.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.ibm.icu\icu4j\71.1\9e7d3304c23f9ba5cb71915f7cce23231a57a445\icu4j-71.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.mojang\authlib\4.0.43\2ff9d747a77570a07a60d32ac77eb6162ad2a2d9\authlib-4.0.43.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.mojang\blocklist\1.0.10\5c685c5ffa94c4cd39496c7184c1d122e515ecef\blocklist-1.0.10.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.mojang\brigadier\1.1.8\5244ce82c3337bba4a196a3ce858bfaecc74404a\brigadier-1.1.8.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.mojang\datafixerupper\6.0.8\3ba4a30557a9b057760af4011f909ba619fc5125\datafixerupper-6.0.8.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.mojang\logging\1.1.1\832b8e6674a9b325a5175a3a6267dfaf34c85139\logging-1.1.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.mojang\patchy\2.2.10\da05971b07cbb379d002cf7eaec6a2048211fefc\patchy-2.2.10.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.mojang\text2speech\1.17.9\3cad216e3a7f0c19b4b394388bc9ffc446f13b14\text2speech-1.17.9.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.apache.httpcomponents\httpclient\4.5.13\e5f6cae5ca7ecaac1ec2827a9e2d65ae2869cada\httpclient-4.5.13.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\commons-codec\commons-codec\1.15\49d94806b6e3dc933dacbd8acb0fdbab8ebd1e5d\commons-codec-1.15.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\commons-io\commons-io\2.11.0\a2503f302b11ebde7ebc3df41daebe0e4eea3689\commons-io-2.11.0.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\commons-logging\commons-logging\1.2\4bfc12adfe4842bf07b657f0369c4cb522955686\commons-logging-1.2.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\io.netty\netty-handler\4.1.82.Final\644041d1fa96a5d3130a29e8978630d716d76e38\netty-handler-4.1.82.Final.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\io.netty\netty-codec\4.1.82.Final\b77200379acb345a9ffdece1c605e591ac3e4e0a\netty-codec-4.1.82.Final.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport-classes-epoll\4.1.82.Final\e7c7dd18deac93105797f30057c912651ea76521\netty-transport-classes-epoll-4.1.82.Final.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport-native-unix-common\4.1.82.Final\3e895b35ca1b8a0eca56cacff4c2dde5d2c6abce\netty-transport-native-unix-common-4.1.82.Final.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport\4.1.82.Final\e431a218d91acb6476ccad5f5aafde50aa3945ca\netty-transport-4.1.82.Final.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\io.netty\netty-buffer\4.1.82.Final\a544270cf1ae8b8077082f5036436a9a9971ea71\netty-buffer-4.1.82.Final.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\io.netty\netty-resolver\4.1.82.Final\38f665ae8dcd29032eea31245ba7806bed2e0fa8\netty-resolver-4.1.82.Final.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\io.netty\netty-common\4.1.82.Final\22d148e85c3f5ebdacc0ce1f5aabb1d420f73f3\netty-common-4.1.82.Final.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\it.unimi.dsi\fastutil\8.5.9\bb7ea75ecdb216654237830b3a96d87ad91f8cc5\fastutil-8.5.9.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.java.dev.jna\jna-platform\5.12.1\97406a297c852f4a41e688a176ec675f72e8329\jna-platform-5.12.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.java.dev.jna\jna\5.12.1\b1e93a735caea94f503e95e6fe79bf9cdc1e985d\jna-5.12.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.sf.jopt-simple\jopt-simple\5.0.4\4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c\jopt-simple-5.0.4.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.apache.commons\commons-compress\1.21\4ec95b60d4e86b5c95a0e919cb172a0af98011ef\commons-compress-1.21.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.apache.commons\commons-lang3\3.12.0\c6842c86792ff03b9f1d1fe2aab8dc23aa6c6f0e\commons-lang3-3.12.0.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.apache.httpcomponents\httpcore\4.4.15\7f2e0c573eaa7a74bac2e89b359e1f73d92a0a1d\httpcore-4.4.15.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.apache.logging.log4j\log4j-core\2.19.0\3b6eeb4de4c49c0fe38a4ee27188ff5fee44d0bb\log4j-core-2.19.0.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.apache.logging.log4j\log4j-slf4j2-impl\2.19.0\5c04bfdd63ce9dceb2e284b81e96b6a70010ee10\log4j-slf4j2-impl-2.19.0.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.apache.logging.log4j\log4j-api\2.19.0\ea1b37f38c327596b216542bc636cfdc0b8036fa\log4j-api-2.19.0.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.joml\joml\1.10.5\22566d58af70ad3d72308bab63b8339906deb649\joml-1.10.5.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-glfw\3.3.1\cbac1b8d30cb4795149c1ef540f912671a8616d0\lwjgl-glfw-3.3.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-glfw\3.3.1\ed892f945cf7e79c8756796f32d00fa4ceaf573b\lwjgl-glfw-3.3.1-natives-windows.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-glfw\3.3.1\beda65ee503443e60aa196d58ed31f8d001dc22a\lwjgl-glfw-3.3.1-natives-windows-arm64.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-glfw\3.3.1\b997e3391d6ce8f05487e7335d95c606043884a1\lwjgl-glfw-3.3.1-natives-windows-x86.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-jemalloc\3.3.1\a817bcf213db49f710603677457567c37d53e103\lwjgl-jemalloc-3.3.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-jemalloc\3.3.1\948a89b76a16aa324b046ae9308891216ffce5f9\lwjgl-jemalloc-3.3.1-natives-windows.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-jemalloc\3.3.1\cae85c4edb219c88b6a0c26a87955ad98dc9519d\lwjgl-jemalloc-3.3.1-natives-windows-arm64.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-jemalloc\3.3.1\fb476c8ec110e1c137ad3ce8a7f7bfe6b11c6324\lwjgl-jemalloc-3.3.1-natives-windows-x86.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-openal\3.3.1\2623a6b8ae1dfcd880738656a9f0243d2e6840bd\lwjgl-openal-3.3.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-openal\3.3.1\30a474d0e57193d7bc128849a3ab66bc9316fdb1\lwjgl-openal-3.3.1-natives-windows.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-openal\3.3.1\40d65f1a7368a2aa47336f9cb69f5a190cf9975a\lwjgl-openal-3.3.1-natives-windows-arm64.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-openal\3.3.1\888349f7b1be6fbae58bf8edfb9ef12def04c4e3\lwjgl-openal-3.3.1-natives-windows-x86.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-opengl\3.3.1\831a5533a21a5f4f81bbc51bb13e9899319b5411\lwjgl-opengl-3.3.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-opengl\3.3.1\c1807e9bd571402787d7e37e3029776ae2513bb8\lwjgl-opengl-3.3.1-natives-windows.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-opengl\3.3.1\527d78f1e9056aff3ed02ce93019c73c5e8f1721\lwjgl-opengl-3.3.1-natives-windows-arm64.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-opengl\3.3.1\deef3eb9b178ff2ff3ce893cc72ae741c3a17974\lwjgl-opengl-3.3.1-natives-windows-x86.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-stb\3.3.1\b119297cf8ed01f247abe8685857f8e7fcf5980f\lwjgl-stb-3.3.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-stb\3.3.1\86315914ac119efdb02dc9e8e978ade84f1702af\lwjgl-stb-3.3.1-natives-windows.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-stb\3.3.1\fde63cdd2605c00636721a6c8b961e41d1f6b247\lwjgl-stb-3.3.1-natives-windows-arm64.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-stb\3.3.1\a8d41f419eecb430b7c91ea2ce2c5c451cae2091\lwjgl-stb-3.3.1-natives-windows-x86.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-tinyfd\3.3.1\ff1914111ef2e3e0110ef2dabc8d8cdaad82347\lwjgl-tinyfd-3.3.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-tinyfd\3.3.1\a5d830475ec0958d9fdba1559efa99aef211e6ff\lwjgl-tinyfd-3.3.1-natives-windows.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-tinyfd\3.3.1\83a5e780df610829ff3a737822b4f931cffecd91\lwjgl-tinyfd-3.3.1-natives-windows-arm64.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-tinyfd\3.3.1\842eedd876fae354abc308c98a263f6bbc9e8a4d\lwjgl-tinyfd-3.3.1-natives-windows-x86.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl\3.3.1\ae58664f88e18a9bb2c77b063833ca7aaec484cb\lwjgl-3.3.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl\3.3.1\36c37f16ab611b3aa11f3bcf80b1d509b4ce6b\lwjgl-3.3.1-natives-windows.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl\3.3.1\f46cadcf95675908fd3a550d63d9d709cb68998\lwjgl-3.3.1-natives-windows-arm64.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl\3.3.1\3b14f4beae9dd39791ec9e12190a9380cd8a3ce6\lwjgl-3.3.1-natives-windows-x86.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.machinezoo.noexception\noexception\1.7.1\b65330c98e38a1f915fa54a6e5eca496505e3f0a\noexception-1.7.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.slf4j\slf4j-api\2.0.1\f48d81adce2abf5ad3cfe463df517952749e03bc\slf4j-api-2.0.1.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.codehaus.plexus\plexus-utils\3.3.0\cf43b5391de623b36fe066a21127baef82c64022\plexus-utils-3.3.0.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.google.guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\b421526c5f297295adef1c886e5246c39d4ac629\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.checkerframework\checker-qual\3.12.0\d5692f0526415fcc6de94bb5bfbd3afd9dd3b3e5\checker-qual-3.12.0.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.google.errorprone\error_prone_annotations\2.11.0\c5a0ace696d3f8b1c1d8cc036d8c03cc0cbe6b69\error_prone_annotations-2.11.0.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.google.j2objc\j2objc-annotations\1.3\ba035118bc8bac37d7eff77700720999acd9986d\j2objc-annotations-1.3.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.antlr\ST4\4.3\92f2c1ad8d84abcbeead6cf7f2c53a04166293c2\ST4-4.3.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.antlr\antlr-runtime\3.5.2\cd9cd41361c155f3af0f653009dcecb08d8b4afd\antlr-runtime-3.5.2.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.abego.treelayout\org.abego.treelayout.core\1.0.3\457216e8e6578099ae63667bb1e4439235892028\org.abego.treelayout.core-1.0.3.jar, --lib, C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.glassfish\javax.json\1.0.4\3178f73569fd7a1e5ffc464e680f7a8cc784b85a\javax.json-1.0.4.jar, --disable-abstract-param'
+Classpath:
+ - C:\Users\Administrator\.gradle\caches\forge_gradle\maven_downloader\net\minecraftforge\renamer\2.0.4\renamer-2.0.4-all.jar
+Working directory: C:\Users\Administrator\Desktop\modmaking\DMC\build\reobfJar
+Main class: net.minecraftforge.renamer.Main
+====================================
+Forge Renamer v2.0.4
+lib: C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\maven\modrinth\vu3NZ5Ma\KEBfkBat_mapped_official_1.20.1\vu3NZ5Ma-KEBfkBat_mapped_official_1.20.1.jar
+lib: C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\epicfight-nightfall-1307848\9015395_mapped_official_1.20.1\epicfight-nightfall-1307848-9015395_mapped_official_1.20.1.jar
+lib: C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\epic-fight-avalon-1268823\8849430_mapped_official_1.20.1\epic-fight-avalon-1268823-8849430_mapped_official_1.20.1.jar
+lib: C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\epic-fight-invincible-1184379\7437492_mapped_official_1.20.1\epic-fight-invincible-1184379-7437492_mapped_official_1.20.1.jar
+lib: C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\weapons-of-miracles-epicfight-918614\8632596_mapped_official_1.20.1\weapons-of-miracles-epicfight-918614-8632596_mapped_official_1.20.1.jar
+lib: C:\Users\Administrator\.gradle\caches\forge_gradle\deobf_dependencies\maven\modrinth\aaa-particles\forge-1.20.1-2.2.3_mapped_official_1.20.1\aaa-particles-forge-1.20.1-2.2.3_mapped_official_1.20.1.jar
+lib: C:\Users\Administrator\.gradle\caches\forge_gradle\minecraft_user_repo\net\minecraftforge\forge\1.20.1-47.4.4_mapped_official_1.20.1\forge-1.20.1-47.4.4_mapped_official_1.20.1.jar
+lib: C:\Users\Administrator\.gradle\caches\forge_gradle\minecraft_repo\versions\1.20.1\client-extra.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlloader\1.20.1-47.4.4\8d7112d3f79555f4d6a801b53ab24c8a94bb24c0\fmlloader-1.20.1-47.4.4.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\JarJarSelector\0.3.19\376cc9c8ea60720cf027c01fc033de915699801c\JarJarSelector-0.3.19.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\JarJarMetadata\0.3.19\83feaa9b770e6ac0e96ee4fc23fa89325c5fe2\JarJarMetadata-0.3.19.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.google.guava\guava\31.1-jre\60458f877d055d0c9114d9e1a2efb737b4bc282c\guava-31.1-jre.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.google.code.findbugs\jsr305\3.0.2\25ea2e8b0c338a877313bd4672d3fe056ea78f0d\jsr305-3.0.2.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\ca.weblite\java-objc-bridge\1.1\1227f9e0666314f9de41477e3ec277e542ed7f7b\java-objc-bridge-1.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\forgespi\7.0.1\3b4972a0cdb135853dba219be61a79b22cff1309\forgespi-7.0.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mergetool\1.1.5\f3da18e12c696d35a47c82cbb2cc8b5aa15e1154\mergetool-1.1.5-api.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.jetbrains\annotations\24.0.1\13c5c75c4206580aa4d683bffee658caae6c9f43\annotations-24.0.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\cpw.mods\securejarhandler\2.1.10\51e6a22c6c716beb11e244bf5b8be480f51dd6b5\securejarhandler-2.1.10.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\coremods\5.2.4\e30bab269d896613e38396274711410b3a0e4b87\coremods-5.2.4.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\cpw.mods\modlauncher\10.0.9\6d9443f56f50bb85cea383686ff9c867391458b\modlauncher-10.0.9.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.openjdk.nashorn\nashorn-core\15.4\f67f5ffaa5f5130cf6fb9b133da00c7df3b532a5\nashorn-core-15.4.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.ow2.asm\asm-commons\9.7.1\406c6a2225cfe1819f102a161e54cc16a5c24f75\asm-commons-9.7.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.ow2.asm\asm-util\9.7.1\9e23359b598ec6b74b23e53110dd5c577adf2243\asm-util-9.7.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.ow2.asm\asm-analysis\9.7.1\f97a3b319f0ed6a8cd944dc79060d3912a28985f\asm-analysis-9.7.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.ow2.asm\asm-tree\9.7.1\3a53139787663b139de76b627fca0084ab60d32c\asm-tree-9.7.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.ow2.asm\asm\9.7.1\f0ed132a49244b042cd0e15702ab9f2ce3cc8436\asm-9.7.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\accesstransformers\8.0.4\272d240aa73f42195b2a68e2ebd8b701ecf41f63\accesstransformers-8.0.4.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.antlr\antlr4\4.9.1\e92af8ab33e428461927b484e90bb155a4f3a052\antlr4-4.9.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.antlr\antlr4-runtime\4.9.1\428664f05d2b7f7b7610204b5aa7c1763f62011a\antlr4-runtime-4.9.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.4\55a693260a8a7b851c3531972ef997294c191b3e\fmlcore-1.20.1-47.4.4.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\eventbus\6.0.5\699143dd438431d06b57416944f7cedbe52e1475\eventbus-6.0.5.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\unsafe\0.2.0\54d7a0a5e8fdb71b973025caa46f341ae5904f39\unsafe-0.2.0.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.electronwill.night-config\toml\3.6.4\51d6cefb2b55ee55ee26b16391212fb2c7dfb4f4\toml-3.6.4.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.electronwill.night-config\core\3.6.4\510f174abbf1c947494db50ef2445683bd52c230\core-3.6.4.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.apache.maven\maven-artifact\3.8.5\4433f50c07debefaed0553bd0068f4f48d449313\maven-artifact-3.8.5.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.jodah\typetools\0.6.3\a01aaa6ddaea9ec07ec4f209487b7a46a526283a\typetools-0.6.3.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecrell\terminalconsoleappender\1.2.0\96d02cd3b384ff015a8fef4223bcb4ccf1717c95\terminalconsoleappender-1.2.0.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.jline\jline-reader\3.12.1\4382ab1382c7b6f379377ed5f665dc2f6e1218bc\jline-reader-3.12.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.jline\jline-terminal\3.12.1\c777448314e050d980a6b697c140f3bfe9eb7416\jline-terminal-3.12.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.spongepowered\mixin\0.8.5\9d1c0c3a304ae6697ecd477218fa61b850bf57fc\mixin-0.8.5.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\cpw.mods\bootstraplauncher\1.1.2\c546e00443d8432cda6baa1c860346980742628\bootstraplauncher-1.1.2.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\JarJarFileSystems\0.3.19\2464eb7d6b9ddb9db36a82cf8a95193e5c6fe020\JarJarFileSystems-0.3.19.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlearlydisplay\1.20.1-47.4.4\2b323ecae7cc6ca7ccb466a63100790d59521dbc\fmlearlydisplay-1.20.1-47.4.4.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.4\c05c04093d241dea1d0f54782d19cfe5db9d0aac\javafmllanguage-1.20.1-47.4.4.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.4\8a8bd6d44f3f0e6a1145b9066eac84fdcfbe7108\lowcodelanguage-1.20.1-47.4.4.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.4\a8876f0a1a04237fc48a4a73692ea08e0443d2ba\mclanguage-1.20.1-47.4.4.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.github.oshi\oshi-core\6.2.2\54f5efc19bca95d709d9a37d19ffcbba3d21c1a6\oshi-core-6.2.2.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.google.code.gson\gson\2.10\dd9b193aef96e973d5a11ab13cd17430c2e4306b\gson-2.10.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.google.guava\failureaccess\1.0.1\1dcf1de382a0bf95a3d8b0849546c88bac1292c9\failureaccess-1.0.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.ibm.icu\icu4j\71.1\9e7d3304c23f9ba5cb71915f7cce23231a57a445\icu4j-71.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.mojang\authlib\4.0.43\2ff9d747a77570a07a60d32ac77eb6162ad2a2d9\authlib-4.0.43.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.mojang\blocklist\1.0.10\5c685c5ffa94c4cd39496c7184c1d122e515ecef\blocklist-1.0.10.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.mojang\brigadier\1.1.8\5244ce82c3337bba4a196a3ce858bfaecc74404a\brigadier-1.1.8.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.mojang\datafixerupper\6.0.8\3ba4a30557a9b057760af4011f909ba619fc5125\datafixerupper-6.0.8.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.mojang\logging\1.1.1\832b8e6674a9b325a5175a3a6267dfaf34c85139\logging-1.1.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.mojang\patchy\2.2.10\da05971b07cbb379d002cf7eaec6a2048211fefc\patchy-2.2.10.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.mojang\text2speech\1.17.9\3cad216e3a7f0c19b4b394388bc9ffc446f13b14\text2speech-1.17.9.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.apache.httpcomponents\httpclient\4.5.13\e5f6cae5ca7ecaac1ec2827a9e2d65ae2869cada\httpclient-4.5.13.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\commons-codec\commons-codec\1.15\49d94806b6e3dc933dacbd8acb0fdbab8ebd1e5d\commons-codec-1.15.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\commons-io\commons-io\2.11.0\a2503f302b11ebde7ebc3df41daebe0e4eea3689\commons-io-2.11.0.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\commons-logging\commons-logging\1.2\4bfc12adfe4842bf07b657f0369c4cb522955686\commons-logging-1.2.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\io.netty\netty-handler\4.1.82.Final\644041d1fa96a5d3130a29e8978630d716d76e38\netty-handler-4.1.82.Final.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\io.netty\netty-codec\4.1.82.Final\b77200379acb345a9ffdece1c605e591ac3e4e0a\netty-codec-4.1.82.Final.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport-classes-epoll\4.1.82.Final\e7c7dd18deac93105797f30057c912651ea76521\netty-transport-classes-epoll-4.1.82.Final.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport-native-unix-common\4.1.82.Final\3e895b35ca1b8a0eca56cacff4c2dde5d2c6abce\netty-transport-native-unix-common-4.1.82.Final.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport\4.1.82.Final\e431a218d91acb6476ccad5f5aafde50aa3945ca\netty-transport-4.1.82.Final.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\io.netty\netty-buffer\4.1.82.Final\a544270cf1ae8b8077082f5036436a9a9971ea71\netty-buffer-4.1.82.Final.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\io.netty\netty-resolver\4.1.82.Final\38f665ae8dcd29032eea31245ba7806bed2e0fa8\netty-resolver-4.1.82.Final.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\io.netty\netty-common\4.1.82.Final\22d148e85c3f5ebdacc0ce1f5aabb1d420f73f3\netty-common-4.1.82.Final.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\it.unimi.dsi\fastutil\8.5.9\bb7ea75ecdb216654237830b3a96d87ad91f8cc5\fastutil-8.5.9.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.java.dev.jna\jna-platform\5.12.1\97406a297c852f4a41e688a176ec675f72e8329\jna-platform-5.12.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.java.dev.jna\jna\5.12.1\b1e93a735caea94f503e95e6fe79bf9cdc1e985d\jna-5.12.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\net.sf.jopt-simple\jopt-simple\5.0.4\4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c\jopt-simple-5.0.4.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.apache.commons\commons-compress\1.21\4ec95b60d4e86b5c95a0e919cb172a0af98011ef\commons-compress-1.21.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.apache.commons\commons-lang3\3.12.0\c6842c86792ff03b9f1d1fe2aab8dc23aa6c6f0e\commons-lang3-3.12.0.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.apache.httpcomponents\httpcore\4.4.15\7f2e0c573eaa7a74bac2e89b359e1f73d92a0a1d\httpcore-4.4.15.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.apache.logging.log4j\log4j-core\2.19.0\3b6eeb4de4c49c0fe38a4ee27188ff5fee44d0bb\log4j-core-2.19.0.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.apache.logging.log4j\log4j-slf4j2-impl\2.19.0\5c04bfdd63ce9dceb2e284b81e96b6a70010ee10\log4j-slf4j2-impl-2.19.0.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.apache.logging.log4j\log4j-api\2.19.0\ea1b37f38c327596b216542bc636cfdc0b8036fa\log4j-api-2.19.0.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.joml\joml\1.10.5\22566d58af70ad3d72308bab63b8339906deb649\joml-1.10.5.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-glfw\3.3.1\cbac1b8d30cb4795149c1ef540f912671a8616d0\lwjgl-glfw-3.3.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-glfw\3.3.1\ed892f945cf7e79c8756796f32d00fa4ceaf573b\lwjgl-glfw-3.3.1-natives-windows.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-glfw\3.3.1\beda65ee503443e60aa196d58ed31f8d001dc22a\lwjgl-glfw-3.3.1-natives-windows-arm64.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-glfw\3.3.1\b997e3391d6ce8f05487e7335d95c606043884a1\lwjgl-glfw-3.3.1-natives-windows-x86.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-jemalloc\3.3.1\a817bcf213db49f710603677457567c37d53e103\lwjgl-jemalloc-3.3.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-jemalloc\3.3.1\948a89b76a16aa324b046ae9308891216ffce5f9\lwjgl-jemalloc-3.3.1-natives-windows.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-jemalloc\3.3.1\cae85c4edb219c88b6a0c26a87955ad98dc9519d\lwjgl-jemalloc-3.3.1-natives-windows-arm64.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-jemalloc\3.3.1\fb476c8ec110e1c137ad3ce8a7f7bfe6b11c6324\lwjgl-jemalloc-3.3.1-natives-windows-x86.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-openal\3.3.1\2623a6b8ae1dfcd880738656a9f0243d2e6840bd\lwjgl-openal-3.3.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-openal\3.3.1\30a474d0e57193d7bc128849a3ab66bc9316fdb1\lwjgl-openal-3.3.1-natives-windows.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-openal\3.3.1\40d65f1a7368a2aa47336f9cb69f5a190cf9975a\lwjgl-openal-3.3.1-natives-windows-arm64.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-openal\3.3.1\888349f7b1be6fbae58bf8edfb9ef12def04c4e3\lwjgl-openal-3.3.1-natives-windows-x86.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-opengl\3.3.1\831a5533a21a5f4f81bbc51bb13e9899319b5411\lwjgl-opengl-3.3.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-opengl\3.3.1\c1807e9bd571402787d7e37e3029776ae2513bb8\lwjgl-opengl-3.3.1-natives-windows.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-opengl\3.3.1\527d78f1e9056aff3ed02ce93019c73c5e8f1721\lwjgl-opengl-3.3.1-natives-windows-arm64.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-opengl\3.3.1\deef3eb9b178ff2ff3ce893cc72ae741c3a17974\lwjgl-opengl-3.3.1-natives-windows-x86.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-stb\3.3.1\b119297cf8ed01f247abe8685857f8e7fcf5980f\lwjgl-stb-3.3.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-stb\3.3.1\86315914ac119efdb02dc9e8e978ade84f1702af\lwjgl-stb-3.3.1-natives-windows.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-stb\3.3.1\fde63cdd2605c00636721a6c8b961e41d1f6b247\lwjgl-stb-3.3.1-natives-windows-arm64.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-stb\3.3.1\a8d41f419eecb430b7c91ea2ce2c5c451cae2091\lwjgl-stb-3.3.1-natives-windows-x86.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-tinyfd\3.3.1\ff1914111ef2e3e0110ef2dabc8d8cdaad82347\lwjgl-tinyfd-3.3.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-tinyfd\3.3.1\a5d830475ec0958d9fdba1559efa99aef211e6ff\lwjgl-tinyfd-3.3.1-natives-windows.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-tinyfd\3.3.1\83a5e780df610829ff3a737822b4f931cffecd91\lwjgl-tinyfd-3.3.1-natives-windows-arm64.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl-tinyfd\3.3.1\842eedd876fae354abc308c98a263f6bbc9e8a4d\lwjgl-tinyfd-3.3.1-natives-windows-x86.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl\3.3.1\ae58664f88e18a9bb2c77b063833ca7aaec484cb\lwjgl-3.3.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl\3.3.1\36c37f16ab611b3aa11f3bcf80b1d509b4ce6b\lwjgl-3.3.1-natives-windows.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl\3.3.1\f46cadcf95675908fd3a550d63d9d709cb68998\lwjgl-3.3.1-natives-windows-arm64.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.lwjgl\lwjgl\3.3.1\3b14f4beae9dd39791ec9e12190a9380cd8a3ce6\lwjgl-3.3.1-natives-windows-x86.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.machinezoo.noexception\noexception\1.7.1\b65330c98e38a1f915fa54a6e5eca496505e3f0a\noexception-1.7.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.slf4j\slf4j-api\2.0.1\f48d81adce2abf5ad3cfe463df517952749e03bc\slf4j-api-2.0.1.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.codehaus.plexus\plexus-utils\3.3.0\cf43b5391de623b36fe066a21127baef82c64022\plexus-utils-3.3.0.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.google.guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\b421526c5f297295adef1c886e5246c39d4ac629\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.checkerframework\checker-qual\3.12.0\d5692f0526415fcc6de94bb5bfbd3afd9dd3b3e5\checker-qual-3.12.0.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.google.errorprone\error_prone_annotations\2.11.0\c5a0ace696d3f8b1c1d8cc036d8c03cc0cbe6b69\error_prone_annotations-2.11.0.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\com.google.j2objc\j2objc-annotations\1.3\ba035118bc8bac37d7eff77700720999acd9986d\j2objc-annotations-1.3.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.antlr\ST4\4.3\92f2c1ad8d84abcbeead6cf7f2c53a04166293c2\ST4-4.3.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.antlr\antlr-runtime\3.5.2\cd9cd41361c155f3af0f653009dcecb08d8b4afd\antlr-runtime-3.5.2.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.abego.treelayout\org.abego.treelayout.core\1.0.3\457216e8e6578099ae63667bb1e4439235892028\org.abego.treelayout.core-1.0.3.jar
+lib: C:\Users\Administrator\.gradle\caches\modules-2\files-2.1\org.glassfish\javax.json\1.0.4\3178f73569fd7a1e5ffc464e680f7a8cc784b85a\javax.json-1.0.4.jar
+log: null
+input: C:\Users\Administrator\Desktop\modmaking\DMC\build\libs\wmc-1.20.1-0.13.22-beta.jar
+output: C:\Users\Administrator\Desktop\modmaking\DMC\build\reobfJar\output.jar
+threads: 24
+Names: C:\Users\Administrator\Desktop\modmaking\DMC\build\reobfJar\mappings.tsrg(reversed: false)
+Fix Annotations: false
+Fix Records: false
+Fix Identifiers: false
+Fix SourceFile: false
+Fix Line Numbers: false
+Strip codesigning signatures: false
+Adding Libraries to Inheritance
+Reading Input: C:\Users\Administrator\Desktop\modmaking\DMC\build\libs\wmc-1.20.1-0.13.22-beta.jar
+Adding input to inheritance map
+Processing entries
+Conflicting propagated mapping for com/voidjam/wmc/port/boss/ProvokedPlayerGoal/canUse()Z from net/minecraft/world/entity/ai/goal/Goal/canUse()Z: canUse -> m_8036_
+Conflicting propagated mapping for com/voidjam/wmc/port/dante/DanteCombatGoal/canUse()Z from net/minecraft/world/entity/ai/goal/Goal/canUse()Z: canUse -> m_8036_
+Conflicting propagated mapping for com/voidjam/wmc/port/client/DevilTriggerArmorLayer/render(Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;ILnet/minecraft/world/entity/Entity;FFFFFF)V from net/minecraft/client/renderer/entity/layers/RenderLayer/render(Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;ILnet/minecraft/world/entity/Entity;FFFFFF)V: render -> m_6494_
+Conflicting propagated mapping for com/voidjam/wmc/port/boss/ProvokedPlayerGoal/requiresUpdateEveryTick()Z from net/minecraft/world/entity/ai/goal/Goal/requiresUpdateEveryTick()Z: requiresUpdateEveryTick -> m_183429_
+Conflicting propagated mapping for com/voidjam/wmc/port/boss/ProvokedPlayerGoal/tick()V from net/minecraft/world/entity/ai/goal/Goal/tick()V: tick -> m_8037_
+Conflicting propagated mapping for com/voidjam/wmc/port/dante/DanteCombatGoal/requiresUpdateEveryTick()Z from net/minecraft/world/entity/ai/goal/Goal/requiresUpdateEveryTick()Z: requiresUpdateEveryTick -> m_183429_
+Conflicting propagated mapping for com/voidjam/wmc/port/dante/DanteCombatGoal/tick()V from net/minecraft/world/entity/ai/goal/Goal/tick()V: tick -> m_8037_
+Conflicting propagated mapping for com/voidjam/wmc/port/dante/DanteCombatGoal/stop()V from net/minecraft/world/entity/ai/goal/Goal/stop()V: stop -> m_8041_
+Conflicting propagated mapping for com/voidjam/wmc/port/dante/client/DanteClient$BaseRenderer/shouldShowName(Lnet/minecraft/world/entity/LivingEntity;)Z from net/minecraft/client/renderer/entity/MobRenderer/shouldShowName(Lnet/minecraft/world/entity/LivingEntity;)Z: shouldShowName -> m_6512_
+Conflicting propagated mapping for com/voidjam/wmc/port/dante/client/DanteClient$BaseRenderer/getTextureLocation(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation; from net/minecraft/client/renderer/entity/EntityRenderer/getTextureLocation(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation;: getTextureLocation -> m_5478_
+Conflicting propagated mapping for com/voidjam/wmc/port/dante/client/DanteClient$BaseRenderer/shouldShowName(Lnet/minecraft/world/entity/Entity;)Z from net/minecraft/client/renderer/entity/MobRenderer/shouldShowName(Lnet/minecraft/world/entity/Entity;)Z: shouldShowName -> m_6512_
+Conflicting propagated mapping for com/voidjam/wmc/port/client/CombatMusicClient$Track/tick()V from net/minecraft/client/resources/sounds/TickableSoundInstance/tick()V: tick -> m_7788_
+Conflicting propagated mapping for com/voidjam/wmc/port/boss/BossChallengeItem/appendHoverText(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Ljava/util/List;Lnet/minecraft/world/item/TooltipFlag;)V from net/minecraft/world/item/Item/appendHoverText(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Ljava/util/List;Lnet/minecraft/world/item/TooltipFlag;)V: appendHoverText -> m_7373_
+Conflicting propagated mapping for com/voidjam/wmc/port/boss/BossChallengeItem/useOn(Lnet/minecraft/world/item/context/UseOnContext;)Lnet/minecraft/world/InteractionResult; from net/minecraft/world/item/Item/useOn(Lnet/minecraft/world/item/context/UseOnContext;)Lnet/minecraft/world/InteractionResult;: useOn -> m_6225_
+Conflicting propagated mapping for yesman/epicfight/api/client/model/Meshes/reload(Lnet/minecraft/server/packs/resources/PreparableReloadListener$PreparationBarrier;Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;Lnet/minecraft/util/profiling/ProfilerFiller;Ljava/util/concurrent/Executor;Ljava/util/concurrent/Executor;)Ljava/util/concurrent/CompletableFuture; from net/minecraft/server/packs/resources/PreparableReloadListener/reload(Lnet/minecraft/server/packs/resources/PreparableReloadListener$PreparationBarrier;Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;Lnet/minecraft/util/profiling/ProfilerFiller;Ljava/util/concurrent/Executor;Ljava/util/concurrent/Executor;)Ljava/util/concurrent/CompletableFuture;: reload -> m_5540_
+Conflicting propagated mapping for net/minecraft/world/entity/LivingEntity/lambda$addAdditionalSaveData$3(Lnet/minecraft/nbt/CompoundTag;Lnet/minecraft/nbt/Tag;)V from net/minecraft/world/entity/player/Player/lambda$addAdditionalSaveData$3(Lnet/minecraft/nbt/CompoundTag;Lnet/minecraft/nbt/Tag;)V: lambda$addAdditionalSaveData$3 -> m_219754_
+Conflicting propagated mapping for com/voidjam/wmc/port/dante/DanteEntity/stopSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V from net/minecraft/world/entity/Entity/stopSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V: stopSeenByPlayer -> m_6452_
+Conflicting propagated mapping for com/voidjam/wmc/port/dante/DanteEntity/getDimensions(Lnet/minecraft/world/entity/Pose;)Lnet/minecraft/world/entity/EntityDimensions; from net/minecraft/world/entity/LivingEntity/getDimensions(Lnet/minecraft/world/entity/Pose;)Lnet/minecraft/world/entity/EntityDimensions;: getDimensions -> m_6972_
+Conflicting propagated mapping for com/voidjam/wmc/port/dante/DanteEntity/remove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V from net/minecraft/world/entity/LivingEntity/remove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V: remove -> m_142687_
+Conflicting propagated mapping for com/voidjam/wmc/port/dante/DanteEntity/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Mob/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: readAdditionalSaveData -> m_7378_
+Conflicting propagated mapping for com/voidjam/wmc/port/dante/DanteEntity/onSyncedDataUpdated(Lnet/minecraft/network/syncher/EntityDataAccessor;)V from net/minecraft/world/entity/LivingEntity/onSyncedDataUpdated(Lnet/minecraft/network/syncher/EntityDataAccessor;)V: onSyncedDataUpdated -> m_7350_
+Conflicting propagated mapping for com/voidjam/wmc/port/dante/DanteEntity/die(Lnet/minecraft/world/damagesource/DamageSource;)V from net/minecraft/world/entity/LivingEntity/die(Lnet/minecraft/world/damagesource/DamageSource;)V: die -> m_6667_
+Conflicting propagated mapping for com/voidjam/wmc/port/dante/DanteEntity/tick()V from net/minecraft/world/entity/Mob/tick()V: tick -> m_8119_
+Conflicting propagated mapping for com/voidjam/wmc/port/dante/DanteEntity/defineSynchedData()V from net/minecraft/world/entity/Mob/defineSynchedData()V: defineSynchedData -> m_8097_
+Conflicting propagated mapping for com/voidjam/wmc/port/dante/DanteEntity/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Mob/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: addAdditionalSaveData -> m_7380_
+Conflicting propagated mapping for com/voidjam/wmc/port/dante/DanteEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z from net/minecraft/world/entity/LivingEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z: hurt -> m_6469_
+Conflicting propagated mapping for com/voidjam/wmc/port/dante/DanteEntity/startSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V from net/minecraft/world/entity/Entity/startSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V: startSeenByPlayer -> m_6457_
+Conflicting propagated mapping for com/voidjam/wmc/port/dante/DanteEntity/causeFallDamage(FFLnet/minecraft/world/damagesource/DamageSource;)Z from net/minecraft/world/entity/LivingEntity/causeFallDamage(FFLnet/minecraft/world/damagesource/DamageSource;)Z: causeFallDamage -> m_142535_
+Conflicting propagated mapping for com/voidjam/wmc/port/dante/DanteEntity/registerGoals()V from net/minecraft/world/entity/Mob/registerGoals()V: registerGoals -> m_8099_
+Conflicting propagated mapping for com/voidjam/wmc/port/dante/DanteEntity/removeWhenFarAway(D)Z from net/minecraft/world/entity/Mob/removeWhenFarAway(D)Z: removeWhenFarAway -> m_6785_
+Conflicting propagated mapping for com/voidjam/wmc/port/dante/DanteEntity/isPushable()Z from net/minecraft/world/entity/LivingEntity/isPushable()Z: isPushable -> m_6094_
+Conflicting propagated mapping for com/voidjam/wmc/port/demon/client/DemonClient$ProtoBase/shouldShowName(Lnet/minecraft/world/entity/LivingEntity;)Z from net/minecraft/client/renderer/entity/MobRenderer/shouldShowName(Lnet/minecraft/world/entity/LivingEntity;)Z: shouldShowName -> m_6512_
+Conflicting propagated mapping for com/voidjam/wmc/port/demon/client/DemonClient$ProtoBase/getTextureLocation(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation; from net/minecraft/client/renderer/entity/EntityRenderer/getTextureLocation(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation;: getTextureLocation -> m_5478_
+Conflicting propagated mapping for com/voidjam/wmc/port/demon/client/DemonClient$ProtoBase/shouldShowName(Lnet/minecraft/world/entity/Entity;)Z from net/minecraft/client/renderer/entity/MobRenderer/shouldShowName(Lnet/minecraft/world/entity/Entity;)Z: shouldShowName -> m_6512_
+Conflicting propagated mapping for yesman/epicfight/api/animation/AnimationManager/prepare(Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;)Ljava/lang/Object; from net/minecraft/server/packs/resources/SimplePreparableReloadListener/prepare(Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;)Ljava/lang/Object;: prepare -> m_5944_
+Conflicting propagated mapping for com/voidjam/wmc/port/demon/ProtoAngeloEntity/tick()V from net/minecraft/world/entity/Mob/tick()V: tick -> m_8119_
+Conflicting propagated mapping for com/voidjam/wmc/port/demon/client/LesserDemonRenderer/getTextureLocation(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation; from net/minecraft/client/renderer/entity/EntityRenderer/getTextureLocation(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation;: getTextureLocation -> m_5478_
+Conflicting propagated mapping for com/voidjam/wmc/port/demon/client/LesserDemonRenderer/render(Lnet/minecraft/world/entity/Entity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V from net/minecraft/client/renderer/entity/EntityRenderer/render(Lnet/minecraft/world/entity/Entity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V: render -> m_7392_
+Conflicting propagated mapping for yesman/epicfight/api/animation/AnimationManager/apply(Ljava/lang/Object;Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;)V from net/minecraft/server/packs/resources/SimplePreparableReloadListener/apply(Ljava/lang/Object;Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;)V: apply -> m_5787_
+Conflicting propagated mapping for com/voidjam/wmc/port/mephisto/client/MephistoRenderer/getTextureLocation(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation; from net/minecraft/client/renderer/entity/EntityRenderer/getTextureLocation(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation;: getTextureLocation -> m_5478_
+Conflicting propagated mapping for com/voidjam/wmc/port/mephisto/client/MephistoRenderer/render(Lnet/minecraft/world/entity/Entity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V from net/minecraft/client/renderer/entity/EntityRenderer/render(Lnet/minecraft/world/entity/Entity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V: render -> m_7392_
+Conflicting propagated mapping for com/voidjam/wmc/port/demon/LesserDemonEntity/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Mob/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: readAdditionalSaveData -> m_7378_
+Conflicting propagated mapping for net/minecraftforge/client/gui/overlay/ForgeGui/clearCache()V from net/minecraft/client/gui/Gui/clearCache()V: clearCache -> m_93091_
+Conflicting propagated mapping for net/minecraftforge/client/gui/overlay/ForgeGui/render(Lnet/minecraft/client/gui/GuiGraphics;F)V from net/minecraft/client/gui/Gui/render(Lnet/minecraft/client/gui/GuiGraphics;F)V: render -> m_280421_
+Conflicting propagated mapping for net/minecraftforge/client/gui/overlay/ForgeGui/renderPortalOverlay(Lnet/minecraft/client/gui/GuiGraphics;F)V from net/minecraft/client/gui/Gui/renderPortalOverlay(Lnet/minecraft/client/gui/GuiGraphics;F)V: renderPortalOverlay -> m_280379_
+Conflicting propagated mapping for net/minecraftforge/client/gui/overlay/ForgeGui/renderJumpMeter(Lnet/minecraft/world/entity/PlayerRideableJumping;Lnet/minecraft/client/gui/GuiGraphics;I)V from net/minecraft/client/gui/Gui/renderJumpMeter(Lnet/minecraft/world/entity/PlayerRideableJumping;Lnet/minecraft/client/gui/GuiGraphics;I)V: renderJumpMeter -> m_280069_
+Conflicting propagated mapping for com/voidjam/wmc/port/demon/LesserDemonEntity/tick()V from net/minecraft/world/entity/Mob/tick()V: tick -> m_8119_
+Conflicting propagated mapping for com/voidjam/wmc/port/demon/ProtoAngeloEntity/registerGoals()V from net/minecraft/world/entity/Mob/registerGoals()V: registerGoals -> m_8099_
+Conflicting propagated mapping for com/voidjam/wmc/port/demon/LesserDemonEntity/defineSynchedData()V from net/minecraft/world/entity/Mob/defineSynchedData()V: defineSynchedData -> m_8097_
+Conflicting propagated mapping for com/voidjam/wmc/port/demon/LesserDemonEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z from net/minecraft/world/entity/LivingEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z: hurt -> m_6469_
+Conflicting propagated mapping for com/voidjam/wmc/port/demon/LesserDemonEntity/registerGoals()V from net/minecraft/world/entity/Mob/registerGoals()V: registerGoals -> m_8099_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/projectile/LegacyEnderBullet/onHit(Lnet/minecraft/world/phys/HitResult;)V from net/minecraft/world/entity/projectile/Projectile/onHit(Lnet/minecraft/world/phys/HitResult;)V: onHit -> m_6532_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/projectile/LegacyEnderBullet/getTrailParticle()Lnet/minecraft/core/particles/ParticleOptions; from net/minecraft/world/entity/projectile/AbstractHurtingProjectile/getTrailParticle()Lnet/minecraft/core/particles/ParticleOptions;: getTrailParticle -> m_5967_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/projectile/LegacyEnderBullet/isPickable()Z from net/minecraft/world/entity/projectile/AbstractHurtingProjectile/isPickable()Z: isPickable -> m_6087_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/projectile/LegacyEnderBullet/onHitEntity(Lnet/minecraft/world/phys/EntityHitResult;)V from net/minecraft/world/entity/projectile/Projectile/onHitEntity(Lnet/minecraft/world/phys/EntityHitResult;)V: onHitEntity -> m_5790_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/projectile/LegacyEnderBullet/tick()V from net/minecraft/world/entity/projectile/AbstractHurtingProjectile/tick()V: tick -> m_8119_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/projectile/LegacyEnderBullet/shouldBurn()Z from net/minecraft/world/entity/projectile/AbstractHurtingProjectile/shouldBurn()Z: shouldBurn -> m_5931_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/projectile/LegacyEnderBullet/getInertia()F from net/minecraft/world/entity/projectile/AbstractHurtingProjectile/getInertia()F: getInertia -> m_6884_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/projectile/LegacyEnderBullet/getAddEntityPacket()Lnet/minecraft/network/protocol/Packet; from net/minecraft/world/entity/projectile/AbstractHurtingProjectile/getAddEntityPacket()Lnet/minecraft/network/protocol/Packet;: getAddEntityPacket -> m_5654_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/projectile/LegacyEnderBullet/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z from net/minecraft/world/entity/projectile/AbstractHurtingProjectile/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z: hurt -> m_6469_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/projectile/LegacyEnderBullet/isOnFire()Z from net/minecraft/world/entity/Entity/isOnFire()Z: isOnFire -> m_6060_
+Conflicting propagated mapping for yesman/epicfight/world/damagesource/EpicFightDamageSource/is(Lnet/minecraft/tags/TagKey;)Z from net/minecraft/world/damagesource/DamageSource/is(Lnet/minecraft/tags/TagKey;)Z: is -> m_269533_
+Conflicting propagated mapping for com/voidjam/wmc/port/deviltrigger/DevilTriggerSettings/save(Lnet/minecraft/nbt/CompoundTag;)Lnet/minecraft/nbt/CompoundTag; from net/minecraft/world/level/saveddata/SavedData/save(Lnet/minecraft/nbt/CompoundTag;)Lnet/minecraft/nbt/CompoundTag;: save -> m_7176_
+Conflicting propagated mapping for com/voidjam/wmc/port/DevilTriggerArmorItem$1/getRepairIngredient()Lnet/minecraft/world/item/crafting/Ingredient; from net/minecraft/world/item/ArmorMaterial/getRepairIngredient()Lnet/minecraft/world/item/crafting/Ingredient;: getRepairIngredient -> m_6230_
+Conflicting propagated mapping for com/voidjam/wmc/port/DevilTriggerArmorItem$1/getEnchantmentValue()I from net/minecraft/world/item/ArmorMaterial/getEnchantmentValue()I: getEnchantmentValue -> m_6646_
+Conflicting propagated mapping for com/voidjam/wmc/port/DevilTriggerArmorItem$1/getKnockbackResistance()F from net/minecraft/world/item/ArmorMaterial/getKnockbackResistance()F: getKnockbackResistance -> m_6649_
+Conflicting propagated mapping for com/voidjam/wmc/port/DevilTriggerArmorItem$1/getToughness()F from net/minecraft/world/item/ArmorMaterial/getToughness()F: getToughness -> m_6651_
+Conflicting propagated mapping for com/voidjam/wmc/port/DevilTriggerArmorItem$1/getName()Ljava/lang/String; from net/minecraft/world/item/ArmorMaterial/getName()Ljava/lang/String;: getName -> m_6082_
+Conflicting propagated mapping for com/voidjam/wmc/port/DevilTriggerArmorItem$1/getDefenseForType(Lnet/minecraft/world/item/ArmorItem$Type;)I from net/minecraft/world/item/ArmorMaterial/getDefenseForType(Lnet/minecraft/world/item/ArmorItem$Type;)I: getDefenseForType -> m_7366_
+Conflicting propagated mapping for com/voidjam/wmc/port/DevilTriggerArmorItem$1/getEquipSound()Lnet/minecraft/sounds/SoundEvent; from net/minecraft/world/item/ArmorMaterial/getEquipSound()Lnet/minecraft/sounds/SoundEvent;: getEquipSound -> m_7344_
+Conflicting propagated mapping for com/voidjam/wmc/port/DevilTriggerArmorItem$1/getDurabilityForType(Lnet/minecraft/world/item/ArmorItem$Type;)I from net/minecraft/world/item/ArmorMaterial/getDurabilityForType(Lnet/minecraft/world/item/ArmorItem$Type;)I: getDurabilityForType -> m_266425_
+Conflicting propagated mapping for com/voidjam/wmc/port/DevilTriggerArmorItem/isFoil(Lnet/minecraft/world/item/ItemStack;)Z from net/minecraft/world/item/Item/isFoil(Lnet/minecraft/world/item/ItemStack;)Z: isFoil -> m_5812_
+Conflicting propagated mapping for com/voidjam/wmc/port/LegacyWeaponItem/appendHoverText(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Ljava/util/List;Lnet/minecraft/world/item/TooltipFlag;)V from net/minecraft/world/item/Item/appendHoverText(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Ljava/util/List;Lnet/minecraft/world/item/TooltipFlag;)V: appendHoverText -> m_7373_
+Conflicting propagated mapping for yesman/epicfight/world/item/WeaponItem/isCorrectToolForDrops(Lnet/minecraft/world/level/block/state/BlockState;)Z from net/minecraft/world/item/SwordItem/isCorrectToolForDrops(Lnet/minecraft/world/level/block/state/BlockState;)Z: isCorrectToolForDrops -> m_8096_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/animation/LegacyDamageSource/is(Lnet/minecraft/tags/TagKey;)Z from yesman/epicfight/world/damagesource/EpicFightDamageSource/is(Lnet/minecraft/tags/TagKey;)Z: is -> m_269533_
+Conflicting propagated mapping for com/voidjam/wmc/port/FirearmItem/appendHoverText(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Ljava/util/List;Lnet/minecraft/world/item/TooltipFlag;)V from com/voidjam/wmc/port/LegacyWeaponItem/appendHoverText(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Ljava/util/List;Lnet/minecraft/world/item/TooltipFlag;)V: appendHoverText -> m_7373_
+Conflicting propagated mapping for com/voidjam/wmc/port/FirearmItem/getUseAnimation(Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/world/item/UseAnim; from net/minecraft/world/item/Item/getUseAnimation(Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/world/item/UseAnim;: getUseAnimation -> m_6164_
+Conflicting propagated mapping for com/voidjam/wmc/port/FirearmItem/use(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/InteractionHand;)Lnet/minecraft/world/InteractionResultHolder; from net/minecraft/world/item/Item/use(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/InteractionHand;)Lnet/minecraft/world/InteractionResultHolder;: use -> m_7203_
+Conflicting propagated mapping for com/voidjam/wmc/port/FirearmItem/getUseDuration(Lnet/minecraft/world/item/ItemStack;)I from net/minecraft/world/item/Item/getUseDuration(Lnet/minecraft/world/item/ItemStack;)I: getUseDuration -> m_8105_
+Conflicting propagated mapping for com/voidjam/wmc/port/FirearmItem/onUseTick(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/item/ItemStack;I)V from net/minecraft/world/item/Item/onUseTick(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/item/ItemStack;I)V: onUseTick -> m_5929_
+Conflicting propagated mapping for com/voidjam/wmc/port/FirearmItem/releaseUsing(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;I)V from net/minecraft/world/item/Item/releaseUsing(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;I)V: releaseUsing -> m_5551_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilEntity/stopSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V from net/minecraft/world/entity/Entity/stopSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V: stopSeenByPlayer -> m_6452_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilEntity/remove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V from net/minecraft/world/entity/LivingEntity/remove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V: remove -> m_142687_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilEntity/pushEntities()V from net/minecraft/world/entity/LivingEntity/pushEntities()V: pushEntities -> m_6138_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilEntity/finalizeSpawn(Lnet/minecraft/world/level/ServerLevelAccessor;Lnet/minecraft/world/DifficultyInstance;Lnet/minecraft/world/entity/MobSpawnType;Lnet/minecraft/world/entity/SpawnGroupData;Lnet/minecraft/nbt/CompoundTag;)Lnet/minecraft/world/entity/SpawnGroupData; from net/minecraft/world/entity/Mob/finalizeSpawn(Lnet/minecraft/world/level/ServerLevelAccessor;Lnet/minecraft/world/DifficultyInstance;Lnet/minecraft/world/entity/MobSpawnType;Lnet/minecraft/world/entity/SpawnGroupData;Lnet/minecraft/nbt/CompoundTag;)Lnet/minecraft/world/entity/SpawnGroupData;: finalizeSpawn -> m_6518_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilEntity/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Mob/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: readAdditionalSaveData -> m_7378_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilEntity/die(Lnet/minecraft/world/damagesource/DamageSource;)V from net/minecraft/world/entity/LivingEntity/die(Lnet/minecraft/world/damagesource/DamageSource;)V: die -> m_6667_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilEntity/tick()V from net/minecraft/world/entity/Mob/tick()V: tick -> m_8119_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilEntity/jumpFromGround()V from net/minecraft/world/entity/LivingEntity/jumpFromGround()V: jumpFromGround -> m_6135_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilEntity/defineSynchedData()V from net/minecraft/world/entity/Mob/defineSynchedData()V: defineSynchedData -> m_8097_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilEntity/getDeathSound()Lnet/minecraft/sounds/SoundEvent; from net/minecraft/world/entity/monster/Monster/getDeathSound()Lnet/minecraft/sounds/SoundEvent;: getDeathSound -> m_5592_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilEntity/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Mob/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: addAdditionalSaveData -> m_7380_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z from net/minecraft/world/entity/LivingEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z: hurt -> m_6469_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilEntity/getMobType()Lnet/minecraft/world/entity/MobType; from net/minecraft/world/entity/LivingEntity/getMobType()Lnet/minecraft/world/entity/MobType;: getMobType -> m_6336_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilEntity/startSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V from net/minecraft/world/entity/Entity/startSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V: startSeenByPlayer -> m_6457_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilEntity/canChangeDimensions()Z from net/minecraft/world/entity/LivingEntity/canChangeDimensions()Z: canChangeDimensions -> m_6072_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilEntity/registerGoals()V from net/minecraft/world/entity/Mob/registerGoals()V: registerGoals -> m_8099_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilEntity/removeWhenFarAway(D)Z from net/minecraft/world/entity/Mob/removeWhenFarAway(D)Z: removeWhenFarAway -> m_6785_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilEntity/doPush(Lnet/minecraft/world/entity/Entity;)V from net/minecraft/world/entity/LivingEntity/doPush(Lnet/minecraft/world/entity/Entity;)V: doPush -> m_7324_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilEntity/isPushable()Z from net/minecraft/world/entity/LivingEntity/isPushable()Z: isPushable -> m_6094_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/forceedge/ForceEdgeTrailParticle$Provider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle; from net/minecraft/client/particle/ParticleProvider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;: createParticle -> m_6966_
+Conflicting propagated mapping for com/voidjam/wmc/port/nero/NeroEntity/stopSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V from net/minecraft/world/entity/Entity/stopSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V: stopSeenByPlayer -> m_6452_
+Conflicting propagated mapping for com/voidjam/wmc/port/nero/NeroEntity/remove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V from net/minecraft/world/entity/LivingEntity/remove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V: remove -> m_142687_
+Conflicting propagated mapping for com/voidjam/wmc/port/nero/NeroEntity/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Mob/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: readAdditionalSaveData -> m_7378_
+Conflicting propagated mapping for com/voidjam/wmc/port/nero/NeroEntity/die(Lnet/minecraft/world/damagesource/DamageSource;)V from net/minecraft/world/entity/LivingEntity/die(Lnet/minecraft/world/damagesource/DamageSource;)V: die -> m_6667_
+Conflicting propagated mapping for com/voidjam/wmc/port/nero/NeroEntity/tick()V from net/minecraft/world/entity/Mob/tick()V: tick -> m_8119_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/forceedge/ForceEdgeTrailParticle/render(Lcom/mojang/blaze3d/vertex/VertexConsumer;Lnet/minecraft/client/Camera;F)V from net/minecraft/client/particle/Particle/render(Lcom/mojang/blaze3d/vertex/VertexConsumer;Lnet/minecraft/client/Camera;F)V: render -> m_5744_
+Conflicting propagated mapping for com/voidjam/wmc/port/nero/NeroEntity/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Mob/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: addAdditionalSaveData -> m_7380_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/forceedge/ForceEdgeTrailParticle/tick()V from net/minecraft/client/particle/Particle/tick()V: tick -> m_5989_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/forceedge/ForceEdgeTrailParticle/getRenderType()Lnet/minecraft/client/particle/ParticleRenderType; from net/minecraft/client/particle/Particle/getRenderType()Lnet/minecraft/client/particle/ParticleRenderType;: getRenderType -> m_7556_
+Conflicting propagated mapping for com/voidjam/wmc/port/nero/NeroEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z from net/minecraft/world/entity/LivingEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z: hurt -> m_6469_
+Conflicting propagated mapping for com/voidjam/wmc/port/nero/NeroEntity/startSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V from net/minecraft/world/entity/Entity/startSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V: startSeenByPlayer -> m_6457_
+Conflicting propagated mapping for com/voidjam/wmc/port/nero/NeroEntity/registerGoals()V from net/minecraft/world/entity/Mob/registerGoals()V: registerGoals -> m_8099_
+Conflicting propagated mapping for com/voidjam/wmc/port/nero/NeroEntity/removeWhenFarAway(D)Z from net/minecraft/world/entity/Mob/removeWhenFarAway(D)Z: removeWhenFarAway -> m_6785_
+Conflicting propagated mapping for com/voidjam/wmc/port/nero/NeroEntity/isPushable()Z from net/minecraft/world/entity/LivingEntity/isPushable()Z: isPushable -> m_6094_
+Conflicting propagated mapping for com/voidjam/wmc/port/lady/LadyEntity/stopSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V from net/minecraft/world/entity/Entity/stopSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V: stopSeenByPlayer -> m_6452_
+Conflicting propagated mapping for com/voidjam/wmc/port/lady/LadyEntity/remove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V from net/minecraft/world/entity/LivingEntity/remove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V: remove -> m_142687_
+Conflicting propagated mapping for com/voidjam/wmc/port/lady/LadyEntity/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Mob/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: readAdditionalSaveData -> m_7378_
+Conflicting propagated mapping for com/voidjam/wmc/port/lady/LadyEntity/die(Lnet/minecraft/world/damagesource/DamageSource;)V from net/minecraft/world/entity/LivingEntity/die(Lnet/minecraft/world/damagesource/DamageSource;)V: die -> m_6667_
+Conflicting propagated mapping for com/voidjam/wmc/port/lady/LadyEntity/tick()V from net/minecraft/world/entity/Mob/tick()V: tick -> m_8119_
+Conflicting propagated mapping for com/voidjam/wmc/port/lady/LadyEntity/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Mob/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: addAdditionalSaveData -> m_7380_
+Conflicting propagated mapping for com/voidjam/wmc/port/lady/LadyEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z from net/minecraft/world/entity/LivingEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z: hurt -> m_6469_
+Conflicting propagated mapping for com/voidjam/wmc/port/lady/LadyEntity/startSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V from net/minecraft/world/entity/Entity/startSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V: startSeenByPlayer -> m_6457_
+Conflicting propagated mapping for com/voidjam/wmc/port/lady/LadyEntity/registerGoals()V from net/minecraft/world/entity/Mob/registerGoals()V: registerGoals -> m_8099_
+Conflicting propagated mapping for com/voidjam/wmc/port/lady/LadyEntity/removeWhenFarAway(D)Z from net/minecraft/world/entity/Mob/removeWhenFarAway(D)Z: removeWhenFarAway -> m_6785_
+Conflicting propagated mapping for com/voidjam/wmc/port/lady/LadyEntity/isPushable()Z from net/minecraft/world/entity/LivingEntity/isPushable()Z: isPushable -> m_6094_
+Conflicting propagated mapping for com/voidjam/wmc/port/trish/TrishEntity/stopSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V from net/minecraft/world/entity/Entity/stopSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V: stopSeenByPlayer -> m_6452_
+Conflicting propagated mapping for com/voidjam/wmc/port/trish/TrishEntity/remove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V from net/minecraft/world/entity/LivingEntity/remove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V: remove -> m_142687_
+Conflicting propagated mapping for com/voidjam/wmc/port/trish/TrishEntity/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Mob/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: readAdditionalSaveData -> m_7378_
+Conflicting propagated mapping for com/voidjam/wmc/port/trish/TrishEntity/die(Lnet/minecraft/world/damagesource/DamageSource;)V from net/minecraft/world/entity/LivingEntity/die(Lnet/minecraft/world/damagesource/DamageSource;)V: die -> m_6667_
+Conflicting propagated mapping for com/voidjam/wmc/port/trish/TrishEntity/tick()V from net/minecraft/world/entity/Mob/tick()V: tick -> m_8119_
+Conflicting propagated mapping for com/voidjam/wmc/port/trish/TrishEntity/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Mob/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: addAdditionalSaveData -> m_7380_
+Conflicting propagated mapping for com/voidjam/wmc/port/trish/TrishEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z from net/minecraft/world/entity/LivingEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z: hurt -> m_6469_
+Conflicting propagated mapping for com/voidjam/wmc/port/trish/TrishEntity/startSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V from net/minecraft/world/entity/Entity/startSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V: startSeenByPlayer -> m_6457_
+Conflicting propagated mapping for com/voidjam/wmc/port/trish/TrishEntity/registerGoals()V from net/minecraft/world/entity/Mob/registerGoals()V: registerGoals -> m_8099_
+Conflicting propagated mapping for com/voidjam/wmc/port/trish/TrishEntity/removeWhenFarAway(D)Z from net/minecraft/world/entity/Mob/removeWhenFarAway(D)Z: removeWhenFarAway -> m_6785_
+Conflicting propagated mapping for com/voidjam/wmc/port/trish/TrishEntity/isPushable()Z from net/minecraft/world/entity/LivingEntity/isPushable()Z: isPushable -> m_6094_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/LegacyEnderBlastRenderer/getTextureLocation(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation; from net/minecraft/client/renderer/entity/EntityRenderer/getTextureLocation(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation;: getTextureLocation -> m_5478_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/LegacyEnderBlastRenderer/render(Lnet/minecraft/world/entity/Entity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V from net/minecraft/client/renderer/entity/EntityRenderer/render(Lnet/minecraft/world/entity/Entity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V: render -> m_7392_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/LegacyEnderBlastRenderer/getBlockLightLevel(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/core/BlockPos;)I from net/minecraft/client/renderer/entity/EntityRenderer/getBlockLightLevel(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/core/BlockPos;)I: getBlockLightLevel -> m_6086_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/LegacyEnderBulletHitParticle$Provider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle; from net/minecraft/client/particle/ParticleProvider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;: createParticle -> m_6966_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/FinalBossEntity/stopSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V from net/minecraft/world/entity/Entity/stopSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V: stopSeenByPlayer -> m_6452_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/FinalBossEntity/remove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V from net/minecraft/world/entity/LivingEntity/remove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V: remove -> m_142687_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/FinalBossEntity/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Mob/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: readAdditionalSaveData -> m_7378_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/FinalBossEntity/die(Lnet/minecraft/world/damagesource/DamageSource;)V from net/minecraft/world/entity/LivingEntity/die(Lnet/minecraft/world/damagesource/DamageSource;)V: die -> m_6667_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/FinalBossEntity/tick()V from net/minecraft/world/entity/Mob/tick()V: tick -> m_8119_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/FinalBossEntity/defineSynchedData()V from net/minecraft/world/entity/Mob/defineSynchedData()V: defineSynchedData -> m_8097_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/FinalBossEntity/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Mob/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: addAdditionalSaveData -> m_7380_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/FinalBossEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z from net/minecraft/world/entity/LivingEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z: hurt -> m_6469_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/FinalBossEntity/startSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V from net/minecraft/world/entity/Entity/startSeenByPlayer(Lnet/minecraft/server/level/ServerPlayer;)V: startSeenByPlayer -> m_6457_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/FinalBossEntity/causeFallDamage(FFLnet/minecraft/world/damagesource/DamageSource;)Z from net/minecraft/world/entity/LivingEntity/causeFallDamage(FFLnet/minecraft/world/damagesource/DamageSource;)Z: causeFallDamage -> m_142535_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/FinalBossEntity/registerGoals()V from net/minecraft/world/entity/Mob/registerGoals()V: registerGoals -> m_8099_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/FinalBossEntity/removeWhenFarAway(D)Z from net/minecraft/world/entity/Mob/removeWhenFarAway(D)Z: removeWhenFarAway -> m_6785_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/FinalBossEntity/isPushable()Z from net/minecraft/world/entity/LivingEntity/isPushable()Z: isPushable -> m_6094_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/LegacyEnderBulletParticle$Provider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle; from net/minecraft/client/particle/ParticleProvider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;: createParticle -> m_6966_
+Conflicting propagated mapping for yesman/epicfight/client/particle/HitParticle/getLightColor(F)I from net/minecraft/client/particle/Particle/getLightColor(F)I: getLightColor -> m_6355_
+Conflicting propagated mapping for yesman/epicfight/client/particle/HitParticle/tick()V from net/minecraft/client/particle/Particle/tick()V: tick -> m_5989_
+Conflicting propagated mapping for yesman/epicfight/client/particle/HitParticle/getRenderType()Lnet/minecraft/client/particle/ParticleRenderType; from net/minecraft/client/particle/Particle/getRenderType()Lnet/minecraft/client/particle/ParticleRenderType;: getRenderType -> m_7556_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/LegacyEnderBulletParticle/tick()V from yesman/epicfight/client/particle/HitParticle/tick()V: tick -> m_5989_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/LegacyWhiteAfterImageParticle$Provider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle; from net/minecraft/client/particle/ParticleProvider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;: createParticle -> m_6966_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/LegacyWhiteAfterImageParticle/render(Lcom/mojang/blaze3d/vertex/VertexConsumer;Lnet/minecraft/client/Camera;F)V from net/minecraft/client/particle/Particle/render(Lcom/mojang/blaze3d/vertex/VertexConsumer;Lnet/minecraft/client/Camera;F)V: render -> m_5744_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/LegacyWhiteAfterImageParticle/tick()V from net/minecraft/client/particle/Particle/tick()V: tick -> m_5989_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/LegacyWhiteAfterImageParticle/getRenderType()Lnet/minecraft/client/particle/ParticleRenderType; from net/minecraft/client/particle/Particle/getRenderType()Lnet/minecraft/client/particle/ParticleRenderType;: getRenderType -> m_7556_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/WOMGroundSlamParticle$Provider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle; from net/minecraft/client/particle/ParticleProvider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;: createParticle -> m_6966_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/OverbloodHitParticle$Provider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle; from net/minecraft/client/particle/ParticleProvider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;: createParticle -> m_6966_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/OverbloodCutParticle$Provider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle; from net/minecraft/client/particle/ParticleProvider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;: createParticle -> m_6966_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/OverbloodCutParticle/tick()V from yesman/epicfight/client/particle/HitParticle/tick()V: tick -> m_5989_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/LegacyWhiteAfterImageRenderType$1/end(Lcom/mojang/blaze3d/vertex/Tesselator;)V from net/minecraft/client/particle/ParticleRenderType/end(Lcom/mojang/blaze3d/vertex/Tesselator;)V: end -> m_6294_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/LegacyWhiteAfterImageRenderType$1/begin(Lcom/mojang/blaze3d/vertex/BufferBuilder;Lnet/minecraft/client/renderer/texture/TextureManager;)V from net/minecraft/client/particle/ParticleRenderType/begin(Lcom/mojang/blaze3d/vertex/BufferBuilder;Lnet/minecraft/client/renderer/texture/TextureManager;)V: begin -> m_6505_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/RuinePlunderSwordParticle$Provider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle; from net/minecraft/client/particle/ParticleProvider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;: createParticle -> m_6966_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/SolarBraseroHitParticle$Provider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle; from net/minecraft/client/particle/ParticleProvider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;: createParticle -> m_6966_
+Conflicting propagated mapping for net/minecraftforge/entity/PartEntity/getAddEntityPacket()Lnet/minecraft/network/protocol/Packet; from net/minecraft/world/entity/Entity/getAddEntityPacket()Lnet/minecraft/network/protocol/Packet;: getAddEntityPacket -> m_5654_
+Conflicting propagated mapping for yesman/epicfight/client/particle/CustomModelParticle/render(Lcom/mojang/blaze3d/vertex/VertexConsumer;Lnet/minecraft/client/Camera;F)V from net/minecraft/client/particle/Particle/render(Lcom/mojang/blaze3d/vertex/VertexConsumer;Lnet/minecraft/client/Camera;F)V: render -> m_5744_
+Conflicting propagated mapping for yesman/epicfight/client/particle/CustomModelParticle/tick()V from net/minecraft/client/particle/Particle/tick()V: tick -> m_5989_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/RuinePlunderSwordParticle/getLightColor(F)I from net/minecraft/client/particle/Particle/getLightColor(F)I: getLightColor -> m_6355_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/RuinePlunderSwordParticle/tick()V from yesman/epicfight/client/particle/CustomModelParticle/tick()V: tick -> m_5989_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/RuinePlunderSwordParticle/getRenderType()Lnet/minecraft/client/particle/ParticleRenderType; from net/minecraft/client/particle/Particle/getRenderType()Lnet/minecraft/client/particle/ParticleRenderType;: getRenderType -> m_7556_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/SolarBraseroParticle$Provider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle; from net/minecraft/client/particle/ParticleProvider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;: createParticle -> m_6966_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/SolarBraseroParticle/tick()V from yesman/epicfight/client/particle/HitParticle/tick()V: tick -> m_5989_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/SolarCutParticle$Provider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle; from net/minecraft/client/particle/ParticleProvider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;: createParticle -> m_6966_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/SolarHitParticle$Provider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle; from net/minecraft/client/particle/ParticleProvider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;: createParticle -> m_6966_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/SolarCutParticle/tick()V from yesman/epicfight/client/particle/HitParticle/tick()V: tick -> m_5989_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/SolarHitUpParticle$Provider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle; from net/minecraft/client/particle/ParticleProvider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;: createParticle -> m_6966_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/SolarPolvoraHitParticle$Provider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle; from net/minecraft/client/particle/ParticleProvider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;: createParticle -> m_6966_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/SolarPolvoraParticle$Provider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle; from net/minecraft/client/particle/ParticleProvider/createParticle(Lnet/minecraft/core/particles/ParticleOptions;Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDD)Lnet/minecraft/client/particle/Particle;: createParticle -> m_6966_
+Conflicting propagated mapping for com/voidjam/wmc/port/epicfight/client/SolarPolvoraParticle/tick()V from yesman/epicfight/client/particle/HitParticle/tick()V: tick -> m_5989_
+Conflicting propagated mapping for yesman/epicfight/world/level/block/FractureBlockState/getCollisionShape(Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/shapes/CollisionContext;)Lnet/minecraft/world/phys/shapes/VoxelShape; from net/minecraft/world/level/block/state/BlockBehaviour$BlockStateBase/getCollisionShape(Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/shapes/CollisionContext;)Lnet/minecraft/world/phys/shapes/VoxelShape;: getCollisionShape -> m_60742_
+Conflicting propagated mapping for yesman/epicfight/world/level/block/FractureBlockState/hasBlockEntity()Z from net/minecraft/world/level/block/state/BlockBehaviour$BlockStateBase/hasBlockEntity()Z: hasBlockEntity -> m_155947_
+Conflicting propagated mapping for yesman/epicfight/world/level/block/FractureBlockState/getRenderShape()Lnet/minecraft/world/level/block/RenderShape; from net/minecraft/world/level/block/state/BlockBehaviour$BlockStateBase/getRenderShape()Lnet/minecraft/world/level/block/RenderShape;: getRenderShape -> m_60799_
+Conflicting propagated mapping for yesman/epicfight/world/level/block/FractureBlockState/getCollisionShape(Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/phys/shapes/VoxelShape; from net/minecraft/world/level/block/state/BlockBehaviour$BlockStateBase/getCollisionShape(Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/phys/shapes/VoxelShape;: getCollisionShape -> m_60812_
+Conflicting propagated mapping for yesman/epicfight/world/level/block/FractureBlockState/getVisualShape(Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/shapes/CollisionContext;)Lnet/minecraft/world/phys/shapes/VoxelShape; from net/minecraft/world/level/block/state/BlockBehaviour$BlockStateBase/getVisualShape(Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/shapes/CollisionContext;)Lnet/minecraft/world/phys/shapes/VoxelShape;: getVisualShape -> m_60771_
+Conflicting propagated mapping for yesman/epicfight/world/level/block/FractureBlockState/getShape(Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/shapes/CollisionContext;)Lnet/minecraft/world/phys/shapes/VoxelShape; from net/minecraft/world/level/block/state/BlockBehaviour$BlockStateBase/getShape(Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/shapes/CollisionContext;)Lnet/minecraft/world/phys/shapes/VoxelShape;: getShape -> m_60651_
+Conflicting propagated mapping for yesman/epicfight/world/level/block/FractureBlockState/getShape(Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/phys/shapes/VoxelShape; from net/minecraft/world/level/block/state/BlockBehaviour$BlockStateBase/getShape(Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/phys/shapes/VoxelShape;: getShape -> m_60808_
+Conflicting propagated mapping for com/voidjam/wmc/port/mephisto/MephistoEntity/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Mob/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: readAdditionalSaveData -> m_7378_
+Conflicting propagated mapping for com/voidjam/wmc/port/mephisto/MephistoEntity/tick()V from net/minecraft/world/entity/Mob/tick()V: tick -> m_8119_
+Conflicting propagated mapping for com/voidjam/wmc/port/mephisto/MephistoEntity/defineSynchedData()V from net/minecraft/world/entity/Mob/defineSynchedData()V: defineSynchedData -> m_8097_
+Conflicting propagated mapping for com/voidjam/wmc/port/mephisto/MephistoEntity/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Mob/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: addAdditionalSaveData -> m_7380_
+Conflicting propagated mapping for com/voidjam/wmc/port/mephisto/MephistoEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z from net/minecraft/world/entity/LivingEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z: hurt -> m_6469_
+Conflicting propagated mapping for com/voidjam/wmc/port/mephisto/MephistoEntity/causeFallDamage(FFLnet/minecraft/world/damagesource/DamageSource;)Z from net/minecraft/world/entity/LivingEntity/causeFallDamage(FFLnet/minecraft/world/damagesource/DamageSource;)Z: causeFallDamage -> m_142535_
+Conflicting propagated mapping for com/voidjam/wmc/port/mephisto/MephistoEntity/registerGoals()V from net/minecraft/world/entity/Mob/registerGoals()V: registerGoals -> m_8099_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/client/FinalBossClient$BaseRenderer/shouldShowName(Lnet/minecraft/world/entity/LivingEntity;)Z from net/minecraft/client/renderer/entity/MobRenderer/shouldShowName(Lnet/minecraft/world/entity/LivingEntity;)Z: shouldShowName -> m_6512_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/client/FinalBossClient$BaseRenderer/getTextureLocation(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation; from net/minecraft/client/renderer/entity/EntityRenderer/getTextureLocation(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation;: getTextureLocation -> m_5478_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/client/FinalBossClient$BaseRenderer/shouldShowName(Lnet/minecraft/world/entity/Entity;)Z from net/minecraft/client/renderer/entity/MobRenderer/shouldShowName(Lnet/minecraft/world/entity/Entity;)Z: shouldShowName -> m_6512_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/ChaosFireball/getGravity()F from net/minecraft/world/entity/projectile/ThrowableProjectile/getGravity()F: getGravity -> m_7139_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/ChaosFireball/onHit(Lnet/minecraft/world/phys/HitResult;)V from net/minecraft/world/entity/projectile/Projectile/onHit(Lnet/minecraft/world/phys/HitResult;)V: onHit -> m_6532_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/ChaosFireball/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/projectile/ThrowableItemProjectile/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: readAdditionalSaveData -> m_7378_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/ChaosFireball/getPickRadius()F from net/minecraft/world/entity/Entity/getPickRadius()F: getPickRadius -> m_6143_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/ChaosFireball/isPickable()Z from net/minecraft/world/entity/Entity/isPickable()Z: isPickable -> m_6087_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/ChaosFireball/tick()V from net/minecraft/world/entity/projectile/ThrowableProjectile/tick()V: tick -> m_8119_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/ChaosFireball/getDefaultItem()Lnet/minecraft/world/item/Item; from net/minecraft/world/entity/projectile/ThrowableItemProjectile/getDefaultItem()Lnet/minecraft/world/item/Item;: getDefaultItem -> m_7881_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/ChaosFireball/getAddEntityPacket()Lnet/minecraft/network/protocol/Packet; from net/minecraft/world/entity/projectile/Projectile/getAddEntityPacket()Lnet/minecraft/network/protocol/Packet;: getAddEntityPacket -> m_5654_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/ChaosFireball/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/projectile/ThrowableItemProjectile/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: addAdditionalSaveData -> m_7380_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/ChaosFireball/canHitEntity(Lnet/minecraft/world/entity/Entity;)Z from net/minecraft/world/entity/projectile/Projectile/canHitEntity(Lnet/minecraft/world/entity/Entity;)Z: canHitEntity -> m_5603_
+Conflicting propagated mapping for com/voidjam/wmc/port/finalboss/ChaosFireball/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z from net/minecraft/world/entity/Entity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z: hurt -> m_6469_
+Conflicting propagated mapping for yesman/epicfight/gameasset/ColliderPreset/reload(Lnet/minecraft/server/packs/resources/PreparableReloadListener$PreparationBarrier;Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;Lnet/minecraft/util/profiling/ProfilerFiller;Ljava/util/concurrent/Executor;Ljava/util/concurrent/Executor;)Ljava/util/concurrent/CompletableFuture; from net/minecraft/server/packs/resources/PreparableReloadListener/reload(Lnet/minecraft/server/packs/resources/PreparableReloadListener$PreparationBarrier;Lnet/minecraft/server/packs/resources/ResourceManager;Lnet/minecraft/util/profiling/ProfilerFiller;Lnet/minecraft/util/profiling/ProfilerFiller;Ljava/util/concurrent/Executor;Ljava/util/concurrent/Executor;)Ljava/util/concurrent/CompletableFuture;: reload -> m_5540_
+Conflicting propagated mapping for com/voidjam/wmc/port/RocketEntity/getGravity()F from net/minecraft/world/entity/projectile/ThrowableProjectile/getGravity()F: getGravity -> m_7139_
+Conflicting propagated mapping for com/voidjam/wmc/port/RocketEntity/onHit(Lnet/minecraft/world/phys/HitResult;)V from net/minecraft/world/entity/projectile/Projectile/onHit(Lnet/minecraft/world/phys/HitResult;)V: onHit -> m_6532_
+Conflicting propagated mapping for com/voidjam/wmc/port/RocketEntity/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/projectile/ThrowableItemProjectile/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: readAdditionalSaveData -> m_7378_
+Conflicting propagated mapping for com/voidjam/wmc/port/RocketEntity/tick()V from net/minecraft/world/entity/projectile/ThrowableProjectile/tick()V: tick -> m_8119_
+Conflicting propagated mapping for com/voidjam/wmc/port/RocketEntity/getDefaultItem()Lnet/minecraft/world/item/Item; from net/minecraft/world/entity/projectile/ThrowableItemProjectile/getDefaultItem()Lnet/minecraft/world/item/Item;: getDefaultItem -> m_7881_
+Conflicting propagated mapping for com/voidjam/wmc/port/RocketEntity/getAddEntityPacket()Lnet/minecraft/network/protocol/Packet; from net/minecraft/world/entity/projectile/Projectile/getAddEntityPacket()Lnet/minecraft/network/protocol/Packet;: getAddEntityPacket -> m_5654_
+Conflicting propagated mapping for com/voidjam/wmc/port/RocketEntity/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/projectile/ThrowableItemProjectile/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: addAdditionalSaveData -> m_7380_
+Conflicting propagated mapping for reascer/wom/world/entity/projectile/NapoleonBullet/onHit(Lnet/minecraft/world/phys/HitResult;)V from net/minecraft/world/entity/projectile/Projectile/onHit(Lnet/minecraft/world/phys/HitResult;)V: onHit -> m_6532_
+Conflicting propagated mapping for reascer/wom/world/entity/projectile/NapoleonBullet/getTrailParticle()Lnet/minecraft/core/particles/ParticleOptions; from net/minecraft/world/entity/projectile/AbstractHurtingProjectile/getTrailParticle()Lnet/minecraft/core/particles/ParticleOptions;: getTrailParticle -> m_5967_
+Conflicting propagated mapping for reascer/wom/world/entity/projectile/NapoleonBullet/isPickable()Z from net/minecraft/world/entity/projectile/AbstractHurtingProjectile/isPickable()Z: isPickable -> m_6087_
+Conflicting propagated mapping for reascer/wom/world/entity/projectile/NapoleonBullet/onHitEntity(Lnet/minecraft/world/phys/EntityHitResult;)V from net/minecraft/world/entity/projectile/Projectile/onHitEntity(Lnet/minecraft/world/phys/EntityHitResult;)V: onHitEntity -> m_5790_
+Conflicting propagated mapping for reascer/wom/world/entity/projectile/NapoleonBullet/tick()V from net/minecraft/world/entity/projectile/AbstractHurtingProjectile/tick()V: tick -> m_8119_
+Conflicting propagated mapping for reascer/wom/world/entity/projectile/NapoleonBullet/shouldBurn()Z from net/minecraft/world/entity/projectile/AbstractHurtingProjectile/shouldBurn()Z: shouldBurn -> m_5931_
+Conflicting propagated mapping for reascer/wom/world/entity/projectile/NapoleonBullet/getInertia()F from net/minecraft/world/entity/projectile/AbstractHurtingProjectile/getInertia()F: getInertia -> m_6884_
+Conflicting propagated mapping for reascer/wom/world/entity/projectile/NapoleonBullet/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z from net/minecraft/world/entity/projectile/AbstractHurtingProjectile/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z: hurt -> m_6469_
+Conflicting propagated mapping for reascer/wom/world/entity/projectile/NapoleonBullet/isOnFire()Z from net/minecraft/world/entity/Entity/isOnFire()Z: isOnFire -> m_6060_
+Conflicting propagated mapping for com/voidjam/wmc/port/lady/client/LadyClient$BaseRenderer/shouldShowName(Lnet/minecraft/world/entity/LivingEntity;)Z from net/minecraft/client/renderer/entity/MobRenderer/shouldShowName(Lnet/minecraft/world/entity/LivingEntity;)Z: shouldShowName -> m_6512_
+Conflicting propagated mapping for com/voidjam/wmc/port/lady/client/LadyClient$BaseRenderer/getTextureLocation(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation; from net/minecraft/client/renderer/entity/EntityRenderer/getTextureLocation(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation;: getTextureLocation -> m_5478_
+Conflicting propagated mapping for com/voidjam/wmc/port/lady/client/LadyClient$BaseRenderer/shouldShowName(Lnet/minecraft/world/entity/Entity;)Z from net/minecraft/client/renderer/entity/MobRenderer/shouldShowName(Lnet/minecraft/world/entity/Entity;)Z: shouldShowName -> m_6512_
+Conflicting propagated mapping for com/voidjam/wmc/port/lady/LadyCombatGoal/canUse()Z from net/minecraft/world/entity/ai/goal/Goal/canUse()Z: canUse -> m_8036_
+Conflicting propagated mapping for com/voidjam/wmc/port/lady/LadyCombatGoal/requiresUpdateEveryTick()Z from net/minecraft/world/entity/ai/goal/Goal/requiresUpdateEveryTick()Z: requiresUpdateEveryTick -> m_183429_
+Conflicting propagated mapping for com/voidjam/wmc/port/lady/LadyCombatGoal/tick()V from net/minecraft/world/entity/ai/goal/Goal/tick()V: tick -> m_8037_
+Conflicting propagated mapping for com/voidjam/wmc/port/lady/LadyCombatGoal/stop()V from net/minecraft/world/entity/ai/goal/Goal/stop()V: stop -> m_8041_
+Conflicting propagated mapping for com/voidjam/wmc/port/LegacyWeaponItem$1/getUses()I from net/minecraft/world/item/Tier/getUses()I: getUses -> m_6609_
+Conflicting propagated mapping for com/voidjam/wmc/port/LegacyWeaponItem$1/getSpeed()F from net/minecraft/world/item/Tier/getSpeed()F: getSpeed -> m_6624_
+Conflicting propagated mapping for com/voidjam/wmc/port/LegacyWeaponItem$1/getRepairIngredient()Lnet/minecraft/world/item/crafting/Ingredient; from net/minecraft/world/item/Tier/getRepairIngredient()Lnet/minecraft/world/item/crafting/Ingredient;: getRepairIngredient -> m_6282_
+Conflicting propagated mapping for com/voidjam/wmc/port/LegacyWeaponItem$1/getEnchantmentValue()I from net/minecraft/world/item/Tier/getEnchantmentValue()I: getEnchantmentValue -> m_6601_
+Conflicting propagated mapping for com/voidjam/wmc/port/LegacyWeaponItem$1/getLevel()I from net/minecraft/world/item/Tier/getLevel()I: getLevel -> m_6604_
+Conflicting propagated mapping for com/voidjam/wmc/port/LegacyWeaponItem$1/getAttackDamageBonus()F from net/minecraft/world/item/Tier/getAttackDamageBonus()F: getAttackDamageBonus -> m_6631_
+Conflicting propagated mapping for com/voidjam/wmc/port/nero/client/NeroClient$BaseRenderer/shouldShowName(Lnet/minecraft/world/entity/LivingEntity;)Z from net/minecraft/client/renderer/entity/MobRenderer/shouldShowName(Lnet/minecraft/world/entity/LivingEntity;)Z: shouldShowName -> m_6512_
+Conflicting propagated mapping for com/voidjam/wmc/port/nero/client/NeroClient$BaseRenderer/getTextureLocation(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation; from net/minecraft/client/renderer/entity/EntityRenderer/getTextureLocation(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation;: getTextureLocation -> m_5478_
+Conflicting propagated mapping for com/voidjam/wmc/port/nero/client/NeroClient$BaseRenderer/shouldShowName(Lnet/minecraft/world/entity/Entity;)Z from net/minecraft/client/renderer/entity/MobRenderer/shouldShowName(Lnet/minecraft/world/entity/Entity;)Z: shouldShowName -> m_6512_
+Conflicting propagated mapping for com/merlin204/avalon/entity/vfx/VFXEntity/canSpawnSprintParticle()Z from net/minecraft/world/entity/Entity/canSpawnSprintParticle()Z: canSpawnSprintParticle -> m_5843_
+Conflicting propagated mapping for com/merlin204/avalon/entity/vfx/VFXEntity/tick()V from net/minecraft/world/entity/Mob/tick()V: tick -> m_8119_
+Conflicting propagated mapping for com/merlin204/avalon/entity/vfx/VFXEntity/isNoGravity()Z from net/minecraft/world/entity/Entity/isNoGravity()Z: isNoGravity -> m_20068_
+Conflicting propagated mapping for com/merlin204/avalon/entity/vfx/VFXEntity/defineSynchedData()V from net/minecraft/world/entity/Mob/defineSynchedData()V: defineSynchedData -> m_8097_
+Conflicting propagated mapping for com/merlin204/avalon/entity/vfx/VFXEntity/addEffect(Lnet/minecraft/world/effect/MobEffectInstance;Lnet/minecraft/world/entity/Entity;)Z from net/minecraft/world/entity/LivingEntity/addEffect(Lnet/minecraft/world/effect/MobEffectInstance;Lnet/minecraft/world/entity/Entity;)Z: addEffect -> m_147207_
+Conflicting propagated mapping for com/merlin204/avalon/entity/vfx/VFXEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z from net/minecraft/world/entity/LivingEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z: hurt -> m_6469_
+Conflicting propagated mapping for com/merlin204/avalon/entity/vfx/VFXEntity/playStepSound(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)V from net/minecraft/world/entity/Entity/playStepSound(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)V: playStepSound -> m_7355_
+Conflicting propagated mapping for com/merlin204/avalon/entity/vfx/VFXEntity/causeFallDamage(FFLnet/minecraft/world/damagesource/DamageSource;)Z from net/minecraft/world/entity/LivingEntity/causeFallDamage(FFLnet/minecraft/world/damagesource/DamageSource;)Z: causeFallDamage -> m_142535_
+Conflicting propagated mapping for com/merlin204/avalon/entity/vfx/VFXEntity/getScale()F from net/minecraft/world/entity/LivingEntity/getScale()F: getScale -> m_6134_
+Conflicting propagated mapping for com/merlin204/avalon/entity/vfx/VFXEntity/canCollideWith(Lnet/minecraft/world/entity/Entity;)Z from net/minecraft/world/entity/Entity/canCollideWith(Lnet/minecraft/world/entity/Entity;)Z: canCollideWith -> m_7337_
+Conflicting propagated mapping for com/voidjam/wmc/port/nero/NeroCombatGoal/canUse()Z from net/minecraft/world/entity/ai/goal/Goal/canUse()Z: canUse -> m_8036_
+Conflicting propagated mapping for com/merlin204/avalon/entity/vfx/VFXEntity/getActiveEffects()Ljava/util/Collection; from net/minecraft/world/entity/LivingEntity/getActiveEffects()Ljava/util/Collection;: getActiveEffects -> m_21220_
+Conflicting propagated mapping for com/voidjam/wmc/port/nero/NeroCombatGoal/requiresUpdateEveryTick()Z from net/minecraft/world/entity/ai/goal/Goal/requiresUpdateEveryTick()Z: requiresUpdateEveryTick -> m_183429_
+Conflicting propagated mapping for com/voidjam/wmc/port/nero/NeroCombatGoal/tick()V from net/minecraft/world/entity/ai/goal/Goal/tick()V: tick -> m_8037_
+Conflicting propagated mapping for com/merlin204/avalon/entity/vfx/VFXEntity/isPushable()Z from net/minecraft/world/entity/LivingEntity/isPushable()Z: isPushable -> m_6094_
+Conflicting propagated mapping for com/voidjam/wmc/port/nero/NeroCombatGoal/stop()V from net/minecraft/world/entity/ai/goal/Goal/stop()V: stop -> m_8041_
+Conflicting propagated mapping for com/hm/efn/entity/effect/SummonedSwordEntity_In/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Mob/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: readAdditionalSaveData -> m_7378_
+Conflicting propagated mapping for com/hm/efn/entity/effect/SummonedSwordEntity_In/tick()V from com/merlin204/avalon/entity/vfx/VFXEntity/tick()V: tick -> m_8119_
+Conflicting propagated mapping for com/hm/efn/entity/effect/SummonedSwordEntity_In/defineSynchedData()V from com/merlin204/avalon/entity/vfx/VFXEntity/defineSynchedData()V: defineSynchedData -> m_8097_
+Conflicting propagated mapping for com/hm/efn/entity/effect/SummonedSwordEntity_In/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Mob/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: addAdditionalSaveData -> m_7380_
+Conflicting propagated mapping for com/hm/efn/entity/effect/SummonedSwordEntity_In/getBoundingBoxForCulling()Lnet/minecraft/world/phys/AABB; from net/minecraft/world/entity/LivingEntity/getBoundingBoxForCulling()Lnet/minecraft/world/phys/AABB;: getBoundingBoxForCulling -> m_6921_
+Conflicting propagated mapping for com/hm/efn/entity/effect/BlastSummonedSwordEntity/canBeCollidedWith()Z from net/minecraft/world/entity/Entity/canBeCollidedWith()Z: canBeCollidedWith -> m_5829_
+Conflicting propagated mapping for com/voidjam/wmc/port/orb/client/OrbRenderer/getTextureLocation(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation; from net/minecraft/client/renderer/entity/EntityRenderer/getTextureLocation(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation;: getTextureLocation -> m_5478_
+Conflicting propagated mapping for com/voidjam/wmc/port/orb/client/OrbRenderer/render(Lnet/minecraft/world/entity/Entity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V from net/minecraft/client/renderer/entity/EntityRenderer/render(Lnet/minecraft/world/entity/Entity;FFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V: render -> m_7392_
+Conflicting propagated mapping for com/hm/efn/entity/effect/BlastSummonedSwordEntity/remove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V from net/minecraft/world/entity/Entity/remove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V: remove -> m_142687_
+Conflicting propagated mapping for com/hm/efn/entity/effect/BlastSummonedSwordEntity/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Entity/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: readAdditionalSaveData -> m_7378_
+Conflicting propagated mapping for com/hm/efn/entity/effect/BlastSummonedSwordEntity/isPickable()Z from net/minecraft/world/entity/Entity/isPickable()Z: isPickable -> m_6087_
+Conflicting propagated mapping for com/hm/efn/entity/effect/BlastSummonedSwordEntity/tick()V from net/minecraft/world/entity/Entity/tick()V: tick -> m_8119_
+Conflicting propagated mapping for com/hm/efn/entity/effect/BlastSummonedSwordEntity/isNoGravity()Z from net/minecraft/world/entity/Entity/isNoGravity()Z: isNoGravity -> m_20068_
+Conflicting propagated mapping for com/hm/efn/entity/effect/BlastSummonedSwordEntity/getAddEntityPacket()Lnet/minecraft/network/protocol/Packet; from net/minecraft/world/entity/Entity/getAddEntityPacket()Lnet/minecraft/network/protocol/Packet;: getAddEntityPacket -> m_5654_
+Conflicting propagated mapping for com/hm/efn/entity/effect/BlastSummonedSwordEntity/defineSynchedData()V from net/minecraft/world/entity/Entity/defineSynchedData()V: defineSynchedData -> m_8097_
+Conflicting propagated mapping for com/voidjam/wmc/port/orb/OrbEntity/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Entity/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: readAdditionalSaveData -> m_7378_
+Conflicting propagated mapping for com/hm/efn/entity/effect/BlastSummonedSwordEntity/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Entity/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: addAdditionalSaveData -> m_7380_
+Conflicting propagated mapping for com/hm/efn/entity/effect/BlastSummonedSwordEntity/isPushable()Z from net/minecraft/world/entity/Entity/isPushable()Z: isPushable -> m_6094_
+Conflicting propagated mapping for com/hm/efn/entity/effect/BlastSummonedSwordEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z from net/minecraft/world/entity/Entity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z: hurt -> m_6469_
+Conflicting propagated mapping for com/voidjam/wmc/port/orb/OrbEntity/tick()V from net/minecraft/world/entity/Entity/tick()V: tick -> m_8119_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilDoppelgangerEntity/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from com/voidjam/wmc/port/vergil/VergilEntity/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: readAdditionalSaveData -> m_7378_
+Conflicting propagated mapping for com/voidjam/wmc/port/orb/OrbEntity/getAddEntityPacket()Lnet/minecraft/network/protocol/Packet; from net/minecraft/world/entity/Entity/getAddEntityPacket()Lnet/minecraft/network/protocol/Packet;: getAddEntityPacket -> m_5654_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilDoppelgangerEntity/isAlliedTo(Lnet/minecraft/world/entity/Entity;)Z from net/minecraft/world/entity/Entity/isAlliedTo(Lnet/minecraft/world/entity/Entity;)Z: isAlliedTo -> m_7307_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilDoppelgangerEntity/tick()V from com/voidjam/wmc/port/vergil/VergilEntity/tick()V: tick -> m_8119_
+Conflicting propagated mapping for com/voidjam/wmc/port/orb/OrbEntity/defineSynchedData()V from net/minecraft/world/entity/Entity/defineSynchedData()V: defineSynchedData -> m_8097_
+Conflicting propagated mapping for com/voidjam/wmc/port/orb/OrbEntity/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Entity/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: addAdditionalSaveData -> m_7380_
+Conflicting propagated mapping for com/voidjam/wmc/port/orb/OrbEntity/playerTouch(Lnet/minecraft/world/entity/player/Player;)V from net/minecraft/world/entity/Entity/playerTouch(Lnet/minecraft/world/entity/player/Player;)V: playerTouch -> m_6123_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilDoppelgangerEntity/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from com/voidjam/wmc/port/vergil/VergilEntity/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: addAdditionalSaveData -> m_7380_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilDoppelgangerEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z from com/voidjam/wmc/port/vergil/VergilEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z: hurt -> m_6469_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilDoppelgangerEntity/registerGoals()V from com/voidjam/wmc/port/vergil/VergilEntity/registerGoals()V: registerGoals -> m_8099_
+Conflicting propagated mapping for com/voidjam/wmc/port/trish/client/TrishClient$BaseRenderer/shouldShowName(Lnet/minecraft/world/entity/LivingEntity;)Z from net/minecraft/client/renderer/entity/MobRenderer/shouldShowName(Lnet/minecraft/world/entity/LivingEntity;)Z: shouldShowName -> m_6512_
+Conflicting propagated mapping for com/voidjam/wmc/port/trish/client/TrishClient$BaseRenderer/getTextureLocation(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation; from net/minecraft/client/renderer/entity/EntityRenderer/getTextureLocation(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation;: getTextureLocation -> m_5478_
+Conflicting propagated mapping for com/voidjam/wmc/port/trish/client/TrishClient$BaseRenderer/shouldShowName(Lnet/minecraft/world/entity/Entity;)Z from net/minecraft/client/renderer/entity/MobRenderer/shouldShowName(Lnet/minecraft/world/entity/Entity;)Z: shouldShowName -> m_6512_
+Conflicting propagated mapping for com/voidjam/wmc/port/trish/TrishCombatGoal/canUse()Z from net/minecraft/world/entity/ai/goal/Goal/canUse()Z: canUse -> m_8036_
+Conflicting propagated mapping for com/voidjam/wmc/port/trish/TrishCombatGoal/requiresUpdateEveryTick()Z from net/minecraft/world/entity/ai/goal/Goal/requiresUpdateEveryTick()Z: requiresUpdateEveryTick -> m_183429_
+Conflicting propagated mapping for com/voidjam/wmc/port/trish/TrishCombatGoal/tick()V from net/minecraft/world/entity/ai/goal/Goal/tick()V: tick -> m_8037_
+Conflicting propagated mapping for com/voidjam/wmc/port/trish/TrishCombatGoal/stop()V from net/minecraft/world/entity/ai/goal/Goal/stop()V: stop -> m_8041_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/client/VergilClient$BaseRenderer/getRenderType(Lnet/minecraft/world/entity/LivingEntity;ZZZ)Lnet/minecraft/client/renderer/RenderType; from net/minecraft/client/renderer/entity/LivingEntityRenderer/getRenderType(Lnet/minecraft/world/entity/LivingEntity;ZZZ)Lnet/minecraft/client/renderer/RenderType;: getRenderType -> m_7225_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/client/VergilClient$BaseRenderer/shouldShowName(Lnet/minecraft/world/entity/LivingEntity;)Z from net/minecraft/client/renderer/entity/MobRenderer/shouldShowName(Lnet/minecraft/world/entity/LivingEntity;)Z: shouldShowName -> m_6512_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/client/VergilClient$BaseRenderer/getTextureLocation(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation; from net/minecraft/client/renderer/entity/EntityRenderer/getTextureLocation(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/resources/ResourceLocation;: getTextureLocation -> m_5478_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/client/VergilClient$BaseRenderer/shouldShowName(Lnet/minecraft/world/entity/Entity;)Z from net/minecraft/client/renderer/entity/MobRenderer/shouldShowName(Lnet/minecraft/world/entity/Entity;)Z: shouldShowName -> m_6512_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilCombatGoal/canUse()Z from net/minecraft/world/entity/ai/goal/Goal/canUse()Z: canUse -> m_8036_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilCombatGoal/requiresUpdateEveryTick()Z from net/minecraft/world/entity/ai/goal/Goal/requiresUpdateEveryTick()Z: requiresUpdateEveryTick -> m_183429_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilCombatGoal/tick()V from net/minecraft/world/entity/ai/goal/Goal/tick()V: tick -> m_8037_
+Conflicting propagated mapping for com/voidjam/wmc/port/vergil/VergilCombatGoal/stop()V from net/minecraft/world/entity/ai/goal/Goal/stop()V: stop -> m_8041_
+Conflicting propagated mapping for com/hm/efn/entity/effect/HeavyRainSwordEntity/canBeCollidedWith()Z from net/minecraft/world/entity/Entity/canBeCollidedWith()Z: canBeCollidedWith -> m_5829_
+Conflicting propagated mapping for com/hm/efn/entity/effect/HeavyRainSwordEntity/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Entity/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: readAdditionalSaveData -> m_7378_
+Conflicting propagated mapping for com/hm/efn/entity/effect/HeavyRainSwordEntity/isPickable()Z from net/minecraft/world/entity/Entity/isPickable()Z: isPickable -> m_6087_
+Conflicting propagated mapping for com/hm/efn/entity/effect/HeavyRainSwordEntity/tick()V from net/minecraft/world/entity/Entity/tick()V: tick -> m_8119_
+Conflicting propagated mapping for com/hm/efn/entity/effect/HeavyRainSwordEntity/isNoGravity()Z from net/minecraft/world/entity/Entity/isNoGravity()Z: isNoGravity -> m_20068_
+Conflicting propagated mapping for com/hm/efn/entity/effect/HeavyRainSwordEntity/getAddEntityPacket()Lnet/minecraft/network/protocol/Packet; from net/minecraft/world/entity/Entity/getAddEntityPacket()Lnet/minecraft/network/protocol/Packet;: getAddEntityPacket -> m_5654_
+Conflicting propagated mapping for com/hm/efn/entity/effect/HeavyRainSwordEntity/defineSynchedData()V from net/minecraft/world/entity/Entity/defineSynchedData()V: defineSynchedData -> m_8097_
+Conflicting propagated mapping for com/hm/efn/entity/effect/HeavyRainSwordEntity/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Entity/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: addAdditionalSaveData -> m_7380_
+Conflicting propagated mapping for com/hm/efn/entity/effect/HeavyRainSwordEntity/isPushable()Z from net/minecraft/world/entity/Entity/isPushable()Z: isPushable -> m_6094_
+Conflicting propagated mapping for com/hm/efn/entity/effect/HeavyRainSwordEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z from net/minecraft/world/entity/Entity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z: hurt -> m_6469_
+Conflicting propagated mapping for com/hm/efn/entity/effect/DamoclesSwordEntity/canBeCollidedWith()Z from net/minecraft/world/entity/Entity/canBeCollidedWith()Z: canBeCollidedWith -> m_5829_
+Conflicting propagated mapping for com/hm/efn/entity/effect/DamoclesSwordEntity/remove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V from net/minecraft/world/entity/Entity/remove(Lnet/minecraft/world/entity/Entity$RemovalReason;)V: remove -> m_142687_
+Conflicting propagated mapping for com/hm/efn/entity/effect/DamoclesSwordEntity/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Entity/readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: readAdditionalSaveData -> m_7378_
+Conflicting propagated mapping for com/hm/efn/entity/effect/DamoclesSwordEntity/isPickable()Z from net/minecraft/world/entity/Entity/isPickable()Z: isPickable -> m_6087_
+Conflicting propagated mapping for com/hm/efn/entity/effect/DamoclesSwordEntity/tick()V from net/minecraft/world/entity/Entity/tick()V: tick -> m_8119_
+Conflicting propagated mapping for com/hm/efn/entity/effect/DamoclesSwordEntity/isNoGravity()Z from net/minecraft/world/entity/Entity/isNoGravity()Z: isNoGravity -> m_20068_
+Conflicting propagated mapping for com/hm/efn/entity/effect/DamoclesSwordEntity/getAddEntityPacket()Lnet/minecraft/network/protocol/Packet; from net/minecraft/world/entity/Entity/getAddEntityPacket()Lnet/minecraft/network/protocol/Packet;: getAddEntityPacket -> m_5654_
+Conflicting propagated mapping for com/hm/efn/entity/effect/DamoclesSwordEntity/defineSynchedData()V from net/minecraft/world/entity/Entity/defineSynchedData()V: defineSynchedData -> m_8097_
+Conflicting propagated mapping for com/hm/efn/entity/effect/DamoclesSwordEntity/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V from net/minecraft/world/entity/Entity/addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V: addAdditionalSaveData -> m_7380_
+Conflicting propagated mapping for com/hm/efn/entity/effect/DamoclesSwordEntity/isPushable()Z from net/minecraft/world/entity/Entity/isPushable()Z: isPushable -> m_6094_
+Conflicting propagated mapping for com/hm/efn/entity/effect/DamoclesSwordEntity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z from net/minecraft/world/entity/Entity/hurt(Lnet/minecraft/world/damagesource/DamageSource;F)Z: hurt -> m_6469_
+Conflicting propagated mapping for net/minecraftforge/common/ForgeSpawnEggItem/getType(Lnet/minecraft/nbt/CompoundTag;)Lnet/minecraft/world/entity/EntityType; from net/minecraft/world/item/SpawnEggItem/getType(Lnet/minecraft/nbt/CompoundTag;)Lnet/minecraft/world/entity/EntityType;: getType -> m_43228_
+Conflicting propagated mapping for reascer/wom/world/item/NapoleonItem/appendHoverText(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Ljava/util/List;Lnet/minecraft/world/item/TooltipFlag;)V from net/minecraft/world/item/Item/appendHoverText(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Ljava/util/List;Lnet/minecraft/world/item/TooltipFlag;)V: appendHoverText -> m_7373_
+Conflicting propagated mapping for reascer/wom/world/item/NapoleonItem/isValidRepairItem(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemStack;)Z from net/minecraft/world/item/TieredItem/isValidRepairItem(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemStack;)Z: isValidRepairItem -> m_6832_
+Conflicting propagated mapping for com/hm/efn/entity/effect/SummonedSwordEntity_Out/tick()V from com/merlin204/avalon/entity/vfx/VFXEntity/tick()V: tick -> m_8119_
+Conflicting propagated mapping for com/hm/efn/entity/effect/SummonedSwordEntity_Out/getBoundingBoxForCulling()Lnet/minecraft/world/phys/AABB; from net/minecraft/world/entity/LivingEntity/getBoundingBoxForCulling()Lnet/minecraft/world/phys/AABB;: getBoundingBoxForCulling -> m_6921_
+Adding extras
+Sorting
+Writing Output: C:\Users\Administrator\Desktop\modmaking\DMC\build\reobfJar\output.jar
+  META-INF/
+  META-INF/MANIFEST.MF
+  META-INF/ASSET_LICENSE.md
+  META-INF/COPYING
+  META-INF/LICENSE.md
+  META-INF/mods.toml
+  assets/
+  assets/minecraft/
+  assets/minecraft/atlases/
+  assets/minecraft/atlases/blocks.json
+  assets/wmc/
+  assets/wmc/aaa/
+  assets/wmc/aaa/forceedge_ribbon.efkefc
+  assets/wmc/animmodels/
+  assets/wmc/animmodels/animations/
+  assets/wmc/animmodels/animations/finalboss/
+  assets/wmc/animmodels/animations/finalboss/argosax_sword_frenzy.json
+  assets/wmc/animmodels/animations/heartpiercer/
+  assets/wmc/animmodels/animations/heartpiercer/biped/
+  assets/wmc/animmodels/animations/heartpiercer/biped/asanginxst_heartpiercer.json
+  assets/wmc/animmodels/animations/heartpiercer/biped/data/
+  assets/wmc/animmodels/animations/heartpiercer/biped/data/asanginxst_heartpiercer.json
+  assets/wmc/animmodels/animations/legacy/
+  assets/wmc/animmodels/animations/legacy/biped/
+  assets/wmc/animmodels/animations/legacy/biped/combat/
+  assets/wmc/animmodels/animations/legacy/biped/combat/agony_auto_4.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/agony_clawstrike.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/data/
+  assets/wmc/animmodels/animations/legacy/biped/combat/data/agony_auto_4.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/data/agony_clawstrike.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/data/herrscher_ausrottung.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/data/katana_dash.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/data/ruine_auto_2.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/data/ruine_auto_3.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/data/ruine_auto_4.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/data/ruine_comet.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/data/solar_auto_1.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/data/solar_auto_2.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/data/solar_auto_4.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/data/torment_auto_1.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/data/torment_auto_2.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/data/torment_auto_4.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/data/torment_charged_attack_1.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/data/torment_charged_attack_2.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/data/torment_charged_attack_3.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/herrscher_ausrottung.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/katana_dash.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/ruine_auto_2.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/ruine_auto_3.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/ruine_auto_4.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/ruine_comet.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/solar_auto_1.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/solar_auto_2.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/solar_auto_4.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/torment_auto_1.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/torment_auto_2.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/torment_auto_4.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/torment_charged_attack_1.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/torment_charged_attack_2.json
+  assets/wmc/animmodels/animations/legacy/biped/combat/torment_charged_attack_3.json
+  assets/wmc/animmodels/animations/legacy/biped/living/
+  assets/wmc/animmodels/animations/legacy/biped/living/data/
+  assets/wmc/animmodels/animations/legacy/biped/living/data/enderblaster_onehand_run.json
+  assets/wmc/animmodels/animations/legacy/biped/living/data/enderblaster_onehand_walk.json
+  assets/wmc/animmodels/animations/legacy/biped/living/data/enderblaster_twohand_idle.json
+  assets/wmc/animmodels/animations/legacy/biped/living/data/herrscher_idle.json
+  assets/wmc/animmodels/animations/legacy/biped/living/data/herrscher_run.json
+  assets/wmc/animmodels/animations/legacy/biped/living/data/herrscher_walk.json
+  assets/wmc/animmodels/animations/legacy/biped/living/data/ruine_boosted_idle.json
+  assets/wmc/animmodels/animations/legacy/biped/living/data/ruine_boosted_walk.json
+  assets/wmc/animmodels/animations/legacy/biped/living/data/ruine_run.json
+  assets/wmc/animmodels/animations/legacy/biped/living/data/torment_berserk_idle.json
+  assets/wmc/animmodels/animations/legacy/biped/living/data/torment_berserk_run.json
+  assets/wmc/animmodels/animations/legacy/biped/living/data/torment_berserk_walk.json
+  assets/wmc/animmodels/animations/legacy/biped/living/enderblaster_onehand_run.json
+  assets/wmc/animmodels/animations/legacy/biped/living/enderblaster_onehand_walk.json
+  assets/wmc/animmodels/animations/legacy/biped/living/enderblaster_twohand_idle.json
+  assets/wmc/animmodels/animations/legacy/biped/living/herrscher_idle.json
+  assets/wmc/animmodels/animations/legacy/biped/living/herrscher_run.json
+  assets/wmc/animmodels/animations/legacy/biped/living/herrscher_walk.json
+  assets/wmc/animmodels/animations/legacy/biped/living/ruine_boosted_idle.json
+  assets/wmc/animmodels/animations/legacy/biped/living/ruine_boosted_walk.json
+  assets/wmc/animmodels/animations/legacy/biped/living/ruine_run.json
+  assets/wmc/animmodels/animations/legacy/biped/living/torment_berserk_idle.json
+  assets/wmc/animmodels/animations/legacy/biped/living/torment_berserk_run.json
+  assets/wmc/animmodels/animations/legacy/biped/living/torment_berserk_walk.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/
+  assets/wmc/animmodels/animations/legacy/biped/skill/data/
+  assets/wmc/animmodels/animations/legacy/biped/skill/data/enderblaster_onehand_aiming.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/data/enderblaster_twohand_aiming.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/data/ruine_block.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/data/ruine_expiation.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/data/solar_auto_4_polvora.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/data/torment_berserk_auto_1.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/data/torment_berserk_auto_2.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/data/torment_berserk_dash.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/data/tsunami.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/data/tsunami_reinforced.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/dodgemaster_back.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/dodgemaster_left.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/dodgemaster_right.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_onehand_aiming.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_onehand_aiming_down.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_onehand_aiming_layed.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_onehand_aiming_up.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_onehand_airshoot.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_onehand_shoot.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_onehand_shoot_1.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_onehand_shoot_3.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_onehand_shoot_dash.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_twohand_aiming.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_twohand_aiming_down.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_twohand_aiming_layed.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_twohand_aiming_up.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_twohand_airshoot.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_twohand_shoot_2.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_twohand_shoot_3.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/enderblaster_twohand_shoot_dash.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/ruine_block.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/ruine_expiation.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/ruine_plunder.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/ruine_redemption.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/solar_auto_2_polvora.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/solar_auto_4_polvora.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/torment_berserk_auto_1.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/torment_berserk_auto_2.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/torment_berserk_convert.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/torment_berserk_dash.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/tsunami.json
+  assets/wmc/animmodels/animations/legacy/biped/skill/tsunami_reinforced.json
+  assets/wmc/animmodels/animations/solar/
+  assets/wmc/animmodels/animations/solar/biped/
+  assets/wmc/animmodels/animations/solar/biped/skill/
+  assets/wmc/animmodels/animations/solar/biped/skill/solar_brasero.json
+  assets/wmc/animmodels/entity/
+  assets/wmc/animmodels/entity/argosax.json
+  assets/wmc/animmodels/entity/arius.json
+  assets/wmc/animmodels/entity/dante_dt.json
+  assets/wmc/animmodels/entity/dante_human.json
+  assets/wmc/animmodels/entity/dante_sdt.json
+  assets/wmc/animmodels/entity/lady.json
+  assets/wmc/animmodels/entity/mundus.json
+  assets/wmc/animmodels/entity/nero.json
+  assets/wmc/animmodels/entity/proto_angelo.json
+  assets/wmc/animmodels/entity/trish.json
+  assets/wmc/animmodels/entity/vergil.json
+  assets/wmc/animmodels/legacy/
+  assets/wmc/animmodels/legacy/entity/
+  assets/wmc/animmodels/legacy/entity/enderbullet.json
+  assets/wmc/animmodels/particle/
+  assets/wmc/animmodels/particle/ruine_plunder_sword.json
+  assets/wmc/demons/
+  assets/wmc/demons/empusa/
+  assets/wmc/demons/empusa/idle.bin
+  assets/wmc/demons/empusa/neutral.bin
+  assets/wmc/demons/hell_caina/
+  assets/wmc/demons/hell_caina/neutral.bin
+  assets/wmc/demons/hell_caina/overhead_slam.bin
+  assets/wmc/demons/hell_caina/swing_left.bin
+  assets/wmc/demons/hell_caina/swing_right.bin
+  assets/wmc/demons/stygian/
+  assets/wmc/demons/stygian/block.bin
+  assets/wmc/demons/stygian/neutral.bin
+  assets/wmc/demons/stygian/overhead_slam.bin
+  assets/wmc/demons/stygian/swipe_left.bin
+  assets/wmc/item_skins/
+  assets/wmc/item_skins/devil_sword_dante.json
+  assets/wmc/item_skins/ebony.json
+  assets/wmc/item_skins/forceedge.json
+  assets/wmc/item_skins/ivory.json
+  assets/wmc/item_skins/kalina_ann.json
+  assets/wmc/item_skins/kalina_ann_ii.json
+  assets/wmc/item_skins/rebellion.json
+  assets/wmc/item_skins/redqueen.json
+  assets/wmc/item_skins/sparda.json
+  assets/wmc/lang/
+  assets/wmc/lang/en_us.json
+  assets/wmc/lang/zh_cn.json
+  assets/wmc/licenses/
+  assets/wmc/licenses/heartpiercer.txt
+  assets/wmc/mephisto/
+  assets/wmc/mephisto/model.bin
+  assets/wmc/models/
+  assets/wmc/models/item/
+  assets/wmc/models/item/argosax_spawn_egg.json
+  assets/wmc/models/item/arius_challenge.json
+  assets/wmc/models/item/arius_spawn_egg.json
+  assets/wmc/models/item/bluerose.json
+  assets/wmc/models/item/coyote.json
+  assets/wmc/models/item/custom/
+  assets/wmc/models/item/custom/bluerose.mtl
+  assets/wmc/models/item/custom/bluerose.obj
+  assets/wmc/models/item/custom/forceedge.mtl
+  assets/wmc/models/item/custom/forceedge.obj
+  assets/wmc/models/item/custom/ivory.mtl
+  assets/wmc/models/item/custom/ivory.obj
+  assets/wmc/models/item/custom/rebellion.mtl
+  assets/wmc/models/item/custom/rebellion.obj
+  assets/wmc/models/item/custom/redqueen.mtl
+  assets/wmc/models/item/custom/redqueen.obj
+  assets/wmc/models/item/custom/shotgun.mtl
+  assets/wmc/models/item/custom/shotgun.obj
+  assets/wmc/models/item/custom/sparda.mtl
+  assets/wmc/models/item/custom/sparda.obj
+  assets/wmc/models/item/custom/totallynotkalina.mtl
+  assets/wmc/models/item/custom/totallynotkalina.obj
+  assets/wmc/models/item/custom/trueebony.mtl
+  assets/wmc/models/item/custom/trueebony.obj
+  assets/wmc/models/item/dante_challenge.json
+  assets/wmc/models/item/dante_spawn_egg.json
+  assets/wmc/models/item/devil_sword_dante.json
+  assets/wmc/models/item/devilsworddante.mtl
+  assets/wmc/models/item/devilsworddante.obj
+  assets/wmc/models/item/dtarmor_boots.json
+  assets/wmc/models/item/dtarmor_chestplate.json
+  assets/wmc/models/item/dtarmor_helmet.json
+  assets/wmc/models/item/dtarmor_leggings.json
+  assets/wmc/models/item/ebony.json
+  assets/wmc/models/item/empusa_spawn_egg.json
+  assets/wmc/models/item/forceedge.json
+  assets/wmc/models/item/hell_caina_spawn_egg.json
+  assets/wmc/models/item/ivory.json
+  assets/wmc/models/item/kalina_ann.json
+  assets/wmc/models/item/kalina_ann_ii.json
+  assets/wmc/models/item/kalinaann1.mtl
+  assets/wmc/models/item/kalinaann1.obj
+  assets/wmc/models/item/kalinaann2.mtl
+  assets/wmc/models/item/kalinaann2.obj
+  assets/wmc/models/item/lady_challenge.json
+  assets/wmc/models/item/lady_spawn_egg.json
+  assets/wmc/models/item/mephisto_spawn_egg.json
+  assets/wmc/models/item/mundus_challenge.json
+  assets/wmc/models/item/mundus_spawn_egg.json
+  assets/wmc/models/item/nero_challenge.json
+  assets/wmc/models/item/nero_spawn_egg.json
+  assets/wmc/models/item/proto_angelo_blade.json
+  assets/wmc/models/item/proto_angelo_spawn_egg.json
+  assets/wmc/models/item/rebellion.json
+  assets/wmc/models/item/redqueen.json
+  assets/wmc/models/item/rpg.json
+  assets/wmc/models/item/sparda.json
+  assets/wmc/models/item/stygian_spawn_egg.json
+  assets/wmc/models/item/trish_challenge.json
+  assets/wmc/models/item/trish_spawn_egg.json
+  assets/wmc/models/item/vergil_challenge.json
+  assets/wmc/models/item/vergil_spawn_egg.json
+  assets/wmc/orbs/
+  assets/wmc/orbs/blue_orb.bin
+  assets/wmc/orbs/gold_orb.bin
+  assets/wmc/orbs/green_orb.bin
+  assets/wmc/orbs/purple_orb.bin
+  assets/wmc/orbs/red_orb.bin
+  assets/wmc/orbs/white_orb.bin
+  assets/wmc/particles/
+  assets/wmc/particles/legacy_enderblaster_bullet.json
+  assets/wmc/particles/legacy_enderblaster_bullet_hit.json
+  assets/wmc/particles/legacy_white_afterimage.json
+  assets/wmc/particles/overblood_cut.json
+  assets/wmc/particles/ruine_plunder_sword.json
+  assets/wmc/particles/solar_brasero_flash.json
+  assets/wmc/particles/solar_brasero_hit.json
+  assets/wmc/particles/solar_cut.json
+  assets/wmc/particles/solar_hit.json
+  assets/wmc/particles/solar_hit_up.json
+  assets/wmc/particles/solar_polvora.json
+  assets/wmc/particles/solar_polvora_hit.json
+  assets/wmc/shaders/
+  assets/wmc/shaders/program/
+  assets/wmc/shaders/program/blit.fsh
+  assets/wmc/shaders/program/blit.json
+  assets/wmc/shaders/program/blit.vsh
+  assets/wmc/shaders/program/down_sampling.fsh
+  assets/wmc/shaders/program/down_sampling.json
+  assets/wmc/shaders/program/forceedge_coverage.fsh
+  assets/wmc/shaders/program/forceedge_coverage.json
+  assets/wmc/shaders/program/forceedge_coverage.vsh
+  assets/wmc/shaders/program/unity_composite.fsh
+  assets/wmc/shaders/program/unity_composite.json
+  assets/wmc/shaders/program/up_sampling.fsh
+  assets/wmc/shaders/program/up_sampling.json
+  assets/wmc/sounds.json
+  assets/wmc/sounds/
+  assets/wmc/sounds/cutsfx.ogg
+  assets/wmc/sounds/dante/
+  assets/wmc/sounds/dante/come_and_get_me.ogg
+  assets/wmc/sounds/dante/jackpot.ogg
+  assets/wmc/sounds/dante/royal_guard.ogg
+  assets/wmc/sounds/legacy/
+  assets/wmc/sounds/legacy/ground_slam.ogg
+  assets/wmc/sounds/legacy/sfx/
+  assets/wmc/sounds/legacy/sfx/solar_hit.ogg
+  assets/wmc/sounds/music/
+  assets/wmc/sounds/music/bury_the_light.ogg
+  assets/wmc/sounds/music/crimson_cloud.ogg
+  assets/wmc/sounds/music/devil_trigger.ogg
+  assets/wmc/sounds/music/subhuman.ogg
+  assets/wmc/sounds/music/taste_the_blood.ogg
+  assets/wmc/sounds/music/taste_the_blood_evolved.ogg
+  assets/wmc/sounds/vergilauto1.ogg
+  assets/wmc/sounds/vergilauto2.ogg
+  assets/wmc/sounds/vergilbreaker.ogg
+  assets/wmc/sounds/vergildeath.ogg
+  assets/wmc/sounds/vergilhurt1.ogg
+  assets/wmc/sounds/vergilhurt2.ogg
+  assets/wmc/sounds/vergilhurt3.ogg
+  assets/wmc/sounds/vergilhurt4.ogg
+  assets/wmc/sounds/vergiliadio.ogg
+  assets/wmc/sounds/vergiljc1.ogg
+  assets/wmc/sounds/vergiljc2.ogg
+  assets/wmc/sounds/vergiljc3.ogg
+  assets/wmc/sounds/vergilrapid.ogg
+  assets/wmc/sounds/vergilstinger.ogg
+  assets/wmc/sounds/vergiltaunt.ogg
+  assets/wmc/sounds/vergiltheme.ogg
+  assets/wmc/textures/
+  assets/wmc/textures/block/
+  assets/wmc/textures/block/dante.png
+  assets/wmc/textures/block/kalinaann1.png
+  assets/wmc/textures/block/kalinaann1_23.png
+  assets/wmc/textures/block/kalinaann1_4.png
+  assets/wmc/textures/block/kalinaann2.png
+  assets/wmc/textures/entities/
+  assets/wmc/textures/entities/Dante_SDT_v1_Emissive.png
+  assets/wmc/textures/entities/argosax_emissive.png
+  assets/wmc/textures/entities/argosax_model.png
+  assets/wmc/textures/entities/arius_model.png
+  assets/wmc/textures/entities/dante.png
+  assets/wmc/textures/entities/dante_devil_trigger.png
+  assets/wmc/textures/entities/dante_dt_model.png
+  assets/wmc/textures/entities/dante_human.png
+  assets/wmc/textures/entities/dante_sdt_model.png
+  assets/wmc/textures/entities/dante_sin_devil_trigger.png
+  assets/wmc/textures/entities/empusa.png
+  assets/wmc/textures/entities/hell_caina.png
+  assets/wmc/textures/entities/lady.png
+  assets/wmc/textures/entities/lady_model.png
+  assets/wmc/textures/entities/mephisto.png
+  assets/wmc/textures/entities/mephisto_emissive.png
+  assets/wmc/textures/entities/mundus_emissive.png
+  assets/wmc/textures/entities/mundus_model.png
+  assets/wmc/textures/entities/nero.png
+  assets/wmc/textures/entities/nero_dmc4.png
+  assets/wmc/textures/entities/orbs/
+  assets/wmc/textures/entities/orbs/blue_orb.png
+  assets/wmc/textures/entities/orbs/gold_orb.png
+  assets/wmc/textures/entities/orbs/green_orb.png
+  assets/wmc/textures/entities/orbs/purple_orb.png
+  assets/wmc/textures/entities/orbs/red_orb.png
+  assets/wmc/textures/entities/orbs/white_orb.png
+  assets/wmc/textures/entities/proto_angelo.png
+  assets/wmc/textures/entities/proto_angelo_emissive.png
+  assets/wmc/textures/entities/stygian.png
+  assets/wmc/textures/entities/trish.png
+  assets/wmc/textures/entities/trish_model.png
+  assets/wmc/textures/entities/vergil.png
+  assets/wmc/textures/gui/
+  assets/wmc/textures/gui/overlay/
+  assets/wmc/textures/gui/overlay/true_berserk.png
+  assets/wmc/textures/gui/skills/
+  assets/wmc/textures/gui/skills/plunder_perdition.png
+  assets/wmc/textures/gui/skills/redqueen_solar_brasero.png
+  assets/wmc/textures/gui/skills/true_berserk.png
+  assets/wmc/textures/gui/skills/tsunami.png
+  assets/wmc/textures/gui/skills/weapon_innate/
+  assets/wmc/textures/gui/skills/weapon_innate/redqueen_solar_brasero.png
+  assets/wmc/textures/gui/skills/weapon_passive/
+  assets/wmc/textures/gui/skills/weapon_passive/dodge_master.png
+  assets/wmc/textures/items/
+  assets/wmc/textures/items/bluerose.png
+  assets/wmc/textures/items/blueroseitem.png
+  assets/wmc/textures/items/coyoteitem.png
+  assets/wmc/textures/items/devilswordsparda.png
+  assets/wmc/textures/items/ebony.png
+  assets/wmc/textures/items/eniitem.png
+  assets/wmc/textures/items/forceedge.png
+  assets/wmc/textures/items/forceedgetexture.png
+  assets/wmc/textures/items/ivory.png
+  assets/wmc/textures/items/rebellionitem.png
+  assets/wmc/textures/items/rebelliontexture.png
+  assets/wmc/textures/items/redqueen.png
+  assets/wmc/textures/items/redqueenitem.png
+  assets/wmc/textures/items/shotguntexture.png
+  assets/wmc/textures/items/sparda.png
+  assets/wmc/textures/items/totallynotkalinaitem.png
+  assets/wmc/textures/items/totallynotkalinaweapontexture.png
+  assets/wmc/textures/legacy/
+  assets/wmc/textures/legacy/ef/
+  assets/wmc/textures/legacy/ef/swing_trail.png
+  assets/wmc/textures/legacy/ruine_texture.png
+  assets/wmc/textures/legacy/wom/
+  assets/wmc/textures/legacy/wom/particle/
+  assets/wmc/textures/legacy/wom/particle/solar/
+  assets/wmc/textures/legacy/wom/particle/solar/weapon_trail/
+  assets/wmc/textures/legacy/wom/particle/solar/weapon_trail/basic.png
+  assets/wmc/textures/models/
+  assets/wmc/textures/models/armor/
+  assets/wmc/textures/models/armor/dtarmor__layer_1.png
+  assets/wmc/textures/models/armor/dtarmor__layer_2.png
+  assets/wmc/textures/particle/
+  assets/wmc/textures/particle/agony/
+  assets/wmc/textures/particle/agony/weapon_trail/
+  assets/wmc/textures/particle/agony/weapon_trail/thrust.png
+  assets/wmc/textures/particle/legacy/
+  assets/wmc/textures/particle/legacy/enderbullet_blast0000.png
+  assets/wmc/textures/particle/legacy/enderbullet_blast0001.png
+  assets/wmc/textures/particle/legacy/enderbullet_blast0002.png
+  assets/wmc/textures/particle/legacy/enderbullet_blast0003.png
+  assets/wmc/textures/particle/legacy/enderbullet_blast0004.png
+  assets/wmc/textures/particle/legacy/enderbullet_blast0005.png
+  assets/wmc/textures/particle/legacy/enderbullet_blast0006.png
+  assets/wmc/textures/particle/legacy/enderbullet_blast0007.png
+  assets/wmc/textures/particle/legacy/enderbullet_blast0008.png
+  assets/wmc/textures/particle/legacy/enderbullet_blast0009.png
+  assets/wmc/textures/particle/legacy/enderbullet_blast0010.png
+  assets/wmc/textures/particle/legacy/enderbullet_blast0011.png
+  assets/wmc/textures/particle/legacy/solar_hit_0000.png
+  assets/wmc/textures/particle/legacy/solar_hit_0001.png
+  assets/wmc/textures/particle/legacy/solar_hit_0002.png
+  assets/wmc/textures/particle/legacy/solar_hit_0003.png
+  assets/wmc/textures/particle/legacy/solar_hit_0004.png
+  assets/wmc/textures/particle/legacy/solar_hit_0005.png
+  assets/wmc/textures/particle/legacy/solar_hit_0006.png
+  assets/wmc/textures/particle/legacy/solar_hit_0007.png
+  assets/wmc/textures/particle/legacy/solar_hit_polvora_0000.png
+  assets/wmc/textures/particle/legacy/solar_hit_polvora_0001.png
+  assets/wmc/textures/particle/legacy/solar_hit_polvora_0002.png
+  assets/wmc/textures/particle/legacy/solar_hit_polvora_0003.png
+  assets/wmc/textures/particle/legacy/solar_hit_polvora_0004.png
+  assets/wmc/textures/particle/legacy/solar_hit_polvora_0005.png
+  assets/wmc/textures/particle/legacy/solar_hit_polvora_0006.png
+  assets/wmc/textures/particle/overblood_cut1.png
+  assets/wmc/textures/particle/overblood_cut2.png
+  assets/wmc/textures/particle/overblood_cut3.png
+  assets/wmc/textures/particle/overblood_cut4.png
+  assets/wmc/textures/particle/overblood_cut5.png
+  assets/wmc/textures/particle/overblood_cut6.png
+  assets/wmc/textures/particle/ruine_texture.png
+  assets/wmc/textures/particle/solar/
+  assets/wmc/textures/particle/solar/hit_particle/
+  assets/wmc/textures/particle/solar/hit_particle/solar_obscuridad_polvora/
+  assets/wmc/textures/particle/solar/hit_particle/solar_obscuridad_polvora/solar_obscuridad_hit_polvora_0000.png
+  assets/wmc/textures/particle/solar/hit_particle/solar_obscuridad_polvora/solar_obscuridad_hit_polvora_0001.png
+  assets/wmc/textures/particle/solar/hit_particle/solar_obscuridad_polvora/solar_obscuridad_hit_polvora_0002.png
+  assets/wmc/textures/particle/solar/hit_particle/solar_obscuridad_polvora/solar_obscuridad_hit_polvora_0003.png
+  assets/wmc/textures/particle/solar/hit_particle/solar_obscuridad_polvora/solar_obscuridad_hit_polvora_0004.png
+  assets/wmc/textures/particle/solar/hit_particle/solar_obscuridad_polvora/solar_obscuridad_hit_polvora_0005.png
+  assets/wmc/textures/particle/solar/hit_particle/solar_obscuridad_polvora/solar_obscuridad_hit_polvora_0006.png
+  assets/wmc/textures/trail/
+  assets/wmc/textures/trail/trail2.png
+  com/
+  com/voidjam/
+  com/voidjam/wmc/
+  com/voidjam/wmc/port/
+  com/voidjam/wmc/port/Ballistics.class
+  com/voidjam/wmc/port/DevilTriggerArmorItem$1.class
+  com/voidjam/wmc/port/DevilTriggerArmorItem$2.class
+  com/voidjam/wmc/port/DevilTriggerArmorItem.class
+  com/voidjam/wmc/port/FirearmConfig$Settings.class
+  com/voidjam/wmc/port/FirearmConfig.class
+  com/voidjam/wmc/port/FirearmHits.class
+  com/voidjam/wmc/port/FirearmItem.class
+  com/voidjam/wmc/port/FirearmNetwork$FireInput.class
+  com/voidjam/wmc/port/FirearmNetwork$HeldFire.class
+  com/voidjam/wmc/port/FirearmNetwork$ServerTicks.class
+  com/voidjam/wmc/port/FirearmNetwork.class
+  com/voidjam/wmc/port/GunProfile.class
+  com/voidjam/wmc/port/LegacyRegistryMigration.class
+  com/voidjam/wmc/port/LegacyWeaponItem$1.class
+  com/voidjam/wmc/port/LegacyWeaponItem.class
+  com/voidjam/wmc/port/RocketEntity.class
+  com/voidjam/wmc/port/WMCContentPort.class
+  com/voidjam/wmc/port/WMCEntities.class
+  com/voidjam/wmc/port/boss/
+  com/voidjam/wmc/port/boss/BossChallengeItem.class
+  com/voidjam/wmc/port/boss/BossProvocation.class
+  com/voidjam/wmc/port/boss/ProvokedPlayerGoal.class
+  com/voidjam/wmc/port/client/
+  com/voidjam/wmc/port/client/CombatMusicClient$Track.class
+  com/voidjam/wmc/port/client/CombatMusicClient.class
+  com/voidjam/wmc/port/client/DevilTriggerArmorLayer.class
+  com/voidjam/wmc/port/client/DevilTriggerClient$Input.class
+  com/voidjam/wmc/port/client/DevilTriggerClient$Registration.class
+  com/voidjam/wmc/port/client/DevilTriggerClient.class
+  com/voidjam/wmc/port/client/FirearmClient$Input.class
+  com/voidjam/wmc/port/client/FirearmClient$Registration.class
+  com/voidjam/wmc/port/client/FirearmClient.class
+  com/voidjam/wmc/port/dante/
+  com/voidjam/wmc/port/dante/DanteCombatGoal.class
+  com/voidjam/wmc/port/dante/DanteCombatState$Saved.class
+  com/voidjam/wmc/port/dante/DanteCombatState$Weapon.class
+  com/voidjam/wmc/port/dante/DanteCombatState.class
+  com/voidjam/wmc/port/dante/DanteDamageBoost.class
+  com/voidjam/wmc/port/dante/DanteEntities.class
+  com/voidjam/wmc/port/dante/DanteEntity$1.class
+  com/voidjam/wmc/port/dante/DanteEntity.class
+  com/voidjam/wmc/port/dante/DanteModelRules.class
+  com/voidjam/wmc/port/dante/DantePatch.class
+  com/voidjam/wmc/port/dante/DantePhaseRules.class
+  com/voidjam/wmc/port/dante/DanteSounds.class
+  com/voidjam/wmc/port/dante/DanteVoiceEvents.class
+  com/voidjam/wmc/port/dante/client/
+  com/voidjam/wmc/port/dante/client/DanteClient$BaseRenderer.class
+  com/voidjam/wmc/port/dante/client/DanteClient$BossRenderer.class
+  com/voidjam/wmc/port/dante/client/DanteClient.class
+  com/voidjam/wmc/port/demon/
+  com/voidjam/wmc/port/demon/DemonEntities.class
+  com/voidjam/wmc/port/demon/DemonSpawns.class
+  com/voidjam/wmc/port/demon/LesserDemonEntity$Move.class
+  com/voidjam/wmc/port/demon/LesserDemonEntity.class
+  com/voidjam/wmc/port/demon/ProtoAngeloEntity.class
+  com/voidjam/wmc/port/demon/ProtoAngeloPatch.class
+  com/voidjam/wmc/port/demon/client/
+  com/voidjam/wmc/port/demon/client/DemonClient$ProtoBase.class
+  com/voidjam/wmc/port/demon/client/DemonClient$ProtoRenderer.class
+  com/voidjam/wmc/port/demon/client/DemonClient.class
+  com/voidjam/wmc/port/demon/client/LesserDemonRenderer$1.class
+  com/voidjam/wmc/port/demon/client/LesserDemonRenderer$Rig.class
+  com/voidjam/wmc/port/demon/client/LesserDemonRenderer.class
+  com/voidjam/wmc/port/deviltrigger/
+  com/voidjam/wmc/port/deviltrigger/DevilTrigger.class
+  com/voidjam/wmc/port/deviltrigger/DevilTriggerCommands.class
+  com/voidjam/wmc/port/deviltrigger/DevilTriggerEquipment$1.class
+  com/voidjam/wmc/port/deviltrigger/DevilTriggerEquipment.class
+  com/voidjam/wmc/port/deviltrigger/DevilTriggerMeter.class
+  com/voidjam/wmc/port/deviltrigger/DevilTriggerNetwork$State.class
+  com/voidjam/wmc/port/deviltrigger/DevilTriggerNetwork$Toggle.class
+  com/voidjam/wmc/port/deviltrigger/DevilTriggerNetwork.class
+  com/voidjam/wmc/port/deviltrigger/DevilTriggerSettings.class
+  com/voidjam/wmc/port/deviltrigger/SinDevilTrigger.class
+  com/voidjam/wmc/port/deviltrigger/SinDevilTriggerRules.class
+  com/voidjam/wmc/port/epicfight/
+  com/voidjam/wmc/port/epicfight/EbonyIvoryAttackInput.class
+  com/voidjam/wmc/port/epicfight/EbonyIvoryCombo.class
+  com/voidjam/wmc/port/epicfight/EnderblasterFireInput.class
+  com/voidjam/wmc/port/epicfight/LegacyAimAnimation.class
+  com/voidjam/wmc/port/epicfight/LegacyColliders.class
+  com/voidjam/wmc/port/epicfight/LegacyCombatAnimations.class
+  com/voidjam/wmc/port/epicfight/LegacyEntities.class
+  com/voidjam/wmc/port/epicfight/LegacyExtraDamage.class
+  com/voidjam/wmc/port/epicfight/LegacyLivingAnimations.class
+  com/voidjam/wmc/port/epicfight/LegacyMovementAnimation.class
+  com/voidjam/wmc/port/epicfight/LegacyParticles.class
+  com/voidjam/wmc/port/epicfight/LegacyShootingAnimations.class
+  com/voidjam/wmc/port/epicfight/LegacyShootingEvents.class
+  com/voidjam/wmc/port/epicfight/LegacySwordSounds.class
+  com/voidjam/wmc/port/epicfight/LegacyWeaponPresets.class
+  com/voidjam/wmc/port/epicfight/RebellionAnimations.class
+  com/voidjam/wmc/port/epicfight/RebellionEvents.class
+  com/voidjam/wmc/port/epicfight/RedQueenAnimations.class
+  com/voidjam/wmc/port/epicfight/RedQueenEvents.class
+  com/voidjam/wmc/port/epicfight/SwordAnimations.class
+  com/voidjam/wmc/port/epicfight/SwordEvents.class
+  com/voidjam/wmc/port/epicfight/animation/
+  com/voidjam/wmc/port/epicfight/animation/BasicAttackNoAntiStunAnimation.class
+  com/voidjam/wmc/port/epicfight/animation/BasicMultipleAttackAnimation.class
+  com/voidjam/wmc/port/epicfight/animation/EnderblasterShootAttackAnimation.class
+  com/voidjam/wmc/port/epicfight/animation/LegacyAttackAnimation.class
+  com/voidjam/wmc/port/epicfight/animation/LegacyAttackSupport.class
+  com/voidjam/wmc/port/epicfight/animation/LegacyDamageSource.class
+  com/voidjam/wmc/port/epicfight/animation/LegacyPlainAttackAnimation.class
+  com/voidjam/wmc/port/epicfight/animation/LegacyPostDamageEvent.class
+  com/voidjam/wmc/port/epicfight/animation/SpecialAttackAnimation.class
+  com/voidjam/wmc/port/epicfight/client/
+  com/voidjam/wmc/port/epicfight/client/DevilTriggerEpicFightClient$1.class
+  com/voidjam/wmc/port/epicfight/client/DevilTriggerEpicFightClient$2.class
+  com/voidjam/wmc/port/epicfight/client/DevilTriggerEpicFightClient$DTLayer.class
+  com/voidjam/wmc/port/epicfight/client/DevilTriggerEpicFightClient.class
+  com/voidjam/wmc/port/epicfight/client/EbonyIvoryRenderer.class
+  com/voidjam/wmc/port/epicfight/client/HeartpiercerClient$Input.class
+  com/voidjam/wmc/port/epicfight/client/HeartpiercerClient.class
+  com/voidjam/wmc/port/epicfight/client/LegacyEnderBlastRenderer.class
+  com/voidjam/wmc/port/epicfight/client/LegacyEnderBulletHitParticle$Provider.class
+  com/voidjam/wmc/port/epicfight/client/LegacyEnderBulletHitParticle.class
+  com/voidjam/wmc/port/epicfight/client/LegacyEnderBulletParticle$Provider.class
+  com/voidjam/wmc/port/epicfight/client/LegacyEnderBulletParticle.class
+  com/voidjam/wmc/port/epicfight/client/LegacyShootingClient.class
+  com/voidjam/wmc/port/epicfight/client/LegacyWhiteAfterImageParticle$Provider.class
+  com/voidjam/wmc/port/epicfight/client/LegacyWhiteAfterImageParticle.class
+  com/voidjam/wmc/port/epicfight/client/LegacyWhiteAfterImageRenderType$1.class
+  com/voidjam/wmc/port/epicfight/client/LegacyWhiteAfterImageRenderType.class
+  com/voidjam/wmc/port/epicfight/client/OverbloodCutParticle$Provider.class
+  com/voidjam/wmc/port/epicfight/client/OverbloodCutParticle.class
+  com/voidjam/wmc/port/epicfight/client/OverbloodHitParticle$Provider.class
+  com/voidjam/wmc/port/epicfight/client/OverbloodHitParticle.class
+  com/voidjam/wmc/port/epicfight/client/RedQueenDodgeInput.class
+  com/voidjam/wmc/port/epicfight/client/RuinePlunderSwordParticle$Provider.class
+  com/voidjam/wmc/port/epicfight/client/RuinePlunderSwordParticle.class
+  com/voidjam/wmc/port/epicfight/client/SolarBraseroHitParticle$Provider.class
+  com/voidjam/wmc/port/epicfight/client/SolarBraseroHitParticle.class
+  com/voidjam/wmc/port/epicfight/client/SolarBraseroParticle$Provider.class
+  com/voidjam/wmc/port/epicfight/client/SolarBraseroParticle.class
+  com/voidjam/wmc/port/epicfight/client/SolarCutParticle$Provider.class
+  com/voidjam/wmc/port/epicfight/client/SolarCutParticle.class
+  com/voidjam/wmc/port/epicfight/client/SolarHitParticle$Provider.class
+  com/voidjam/wmc/port/epicfight/client/SolarHitParticle.class
+  com/voidjam/wmc/port/epicfight/client/SolarHitUpParticle$Provider.class
+  com/voidjam/wmc/port/epicfight/client/SolarHitUpParticle.class
+  com/voidjam/wmc/port/epicfight/client/SolarPolvoraHitParticle$Provider.class
+  com/voidjam/wmc/port/epicfight/client/SolarPolvoraHitParticle.class
+  com/voidjam/wmc/port/epicfight/client/SolarPolvoraParticle$Provider.class
+  com/voidjam/wmc/port/epicfight/client/SolarPolvoraParticle.class
+  com/voidjam/wmc/port/epicfight/client/WOMGroundSlamParticle$Provider.class
+  com/voidjam/wmc/port/epicfight/client/WOMGroundSlamParticle.class
+  com/voidjam/wmc/port/epicfight/client/forceedge/
+  com/voidjam/wmc/port/epicfight/client/forceedge/ForceEdgeAAARenderer$Reload.class
+  com/voidjam/wmc/port/epicfight/client/forceedge/ForceEdgeAAARenderer.class
+  com/voidjam/wmc/port/epicfight/client/forceedge/ForceEdgeBloom.class
+  com/voidjam/wmc/port/epicfight/client/forceedge/ForceEdgeTrailModel$Vertex.class
+  com/voidjam/wmc/port/epicfight/client/forceedge/ForceEdgeTrailModel.class
+  com/voidjam/wmc/port/epicfight/client/forceedge/ForceEdgeTrailParticle$Provider.class
+  com/voidjam/wmc/port/epicfight/client/forceedge/ForceEdgeTrailParticle$TrailEdge.class
+  com/voidjam/wmc/port/epicfight/client/forceedge/ForceEdgeTrailParticle.class
+  com/voidjam/wmc/port/epicfight/heartpiercer/
+  com/voidjam/wmc/port/epicfight/heartpiercer/HeartpiercerAnimations.class
+  com/voidjam/wmc/port/epicfight/heartpiercer/HeartpiercerNetwork$Activate.class
+  com/voidjam/wmc/port/epicfight/heartpiercer/HeartpiercerNetwork$Lifecycle.class
+  com/voidjam/wmc/port/epicfight/heartpiercer/HeartpiercerNetwork$Mash.class
+  com/voidjam/wmc/port/epicfight/heartpiercer/HeartpiercerNetwork$Release.class
+  com/voidjam/wmc/port/epicfight/heartpiercer/HeartpiercerNetwork$Seek.class
+  com/voidjam/wmc/port/epicfight/heartpiercer/HeartpiercerNetwork.class
+  com/voidjam/wmc/port/epicfight/heartpiercer/MillionStabsAnimation.class
+  com/voidjam/wmc/port/epicfight/heartpiercer/MillionStabsWindow.class
+  com/voidjam/wmc/port/epicfight/heartpiercer/StingerSlide.class
+  com/voidjam/wmc/port/epicfight/projectile/
+  com/voidjam/wmc/port/epicfight/projectile/LegacyEnderBullet.class
+  com/voidjam/wmc/port/epicfight/rebellion/
+  com/voidjam/wmc/port/epicfight/rebellion/RebellionSkills.class
+  com/voidjam/wmc/port/epicfight/rebellion/RuinePassive.class
+  com/voidjam/wmc/port/epicfight/rebellion/SoulSnatchSkill.class
+  com/voidjam/wmc/port/epicfight/redqueen/
+  com/voidjam/wmc/port/epicfight/redqueen/CancelableDodgeAnimation.class
+  com/voidjam/wmc/port/epicfight/redqueen/DodgeMasterSkill.class
+  com/voidjam/wmc/port/epicfight/redqueen/DodgeMasterWindow.class
+  com/voidjam/wmc/port/epicfight/redqueen/RedQueenSkills.class
+  com/voidjam/wmc/port/epicfight/solar/
+  com/voidjam/wmc/port/epicfight/solar/RedQueenSolarSpecial.class
+  com/voidjam/wmc/port/epicfight/solar/SolarBraseroAnimation.class
+  com/voidjam/wmc/port/epicfight/swords/
+  com/voidjam/wmc/port/epicfight/swords/SwordSkills.class
+  com/voidjam/wmc/port/epicfight/swords/TrueBerserkSkill.class
+  com/voidjam/wmc/port/finalboss/
+  com/voidjam/wmc/port/finalboss/ArgosaxAnimations.class
+  com/voidjam/wmc/port/finalboss/ChaosFireball.class
+  com/voidjam/wmc/port/finalboss/FinalBossEntities.class
+  com/voidjam/wmc/port/finalboss/FinalBossEntity$1.class
+  com/voidjam/wmc/port/finalboss/FinalBossEntity$ArgosaxMode.class
+  com/voidjam/wmc/port/finalboss/FinalBossEntity.class
+  com/voidjam/wmc/port/finalboss/FinalBossPatch.class
+  com/voidjam/wmc/port/finalboss/FinalBossRules.class
+  com/voidjam/wmc/port/finalboss/client/
+  com/voidjam/wmc/port/finalboss/client/FinalBossClient$BaseRenderer.class
+  com/voidjam/wmc/port/finalboss/client/FinalBossClient$BossRenderer.class
+  com/voidjam/wmc/port/finalboss/client/FinalBossClient.class
+  com/voidjam/wmc/port/lady/
+  com/voidjam/wmc/port/lady/LadyCombatGoal.class
+  com/voidjam/wmc/port/lady/LadyCombatState$Defense.class
+  com/voidjam/wmc/port/lady/LadyCombatState$Dodge.class
+  com/voidjam/wmc/port/lady/LadyCombatState$Saved.class
+  com/voidjam/wmc/port/lady/LadyCombatState.class
+  com/voidjam/wmc/port/lady/LadyEntities.class
+  com/voidjam/wmc/port/lady/LadyEntity.class
+  com/voidjam/wmc/port/lady/LadyMoves.class
+  com/voidjam/wmc/port/lady/LadyPatch$Block.class
+  com/voidjam/wmc/port/lady/LadyPatch.class
+  com/voidjam/wmc/port/lady/client/
+  com/voidjam/wmc/port/lady/client/LadyClient$BaseRenderer.class
+  com/voidjam/wmc/port/lady/client/LadyClient$BossRenderer.class
+  com/voidjam/wmc/port/lady/client/LadyClient.class
+  com/voidjam/wmc/port/mephisto/
+  com/voidjam/wmc/port/mephisto/MephistoEntities.class
+  com/voidjam/wmc/port/mephisto/MephistoEntity.class
+  com/voidjam/wmc/port/mephisto/client/
+  com/voidjam/wmc/port/mephisto/client/MephistoClient.class
+  com/voidjam/wmc/port/mephisto/client/MephistoRenderer$Bone.class
+  com/voidjam/wmc/port/mephisto/client/MephistoRenderer$Track.class
+  com/voidjam/wmc/port/mephisto/client/MephistoRenderer.class
+  com/voidjam/wmc/port/mixin/
+  com/voidjam/wmc/port/mixin/ChaosFireballReflectionMixin.class
+  com/voidjam/wmc/port/mixin/DsdDemonDamageMixin.class
+  com/voidjam/wmc/port/mixin/RebellionAttackInputMixin.class
+  com/voidjam/wmc/port/mixin/RedQueenDodgeControlMixin.class
+  com/voidjam/wmc/port/mixin/TrishAntitheusSoundMixin.class
+  com/voidjam/wmc/port/mixin/VergilSummonedSwordOwnerMixin.class
+  com/voidjam/wmc/port/music/
+  com/voidjam/wmc/port/music/CombatMusicCombat$Encounter.class
+  com/voidjam/wmc/port/music/CombatMusicCombat$Threat.class
+  com/voidjam/wmc/port/music/CombatMusicCombat.class
+  com/voidjam/wmc/port/music/CombatMusicNetwork$State.class
+  com/voidjam/wmc/port/music/CombatMusicNetwork.class
+  com/voidjam/wmc/port/music/CombatMusicSounds.class
+  com/voidjam/wmc/port/music/CombatMusicState.class
+  com/voidjam/wmc/port/nero/
+  com/voidjam/wmc/port/nero/DevilBringer.class
+  com/voidjam/wmc/port/nero/DevilBringerPull.class
+  com/voidjam/wmc/port/nero/DevilBringerRules.class
+  com/voidjam/wmc/port/nero/NeroCombatGoal.class
+  com/voidjam/wmc/port/nero/NeroCombatState$Defense.class
+  com/voidjam/wmc/port/nero/NeroCombatState$Saved.class
+  com/voidjam/wmc/port/nero/NeroCombatState$Weapon.class
+  com/voidjam/wmc/port/nero/NeroCombatState.class
+  com/voidjam/wmc/port/nero/NeroEntities.class
+  com/voidjam/wmc/port/nero/NeroEntity.class
+  com/voidjam/wmc/port/nero/NeroMoves.class
+  com/voidjam/wmc/port/nero/NeroPatch$Block.class
+  com/voidjam/wmc/port/nero/NeroPatch.class
+  com/voidjam/wmc/port/nero/client/
+  com/voidjam/wmc/port/nero/client/NeroClient$BaseRenderer.class
+  com/voidjam/wmc/port/nero/client/NeroClient$BossRenderer.class
+  com/voidjam/wmc/port/nero/client/NeroClient.class
+  com/voidjam/wmc/port/orb/
+  com/voidjam/wmc/port/orb/OrbDrops.class
+  com/voidjam/wmc/port/orb/OrbEntities.class
+  com/voidjam/wmc/port/orb/OrbEntity.class
+  com/voidjam/wmc/port/orb/OrbKind.class
+  com/voidjam/wmc/port/orb/OrbNetwork$Balance.class
+  com/voidjam/wmc/port/orb/OrbNetwork.class
+  com/voidjam/wmc/port/orb/OrbProgress$1.class
+  com/voidjam/wmc/port/orb/OrbProgress.class
+  com/voidjam/wmc/port/orb/client/
+  com/voidjam/wmc/port/orb/client/OrbClient$Events.class
+  com/voidjam/wmc/port/orb/client/OrbClient.class
+  com/voidjam/wmc/port/orb/client/OrbRenderer.class
+  com/voidjam/wmc/port/trish/
+  com/voidjam/wmc/port/trish/TrishCombatGoal.class
+  com/voidjam/wmc/port/trish/TrishCombatState$Defense.class
+  com/voidjam/wmc/port/trish/TrishCombatState$Saved.class
+  com/voidjam/wmc/port/trish/TrishCombatState$Weapon.class
+  com/voidjam/wmc/port/trish/TrishCombatState.class
+  com/voidjam/wmc/port/trish/TrishEntities.class
+  com/voidjam/wmc/port/trish/TrishEntity$1.class
+  com/voidjam/wmc/port/trish/TrishEntity.class
+  com/voidjam/wmc/port/trish/TrishMoves.class
+  com/voidjam/wmc/port/trish/TrishPatch$Block.class
+  com/voidjam/wmc/port/trish/TrishPatch.class
+  com/voidjam/wmc/port/trish/client/
+  com/voidjam/wmc/port/trish/client/TrishClient$BaseRenderer.class
+  com/voidjam/wmc/port/trish/client/TrishClient$BossRenderer.class
+  com/voidjam/wmc/port/trish/client/TrishClient.class
+  com/voidjam/wmc/port/vergil/
+  com/voidjam/wmc/port/vergil/DanteDemonRepertoire.class
+  com/voidjam/wmc/port/vergil/DanteDemonStyle.class
+  com/voidjam/wmc/port/vergil/DsdDemonClient.class
+  com/voidjam/wmc/port/vergil/DsdDemonMode$Input.class
+  com/voidjam/wmc/port/vergil/DsdDemonMode$State.class
+  com/voidjam/wmc/port/vergil/DsdDemonMode.class
+  com/voidjam/wmc/port/vergil/DsdDemonRules.class
+  com/voidjam/wmc/port/vergil/DsdJudgementCutClient$Keys.class
+  com/voidjam/wmc/port/vergil/DsdJudgementCutClient.class
+  com/voidjam/wmc/port/vergil/DsdJudgementCutMode$Input.class
+  com/voidjam/wmc/port/vergil/DsdJudgementCutMode$State.class
+  com/voidjam/wmc/port/vergil/DsdJudgementCutMode.class
+  com/voidjam/wmc/port/vergil/DsdJudgementCutRules.class
+  com/voidjam/wmc/port/vergil/ForceEdgeAngelClient$Keys.class
+  com/voidjam/wmc/port/vergil/ForceEdgeAngelClient.class
+  com/voidjam/wmc/port/vergil/ForceEdgeAngelMode$Input.class
+  com/voidjam/wmc/port/vergil/ForceEdgeAngelMode$State.class
+  com/voidjam/wmc/port/vergil/ForceEdgeAngelMode.class
+  com/voidjam/wmc/port/vergil/ForceEdgeAngelRules.class
+  com/voidjam/wmc/port/vergil/VergilAbilityState$Step.class
+  com/voidjam/wmc/port/vergil/VergilAbilityState.class
+  com/voidjam/wmc/port/vergil/VergilCombatGoal.class
+  com/voidjam/wmc/port/vergil/VergilDamageDiagnostics.class
+  com/voidjam/wmc/port/vergil/VergilDoppelgangerEntity.class
+  com/voidjam/wmc/port/vergil/VergilEncounterState.class
+  com/voidjam/wmc/port/vergil/VergilEntities.class
+  com/voidjam/wmc/port/vergil/VergilEntity.class
+  com/voidjam/wmc/port/vergil/VergilPatch.class
+  com/voidjam/wmc/port/vergil/VergilSounds.class
+  com/voidjam/wmc/port/vergil/YamatoNativeAnimations.class
+  com/voidjam/wmc/port/vergil/YamatoRepertoire$Event.class
+  com/voidjam/wmc/port/vergil/YamatoRepertoire$Move.class
+  com/voidjam/wmc/port/vergil/YamatoRepertoire.class
+  com/voidjam/wmc/port/vergil/client/
+  com/voidjam/wmc/port/vergil/client/VergilClient$BaseRenderer.class
+  com/voidjam/wmc/port/vergil/client/VergilClient$BossRenderer.class
+  com/voidjam/wmc/port/vergil/client/VergilClient.class
+  data/
+  data/minecraft/
+  data/minecraft/tags/
+  data/minecraft/tags/damage_type/
+  data/minecraft/tags/damage_type/bypasses_armor.json
+  data/minecraft/tags/damage_type/bypasses_cooldown.json
+  data/minecraft/tags/damage_type/bypasses_effects.json
+  data/minecraft/tags/damage_type/bypasses_enchantments.json
+  data/minecraft/tags/damage_type/is_projectile.json
+  data/wmc/
+  data/wmc/advancements/
+  data/wmc/advancements/recipes/
+  data/wmc/advancements/recipes/equipment/
+  data/wmc/advancements/recipes/equipment/bluerose.json
+  data/wmc/advancements/recipes/equipment/devil_sword_dante.json
+  data/wmc/advancements/recipes/equipment/ebony.json
+  data/wmc/advancements/recipes/equipment/enirecipe.json
+  data/wmc/advancements/recipes/equipment/forceedge.json
+  data/wmc/advancements/recipes/equipment/kalina_ann.json
+  data/wmc/advancements/recipes/equipment/kalina_ann_ii.json
+  data/wmc/advancements/recipes/equipment/rebellion.json
+  data/wmc/advancements/recipes/equipment/red_queen.json
+  data/wmc/advancements/recipes/equipment/rpg.json
+  data/wmc/advancements/recipes/equipment/shotgun.json
+  data/wmc/advancements/recipes/equipment/sparda.json
+  data/wmc/advancements/recipes/misc/
+  data/wmc/advancements/recipes/misc/arius_challenge.json
+  data/wmc/advancements/recipes/misc/dante_challenge.json
+  data/wmc/advancements/recipes/misc/lady_challenge.json
+  data/wmc/advancements/recipes/misc/mundus_challenge.json
+  data/wmc/advancements/recipes/misc/nero_challenge.json
+  data/wmc/advancements/recipes/misc/trish_challenge.json
+  data/wmc/advancements/recipes/misc/vergil_challenge.json
+  data/wmc/capabilities/
+  data/wmc/capabilities/weapons/
+  data/wmc/capabilities/weapons/bluerose.json
+  data/wmc/capabilities/weapons/coyote.json
+  data/wmc/capabilities/weapons/devil_sword_dante.json
+  data/wmc/capabilities/weapons/ebony.json
+  data/wmc/capabilities/weapons/forceedge.json
+  data/wmc/capabilities/weapons/ivory.json
+  data/wmc/capabilities/weapons/kalina_ann.json
+  data/wmc/capabilities/weapons/kalina_ann_ii.json
+  data/wmc/capabilities/weapons/proto_angelo_blade.json
+  data/wmc/capabilities/weapons/rebellion.json
+  data/wmc/capabilities/weapons/redqueen.json
+  data/wmc/capabilities/weapons/rpg.json
+  data/wmc/capabilities/weapons/sparda.json
+  data/wmc/damage_type/
+  data/wmc/damage_type/bullet.json
+  data/wmc/damage_type/heartattack_from_wrath.json
+  data/wmc/damage_type/legacy_ender_bullet.json
+  data/wmc/forge/
+  data/wmc/forge/biome_modifier/
+  data/wmc/forge/biome_modifier/nether_demons.json
+  data/wmc/forge/biome_modifier/overworld_demons.json
+  data/wmc/recipes/
+  data/wmc/recipes/arius_challenge.json
+  data/wmc/recipes/bluerose.json
+  data/wmc/recipes/dante_challenge.json
+  data/wmc/recipes/devil_sword_dante.json
+  data/wmc/recipes/ebony.json
+  data/wmc/recipes/enirecipe.json
+  data/wmc/recipes/forceedge.json
+  data/wmc/recipes/kalina_ann.json
+  data/wmc/recipes/kalina_ann_ii.json
+  data/wmc/recipes/lady_challenge.json
+  data/wmc/recipes/mundus_challenge.json
+  data/wmc/recipes/nero_challenge.json
+  data/wmc/recipes/rebellion.json
+  data/wmc/recipes/red_queen.json
+  data/wmc/recipes/rpg.json
+  data/wmc/recipes/shotgun.json
+  data/wmc/recipes/sparda.json
+  data/wmc/recipes/trish_challenge.json
+  data/wmc/recipes/vergil_challenge.json
+  data/wmc/skill_parameters/
+  data/wmc/skill_parameters/dodge_master.json
+  data/wmc/skill_parameters/plunder_perdition.json
+  data/wmc/skill_parameters/redqueen_solar_brasero.json
+  data/wmc/skill_parameters/true_berserk.json
+  data/wmc/skill_parameters/tsunami.json
+  pack.mcmeta
+  wmc.mixins.json

@@ -1,0 +1,971 @@
+Compiled from "YamatoPassive.java"
+public class com.hm.efn.skill.weapon_passive.YamatoPassive extends yesman.epicfight.skill.passive.PassiveSkill {
+  private static final java.util.UUID DODGE_RESET_UUID;
+
+  private static final java.util.UUID DODGE_CANCLE_UUID;
+
+  private static final java.util.UUID PARRY_STUN_UUID;
+
+  private static final java.util.Map<net.minecraft.world.entity.LivingEntity, yesman.epicfight.world.entity.eventlistener.TakeDamageEvent$Attack> parriedAttacks;
+
+  private int parrycooldown;
+
+  private boolean needenchantment;
+
+  public com.hm.efn.skill.weapon_passive.YamatoPassive(yesman.epicfight.skill.SkillBuilder<? extends yesman.epicfight.skill.passive.PassiveSkill>);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #65                 // Method yesman/epicfight/skill/passive/PassiveSkill."<init>":(Lyesman/epicfight/skill/SkillBuilder;)V
+       5: return
+
+  public static boolean wasRecentlyParried(net.minecraft.world.entity.LivingEntity);
+    Code:
+       0: getstatic     #74                 // Field parriedAttacks:Ljava/util/Map;
+       3: aload_0
+       4: invokeinterface #80,  2           // InterfaceMethod java/util/Map.containsKey:(Ljava/lang/Object;)Z
+       9: ireturn
+
+  public static yesman.epicfight.world.entity.eventlistener.TakeDamageEvent$Attack getParryEvent(net.minecraft.world.entity.LivingEntity);
+    Code:
+       0: getstatic     #74                 // Field parriedAttacks:Ljava/util/Map;
+       3: aload_0
+       4: invokeinterface #88,  2           // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+       9: checkcast     #8                  // class yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack
+      12: areturn
+
+  public static void clearParryRecord(net.minecraft.world.entity.LivingEntity);
+    Code:
+       0: getstatic     #74                 // Field parriedAttacks:Ljava/util/Map;
+       3: aload_0
+       4: invokeinterface #93,  2           // InterfaceMethod java/util/Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;
+       9: pop
+      10: return
+
+  private static void spawnBlockParticles(net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: aload_0
+       1: invokevirtual #101                // Method net/minecraft/server/level/ServerPlayer.m_9236_:()Lnet/minecraft/world/level/Level;
+       4: checkcast     #103                // class net/minecraft/server/level/ServerLevel
+       7: astore_1
+       8: aload_0
+       9: invokevirtual #107                // Method net/minecraft/server/level/ServerPlayer.m_20182_:()Lnet/minecraft/world/phys/Vec3;
+      12: dconst_0
+      13: ldc2_w        #108                // double 1.5d
+      16: dconst_0
+      17: invokevirtual #115                // Method net/minecraft/world/phys/Vec3.m_82520_:(DDD)Lnet/minecraft/world/phys/Vec3;
+      20: astore_2
+      21: iconst_0
+      22: istore_3
+      23: iload_3
+      24: bipush        12
+      26: if_icmpge     106
+      29: iload_3
+      30: bipush        30
+      32: imul
+      33: i2d
+      34: invokestatic  #121                // Method java/lang/Math.toRadians:(D)D
+      37: dstore        4
+      39: aload_2
+      40: dload         4
+      42: invokestatic  #124                // Method java/lang/Math.sin:(D)D
+      45: ldc2_w        #108                // double 1.5d
+      48: dmul
+      49: dload         4
+      51: invokestatic  #127                // Method java/lang/Math.cos:(D)D
+      54: ldc2_w        #128                // double 0.3d
+      57: dmul
+      58: dload         4
+      60: invokestatic  #127                // Method java/lang/Math.cos:(D)D
+      63: ldc2_w        #108                // double 1.5d
+      66: dmul
+      67: invokevirtual #115                // Method net/minecraft/world/phys/Vec3.m_82520_:(DDD)Lnet/minecraft/world/phys/Vec3;
+      70: astore        6
+      72: aload_1
+      73: getstatic     #135                // Field net/minecraft/core/particles/ParticleTypes.f_175829_:Lnet/minecraft/core/particles/SimpleParticleType;
+      76: aload         6
+      78: getfield      #139                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+      81: aload         6
+      83: getfield      #142                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+      86: aload         6
+      88: getfield      #145                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+      91: iconst_2
+      92: dconst_0
+      93: dconst_0
+      94: dconst_0
+      95: dconst_1
+      96: invokevirtual #149                // Method net/minecraft/server/level/ServerLevel.m_8767_:(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I
+      99: pop
+     100: iinc          3, 1
+     103: goto          23
+     106: return
+
+  private static void spawnCounterParticles(net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: aload_0
+       1: invokevirtual #101                // Method net/minecraft/server/level/ServerPlayer.m_9236_:()Lnet/minecraft/world/level/Level;
+       4: checkcast     #103                // class net/minecraft/server/level/ServerLevel
+       7: getstatic     #162                // Field net/minecraft/core/particles/ParticleTypes.f_123810_:Lnet/minecraft/core/particles/SimpleParticleType;
+      10: aload_0
+      11: invokevirtual #166                // Method net/minecraft/server/level/ServerPlayer.m_20185_:()D
+      14: aload_0
+      15: invokevirtual #169                // Method net/minecraft/server/level/ServerPlayer.m_20186_:()D
+      18: ldc2_w        #108                // double 1.5d
+      21: dadd
+      22: aload_0
+      23: invokevirtual #172                // Method net/minecraft/server/level/ServerPlayer.m_20189_:()D
+      26: bipush        15
+      28: ldc2_w        #128                // double 0.3d
+      31: ldc2_w        #173                // double 0.5d
+      34: ldc2_w        #128                // double 0.3d
+      37: ldc2_w        #173                // double 0.5d
+      40: invokevirtual #149                // Method net/minecraft/server/level/ServerLevel.m_8767_:(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I
+      43: pop
+      44: return
+
+  private static void setJudgementCutEndSkill(yesman.epicfight.world.capabilities.entitypatch.player.PlayerPatch<?>);
+    Code:
+       0: aload_0
+       1: getstatic     #183                // Field com/hm/efn/gameasset/EFNSkillSlots.JUDGMENTCUT_END:Lcom/hm/efn/gameasset/EFNSkillSlots;
+       4: invokevirtual #189                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getSkill:(Lyesman/epicfight/skill/SkillSlot;)Lyesman/epicfight/skill/SkillContainer;
+       7: astore_1
+       8: aload_1
+       9: ifnull        26
+      12: aload_0
+      13: getstatic     #183                // Field com/hm/efn/gameasset/EFNSkillSlots.JUDGMENTCUT_END:Lcom/hm/efn/gameasset/EFNSkillSlots;
+      16: invokevirtual #189                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getSkill:(Lyesman/epicfight/skill/SkillSlot;)Lyesman/epicfight/skill/SkillContainer;
+      19: getstatic     #195                // Field com/hm/efn/gameasset/EFNSkills.JUDGEMENTCUTEND:Lyesman/epicfight/skill/Skill;
+      22: invokevirtual #201                // Method yesman/epicfight/skill/SkillContainer.setSkill:(Lyesman/epicfight/skill/Skill;)Z
+      25: pop
+      26: return
+
+  public void setParams(net.minecraft.nbt.CompoundTag);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #210                // Method yesman/epicfight/skill/passive/PassiveSkill.setParams:(Lnet/minecraft/nbt/CompoundTag;)V
+       5: aload_0
+       6: aload_1
+       7: ldc           #211                // String parrycooldown
+       9: invokevirtual #217                // Method net/minecraft/nbt/CompoundTag.m_128451_:(Ljava/lang/String;)I
+      12: putfield      #219                // Field parrycooldown:I
+      15: aload_0
+      16: aload_1
+      17: ldc           #220                // String needenchantment
+      19: invokevirtual #224                // Method net/minecraft/nbt/CompoundTag.m_128471_:(Ljava/lang/String;)Z
+      22: putfield      #226                // Field needenchantment:Z
+      25: return
+
+  public void onInitiate(yesman.epicfight.skill.SkillContainer);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #232                // Method yesman/epicfight/skill/passive/PassiveSkill.onInitiate:(Lyesman/epicfight/skill/SkillContainer;)V
+       5: aload_1
+       6: invokevirtual #236                // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+       9: invokevirtual #240                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getEventListener:()Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener;
+      12: astore_2
+      13: aload_1
+      14: invokevirtual #236                // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+      17: astore_3
+      18: aload_3
+      19: invokevirtual #244                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      22: checkcast     #246                // class net/minecraft/world/entity/player/Player
+      25: astore        4
+      27: aload_3
+      28: invokestatic  #248                // Method setJudgementCutEndSkill:(Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;)V
+      31: aload_2
+      32: getstatic     #252                // Field yesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType.TAKE_DAMAGE_EVENT_ATTACK:Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;
+      35: getstatic     #254                // Field PARRY_STUN_UUID:Ljava/util/UUID;
+      38: aload_0
+      39: aload_1
+      40: aload         4
+      42: invokedynamic #274,  0            // InvokeDynamic #0:accept:(Lcom/hm/efn/skill/weapon_passive/YamatoPassive;Lyesman/epicfight/skill/SkillContainer;Lnet/minecraft/world/entity/player/Player;)Ljava/util/function/Consumer;
+      47: iconst_m1
+      48: invokevirtual #278                // Method yesman/epicfight/world/entity/eventlistener/PlayerEventListener.addEventListener:(Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;Ljava/util/UUID;Ljava/util/function/Consumer;I)V
+      51: aload_2
+      52: getstatic     #281                // Field yesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType.SKILL_CAST_EVENT:Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;
+      55: getstatic     #283                // Field DODGE_CANCLE_UUID:Ljava/util/UUID;
+      58: aload_1
+      59: invokedynamic #293,  0            // InvokeDynamic #1:accept:(Lyesman/epicfight/skill/SkillContainer;)Ljava/util/function/Consumer;
+      64: invokevirtual #296                // Method yesman/epicfight/world/entity/eventlistener/PlayerEventListener.addEventListener:(Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;Ljava/util/UUID;Ljava/util/function/Consumer;)V
+      67: aload_2
+      68: getstatic     #299                // Field yesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType.ACTION_EVENT_SERVER:Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;
+      71: getstatic     #301                // Field DODGE_RESET_UUID:Ljava/util/UUID;
+      74: aload_1
+      75: invokedynamic #309,  0            // InvokeDynamic #2:accept:(Lyesman/epicfight/skill/SkillContainer;)Ljava/util/function/Consumer;
+      80: sipush        999
+      83: invokevirtual #278                // Method yesman/epicfight/world/entity/eventlistener/PlayerEventListener.addEventListener:(Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;Ljava/util/UUID;Ljava/util/function/Consumer;I)V
+      86: return
+
+  public void onRemoved(yesman.epicfight.skill.SkillContainer);
+    Code:
+       0: aload_1
+       1: invokevirtual #236                // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+       4: invokevirtual #240                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getEventListener:()Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener;
+       7: astore_2
+       8: aload_2
+       9: getstatic     #281                // Field yesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType.SKILL_CAST_EVENT:Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;
+      12: getstatic     #283                // Field DODGE_CANCLE_UUID:Ljava/util/UUID;
+      15: invokevirtual #318                // Method yesman/epicfight/world/entity/eventlistener/PlayerEventListener.removeListener:(Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;Ljava/util/UUID;)V
+      18: aload_2
+      19: getstatic     #252                // Field yesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType.TAKE_DAMAGE_EVENT_ATTACK:Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;
+      22: getstatic     #254                // Field PARRY_STUN_UUID:Ljava/util/UUID;
+      25: iconst_m1
+      26: invokevirtual #321                // Method yesman/epicfight/world/entity/eventlistener/PlayerEventListener.removeListener:(Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;Ljava/util/UUID;I)V
+      29: aload_2
+      30: getstatic     #299                // Field yesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType.ACTION_EVENT_SERVER:Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;
+      33: getstatic     #301                // Field DODGE_RESET_UUID:Ljava/util/UUID;
+      36: iconst_0
+      37: invokevirtual #321                // Method yesman/epicfight/world/entity/eventlistener/PlayerEventListener.removeListener:(Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;Ljava/util/UUID;I)V
+      40: return
+
+  private void applyParryStun(yesman.epicfight.world.entity.eventlistener.TakeDamageEvent$Attack, net.minecraft.world.entity.LivingEntity, yesman.epicfight.skill.SkillContainer);
+    Code:
+       0: aload_2
+       1: ifnull        11
+       4: aload_2
+       5: invokevirtual #329                // Method net/minecraft/world/entity/LivingEntity.m_6084_:()Z
+       8: ifne          12
+      11: return
+      12: aload_3
+      13: invokevirtual #333                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+      16: getstatic     #339                // Field com/hm/efn/gameasset/EFNSKillDataKeys.STUN_COOLDOWN:Lnet/minecraftforge/registries/RegistryObject;
+      19: invokevirtual #344                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      22: checkcast     #346                // class yesman/epicfight/skill/SkillDataKey
+      25: invokevirtual #352                // Method yesman/epicfight/skill/SkillDataManager.hasData:(Lyesman/epicfight/skill/SkillDataKey;)Z
+      28: ifeq          61
+      31: aload_3
+      32: invokevirtual #333                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+      35: getstatic     #339                // Field com/hm/efn/gameasset/EFNSKillDataKeys.STUN_COOLDOWN:Lnet/minecraftforge/registries/RegistryObject;
+      38: invokevirtual #344                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      41: checkcast     #346                // class yesman/epicfight/skill/SkillDataKey
+      44: invokevirtual #356                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+      47: checkcast     #358                // class java/lang/Integer
+      50: invokevirtual #362                // Method java/lang/Integer.intValue:()I
+      53: istore        4
+      55: iload         4
+      57: ifle          61
+      60: return
+      61: getstatic     #74                 // Field parriedAttacks:Ljava/util/Map;
+      64: aload_2
+      65: aload_1
+      66: invokeinterface #366,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      71: pop
+      72: bipush        100
+      74: aload_2
+      75: invokedynamic #376,  0            // InvokeDynamic #3:run:(Lnet/minecraft/world/entity/LivingEntity;)Ljava/lang/Runnable;
+      80: invokestatic  #382                // Method com/hm/efn/EFN.queueServerWork:(ILjava/lang/Runnable;)V
+      83: getstatic     #386                // Field com/hm/efn/EFN.LOGGER:Lorg/apache/logging/log4j/Logger;
+      86: ldc_w         #388                // String Recorded parry against {}
+      89: aload_2
+      90: invokevirtual #392                // Method net/minecraft/world/entity/LivingEntity.m_7755_:()Lnet/minecraft/network/chat/Component;
+      93: invokeinterface #398,  1          // InterfaceMethod net/minecraft/network/chat/Component.getString:()Ljava/lang/String;
+      98: invokeinterface #404,  3          // InterfaceMethod org/apache/logging/log4j/Logger.debug:(Ljava/lang/String;Ljava/lang/Object;)V
+     103: return
+
+  private void handleCombatStaminaRegen(yesman.epicfight.world.capabilities.entitypatch.player.PlayerPatch<?>);
+    Code:
+       0: aload_1
+       1: invokevirtual #412                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getEntityState:()Lyesman/epicfight/api/animation/types/EntityState;
+       4: invokevirtual #417                // Method yesman/epicfight/api/animation/types/EntityState.inaction:()Z
+       7: ifeq          64
+      10: aload_1
+      11: invokevirtual #421                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getStamina:()F
+      14: fstore_2
+      15: aload_1
+      16: invokevirtual #424                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getMaxStamina:()F
+      19: fstore_3
+      20: fload_2
+      21: fload_3
+      22: fcmpg
+      23: ifge          64
+      26: fload_3
+      27: ldc_w         #425                // float 0.04f
+      30: fmul
+      31: ldc_w         #426                // float 20.0f
+      34: fdiv
+      35: fstore        4
+      37: aload_1
+      38: fload_2
+      39: fload         4
+      41: fadd
+      42: fload_3
+      43: invokestatic  #430                // Method java/lang/Math.min:(FF)F
+      46: invokevirtual #434                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.setStamina:(F)V
+      49: aload_1
+      50: invokevirtual #437                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getStaminaRegenAwaitTicks:()I
+      53: bipush        10
+      55: if_icmple     64
+      58: aload_1
+      59: bipush        10
+      61: invokevirtual #441                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.setStaminaRegenAwaitTicks:(I)V
+      64: return
+
+  public void updateContainer(yesman.epicfight.skill.SkillContainer);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #449                // Method yesman/epicfight/skill/passive/PassiveSkill.updateContainer:(Lyesman/epicfight/skill/SkillContainer;)V
+       5: aload_1
+       6: invokevirtual #236                // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+       9: invokevirtual #452                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.isLogicalClient:()Z
+      12: ifne          23
+      15: aload_0
+      16: aload_1
+      17: invokevirtual #236                // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+      20: invokevirtual #454                // Method handleCombatStaminaRegen:(Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;)V
+      23: aload_1
+      24: invokevirtual #236                // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+      27: invokevirtual #452                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.isLogicalClient:()Z
+      30: ifne          169
+      33: aload_1
+      34: invokevirtual #333                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+      37: getstatic     #339                // Field com/hm/efn/gameasset/EFNSKillDataKeys.STUN_COOLDOWN:Lnet/minecraftforge/registries/RegistryObject;
+      40: invokevirtual #344                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      43: checkcast     #346                // class yesman/epicfight/skill/SkillDataKey
+      46: invokevirtual #352                // Method yesman/epicfight/skill/SkillDataManager.hasData:(Lyesman/epicfight/skill/SkillDataKey;)Z
+      49: ifeq          169
+      52: aload_1
+      53: invokevirtual #333                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+      56: getstatic     #457                // Field com/hm/efn/gameasset/EFNSKillDataKeys.PARRY_COOLDOWN:Lnet/minecraftforge/registries/RegistryObject;
+      59: invokevirtual #344                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      62: checkcast     #346                // class yesman/epicfight/skill/SkillDataKey
+      65: invokevirtual #352                // Method yesman/epicfight/skill/SkillDataManager.hasData:(Lyesman/epicfight/skill/SkillDataKey;)Z
+      68: ifeq          169
+      71: aload_1
+      72: invokevirtual #333                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+      75: getstatic     #457                // Field com/hm/efn/gameasset/EFNSKillDataKeys.PARRY_COOLDOWN:Lnet/minecraftforge/registries/RegistryObject;
+      78: invokevirtual #344                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      81: checkcast     #346                // class yesman/epicfight/skill/SkillDataKey
+      84: invokevirtual #356                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+      87: checkcast     #358                // class java/lang/Integer
+      90: invokevirtual #362                // Method java/lang/Integer.intValue:()I
+      93: istore_2
+      94: aload_1
+      95: invokevirtual #333                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+      98: getstatic     #339                // Field com/hm/efn/gameasset/EFNSKillDataKeys.STUN_COOLDOWN:Lnet/minecraftforge/registries/RegistryObject;
+     101: invokevirtual #344                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     104: checkcast     #346                // class yesman/epicfight/skill/SkillDataKey
+     107: invokevirtual #356                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     110: checkcast     #358                // class java/lang/Integer
+     113: invokevirtual #362                // Method java/lang/Integer.intValue:()I
+     116: istore_3
+     117: iload_3
+     118: ifle          143
+     121: aload_1
+     122: invokevirtual #333                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     125: getstatic     #339                // Field com/hm/efn/gameasset/EFNSKillDataKeys.STUN_COOLDOWN:Lnet/minecraftforge/registries/RegistryObject;
+     128: invokevirtual #344                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     131: checkcast     #346                // class yesman/epicfight/skill/SkillDataKey
+     134: iload_3
+     135: iconst_1
+     136: isub
+     137: invokestatic  #461                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     140: invokevirtual #465                // Method yesman/epicfight/skill/SkillDataManager.setData:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     143: iload_2
+     144: ifle          169
+     147: aload_1
+     148: invokevirtual #333                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     151: getstatic     #457                // Field com/hm/efn/gameasset/EFNSKillDataKeys.PARRY_COOLDOWN:Lnet/minecraftforge/registries/RegistryObject;
+     154: invokevirtual #344                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     157: checkcast     #346                // class yesman/epicfight/skill/SkillDataKey
+     160: iload_2
+     161: iconst_1
+     162: isub
+     163: invokestatic  #461                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     166: invokevirtual #465                // Method yesman/epicfight/skill/SkillDataManager.setData:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     169: return
+
+  private boolean isBlockableSource(net.minecraft.world.damagesource.DamageSource);
+    Code:
+       0: aload_1
+       1: getstatic     #474                // Field net/minecraft/tags/DamageTypeTags.f_268738_:Lnet/minecraft/tags/TagKey;
+       4: invokevirtual #480                // Method net/minecraft/world/damagesource/DamageSource.m_269533_:(Lnet/minecraft/tags/TagKey;)Z
+       7: ifne          24
+      10: aload_1
+      11: getstatic     #483                // Field net/minecraft/tags/DamageTypeTags.f_268745_:Lnet/minecraft/tags/TagKey;
+      14: invokevirtual #480                // Method net/minecraft/world/damagesource/DamageSource.m_269533_:(Lnet/minecraft/tags/TagKey;)Z
+      17: ifne          24
+      20: iconst_1
+      21: goto          25
+      24: iconst_0
+      25: ireturn
+
+  private static void lambda$applyParryStun$9(net.minecraft.world.entity.LivingEntity);
+    Code:
+       0: getstatic     #74                 // Field parriedAttacks:Ljava/util/Map;
+       3: aload_0
+       4: invokeinterface #93,  2           // InterfaceMethod java/util/Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;
+       9: pop
+      10: return
+
+  private static void lambda$onInitiate$8(yesman.epicfight.skill.SkillContainer, yesman.epicfight.world.entity.eventlistener.ActionEvent);
+    Code:
+       0: aload_0
+       1: invokevirtual #236                // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+       4: invokevirtual #244                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+       7: checkcast     #246                // class net/minecraft/world/entity/player/Player
+      10: invokevirtual #486                // Method net/minecraft/world/entity/player/Player.m_9236_:()Lnet/minecraft/world/level/Level;
+      13: astore_2
+      14: ldc2_w        #487                // double 20.0d
+      17: dstore_3
+      18: aload_2
+      19: aload_0
+      20: invokevirtual #236                // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+      23: invokevirtual #244                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      26: aload_0
+      27: invokevirtual #236                // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+      30: invokevirtual #244                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      33: checkcast     #246                // class net/minecraft/world/entity/player/Player
+      36: invokevirtual #492                // Method net/minecraft/world/entity/player/Player.m_20191_:()Lnet/minecraft/world/phys/AABB;
+      39: dload_3
+      40: invokevirtual #498                // Method net/minecraft/world/phys/AABB.m_82400_:(D)Lnet/minecraft/world/phys/AABB;
+      43: invokedynamic #509,  0            // InvokeDynamic #4:test:()Ljava/util/function/Predicate;
+      48: invokevirtual #515                // Method net/minecraft/world/level/Level.m_6249_:(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/AABB;Ljava/util/function/Predicate;)Ljava/util/List;
+      51: astore        5
+      53: aload         5
+      55: invokeinterface #521,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      60: astore        6
+      62: aload         6
+      64: invokeinterface #528,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      69: ifeq          283
+      72: aload         6
+      74: invokeinterface #531,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      79: checkcast     #533                // class net/minecraft/world/entity/Entity
+      82: astore        7
+      84: aload         7
+      86: instanceof    #535                // class com/hm/efn/entity/doppelganger/DoppelgangerEntity
+      89: ifeq          280
+      92: aload         7
+      94: checkcast     #535                // class com/hm/efn/entity/doppelganger/DoppelgangerEntity
+      97: astore        8
+      99: aload         8
+     101: invokevirtual #539                // Method com/hm/efn/entity/doppelganger/DoppelgangerEntity.m_269323_:()Lnet/minecraft/world/entity/LivingEntity;
+     104: ifnull        280
+     107: aload         8
+     109: invokevirtual #539                // Method com/hm/efn/entity/doppelganger/DoppelgangerEntity.m_269323_:()Lnet/minecraft/world/entity/LivingEntity;
+     112: aload_0
+     113: invokevirtual #236                // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+     116: invokevirtual #244                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     119: invokevirtual #542                // Method net/minecraft/world/entity/LivingEntity.equals:(Ljava/lang/Object;)Z
+     122: ifeq          280
+     125: aload         8
+     127: ldc_w         #544                // class com/hm/efn/entity/doppelganger/DoppelgangerPatch
+     130: invokestatic  #550                // Method yesman/epicfight/world/capabilities/EpicFightCapabilities.getEntityPatch:(Lnet/minecraft/world/entity/Entity;Ljava/lang/Class;)Lyesman/epicfight/world/capabilities/entitypatch/EntityPatch;
+     133: checkcast     #544                // class com/hm/efn/entity/doppelganger/DoppelgangerPatch
+     136: astore        9
+     138: aload_0
+     139: invokevirtual #236                // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+     142: getstatic     #556                // Field yesman/epicfight/skill/SkillSlots.WEAPON_INNATE:Lyesman/epicfight/skill/SkillSlots;
+     145: invokevirtual #189                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getSkill:(Lyesman/epicfight/skill/SkillSlot;)Lyesman/epicfight/skill/SkillContainer;
+     148: astore        10
+     150: aload         10
+     152: invokevirtual #333                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     155: getstatic     #559                // Field com/hm/efn/gameasset/EFNSKillDataKeys.DOPPELGANGER_DELAY:Lnet/minecraftforge/registries/RegistryObject;
+     158: invokevirtual #344                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     161: checkcast     #346                // class yesman/epicfight/skill/SkillDataKey
+     164: invokevirtual #356                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     167: checkcast     #561                // class java/lang/Boolean
+     170: invokevirtual #564                // Method java/lang/Boolean.booleanValue:()Z
+     173: ifne          267
+     176: aload         9
+     178: ifnull        202
+     181: aload         9
+     183: aload_1
+     184: invokevirtual #568                // Method yesman/epicfight/world/entity/eventlistener/ActionEvent.getAnimation:()Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     187: invokeinterface #569,  1          // InterfaceMethod yesman/epicfight/api/animation/AnimationManager$AnimationAccessor.get:()Ljava/lang/Object;
+     192: checkcast     #571                // class yesman/epicfight/api/animation/types/MainFrameAnimation
+     195: invokevirtual #574                // Method yesman/epicfight/api/animation/types/MainFrameAnimation.getAccessor:()Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     198: fconst_0
+     199: invokevirtual #578                // Method com/hm/efn/entity/doppelganger/DoppelgangerPatch.playAnimationSynchronized:(Lyesman/epicfight/api/asset/AssetAccessor;F)V
+     202: aload         9
+     204: ifnull        280
+     207: aload         9
+     209: invokevirtual #581                // Method com/hm/efn/entity/doppelganger/DoppelgangerPatch.getTarget:()Lnet/minecraft/world/entity/LivingEntity;
+     212: ifnull        280
+     215: aload         9
+     217: invokevirtual #582                // Method com/hm/efn/entity/doppelganger/DoppelgangerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     220: checkcast     #535                // class com/hm/efn/entity/doppelganger/DoppelgangerEntity
+     223: getstatic     #586                // Field net/minecraft/commands/arguments/EntityAnchorArgument$Anchor.EYES:Lnet/minecraft/commands/arguments/EntityAnchorArgument$Anchor;
+     226: new           #111                // class net/minecraft/world/phys/Vec3
+     229: dup
+     230: aload         9
+     232: invokevirtual #581                // Method com/hm/efn/entity/doppelganger/DoppelgangerPatch.getTarget:()Lnet/minecraft/world/entity/LivingEntity;
+     235: invokevirtual #587                // Method net/minecraft/world/entity/LivingEntity.m_20185_:()D
+     238: aload         9
+     240: invokevirtual #581                // Method com/hm/efn/entity/doppelganger/DoppelgangerPatch.getTarget:()Lnet/minecraft/world/entity/LivingEntity;
+     243: invokevirtual #590                // Method net/minecraft/world/entity/LivingEntity.m_20188_:()D
+     246: ldc2_w        #591                // double 0.1d
+     249: dadd
+     250: aload         9
+     252: invokevirtual #581                // Method com/hm/efn/entity/doppelganger/DoppelgangerPatch.getTarget:()Lnet/minecraft/world/entity/LivingEntity;
+     255: invokevirtual #593                // Method net/minecraft/world/entity/LivingEntity.m_20189_:()D
+     258: invokespecial #596                // Method net/minecraft/world/phys/Vec3."<init>":(DDD)V
+     261: invokevirtual #600                // Method com/hm/efn/entity/doppelganger/DoppelgangerEntity.m_7618_:(Lnet/minecraft/commands/arguments/EntityAnchorArgument$Anchor;Lnet/minecraft/world/phys/Vec3;)V
+     264: goto          280
+     267: bipush        20
+     269: aload         9
+     271: aload_1
+     272: invokedynamic #608,  0            // InvokeDynamic #5:run:(Lcom/hm/efn/entity/doppelganger/DoppelgangerPatch;Lyesman/epicfight/world/entity/eventlistener/ActionEvent;)Ljava/lang/Runnable;
+     277: invokestatic  #382                // Method com/hm/efn/EFN.queueServerWork:(ILjava/lang/Runnable;)V
+     280: goto          62
+     283: return
+
+  private static void lambda$onInitiate$7(com.hm.efn.entity.doppelganger.DoppelgangerPatch, yesman.epicfight.world.entity.eventlistener.ActionEvent);
+    Code:
+       0: aload_0
+       1: ifnull        24
+       4: aload_0
+       5: aload_1
+       6: invokevirtual #568                // Method yesman/epicfight/world/entity/eventlistener/ActionEvent.getAnimation:()Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+       9: invokeinterface #569,  1          // InterfaceMethod yesman/epicfight/api/animation/AnimationManager$AnimationAccessor.get:()Ljava/lang/Object;
+      14: checkcast     #571                // class yesman/epicfight/api/animation/types/MainFrameAnimation
+      17: invokevirtual #574                // Method yesman/epicfight/api/animation/types/MainFrameAnimation.getAccessor:()Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      20: fconst_0
+      21: invokevirtual #578                // Method com/hm/efn/entity/doppelganger/DoppelgangerPatch.playAnimationSynchronized:(Lyesman/epicfight/api/asset/AssetAccessor;F)V
+      24: aload_0
+      25: invokevirtual #581                // Method com/hm/efn/entity/doppelganger/DoppelgangerPatch.getTarget:()Lnet/minecraft/world/entity/LivingEntity;
+      28: ifnull        76
+      31: aload_0
+      32: invokevirtual #582                // Method com/hm/efn/entity/doppelganger/DoppelgangerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      35: checkcast     #535                // class com/hm/efn/entity/doppelganger/DoppelgangerEntity
+      38: getstatic     #586                // Field net/minecraft/commands/arguments/EntityAnchorArgument$Anchor.EYES:Lnet/minecraft/commands/arguments/EntityAnchorArgument$Anchor;
+      41: new           #111                // class net/minecraft/world/phys/Vec3
+      44: dup
+      45: aload_0
+      46: invokevirtual #581                // Method com/hm/efn/entity/doppelganger/DoppelgangerPatch.getTarget:()Lnet/minecraft/world/entity/LivingEntity;
+      49: invokevirtual #587                // Method net/minecraft/world/entity/LivingEntity.m_20185_:()D
+      52: aload_0
+      53: invokevirtual #581                // Method com/hm/efn/entity/doppelganger/DoppelgangerPatch.getTarget:()Lnet/minecraft/world/entity/LivingEntity;
+      56: invokevirtual #590                // Method net/minecraft/world/entity/LivingEntity.m_20188_:()D
+      59: ldc2_w        #591                // double 0.1d
+      62: dadd
+      63: aload_0
+      64: invokevirtual #581                // Method com/hm/efn/entity/doppelganger/DoppelgangerPatch.getTarget:()Lnet/minecraft/world/entity/LivingEntity;
+      67: invokevirtual #593                // Method net/minecraft/world/entity/LivingEntity.m_20189_:()D
+      70: invokespecial #596                // Method net/minecraft/world/phys/Vec3."<init>":(DDD)V
+      73: invokevirtual #600                // Method com/hm/efn/entity/doppelganger/DoppelgangerEntity.m_7618_:(Lnet/minecraft/commands/arguments/EntityAnchorArgument$Anchor;Lnet/minecraft/world/phys/Vec3;)V
+      76: return
+
+  private static boolean lambda$onInitiate$6(net.minecraft.world.entity.Entity);
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  private static void lambda$onInitiate$5(yesman.epicfight.skill.SkillContainer, yesman.epicfight.world.entity.eventlistener.SkillCastEvent);
+    Code:
+       0: aload_1
+       1: invokestatic  #627                // Method com/hm/efn/skill/WeaponDodgeInnateSkill.isDodgeCast:(Lyesman/epicfight/world/entity/eventlistener/SkillCastEvent;)Z
+       4: ifeq          77
+       7: aload_1
+       8: invokevirtual #632                // Method yesman/epicfight/world/entity/eventlistener/SkillCastEvent.isStateExecutable:()Z
+      11: ifne          77
+      14: aload_0
+      15: invokevirtual #236                // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+      18: invokevirtual #412                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getEntityState:()Lyesman/epicfight/api/animation/types/EntityState;
+      21: astore_2
+      22: aload_0
+      23: invokevirtual #236                // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+      26: invokevirtual #636                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getAnimator:()Lyesman/epicfight/api/animation/Animator;
+      29: aconst_null
+      30: invokevirtual #642                // Method yesman/epicfight/api/animation/Animator.getPlayerFor:(Lyesman/epicfight/api/asset/AssetAccessor;)Lyesman/epicfight/api/animation/AnimationPlayer;
+      33: invokestatic  #647                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      36: checkcast     #649                // class yesman/epicfight/api/animation/AnimationPlayer
+      39: invokevirtual #653                // Method yesman/epicfight/api/animation/AnimationPlayer.getRealAnimation:()Lyesman/epicfight/api/asset/AssetAccessor;
+      42: invokeinterface #656,  1          // InterfaceMethod yesman/epicfight/api/asset/AssetAccessor.get:()Ljava/lang/Object;
+      47: checkcast     #658                // class yesman/epicfight/api/animation/types/DynamicAnimation
+      50: astore_3
+      51: aload_3
+      52: instanceof    #660                // class yesman/epicfight/api/animation/types/ActionAnimation
+      55: ifeq          77
+      58: aload_3
+      59: instanceof    #662                // class yesman/epicfight/api/animation/types/DodgeAnimation
+      62: ifne          77
+      65: aload_1
+      66: invokevirtual #632                // Method yesman/epicfight/world/entity/eventlistener/SkillCastEvent.isStateExecutable:()Z
+      69: ifne          77
+      72: aload_1
+      73: iconst_1
+      74: invokevirtual #666                // Method yesman/epicfight/world/entity/eventlistener/SkillCastEvent.setStateExecutable:(Z)V
+      77: return
+
+  private void lambda$onInitiate$4(yesman.epicfight.skill.SkillContainer, net.minecraft.world.entity.player.Player, yesman.epicfight.world.entity.eventlistener.TakeDamageEvent$Attack);
+    Code:
+       0: aload_3
+       1: invokevirtual #675                // Method yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack.getDamageSource:()Lnet/minecraft/world/damagesource/DamageSource;
+       4: invokevirtual #678                // Method net/minecraft/world/damagesource/DamageSource.m_7639_:()Lnet/minecraft/world/entity/Entity;
+       7: aload_3
+       8: invokevirtual #681                // Method yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack.getPlayerPatch:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+      11: checkcast     #683                // class yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch
+      14: invokevirtual #684                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      17: if_acmpne     33
+      20: aload_3
+      21: getstatic     #688                // Field yesman/epicfight/api/utils/AttackResult$ResultType.MISSED:Lyesman/epicfight/api/utils/AttackResult$ResultType;
+      24: invokevirtual #692                // Method yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack.setResult:(Lyesman/epicfight/api/utils/AttackResult$ResultType;)V
+      27: aload_3
+      28: iconst_1
+      29: invokevirtual #695                // Method yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack.setCanceled:(Z)V
+      32: return
+      33: aload_1
+      34: invokevirtual #236                // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+      37: invokevirtual #244                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      40: checkcast     #246                // class net/minecraft/world/entity/player/Player
+      43: invokevirtual #699                // Method net/minecraft/world/entity/player/Player.m_21205_:()Lnet/minecraft/world/item/ItemStack;
+      46: astore        4
+      48: aload         4
+      50: getstatic     #704                // Field com/hm/efn/gameasset/EFNEnchantment.YAMATO_GUARD:Lnet/minecraftforge/registries/RegistryObject;
+      53: invokevirtual #344                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      56: checkcast     #706                // class net/minecraft/world/item/enchantment/Enchantment
+      59: invokevirtual #712                // Method net/minecraft/world/item/ItemStack.getEnchantmentLevel:(Lnet/minecraft/world/item/enchantment/Enchantment;)I
+      62: ifle          69
+      65: iconst_1
+      66: goto          70
+      69: iconst_0
+      70: istore        5
+      72: aload_2
+      73: invokevirtual #715                // Method net/minecraft/world/entity/player/Player.m_7500_:()Z
+      76: ifeq          85
+      79: iconst_1
+      80: istore        6
+      82: goto          104
+      85: aload_0
+      86: getfield      #226                // Field needenchantment:Z
+      89: ifeq          97
+      92: iload         5
+      94: ifeq          101
+      97: iconst_1
+      98: goto          102
+     101: iconst_0
+     102: istore        6
+     104: aload_3
+     105: invokevirtual #681                // Method yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack.getPlayerPatch:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+     108: checkcast     #683                // class yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch
+     111: invokevirtual #716                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getAnimator:()Lyesman/epicfight/api/animation/Animator;
+     114: aconst_null
+     115: invokevirtual #642                // Method yesman/epicfight/api/animation/Animator.getPlayerFor:(Lyesman/epicfight/api/asset/AssetAccessor;)Lyesman/epicfight/api/animation/AnimationPlayer;
+     118: invokestatic  #647                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+     121: checkcast     #649                // class yesman/epicfight/api/animation/AnimationPlayer
+     124: invokevirtual #653                // Method yesman/epicfight/api/animation/AnimationPlayer.getRealAnimation:()Lyesman/epicfight/api/asset/AssetAccessor;
+     127: getstatic     #722                // Field com/hm/efn/gameasset/EFNAnimations.DMC5_V_JC:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     130: if_acmpne     134
+     133: return
+     134: aload_3
+     135: invokevirtual #681                // Method yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack.getPlayerPatch:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+     138: checkcast     #683                // class yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch
+     141: invokevirtual #723                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getEntityState:()Lyesman/epicfight/api/animation/types/EntityState;
+     144: invokevirtual #726                // Method yesman/epicfight/api/animation/types/EntityState.getLevel:()I
+     147: istore        7
+     149: aload_3
+     150: invokevirtual #675                // Method yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack.getDamageSource:()Lnet/minecraft/world/damagesource/DamageSource;
+     153: astore        8
+     155: aload_3
+     156: invokevirtual #729                // Method yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack.getDamage:()F
+     159: fconst_0
+     160: fcmpl
+     161: ifle          766
+     164: iload         7
+     166: ifle          766
+     169: iload         7
+     171: iconst_3
+     172: if_icmpge     766
+     175: aload_1
+     176: invokevirtual #333                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     179: getstatic     #457                // Field com/hm/efn/gameasset/EFNSKillDataKeys.PARRY_COOLDOWN:Lnet/minecraftforge/registries/RegistryObject;
+     182: invokevirtual #344                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     185: checkcast     #346                // class yesman/epicfight/skill/SkillDataKey
+     188: invokevirtual #356                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     191: checkcast     #358                // class java/lang/Integer
+     194: invokevirtual #362                // Method java/lang/Integer.intValue:()I
+     197: ifgt          766
+     200: aload_0
+     201: aload         8
+     203: invokevirtual #731                // Method isBlockableSource:(Lnet/minecraft/world/damagesource/DamageSource;)Z
+     206: ifeq          766
+     209: iload         6
+     211: ifeq          766
+     214: aload         8
+     216: invokevirtual #734                // Method net/minecraft/world/damagesource/DamageSource.m_7640_:()Lnet/minecraft/world/entity/Entity;
+     219: instanceof    #325                // class net/minecraft/world/entity/LivingEntity
+     222: ifeq          236
+     225: aload         8
+     227: invokevirtual #734                // Method net/minecraft/world/damagesource/DamageSource.m_7640_:()Lnet/minecraft/world/entity/Entity;
+     230: checkcast     #325                // class net/minecraft/world/entity/LivingEntity
+     233: goto          237
+     236: aconst_null
+     237: astore        9
+     239: aload_3
+     240: invokevirtual #681                // Method yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack.getPlayerPatch:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+     243: checkcast     #683                // class yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch
+     246: invokevirtual #684                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     249: checkcast     #97                 // class net/minecraft/server/level/ServerPlayer
+     252: fconst_1
+     253: invokevirtual #738                // Method net/minecraft/server/level/ServerPlayer.m_20252_:(F)Lnet/minecraft/world/phys/Vec3;
+     256: astore        10
+     258: aload         8
+     260: invokevirtual #741                // Method net/minecraft/world/damagesource/DamageSource.m_7270_:()Lnet/minecraft/world/phys/Vec3;
+     263: invokestatic  #747                // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+     266: aload_3
+     267: invokedynamic #759,  0            // InvokeDynamic #6:apply:(Lyesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack;)Ljava/util/function/Function;
+     272: invokevirtual #763                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+     275: aload         9
+     277: aload         10
+     279: invokedynamic #773,  0            // InvokeDynamic #7:get:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/phys/Vec3;)Ljava/util/function/Supplier;
+     284: invokevirtual #777                // Method java/util/Optional.orElseGet:(Ljava/util/function/Supplier;)Ljava/lang/Object;
+     287: checkcast     #111                // class net/minecraft/world/phys/Vec3
+     290: astore        11
+     292: aload_3
+     293: invokevirtual #681                // Method yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack.getPlayerPatch:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+     296: checkcast     #683                // class yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch
+     299: getstatic     #556                // Field yesman/epicfight/skill/SkillSlots.WEAPON_INNATE:Lyesman/epicfight/skill/SkillSlots;
+     302: invokevirtual #778                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getSkill:(Lyesman/epicfight/skill/SkillSlot;)Lyesman/epicfight/skill/SkillContainer;
+     305: astore        12
+     307: aload         12
+     309: ifnull        362
+     312: aload         12
+     314: invokevirtual #781                // Method yesman/epicfight/skill/SkillContainer.getSkill:()Lyesman/epicfight/skill/Skill;
+     317: ifnull        362
+     320: aload         12
+     322: invokevirtual #784                // Method yesman/epicfight/skill/SkillContainer.getStack:()I
+     325: i2f
+     326: fstore        13
+     328: aload         12
+     330: invokevirtual #781                // Method yesman/epicfight/skill/SkillContainer.getSkill:()Lyesman/epicfight/skill/Skill;
+     333: invokevirtual #789                // Method yesman/epicfight/skill/Skill.getMaxStack:()I
+     336: i2f
+     337: fstore        14
+     339: fload         14
+     341: fload         13
+     343: fconst_1
+     344: fadd
+     345: invokestatic  #430                // Method java/lang/Math.min:(FF)F
+     348: fstore        15
+     350: aload         12
+     352: invokevirtual #781                // Method yesman/epicfight/skill/SkillContainer.getSkill:()Lyesman/epicfight/skill/Skill;
+     355: aload         12
+     357: fload         15
+     359: invokevirtual #793                // Method yesman/epicfight/skill/Skill.setConsumptionSynchronize:(Lyesman/epicfight/skill/SkillContainer;F)V
+     362: aload         11
+     364: aload         10
+     366: invokevirtual #797                // Method net/minecraft/world/phys/Vec3.m_82526_:(Lnet/minecraft/world/phys/Vec3;)D
+     369: dconst_0
+     370: dcmpl
+     371: ifle          766
+     374: aload_3
+     375: invokevirtual #681                // Method yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack.getPlayerPatch:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+     378: checkcast     #683                // class yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch
+     381: getstatic     #802                // Field com/hm/efn/client/sound/EFNSounds.PARRY:Lnet/minecraftforge/registries/RegistryObject;
+     384: invokevirtual #344                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     387: checkcast     #804                // class net/minecraft/sounds/SoundEvent
+     390: fconst_1
+     391: fconst_1
+     392: invokevirtual #808                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.playSound:(Lnet/minecraft/sounds/SoundEvent;FF)V
+     395: aload_3
+     396: iconst_1
+     397: invokevirtual #695                // Method yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack.setCanceled:(Z)V
+     400: aload_3
+     401: iconst_1
+     402: invokevirtual #811                // Method yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack.setParried:(Z)V
+     405: aload_3
+     406: getstatic     #688                // Field yesman/epicfight/api/utils/AttackResult$ResultType.MISSED:Lyesman/epicfight/api/utils/AttackResult$ResultType;
+     409: invokevirtual #692                // Method yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack.setResult:(Lyesman/epicfight/api/utils/AttackResult$ResultType;)V
+     412: aload_3
+     413: invokevirtual #681                // Method yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack.getPlayerPatch:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+     416: checkcast     #683                // class yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch
+     419: invokevirtual #814                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.resetActionTick:()V
+     422: aload_3
+     423: invokevirtual #681                // Method yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack.getPlayerPatch:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+     426: checkcast     #683                // class yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch
+     429: invokevirtual #684                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     432: checkcast     #97                 // class net/minecraft/server/level/ServerPlayer
+     435: new           #816                // class net/minecraft/world/effect/MobEffectInstance
+     438: dup
+     439: getstatic     #821                // Field com/hm/efn/registries/EFNMobEffectRegistry.INVINCIBILITY_EFFECT:Lnet/minecraftforge/registries/RegistryObject;
+     442: invokevirtual #344                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     445: checkcast     #823                // class net/minecraft/world/effect/MobEffect
+     448: bipush        30
+     450: iconst_1
+     451: iconst_0
+     452: iconst_0
+     453: iconst_0
+     454: invokespecial #826                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/world/effect/MobEffect;IIZZZ)V
+     457: invokevirtual #830                // Method net/minecraft/server/level/ServerPlayer.m_7292_:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+     460: pop
+     461: aload         9
+     463: ifnull        505
+     466: aload         9
+     468: getstatic     #833                // Field com/hm/efn/registries/EFNMobEffectRegistry.SIN_STUN_IMMUNITY:Lnet/minecraftforge/registries/RegistryObject;
+     471: invokevirtual #344                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     474: checkcast     #823                // class net/minecraft/world/effect/MobEffect
+     477: invokevirtual #837                // Method net/minecraft/world/entity/LivingEntity.m_21195_:(Lnet/minecraft/world/effect/MobEffect;)Z
+     480: pop
+     481: aload         9
+     483: getstatic     #842                // Field yesman/epicfight/world/effect/EpicFightMobEffects.STUN_IMMUNITY:Lnet/minecraftforge/registries/RegistryObject;
+     486: invokevirtual #344                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     489: checkcast     #823                // class net/minecraft/world/effect/MobEffect
+     492: invokevirtual #837                // Method net/minecraft/world/entity/LivingEntity.m_21195_:(Lnet/minecraft/world/effect/MobEffect;)Z
+     495: pop
+     496: aload         9
+     498: getstatic     #848                // Field net/minecraft/world/effect/MobEffects.f_19606_:Lnet/minecraft/world/effect/MobEffect;
+     501: invokevirtual #837                // Method net/minecraft/world/entity/LivingEntity.m_21195_:(Lnet/minecraft/world/effect/MobEffect;)Z
+     504: pop
+     505: aload_1
+     506: invokevirtual #333                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     509: getstatic     #457                // Field com/hm/efn/gameasset/EFNSKillDataKeys.PARRY_COOLDOWN:Lnet/minecraftforge/registries/RegistryObject;
+     512: invokevirtual #344                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     515: checkcast     #346                // class yesman/epicfight/skill/SkillDataKey
+     518: aload_0
+     519: getfield      #219                // Field parrycooldown:I
+     522: invokestatic  #461                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     525: invokevirtual #851                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     528: getstatic     #857                // Field com/hm/efn/EFNCommonConfig.ENABLE_YAMATO_PARRY_TIMESLOWDOWN:Lnet/minecraftforge/common/ForgeConfigSpec$BooleanValue;
+     531: invokevirtual #858                // Method net/minecraftforge/common/ForgeConfigSpec$BooleanValue.get:()Ljava/lang/Object;
+     534: checkcast     #561                // class java/lang/Boolean
+     537: invokevirtual #564                // Method java/lang/Boolean.booleanValue:()Z
+     540: ifeq          726
+     543: aload_3
+     544: invokevirtual #681                // Method yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack.getPlayerPatch:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+     547: checkcast     #683                // class yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch
+     550: invokevirtual #684                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     553: checkcast     #97                 // class net/minecraft/server/level/ServerPlayer
+     556: invokevirtual #101                // Method net/minecraft/server/level/ServerPlayer.m_9236_:()Lnet/minecraft/world/level/Level;
+     559: astore        13
+     561: aload_3
+     562: invokevirtual #681                // Method yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack.getPlayerPatch:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+     565: checkcast     #683                // class yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch
+     568: invokevirtual #684                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     571: checkcast     #97                 // class net/minecraft/server/level/ServerPlayer
+     574: invokevirtual #862                // Method net/minecraft/server/level/ServerPlayer.m_20194_:()Lnet/minecraft/server/MinecraftServer;
+     577: astore        14
+     579: aload         14
+     581: ifnonnull     585
+     584: return
+     585: aload         14
+     587: invokevirtual #867                // Method net/minecraft/server/MinecraftServer.m_7416_:()I
+     590: istore        15
+     592: aload         13
+     594: invokevirtual #870                // Method net/minecraft/world/level/Level.m_7654_:()Lnet/minecraft/server/MinecraftServer;
+     597: ifnull        615
+     600: aload         13
+     602: invokevirtual #870                // Method net/minecraft/world/level/Level.m_7654_:()Lnet/minecraft/server/MinecraftServer;
+     605: invokevirtual #873                // Method net/minecraft/server/MinecraftServer.m_6982_:()Z
+     608: ifeq          615
+     611: iconst_1
+     612: goto          616
+     615: iconst_0
+     616: istore        16
+     618: iload         16
+     620: ifne          726
+     623: aload_3
+     624: invokevirtual #681                // Method yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack.getPlayerPatch:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+     627: checkcast     #683                // class yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch
+     630: invokevirtual #684                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     633: checkcast     #97                 // class net/minecraft/server/level/ServerPlayer
+     636: new           #816                // class net/minecraft/world/effect/MobEffectInstance
+     639: dup
+     640: getstatic     #876                // Field net/minecraft/world/effect/MobEffects.f_19597_:Lnet/minecraft/world/effect/MobEffect;
+     643: bipush        11
+     645: iconst_5
+     646: iconst_0
+     647: iconst_0
+     648: iconst_0
+     649: invokespecial #826                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/world/effect/MobEffect;IIZZZ)V
+     652: invokevirtual #830                // Method net/minecraft/server/level/ServerPlayer.m_7292_:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+     655: pop
+     656: getstatic     #880                // Field com/hm/efn/EFNCommonConfig.YAMATO_PARRY_TIMESLOW_DELAY_BEGIN:Lnet/minecraftforge/common/ForgeConfigSpec$IntValue;
+     659: invokevirtual #881                // Method net/minecraftforge/common/ForgeConfigSpec$IntValue.get:()Ljava/lang/Object;
+     662: checkcast     #358                // class java/lang/Integer
+     665: invokevirtual #362                // Method java/lang/Integer.intValue:()I
+     668: istore        17
+     670: getstatic     #884                // Field com/hm/efn/EFNCommonConfig.YAMATO_PARRY_TIMESLOW_DELAY_END:Lnet/minecraftforge/common/ForgeConfigSpec$IntValue;
+     673: invokevirtual #881                // Method net/minecraftforge/common/ForgeConfigSpec$IntValue.get:()Ljava/lang/Object;
+     676: checkcast     #358                // class java/lang/Integer
+     679: invokevirtual #362                // Method java/lang/Integer.intValue:()I
+     682: istore        18
+     684: getstatic     #887                // Field com/hm/efn/EFNCommonConfig.YAMATO_PARRY_TIMESLOW_AMPLIFIER:Lnet/minecraftforge/common/ForgeConfigSpec$IntValue;
+     687: invokevirtual #881                // Method net/minecraftforge/common/ForgeConfigSpec$IntValue.get:()Ljava/lang/Object;
+     690: checkcast     #358                // class java/lang/Integer
+     693: invokevirtual #362                // Method java/lang/Integer.intValue:()I
+     696: istore        19
+     698: iload         15
+     700: iconst_1
+     701: if_icmpgt     726
+     704: iload         17
+     706: iload         19
+     708: invokedynamic #894,  0            // InvokeDynamic #8:run:(I)Ljava/lang/Runnable;
+     713: invokestatic  #382                // Method com/hm/efn/EFN.queueServerWork:(ILjava/lang/Runnable;)V
+     716: iload         18
+     718: invokedynamic #901,  0            // InvokeDynamic #9:run:()Ljava/lang/Runnable;
+     723: invokestatic  #382                // Method com/hm/efn/EFN.queueServerWork:(ILjava/lang/Runnable;)V
+     726: aload_3
+     727: invokevirtual #681                // Method yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack.getPlayerPatch:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+     730: checkcast     #683                // class yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch
+     733: invokevirtual #684                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     736: checkcast     #97                 // class net/minecraft/server/level/ServerPlayer
+     739: invokestatic  #903                // Method spawnCounterParticles:(Lnet/minecraft/server/level/ServerPlayer;)V
+     742: aload_3
+     743: invokevirtual #681                // Method yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack.getPlayerPatch:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+     746: checkcast     #683                // class yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch
+     749: invokevirtual #684                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     752: checkcast     #97                 // class net/minecraft/server/level/ServerPlayer
+     755: invokestatic  #905                // Method spawnBlockParticles:(Lnet/minecraft/server/level/ServerPlayer;)V
+     758: aload_0
+     759: aload_3
+     760: aload         9
+     762: aload_1
+     763: invokevirtual #907                // Method applyParryStun:(Lyesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack;Lnet/minecraft/world/entity/LivingEntity;Lyesman/epicfight/skill/SkillContainer;)V
+     766: return
+
+  private static void lambda$onInitiate$3();
+    Code:
+       0: ldc_w         #426                // float 20.0f
+       3: invokestatic  #930                // Method com/hm/efn/event/TickChange.requestChange:(F)V
+       6: return
+
+  private static void lambda$onInitiate$2(int);
+    Code:
+       0: iload_0
+       1: i2f
+       2: invokestatic  #930                // Method com/hm/efn/event/TickChange.requestChange:(F)V
+       5: return
+
+  private static net.minecraft.world.phys.Vec3 lambda$onInitiate$1(net.minecraft.world.entity.LivingEntity, net.minecraft.world.phys.Vec3);
+    Code:
+       0: aload_0
+       1: ifnull        11
+       4: aload_0
+       5: invokevirtual #933                // Method net/minecraft/world/entity/LivingEntity.m_20154_:()Lnet/minecraft/world/phys/Vec3;
+       8: goto          12
+      11: aload_1
+      12: areturn
+
+  private static net.minecraft.world.phys.Vec3 lambda$onInitiate$0(yesman.epicfight.world.entity.eventlistener.TakeDamageEvent$Attack, net.minecraft.world.phys.Vec3);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: invokevirtual #681                // Method yesman/epicfight/world/entity/eventlistener/TakeDamageEvent$Attack.getPlayerPatch:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+       5: checkcast     #683                // class yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch
+       8: invokevirtual #684                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      11: checkcast     #97                 // class net/minecraft/server/level/ServerPlayer
+      14: invokevirtual #107                // Method net/minecraft/server/level/ServerPlayer.m_20182_:()Lnet/minecraft/world/phys/Vec3;
+      17: invokevirtual #936                // Method net/minecraft/world/phys/Vec3.m_82546_:(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+      20: invokevirtual #939                // Method net/minecraft/world/phys/Vec3.m_82541_:()Lnet/minecraft/world/phys/Vec3;
+      23: areturn
+
+  static {};
+    Code:
+       0: ldc_w         #942                // String e5f6a1b2-c1d8-11cd-a05b-0242ac120018
+       3: invokestatic  #948                // Method java/util/UUID.fromString:(Ljava/lang/String;)Ljava/util/UUID;
+       6: putstatic     #301                // Field DODGE_RESET_UUID:Ljava/util/UUID;
+       9: ldc_w         #950                // String 4704c6de-0268-11ee-be56-0242ac120721
+      12: invokestatic  #948                // Method java/util/UUID.fromString:(Ljava/lang/String;)Ljava/util/UUID;
+      15: putstatic     #283                // Field DODGE_CANCLE_UUID:Ljava/util/UUID;
+      18: ldc_w         #952                // String a1b2c3d4-e5f6-7890-abcd-ef1234567890
+      21: invokestatic  #948                // Method java/util/UUID.fromString:(Ljava/lang/String;)Ljava/util/UUID;
+      24: putstatic     #254                // Field PARRY_STUN_UUID:Ljava/util/UUID;
+      27: new           #954                // class java/util/concurrent/ConcurrentHashMap
+      30: dup
+      31: invokespecial #956                // Method java/util/concurrent/ConcurrentHashMap."<init>":()V
+      34: putstatic     #74                 // Field parriedAttacks:Ljava/util/Map;
+      37: return
+}

@@ -1,0 +1,1 @@
+        TORMENT_BERSERK_IDLE = new StaticAnimation(true, "biped/living/torment_berserk_idle", (Armature)biped);

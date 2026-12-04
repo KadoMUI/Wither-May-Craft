@@ -1,0 +1,97 @@
+Compiled from "NapoleonItem.java"
+public class reascer.wom.world.item.NapoleonItem extends yesman.epicfight.world.item.WeaponItem {
+  protected static final java.util.UUID MOVEMENT_SPEED_MODIFIER;
+
+  private final float attackDamage;
+
+  private final double attackSpeed;
+
+  public reascer.wom.world.item.NapoleonItem(net.minecraft.world.item.Item$Properties);
+    Code:
+       0: aload_0
+       1: getstatic     #34                 // Field yesman/epicfight/world/item/EpicFightItemTier.UCHIGATANA:Lyesman/epicfight/world/item/EpicFightItemTier;
+       4: iconst_0
+       5: ldc           #35                 // float -2.5f
+       7: aload_1
+       8: invokespecial #38                 // Method yesman/epicfight/world/item/WeaponItem."<init>":(Lnet/minecraft/world/item/Tier;IFLnet/minecraft/world/item/Item$Properties;)V
+      11: aload_0
+      12: ldc           #39                 // float 6.0f
+      14: putfield      #41                 // Field attackDamage:F
+      17: aload_0
+      18: ldc2_w        #42                 // double -2.5d
+      21: putfield      #45                 // Field attackSpeed:D
+      24: return
+
+  public boolean m_6832_(net.minecraft.world.item.ItemStack, net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_2
+       1: invokevirtual #58                 // Method net/minecraft/world/item/ItemStack.m_41720_:()Lnet/minecraft/world/item/Item;
+       4: getstatic     #64                 // Field net/minecraft/world/item/Items.f_42157_:Lnet/minecraft/world/item/Item;
+       7: if_acmpne     14
+      10: iconst_1
+      11: goto          15
+      14: iconst_0
+      15: ireturn
+
+  public void m_7373_(net.minecraft.world.item.ItemStack, net.minecraft.world.level.Level, java.util.List<net.minecraft.network.chat.Component>, net.minecraft.world.item.TooltipFlag);
+    Code:
+       0: aload_3
+       1: ldc           #73                 // String
+       3: invokestatic  #79                 // InterfaceMethod net/minecraft/network/chat/Component.m_237113_:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+       6: invokeinterface #85,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      11: pop
+      12: aload_3
+      13: ldc           #87                 // String item.wom.napoleon.tooltip
+      15: invokestatic  #90                 // InterfaceMethod net/minecraft/network/chat/Component.m_237115_:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+      18: invokeinterface #85,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      23: pop
+      24: return
+
+  public com.google.common.collect.Multimap<net.minecraft.world.entity.ai.attributes.Attribute, net.minecraft.world.entity.ai.attributes.AttributeModifier> getAttributeModifiers(net.minecraft.world.entity.EquipmentSlot, net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_1
+       1: getstatic     #107                // Field net/minecraft/world/entity/EquipmentSlot.MAINHAND:Lnet/minecraft/world/entity/EquipmentSlot;
+       4: if_acmpne     71
+       7: invokestatic  #111                // Method com/google/common/collect/ImmutableMultimap.builder:()Lcom/google/common/collect/ImmutableMultimap$Builder;
+      10: astore_3
+      11: aload_3
+      12: getstatic     #117                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22281_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+      15: new           #19                 // class net/minecraft/world/entity/ai/attributes/AttributeModifier
+      18: dup
+      19: getstatic     #120                // Field f_41374_:Ljava/util/UUID;
+      22: ldc           #122                // String Weapon modifier
+      24: aload_0
+      25: getfield      #41                 // Field attackDamage:F
+      28: f2d
+      29: getstatic     #126                // Field net/minecraft/world/entity/ai/attributes/AttributeModifier$Operation.ADDITION:Lnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;
+      32: invokespecial #129                // Method net/minecraft/world/entity/ai/attributes/AttributeModifier."<init>":(Ljava/util/UUID;Ljava/lang/String;DLnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;)V
+      35: invokevirtual #133                // Method com/google/common/collect/ImmutableMultimap$Builder.put:(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMultimap$Builder;
+      38: pop
+      39: aload_3
+      40: getstatic     #136                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22283_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+      43: new           #19                 // class net/minecraft/world/entity/ai/attributes/AttributeModifier
+      46: dup
+      47: getstatic     #139                // Field f_41375_:Ljava/util/UUID;
+      50: ldc           #122                // String Weapon modifier
+      52: aload_0
+      53: getfield      #45                 // Field attackSpeed:D
+      56: getstatic     #126                // Field net/minecraft/world/entity/ai/attributes/AttributeModifier$Operation.ADDITION:Lnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;
+      59: invokespecial #129                // Method net/minecraft/world/entity/ai/attributes/AttributeModifier."<init>":(Ljava/util/UUID;Ljava/lang/String;DLnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;)V
+      62: invokevirtual #133                // Method com/google/common/collect/ImmutableMultimap$Builder.put:(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMultimap$Builder;
+      65: pop
+      66: aload_3
+      67: invokevirtual #142                // Method com/google/common/collect/ImmutableMultimap$Builder.build:()Lcom/google/common/collect/ImmutableMultimap;
+      70: areturn
+      71: aload_0
+      72: aload_1
+      73: aload_2
+      74: invokespecial #144                // Method yesman/epicfight/world/item/WeaponItem.getAttributeModifiers:(Lnet/minecraft/world/entity/EquipmentSlot;Lnet/minecraft/world/item/ItemStack;)Lcom/google/common/collect/Multimap;
+      77: areturn
+
+  static {};
+    Code:
+       0: ldc           #151                // String 16295ED8-B092-4A75-9A94-BCD8D56668BB
+       2: invokestatic  #157                // Method java/util/UUID.fromString:(Ljava/lang/String;)Ljava/util/UUID;
+       5: putstatic     #159                // Field MOVEMENT_SPEED_MODIFIER:Ljava/util/UUID;
+       8: return
+}

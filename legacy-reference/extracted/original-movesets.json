@@ -1,0 +1,849 @@
+{
+  "source_jar": "occ-1.18-v1.2.0.jar",
+  "sha256": "f3ac0d845cfd7d163cc189c0250376092ed1a6acc77174c8173a3d4831c4aa10",
+  "status": "Original OCC wiring recovered; dependency-version baseline required before exact port validation.",
+  "required_original_dependencies": [
+    "Epic Fight (1.18.2)",
+    "Weapons of Miracles (1.18.2)",
+    "Epic ACG (1.18.2)"
+  ],
+  "dependency_versions_recorded_by_occ": false,
+  "embedded_animation_resources": [],
+  "weapons": {
+    "forceedge": {
+      "preset": "EDGE",
+      "original_capability_data": {
+        "attributes": {
+          "common": {
+            "impact": 1.4,
+            "max_strikes": 3
+          }
+        },
+        "type": "edge"
+      },
+      "combos": [
+        {
+          "style": "TWO_HAND",
+          "animations": [
+            "Animations.LONGSWORD_AUTO1",
+            "Animations.LONGSWORD_AUTO2",
+            "WOMAnimations.RUINE_AUTO_2",
+            "WOMAnimations.AGONY_AUTO_4",
+            "WOMAnimations.RUINE_AUTO_4",
+            "Animations.LONGSWORD_AUTO1",
+            "Animations.LONGSWORD_AUTO2",
+            "WOMAnimations.RUINE_AUTO_2",
+            "Animations.SWORD_DUAL_DASH",
+            "Animations.TSUNAMI_REINFORCED",
+            "Animations.TSUNAMI_REINFORCED",
+            "Animations.TSUNAMI_REINFORCED",
+            "WOMAnimations.TORMENT_CHARGED_ATTACK_1",
+            "WOMAnimations.KATANA_DASH",
+            "WOMAnimations.TORMENT_CHARGED_ATTACK_3"
+          ]
+        },
+        {
+          "style": "MOUNT",
+          "animations": [
+            "Animations.SWORD_MOUNT_ATTACK"
+          ]
+        }
+      ],
+      "living_motions": [
+        {
+          "style": "TWO_HAND",
+          "motion": "IDLE",
+          "animation": "WOMAnimations.HERRSCHER_IDLE"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "WALK",
+          "animation": "WOMAnimations.HERRSCHER_WALK"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "CHASE",
+          "animation": "WOMAnimations.HERRSCHER_RUN"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "RUN",
+          "animation": "WOMAnimations.HERRSCHER_RUN"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "SWIM",
+          "animation": "Animations.BIPED_HOLD_LONGSWORD"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "BLOCK",
+          "animation": "Animations.LONGSWORD_GUARD"
+        }
+      ],
+      "innate_skills": [
+        {
+          "style": "TWO_HAND",
+          "skill": "EpicFightSkills.TSUNAMI"
+        },
+        {
+          "style": "OCHS",
+          "skill": "EpicFightSkills.TSUNAMI"
+        }
+      ],
+      "passive_skills": [],
+      "collider": [
+        "WOMColliders.RUINE"
+      ],
+      "offhand_allowed": false,
+      "combo_cancel": false,
+      "all_external_symbols": [
+        "Animations.BIPED_HOLD_LONGSWORD",
+        "Animations.LONGSWORD_AUTO1",
+        "Animations.LONGSWORD_AUTO2",
+        "Animations.LONGSWORD_GUARD",
+        "Animations.SWORD_DUAL_DASH",
+        "Animations.SWORD_MOUNT_ATTACK",
+        "Animations.TSUNAMI_REINFORCED",
+        "EpicFightSkills.TSUNAMI",
+        "EpicFightSounds.BLADE_HIT",
+        "EpicFightSounds.WHOOSH",
+        "WOMAnimations.AGONY_AUTO_4",
+        "WOMAnimations.HERRSCHER_IDLE",
+        "WOMAnimations.HERRSCHER_RUN",
+        "WOMAnimations.HERRSCHER_WALK",
+        "WOMAnimations.KATANA_DASH",
+        "WOMAnimations.RUINE_AUTO_2",
+        "WOMAnimations.RUINE_AUTO_4",
+        "WOMAnimations.TORMENT_CHARGED_ATTACK_1",
+        "WOMAnimations.TORMENT_CHARGED_ATTACK_3",
+        "WOMColliders.RUINE"
+      ]
+    },
+    "rebellion": {
+      "preset": "REBELLION",
+      "original_capability_data": {
+        "attributes": {
+          "common": {
+            "impact": 1.4,
+            "max_strikes": 3
+          }
+        },
+        "type": "rebellion"
+      },
+      "combos": [
+        {
+          "style": "TWO_HAND",
+          "animations": [
+            "Animations.TACHI_AUTO1",
+            "Animations.GREATSWORD_AUTO2",
+            "WOMAnimations.TORMENT_AUTO_1",
+            "Animations.TACHI_AUTO1",
+            "WOMAnimations.RUINE_AUTO_2",
+            "WOMAnimations.AGONY_AUTO_4",
+            "WOMAnimations.RUINE_AUTO_4",
+            "WOMAnimations.AGONY_CLAWSTRIKE",
+            "WOMAnimations.HERRSCHER_AUSROTTUNG"
+          ]
+        },
+        {
+          "style": "OCHS",
+          "animations": [
+            "Animations.TACHI_AUTO1",
+            "Animations.LONGSWORD_AUTO2",
+            "WOMAnimations.RUINE_AUTO_2",
+            "WOMAnimations.RUINE_AUTO_3",
+            "WOMAnimations.AGONY_AUTO_4",
+            "WOMAnimations.AGONY_CLAWSTRIKE",
+            "WOMAnimations.HERRSCHER_AUSROTTUNG"
+          ]
+        },
+        {
+          "style": "MOUNT",
+          "animations": [
+            "Animations.SWORD_MOUNT_ATTACK"
+          ]
+        }
+      ],
+      "living_motions": [
+        {
+          "style": "TWO_HAND",
+          "motion": "IDLE",
+          "animation": "Animations.BIPED_HOLD_LONGSWORD"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "WALK",
+          "animation": "Animations.BIPED_WALK_LONGSWORD"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "CHASE",
+          "animation": "WOMAnimations.HERRSCHER_RUN"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "RUN",
+          "animation": "WOMAnimations.HERRSCHER_RUN"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "SWIM",
+          "animation": "Animations.BIPED_HOLD_LONGSWORD"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "BLOCK",
+          "animation": "WOMAnimations.RUINE_BLOCK"
+        },
+        {
+          "style": "OCHS",
+          "motion": "IDLE",
+          "animation": "WOMAnimations.RUINE_BOOSTED_IDLE"
+        },
+        {
+          "style": "OCHS",
+          "motion": "WALK",
+          "animation": "WOMAnimations.RUINE_BOOSTED_WALK"
+        },
+        {
+          "style": "OCHS",
+          "motion": "CHASE",
+          "animation": "Animations.BIPED_HOLD_GREATSWORD"
+        },
+        {
+          "style": "OCHS",
+          "motion": "RUN",
+          "animation": "WOMAnimations.RUINE_RUN"
+        },
+        {
+          "style": "OCHS",
+          "motion": "SNEAK",
+          "animation": "Animations.BIPED_HOLD_GREATSWORD"
+        },
+        {
+          "style": "OCHS",
+          "motion": "KNEEL",
+          "animation": "Animations.BIPED_HOLD_GREATSWORD"
+        },
+        {
+          "style": "OCHS",
+          "motion": "JUMP",
+          "animation": "Animations.BIPED_HOLD_GREATSWORD"
+        },
+        {
+          "style": "OCHS",
+          "motion": "SWIM",
+          "animation": "Animations.BIPED_HOLD_GREATSWORD"
+        },
+        {
+          "style": "OCHS",
+          "motion": "BLOCK",
+          "animation": "WOMAnimations.RUINE_BLOCK"
+        }
+      ],
+      "innate_skills": [
+        {
+          "style": "TWO_HAND",
+          "skill": "WOMSkills.SOUL_SNATCH"
+        },
+        {
+          "style": "OCHS",
+          "skill": "WOMSkills.SOUL_SNATCH"
+        }
+      ],
+      "passive_skills": [
+        "WOMSkills.RUINE_PASSIVE"
+      ],
+      "collider": [
+        "WOMColliders.RUINE"
+      ],
+      "offhand_allowed": false,
+      "combo_cancel": false,
+      "all_external_symbols": [
+        "Animations.BIPED_HOLD_GREATSWORD",
+        "Animations.BIPED_HOLD_LONGSWORD",
+        "Animations.BIPED_WALK_LONGSWORD",
+        "Animations.GREATSWORD_AUTO2",
+        "Animations.LONGSWORD_AUTO2",
+        "Animations.SWORD_MOUNT_ATTACK",
+        "Animations.TACHI_AUTO1",
+        "EpicFightSounds.BLADE_HIT",
+        "EpicFightSounds.WHOOSH",
+        "SoulSnatchSkill.BUFFED",
+        "WOMAnimations.AGONY_AUTO_4",
+        "WOMAnimations.AGONY_CLAWSTRIKE",
+        "WOMAnimations.HERRSCHER_AUSROTTUNG",
+        "WOMAnimations.HERRSCHER_RUN",
+        "WOMAnimations.RUINE_AUTO_2",
+        "WOMAnimations.RUINE_AUTO_3",
+        "WOMAnimations.RUINE_AUTO_4",
+        "WOMAnimations.RUINE_BLOCK",
+        "WOMAnimations.RUINE_BOOSTED_IDLE",
+        "WOMAnimations.RUINE_BOOSTED_WALK",
+        "WOMAnimations.RUINE_RUN",
+        "WOMAnimations.TORMENT_AUTO_1",
+        "WOMColliders.RUINE",
+        "WOMSkills.RUINE_PASSIVE",
+        "WOMSkills.SOUL_SNATCH"
+      ]
+    },
+    "sparda": {
+      "preset": "SPARDA",
+      "original_capability_data": {
+        "attributes": {
+          "common": {
+            "impact": 1.4,
+            "max_strikes": 3
+          }
+        },
+        "type": "sparda"
+      },
+      "combos": [
+        {
+          "style": "TWO_HAND",
+          "animations": [
+            "Animations.TACHI_AUTO1",
+            "Animations.TACHI_AUTO2",
+            "WOMAnimations.RUINE_AUTO_2",
+            "WOMAnimations.RUINE_AUTO_3",
+            "WOMAnimations.TORMENT_AUTO_4",
+            "WOMAnimations.AGONY_CLAWSTRIKE",
+            "WOMAnimations.TORMENT_CHARGED_ATTACK_3"
+          ]
+        },
+        {
+          "style": "MOUNT",
+          "animations": [
+            "Animations.SWORD_MOUNT_ATTACK"
+          ]
+        },
+        {
+          "style": "ONE_HAND",
+          "animations": [
+            "WOMAnimations.TORMENT_BERSERK_AUTO_1",
+            "WOMAnimations.TORMENT_BERSERK_AUTO_2",
+            "WOMAnimations.TORMENT_CHARGED_ATTACK_2",
+            "WOMAnimations.TORMENT_CHARGED_ATTACK_3",
+            "WOMAnimations.TORMENT_BERSERK_DASH",
+            "WOMAnimations.HERRSCHER_AUSROTTUNG"
+          ]
+        }
+      ],
+      "living_motions": [
+        {
+          "style": "TWO_HAND",
+          "motion": "IDLE",
+          "animation": "Animations.BIPED_HOLD_LONGSWORD"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "WALK",
+          "animation": "Animations.BIPED_WALK_LONGSWORD"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "CHASE",
+          "animation": "WOMAnimations.HERRSCHER_RUN"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "RUN",
+          "animation": "WOMAnimations.HERRSCHER_RUN"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "SWIM",
+          "animation": "Animations.BIPED_HOLD_LONGSWORD"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "BLOCK",
+          "animation": "WOMAnimations.RUINE_BLOCK"
+        },
+        {
+          "style": "ONE_HAND",
+          "motion": "IDLE",
+          "animation": "WOMAnimations.TORMENT_BERSERK_IDLE"
+        },
+        {
+          "style": "ONE_HAND",
+          "motion": "WALK",
+          "animation": "WOMAnimations.TORMENT_BERSERK_WALK"
+        },
+        {
+          "style": "ONE_HAND",
+          "motion": "CHASE",
+          "animation": "WOMAnimations.TORMENT_BERSERK_RUN"
+        },
+        {
+          "style": "ONE_HAND",
+          "motion": "RUN",
+          "animation": "WOMAnimations.TORMENT_BERSERK_RUN"
+        }
+      ],
+      "innate_skills": [
+        {
+          "style": "TWO_HAND",
+          "skill": "WOMSkills.TRUE_BERSERK"
+        },
+        {
+          "style": "ONE_HAND",
+          "skill": "WOMSkills.TRUE_BERSERK"
+        }
+      ],
+      "passive_skills": [],
+      "collider": [
+        "WOMColliders.RUINE"
+      ],
+      "offhand_allowed": false,
+      "combo_cancel": false,
+      "all_external_symbols": [
+        "Animations.BIPED_HOLD_LONGSWORD",
+        "Animations.BIPED_WALK_LONGSWORD",
+        "Animations.SWORD_MOUNT_ATTACK",
+        "Animations.TACHI_AUTO1",
+        "Animations.TACHI_AUTO2",
+        "EpicFightSounds.BLADE_HIT",
+        "EpicFightSounds.WHOOSH",
+        "WOMAnimations.AGONY_CLAWSTRIKE",
+        "WOMAnimations.HERRSCHER_AUSROTTUNG",
+        "WOMAnimations.HERRSCHER_RUN",
+        "WOMAnimations.RUINE_AUTO_2",
+        "WOMAnimations.RUINE_AUTO_3",
+        "WOMAnimations.RUINE_BLOCK",
+        "WOMAnimations.TORMENT_AUTO_4",
+        "WOMAnimations.TORMENT_BERSERK_AUTO_1",
+        "WOMAnimations.TORMENT_BERSERK_AUTO_2",
+        "WOMAnimations.TORMENT_BERSERK_DASH",
+        "WOMAnimations.TORMENT_BERSERK_IDLE",
+        "WOMAnimations.TORMENT_BERSERK_RUN",
+        "WOMAnimations.TORMENT_BERSERK_WALK",
+        "WOMAnimations.TORMENT_CHARGED_ATTACK_2",
+        "WOMAnimations.TORMENT_CHARGED_ATTACK_3",
+        "WOMColliders.RUINE",
+        "WOMSkills.TRUE_BERSERK"
+      ]
+    },
+    "redqueen": {
+      "preset": "REDQUEEN",
+      "original_capability_data": {
+        "attributes": {
+          "common": {
+            "impact": 1.4,
+            "max_strikes": 3
+          }
+        },
+        "type": "red_queen"
+      },
+      "combos": [
+        {
+          "style": "TWO_HAND",
+          "animations": [
+            "WOMAnimations.TORMENT_BERSERK_AUTO_2",
+            "WOMAnimations.TORMENT_BERSERK_AUTO_1",
+            "WOMAnimations.TORMENT_AUTO_1",
+            "WOMAnimations.SOLAR_AUTO_2",
+            "WOMAnimations.TORMENT_BERSERK_AUTO_1",
+            "WOMAnimations.TORMENT_BERSERK_DASH",
+            "WOMAnimations.AGONY_CLAWSTRIKE",
+            "WOMAnimations.TORMENT_BERSERK_AUTO_2",
+            "WOMAnimations.TORMENT_BERSERK_AUTO_1",
+            "WOMAnimations.SOLAR_AUTO_4",
+            "WOMAnimations.SOLAR_AUTO_4_POLVORA",
+            "WOMAnimations.TORMENT_AUTO_2",
+            "WOMAnimations.TORMENT_AUTO_1",
+            "WOMAnimations.SOLAR_AUTO_1",
+            "WOMAnimations.TORMENT_BERSERK_AUTO_1",
+            "WOMAnimations.TORMENT_BERSERK_AUTO_2",
+            "WOMAnimations.TORMENT_AUTO_1",
+            "WOMAnimations.SOLAR_AUTO_2",
+            "WOMAnimations.SOLAR_AUTO_2_POLVORA",
+            "WOMAnimations.RUINE_COMET",
+            "WOMAnimations.HERRSCHER_AUSROTTUNG"
+          ]
+        },
+        {
+          "style": "MOUNT",
+          "animations": [
+            "Animations.SWORD_MOUNT_ATTACK"
+          ]
+        }
+      ],
+      "living_motions": [
+        {
+          "style": "TWO_HAND",
+          "motion": "IDLE",
+          "animation": "Animations.BIPED_HOLD_LONGSWORD"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "WALK",
+          "animation": "Animations.BIPED_WALK_LONGSWORD"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "CHASE",
+          "animation": "WOMAnimations.HERRSCHER_RUN"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "RUN",
+          "animation": "WOMAnimations.HERRSCHER_RUN"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "SWIM",
+          "animation": "Animations.BIPED_HOLD_LONGSWORD"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "BLOCK",
+          "animation": "WOMAnimations.RUINE_BLOCK"
+        }
+      ],
+      "innate_skills": [
+        {
+          "style": "TWO_HAND",
+          "skill": "MySkills.BATTLE_SCYTHE_SA"
+        },
+        {
+          "style": "OCHS",
+          "skill": "MySkills.BATTLE_SCYTHE_SA"
+        }
+      ],
+      "passive_skills": [
+        "WOMSkills.DODGEMASTER"
+      ],
+      "collider": [
+        "WOMColliders.RUINE"
+      ],
+      "offhand_allowed": false,
+      "combo_cancel": false,
+      "all_external_symbols": [
+        "Animations.BIPED_HOLD_LONGSWORD",
+        "Animations.BIPED_WALK_LONGSWORD",
+        "Animations.SWORD_MOUNT_ATTACK",
+        "EpicFightSounds.BLADE_HIT",
+        "EpicFightSounds.WHOOSH",
+        "MySkills.BATTLE_SCYTHE_SA",
+        "WOMAnimations.AGONY_CLAWSTRIKE",
+        "WOMAnimations.HERRSCHER_AUSROTTUNG",
+        "WOMAnimations.HERRSCHER_RUN",
+        "WOMAnimations.RUINE_BLOCK",
+        "WOMAnimations.RUINE_COMET",
+        "WOMAnimations.SOLAR_AUTO_1",
+        "WOMAnimations.SOLAR_AUTO_2",
+        "WOMAnimations.SOLAR_AUTO_2_POLVORA",
+        "WOMAnimations.SOLAR_AUTO_4",
+        "WOMAnimations.SOLAR_AUTO_4_POLVORA",
+        "WOMAnimations.TORMENT_AUTO_1",
+        "WOMAnimations.TORMENT_AUTO_2",
+        "WOMAnimations.TORMENT_BERSERK_AUTO_1",
+        "WOMAnimations.TORMENT_BERSERK_AUTO_2",
+        "WOMAnimations.TORMENT_BERSERK_DASH",
+        "WOMColliders.RUINE",
+        "WOMSkills.DODGEMASTER"
+      ]
+    },
+    "ivory": {
+      "preset": "ENI",
+      "original_capability_data": {
+        "type": "ebony_and_ivory"
+      },
+      "combos": [
+        {
+          "style": "TWO_HAND",
+          "animations": [
+            "WOMAnimations.ENDERBLASTER_TWOHAND_SHOOT_2",
+            "WOMAnimations.ENDERBLASTER_TWOHAND_SHOOT_3",
+            "WOMAnimations.ENDERBLASTER_TWOHAND_PISTOLERO",
+            "WOMAnimations.ENDERBLASTER_TWOHAND_AIRSHOOT"
+          ]
+        },
+        {
+          "style": "MOUNT",
+          "animations": [
+            "Animations.SWORD_MOUNT_ATTACK"
+          ]
+        }
+      ],
+      "living_motions": [
+        {
+          "style": "TWO_HAND",
+          "motion": "IDLE",
+          "animation": "WOMAnimations.ENDERBLASTER_TWOHAND_AIMING"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "WALK",
+          "animation": "WOMAnimations.ENDERBLASTER_ONEHAND_WALK"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "CHASE",
+          "animation": "WOMAnimations.ENDERBLASTER_ONEHAND_RUN"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "RUN",
+          "animation": "WOMAnimations.ENDERBLASTER_ONEHAND_RUN"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "SWIM",
+          "animation": "Animations.BIPED_SWIM"
+        }
+      ],
+      "innate_skills": [],
+      "passive_skills": [],
+      "collider": [
+        "WOMColliders.PUNCH"
+      ],
+      "offhand_allowed": false,
+      "combo_cancel": false,
+      "all_external_symbols": [
+        "Animations.BIPED_SWIM",
+        "Animations.SWORD_MOUNT_ATTACK",
+        "EpicFightSounds.BLADE_HIT",
+        "WOMAnimations.ENDERBLASTER_ONEHAND_RUN",
+        "WOMAnimations.ENDERBLASTER_ONEHAND_WALK",
+        "WOMAnimations.ENDERBLASTER_TWOHAND_AIMING",
+        "WOMAnimations.ENDERBLASTER_TWOHAND_AIRSHOOT",
+        "WOMAnimations.ENDERBLASTER_TWOHAND_PISTOLERO",
+        "WOMAnimations.ENDERBLASTER_TWOHAND_SHOOT_2",
+        "WOMAnimations.ENDERBLASTER_TWOHAND_SHOOT_3",
+        "WOMColliders.PUNCH"
+      ]
+    },
+    "bluerose": {
+      "preset": "ROSE",
+      "original_capability_data": {
+        "attributes": {
+          "common": {
+            "impact": 1.4,
+            "max_strikes": 3
+          }
+        },
+        "type": "blue_rose"
+      },
+      "combos": [
+        {
+          "style": "TWO_HAND",
+          "animations": [
+            "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT_1",
+            "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT_DASH",
+            "WOMAnimations.ENDERBLASTER_ONEHAND_AIRSHOOT"
+          ]
+        },
+        {
+          "style": "MOUNT",
+          "animations": [
+            "Animations.SWORD_MOUNT_ATTACK"
+          ]
+        }
+      ],
+      "living_motions": [
+        {
+          "style": "TWO_HAND",
+          "motion": "IDLE",
+          "animation": "WOMAnimations.ENDERBLASTER_ONEHAND_AIMING"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "WALK",
+          "animation": "WOMAnimations.ENDERBLASTER_ONEHAND_WALK"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "CHASE",
+          "animation": "WOMAnimations.ENDERBLASTER_ONEHAND_RUN"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "RUN",
+          "animation": "WOMAnimations.ENDERBLASTER_ONEHAND_RUN"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "SWIM",
+          "animation": "Animations.BIPED_SWIM"
+        }
+      ],
+      "innate_skills": [],
+      "passive_skills": [],
+      "collider": [
+        "WOMColliders.PUNCH"
+      ],
+      "offhand_allowed": false,
+      "combo_cancel": false,
+      "all_external_symbols": [
+        "Animations.BIPED_SWIM",
+        "Animations.SWORD_MOUNT_ATTACK",
+        "EpicFightSounds.BLADE_HIT",
+        "WOMAnimations.ENDERBLASTER_ONEHAND_AIMING",
+        "WOMAnimations.ENDERBLASTER_ONEHAND_AIRSHOOT",
+        "WOMAnimations.ENDERBLASTER_ONEHAND_RUN",
+        "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT_1",
+        "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT_DASH",
+        "WOMAnimations.ENDERBLASTER_ONEHAND_WALK",
+        "WOMColliders.PUNCH"
+      ]
+    },
+    "rpg": {
+      "preset": "RPG",
+      "original_capability_data": {
+        "type": "notkalina"
+      },
+      "combos": [
+        {
+          "style": "TWO_HAND",
+          "animations": [
+            "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT_1",
+            "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT_1",
+            "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT_3",
+            "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT_DASH",
+            "WOMAnimations.ENDERBLASTER_ONEHAND_AIRSHOOT"
+          ]
+        },
+        {
+          "style": "MOUNT",
+          "animations": [
+            "Animations.SWORD_MOUNT_ATTACK"
+          ]
+        }
+      ],
+      "living_motions": [
+        {
+          "style": "TWO_HAND",
+          "motion": "IDLE",
+          "animation": "WOMAnimations.ENDERBLASTER_TWOHAND_AIMING"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "WALK",
+          "animation": "WOMAnimations.ENDERBLASTER_ONEHAND_WALK"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "CHASE",
+          "animation": "WOMAnimations.ENDERBLASTER_ONEHAND_RUN"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "RUN",
+          "animation": "WOMAnimations.ENDERBLASTER_ONEHAND_RUN"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "SWIM",
+          "animation": "Animations.BIPED_SWIM"
+        }
+      ],
+      "innate_skills": [],
+      "passive_skills": [],
+      "collider": [
+        "WOMColliders.PUNCH"
+      ],
+      "offhand_allowed": false,
+      "combo_cancel": false,
+      "all_external_symbols": [
+        "Animations.BIPED_SWIM",
+        "Animations.SWORD_MOUNT_ATTACK",
+        "EpicFightSounds.BLADE_HIT",
+        "WOMAnimations.ENDERBLASTER_ONEHAND_AIRSHOOT",
+        "WOMAnimations.ENDERBLASTER_ONEHAND_RUN",
+        "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT_1",
+        "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT_3",
+        "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT_DASH",
+        "WOMAnimations.ENDERBLASTER_ONEHAND_WALK",
+        "WOMAnimations.ENDERBLASTER_TWOHAND_AIMING",
+        "WOMColliders.PUNCH"
+      ]
+    },
+    "coyote": {
+      "preset": "COYOTE",
+      "original_capability_data": {
+        "type": "coyote"
+      },
+      "combos": [
+        {
+          "style": "TWO_HAND",
+          "animations": [
+            "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT",
+            "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT",
+            "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT"
+          ]
+        },
+        {
+          "style": "MOUNT",
+          "animations": [
+            "Animations.SWORD_MOUNT_ATTACK"
+          ]
+        }
+      ],
+      "living_motions": [
+        {
+          "style": "TWO_HAND",
+          "motion": "IDLE",
+          "animation": "WOMAnimations.ENDERBLASTER_TWOHAND_IDLE"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "WALK",
+          "animation": "WOMAnimations.ENDERBLASTER_ONEHAND_WALK"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "CHASE",
+          "animation": "WOMAnimations.ENDERBLASTER_ONEHAND_RUN"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "RUN",
+          "animation": "WOMAnimations.ENDERBLASTER_ONEHAND_RUN"
+        },
+        {
+          "style": "TWO_HAND",
+          "motion": "SWIM",
+          "animation": "Animations.BIPED_SWIM"
+        }
+      ],
+      "innate_skills": [],
+      "passive_skills": [],
+      "collider": [
+        "WOMColliders.PUNCH"
+      ],
+      "offhand_allowed": false,
+      "combo_cancel": false,
+      "all_external_symbols": [
+        "Animations.BIPED_SWIM",
+        "Animations.SWORD_MOUNT_ATTACK",
+        "EpicFightSounds.BLADE_HIT",
+        "WOMAnimations.ENDERBLASTER_ONEHAND_RUN",
+        "WOMAnimations.ENDERBLASTER_ONEHAND_SHOOT",
+        "WOMAnimations.ENDERBLASTER_ONEHAND_WALK",
+        "WOMAnimations.ENDERBLASTER_TWOHAND_IDLE",
+        "WOMColliders.PUNCH"
+      ]
+    }
+  },
+  "style_selectors": {
+    "forceedge": "Always TWO_HAND",
+    "rebellion": "OCHS while SoulSnatchSkill.BUFFED is non-null and true; otherwise TWO_HAND",
+    "sparda": "ONE_HAND while WEAPON_INNATE.getRemainDuration() > 0; otherwise TWO_HAND",
+    "redqueen": "Always TWO_HAND",
+    "ivory": "Always TWO_HAND",
+    "bluerose": "Always TWO_HAND",
+    "rpg": "Always TWO_HAND",
+    "coyote": "Always TWO_HAND"
+  },
+  "ebony": {
+    "original_has_weapon_capability": false,
+    "original_role": "Hidden plain Item rendered in the left hand by ENIRendererProcedure as part of Ebony and Ivory. No standalone custom moveset to port."
+  },
+  "excluded": [
+    "All Yamato presets, items, clips and skills",
+    "EMPYREAL: preset is registered in old code, but not bound to a corresponding OCC item in this JAR."
+  ]
+}

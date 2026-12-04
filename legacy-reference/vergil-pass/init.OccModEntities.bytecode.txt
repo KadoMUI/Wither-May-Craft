@@ -1,0 +1,107 @@
+Compiled from "OccModEntities.java"
+public class com.voidjam.occ.init.OccModEntities {
+  public static final net.minecraftforge.registries.DeferredRegister<net.minecraft.world.entity.EntityType<?>> REGISTRY;
+
+  public static final net.minecraftforge.registries.RegistryObject<net.minecraft.world.entity.EntityType<com.voidjam.occ.entity.VergilEntity>> VERGIL;
+
+  public static final net.minecraftforge.registries.RegistryObject<net.minecraft.world.entity.EntityType<com.voidjam.occ.entity.Vergil2Entity>> VERGIL_2;
+
+  public com.voidjam.occ.init.OccModEntities();
+    Code:
+       0: aload_0
+       1: invokespecial #51                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  private static <T extends net.minecraft.world.entity.Entity> net.minecraftforge.registries.RegistryObject<net.minecraft.world.entity.EntityType<T>> register(java.lang.String, net.minecraft.world.entity.EntityType$Builder<T>);
+    Code:
+       0: getstatic     #58                 // Field REGISTRY:Lnet/minecraftforge/registries/DeferredRegister;
+       3: aload_0
+       4: aload_1
+       5: aload_0
+       6: invokedynamic #78,  0             // InvokeDynamic #0:get:(Lnet/minecraft/world/entity/EntityType$Builder;Ljava/lang/String;)Ljava/util/function/Supplier;
+      11: invokevirtual #83                 // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+      14: areturn
+
+  public static void init(net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent);
+    Code:
+       0: aload_0
+       1: invokedynamic #100,  0            // InvokeDynamic #1:run:()Ljava/lang/Runnable;
+       6: invokevirtual #106                // Method net/minecraftforge/fml/event/lifecycle/FMLCommonSetupEvent.enqueueWork:(Ljava/lang/Runnable;)Ljava/util/concurrent/CompletableFuture;
+       9: pop
+      10: return
+
+  public static void registerAttributes(net.minecraftforge.event.entity.EntityAttributeCreationEvent);
+    Code:
+       0: aload_0
+       1: getstatic     #112                // Field VERGIL:Lnet/minecraftforge/registries/RegistryObject;
+       4: invokevirtual #116                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+       7: checkcast     #13                 // class net/minecraft/world/entity/EntityType
+      10: invokestatic  #122                // Method com/voidjam/occ/entity/VergilEntity.createAttributes:()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+      13: invokevirtual #126                // Method net/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder.m_22265_:()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier;
+      16: invokevirtual #132                // Method net/minecraftforge/event/entity/EntityAttributeCreationEvent.put:(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier;)V
+      19: aload_0
+      20: getstatic     #134                // Field VERGIL_2:Lnet/minecraftforge/registries/RegistryObject;
+      23: invokevirtual #116                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      26: checkcast     #13                 // class net/minecraft/world/entity/EntityType
+      29: invokestatic  #137                // Method com/voidjam/occ/entity/Vergil2Entity.createAttributes:()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+      32: invokevirtual #126                // Method net/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder.m_22265_:()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier;
+      35: invokevirtual #132                // Method net/minecraftforge/event/entity/EntityAttributeCreationEvent.put:(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier;)V
+      38: return
+
+  private static void lambda$init$1();
+    Code:
+       0: invokestatic  #140                // Method com/voidjam/occ/entity/VergilEntity.init:()V
+       3: invokestatic  #141                // Method com/voidjam/occ/entity/Vergil2Entity.init:()V
+       6: return
+
+  private static net.minecraft.world.entity.EntityType lambda$register$0(net.minecraft.world.entity.EntityType$Builder, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #145                // Method net/minecraft/world/entity/EntityType$Builder.m_20712_:(Ljava/lang/String;)Lnet/minecraft/world/entity/EntityType;
+       5: areturn
+
+  static {};
+    Code:
+       0: getstatic     #152                // Field net/minecraftforge/registries/ForgeRegistries.ENTITIES:Lnet/minecraftforge/registries/IForgeRegistry;
+       3: ldc           #154                // String occ
+       5: invokestatic  #158                // Method net/minecraftforge/registries/DeferredRegister.create:(Lnet/minecraftforge/registries/IForgeRegistry;Ljava/lang/String;)Lnet/minecraftforge/registries/DeferredRegister;
+       8: putstatic     #58                 // Field REGISTRY:Lnet/minecraftforge/registries/DeferredRegister;
+      11: ldc           #160                // String vergil
+      13: invokedynamic #172,  0            // InvokeDynamic #2:m_20721_:()Lnet/minecraft/world/entity/EntityType$EntityFactory;
+      18: getstatic     #178                // Field net/minecraft/world/entity/MobCategory.MONSTER:Lnet/minecraft/world/entity/MobCategory;
+      21: invokestatic  #182                // Method net/minecraft/world/entity/EntityType$Builder.m_20704_:(Lnet/minecraft/world/entity/EntityType$EntityFactory;Lnet/minecraft/world/entity/MobCategory;)Lnet/minecraft/world/entity/EntityType$Builder;
+      24: iconst_1
+      25: invokevirtual #186                // Method net/minecraft/world/entity/EntityType$Builder.setShouldReceiveVelocityUpdates:(Z)Lnet/minecraft/world/entity/EntityType$Builder;
+      28: bipush        64
+      30: invokevirtual #190                // Method net/minecraft/world/entity/EntityType$Builder.setTrackingRange:(I)Lnet/minecraft/world/entity/EntityType$Builder;
+      33: iconst_3
+      34: invokevirtual #193                // Method net/minecraft/world/entity/EntityType$Builder.setUpdateInterval:(I)Lnet/minecraft/world/entity/EntityType$Builder;
+      37: invokedynamic #205,  0            // InvokeDynamic #3:apply:()Ljava/util/function/BiFunction;
+      42: invokevirtual #209                // Method net/minecraft/world/entity/EntityType$Builder.setCustomClientFactory:(Ljava/util/function/BiFunction;)Lnet/minecraft/world/entity/EntityType$Builder;
+      45: invokevirtual #213                // Method net/minecraft/world/entity/EntityType$Builder.m_20719_:()Lnet/minecraft/world/entity/EntityType$Builder;
+      48: ldc           #214                // float 0.6f
+      50: ldc           #215                // float 1.8f
+      52: invokevirtual #219                // Method net/minecraft/world/entity/EntityType$Builder.m_20699_:(FF)Lnet/minecraft/world/entity/EntityType$Builder;
+      55: invokestatic  #221                // Method register:(Ljava/lang/String;Lnet/minecraft/world/entity/EntityType$Builder;)Lnet/minecraftforge/registries/RegistryObject;
+      58: putstatic     #112                // Field VERGIL:Lnet/minecraftforge/registries/RegistryObject;
+      61: ldc           #223                // String vergil_2
+      63: invokedynamic #228,  0            // InvokeDynamic #4:m_20721_:()Lnet/minecraft/world/entity/EntityType$EntityFactory;
+      68: getstatic     #178                // Field net/minecraft/world/entity/MobCategory.MONSTER:Lnet/minecraft/world/entity/MobCategory;
+      71: invokestatic  #182                // Method net/minecraft/world/entity/EntityType$Builder.m_20704_:(Lnet/minecraft/world/entity/EntityType$EntityFactory;Lnet/minecraft/world/entity/MobCategory;)Lnet/minecraft/world/entity/EntityType$Builder;
+      74: iconst_1
+      75: invokevirtual #186                // Method net/minecraft/world/entity/EntityType$Builder.setShouldReceiveVelocityUpdates:(Z)Lnet/minecraft/world/entity/EntityType$Builder;
+      78: bipush        64
+      80: invokevirtual #190                // Method net/minecraft/world/entity/EntityType$Builder.setTrackingRange:(I)Lnet/minecraft/world/entity/EntityType$Builder;
+      83: iconst_3
+      84: invokevirtual #193                // Method net/minecraft/world/entity/EntityType$Builder.setUpdateInterval:(I)Lnet/minecraft/world/entity/EntityType$Builder;
+      87: invokedynamic #233,  0            // InvokeDynamic #5:apply:()Ljava/util/function/BiFunction;
+      92: invokevirtual #209                // Method net/minecraft/world/entity/EntityType$Builder.setCustomClientFactory:(Ljava/util/function/BiFunction;)Lnet/minecraft/world/entity/EntityType$Builder;
+      95: invokevirtual #213                // Method net/minecraft/world/entity/EntityType$Builder.m_20719_:()Lnet/minecraft/world/entity/EntityType$Builder;
+      98: ldc           #214                // float 0.6f
+     100: ldc           #215                // float 1.8f
+     102: invokevirtual #219                // Method net/minecraft/world/entity/EntityType$Builder.m_20699_:(FF)Lnet/minecraft/world/entity/EntityType$Builder;
+     105: invokestatic  #221                // Method register:(Ljava/lang/String;Lnet/minecraft/world/entity/EntityType$Builder;)Lnet/minecraftforge/registries/RegistryObject;
+     108: putstatic     #134                // Field VERGIL_2:Lnet/minecraftforge/registries/RegistryObject;
+     111: return
+}

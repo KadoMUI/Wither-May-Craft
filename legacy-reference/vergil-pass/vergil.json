@@ -1,0 +1,314 @@
+{
+	"model": "epicfight:entity/biped",
+	"armature": "epicfight:entity/biped",
+	"renderer": "player",
+	"isHumanoid": true,
+	"faction": "undead",
+	"attributes": {				
+		"impact": 4,
+		"armor_negation": 0.5,
+		"max_strikes": 3,
+		"chasing_speed": 1.2,
+        "scale": 1.0,
+		"max_stamina": 40,
+		"stamina_regan_multiply": 1.0,
+		"stamina_regan_delay": 0,
+		"has_stun_reduction": true,
+		"max_stun_shield": 0,
+		"stun_shield_regan_multiply": 1,
+		"stun_shield_regan_delay": 30,
+		"stamina_lose_multiply": 0
+	},
+	"default_livingmotions": {
+		"idle": "epicfight:biped/living/idle",
+		"walk": "epicfight:biped/living/walk",
+		"chase": "epicfight:biped/living/walk",
+		"death": "epicfight:biped/living/landing"
+	},
+	"humanoid_weapon_motions": [
+		  {
+			"weapon_categories": ["sword"],
+			"style":"one_hand",
+			"livingmotions": {
+				"idle": "wom:biped/living/katana_sheathed_idle",
+				"chase": "wom:biped/living/katana_sheathed_run",
+               	"walk": "wom:biped/living/katana_walk"
+			}
+		  }
+	],
+	"custom_guard_motion": [
+            { 
+                "weapon_categories": ["sword"],
+                "style":"common",
+                "guard": "wom:biped/skill/agony_guard",
+		  		"stamina_cost_multiply": 1,
+		  		"can_block_projectile" : true
+            }
+		],
+	"stun_animations": {
+		"short": "epicfight:biped/combat/hit_short",
+		"long": "epicfight:biped/combat/hit_long",
+		"knockdown": "epicfight:biped/combat/knockdown",
+		"fall": "epicfight:biped/living/landing"
+	},
+	"combat_behavior": [
+            {
+			"weapon_categories": ["sword"],
+			"style": "one_hand",
+			"behavior_series": [
+				{
+					"weight":150,
+					"canBeInterrupted": false,
+					"looping": false,
+					"behaviors": [
+						{
+							"conditions": [
+								{"predicate":"within_eye_height"}, {"predicate":"within_distance", "min": 5.0, "max": 12.0}
+							],
+							"wander": 40,
+							"x_axis": -0.75,
+							"z_axis": 0
+						}
+					]
+				},
+				{
+					"weight": 200.0,
+					"canBeInterrupted": false,
+					"cooldown": 40,
+					"looping": false,
+					"behaviors": [
+						{
+							"conditions": [
+								{"predicate":"within_eye_height"}, {"predicate":"within_distance", "min": 0.0, "max": 3.0}
+							],
+							"animation": "epicfight:biped/combat/uchigatana_auto1",
+							"command_list": [
+								{"time":0, "command":"playsound occ:vergil_1 master @a ~ ~ ~ 0.4 1 0.4", "execute_at_target":true}
+							]
+						},
+						{
+							"conditions": [
+								{"predicate":"within_eye_height"}, {"predicate":"within_distance", "min": 0.0, "max": 3.0}
+							],
+							"animation": "epicfight:biped/combat/uchigatana_auto2",
+							"command_list": [
+								{"time":0, "command":"playsound occ:vergil_2 master @a ~ ~ ~ 0.4 1 0.4", "execute_at_target":true}
+							]
+						},
+                        {
+							"conditions": [
+								{"predicate":"within_eye_height"}, {"predicate":"within_distance", "min": 0.0, "max": 3.0}
+							],
+							"animation": "epicfight:biped/skill/battojutsu",
+							"play_speed": 5,
+							"command_list": [
+								{"time":0.7, "command":"playsound occ:vergil_finish master @a ~ ~ ~ 0.4 1 0.4", "execute_at_target":true}
+							]
+						}
+                    ]                 
+				},
+				{
+					"weight": 150.0,
+					"canBeInterrupted": false,
+					"cooldown": 40,
+					"looping": false,
+					"behaviors": [
+						{
+							"conditions": [
+								{"predicate":"within_eye_height"}, {"predicate":"within_distance", "min": 0.0, "max": 3.0}
+							],
+							"animation": "epicfight:biped/combat/uchigatana_auto1",
+							"command_list": [
+								{"time":0, "command":"playsound occ:vergil_1 master @a ~ ~ ~ 0.4 1 0.4", "execute_at_target":true}
+							]
+						},
+						{
+							"conditions": [
+								{"predicate":"within_eye_height"}, {"predicate":"within_distance", "min": 0.0, "max": 3.0}
+							],
+							"animation": "epicfight:biped/combat/uchigatana_auto2",
+							"command_list": [
+								{"time":0, "command":"playsound occ:vergil_1 master @a ~ ~ ~ 0.4 1 0.4", "execute_at_target":true}
+							]
+						},
+                        {
+							"conditions": [
+								{"predicate":"within_eye_height"}, {"predicate":"within_distance", "min": 0.0, "max": 3.0}
+							],
+							"animation": "epicfight:biped/combat/longsword_airslash",
+							"command_list": [
+								{"time":0, "command":"playsound occ:vergil_breaker master @a ~ ~ ~ 0.4 1 0.4", "execute_at_target":true}
+							]
+						},
+                        {
+							"conditions": [
+								{"predicate":"within_eye_height"}, {"predicate":"within_distance", "min": 0.0, "max": 3.0}
+							],
+							"animation": "wom:biped/combat/agony_auto_1",
+							"command_list": [
+								{"time":0, "command":"playsound occ:vergil_stinger master @a ~ ~ ~ 0.4 1 0.4", "execute_at_target":true}
+							]
+						}
+                    ]                 
+				},
+				{
+					"weight": 150.0,
+					"canBeInterrupted": false,
+					"cooldown": 40,
+					"looping": false,
+					"behaviors": [
+						{
+							"conditions": [
+								{"predicate":"within_eye_height"}, {"predicate":"within_distance", "min": 0.0, "max": 3.0}
+							],
+							"animation": "epicfight:biped/combat/uchigatana_auto1",
+							"command_list": [
+								{"time":0, "command":"playsound occ:vergil_1 master @a ~ ~ ~ 0.4 1 0.4", "execute_at_target":true}
+							]
+						},
+						{
+							"conditions": [
+								{"predicate":"within_eye_height"}, {"predicate":"within_distance", "min": 0.0, "max": 3.0}
+							],
+							"animation": "epicfight:biped/combat/uchigatana_auto2",
+							"command_list": [
+								{"time":0, "command":"playsound occ:vergil_2 master @a ~ ~ ~ 0.4 1 0.4", "execute_at_target":true}
+							]
+						},
+                        {
+							"conditions": [
+								{"predicate":"within_eye_height"}, {"predicate":"within_distance", "min": 0.0, "max": 3.0}
+							],
+							"animation": "wom:biped/combat/agony_auto_1",
+							"command_list": [
+								{"time":0, "command":"playsound occ:vergil_stinger master @a ~ ~ ~ 0.4 1 0.4", "execute_at_target":true}
+							]
+						}
+                    ]                 
+				}, 
+                {
+					"weight": 300.0,
+					"cooldown": 240,
+					"canBeInterrupted": false,
+					"looping": false,
+					"behaviors": [
+						{
+							"conditions": [
+								{"predicate":"within_eye_height"}
+							],
+							"guard": 90,
+							"counter": "epicfight:biped/skill/battojutsu_dash",
+							"counter_cost": 3,
+							"counter_chance": 0.55,
+							"counter_speed": 4,
+							"command_list": [
+								{"time":0.7, "command":"playsound occ:vergil_rapid master @a ~ ~ ~ 0.4 1 0.4", "execute_at_target":true}
+							]
+						}
+                     ]                 
+				},
+				{
+					"weight": 300,
+					"cooldown": 240,
+					"canBeInterrupted": false,
+					"looping": false,
+					"behaviors": [
+						{
+							"conditions": [
+								{"predicate":"within_eye_height"}, {"predicate":"within_distance", "min": 0.0, "max": 3.0}
+							],
+							"guard": 90,
+							"counter": "epicfight:biped/skill/battojutsu",
+							"counter_cost": 3,
+							"counter_chance": 0.55,
+							"counter_speed": 4,
+							"command_list": [
+								{"time":0.7, "command":"playsound occ:vergil_cut2 master @a ~ ~ ~ 0.4 1 0.4", "execute_at_target":true}
+							]
+						}
+                     ]                 
+				},
+                {
+					"weight": 150.0,
+					"canBeInterrupted": false,
+					"cooldown": 40,
+					"looping": false,
+					"behaviors": [
+						{
+							"conditions": [
+								{"predicate":"within_eye_height"}, {"predicate":"within_distance", "min": 0.0, "max": 3.0}
+							],
+							"animation": "wom:biped/combat/katana_dash",
+							"command_list": [
+								{"time":0, "command":"playsound occ:vergil_1 master @a ~ ~ ~ 0.4 1 0.4", "execute_at_target":true}
+							]
+						},
+						{
+							"conditions": [
+								{"predicate":"within_eye_height"}, {"predicate":"within_distance", "min": 0.0, "max": 3.0}
+							],
+							"animation": "epicfight:biped/combat/longsword_auto1",
+							"play_speed": 2.8,
+							"command_list": [
+								{"time":0.7, "command":"playsound occ:vergil_finish master @a ~ ~ ~ 0.4 1 0.4", "execute_at_target":true}
+							]
+						}
+                    ]                 
+				},
+                {
+					"weight": 300.0,
+					"cooldown": 120,
+					"canBeInterrupted": false,
+					"looping": false,
+					"behaviors": [
+						{
+							"conditions": [
+								{"predicate":"within_eye_height"}, {"predicate":"within_distance", "min": 3.0, "max": 7.0}
+							],
+							"animation": "wom:biped/skill/enderstep_backward"
+						},
+						{
+							"conditions": [
+								{"predicate":"within_eye_height"}, {"predicate":"within_distance", "min": 5.0, "max": 12.0}
+							],
+							"animation": "wom:biped/skill/katana_guard_hit",
+							"convert_time": 0,
+							"command_list": [
+								{"time":0, "command":"execute at @p run particle wom:katana_sheathed_cut ~ ~ ~ 0.5 0.5 0.5 0 25", "execute_at_target":true},
+								{"time":0, "command":"execute at @p run effect give @e[distance=..2, limit=1,sort=nearest] instant_damage", "execute_at_target":true},
+								{"time":0, "command":"playsound occ:vergil_cut1 master @a ~ ~ ~ 0.4 1 0.4", "execute_at_target":true},
+								{"time":0, "command":"playsound occ:cutsfx master @a ~ ~ ~ 0.4 1 0.4", "execute_at_target":true}
+							]
+						},
+						{
+							"conditions": [
+								{"predicate":"within_eye_height"}, {"predicate":"within_distance", "min": 5.0, "max": 12.0}
+							],
+							"animation": "wom:biped/skill/katana_guard_hit",
+							"convert_time": 0,
+							"command_list": [
+								{"time":0, "command":"execute at @p run particle wom:katana_sheathed_cut ~ ~ ~ 0.5 0.5 0.5 0 25", "execute_at_target":true},
+								{"time":0, "command":"execute at @p run effect give @e[distance=..2, limit=1,sort=nearest] instant_damage", "execute_at_target":true},
+								{"time":0, "command":"playsound occ:vergil_cut2 master @a ~ ~ ~ 0.4 1 0.4", "execute_at_target":true},
+								{"time":0, "command":"playsound occ:cutsfx master @a ~ ~ ~ 0.4 1 0.4", "execute_at_target":true}
+							]
+						},
+						{
+							"conditions": [
+								{"predicate":"within_eye_height"}, {"predicate":"within_distance", "min": 5.0, "max": 12.0}
+							],
+							"animation": "wom:biped/skill/katana_guard_hit",
+							"convert_time": 0,
+							"command_list": [
+								{"time":0, "command":"execute at @p run particle wom:katana_sheathed_cut ~ ~ ~ 0.5 0.5 0.5 0 25", "execute_at_target":true},
+								{"time":0, "command":"execute at @p run effect give @e[distance=..2, limit=1,sort=nearest] instant_damage", "execute_at_target":true},
+								{"time":0, "command":"playsound occ:vergil_cut3 master @a ~ ~ ~ 0.4 1 0.4", "execute_at_target":true},
+								{"time":0, "command":"playsound occ:cutsfx master @a ~ ~ ~ 0.4 1 0.4", "execute_at_target":true}
+							]
+						}
+                    ]                 
+				}
+            ]
+		}
+	]
+}

@@ -1,0 +1,12 @@
+{
+  "nightfall_sha256": "44f8892e62824148e1484b3e5a250f2e0f8cf1ce9a88cd1bc7a8e2b8ceef7818",
+  "graph": "../vergil-pass/nightfall/gameasset.combos.Yamato.txt and existing YamatoRepertoire transcription",
+  "callbacks": "../vergil-pass/nightfall/skill.weapon_innate.YamatoInnate.txt",
+  "conditions": "Attached local bytecode snapshots",
+  "current_api_sources": [
+    "https://github.com/P1neapplell0/EpicFight-Invincible/tree/1.20.1",
+    "https://github.com/Antikythera-Studios/epicfight/tree/1.20.1"
+  ],
+  "scope": "Native Demon animation mode with separate OCC real-player input/server adapter; original DSD capability/Soul Snatch preserved; separate Yamato skill systems excluded",
+  "build": "Blocked before compilation by Gradle download"
+}

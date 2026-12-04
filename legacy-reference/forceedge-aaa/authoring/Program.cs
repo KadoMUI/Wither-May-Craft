@@ -1,0 +1,31 @@
+using System;
+using System.IO;
+using Effekseer;
+using Effekseer.Data;
+var port = Path.GetFullPath(args.Length > 0 ? args[0] : ".");
+Core.New();
+var root = Core.Root;
+root.SetFullPath(Path.GetFullPath(port + "/src/main/resources/assets/occ/aaa/forceedge_ribbon.efkproj"));
+var node = root.Children[0];
+node.Name.SetValue("Force Edge dynamic ribbon carrier");
+node.DrawingValues.Type.SetValue(RendererValues.ParamaterType.Model);
+node.DrawingValues.Model.Model.SetAbsolutePath(Path.GetFullPath(port + "/src/main/resources/assets/occ/aaa/ribbon.efkmodel"));
+node.DrawingValues.Model.Culling.SetValue(CullingValues.Double);
+node.RendererCommonValues.ColorTexture.SetAbsolutePath(Path.GetFullPath(port + "/src/main/resources/assets/occ/textures/trail/trail2.png"));
+node.RendererCommonValues.Wrap.SetValue(RendererCommonValues.WrapType.Clamp);
+node.RendererCommonValues.AlphaBlend.SetValue(AlphaBlendType.Blend);
+node.RendererCommonValues.ZWrite.SetValue(true);
+node.RendererCommonValues.ZTest.SetValue(true);
+node.AdvancedRendererCommonValuesValues.AlphaCutoffParam.Enabled.SetValue(true);
+node.AdvancedRendererCommonValuesValues.AlphaCutoffParam.Fixed.Threshold.SetValue(0.1f);
+node.CommonValues.Life.SetCenter(100000);
+var raw = new Effekseer.Binary.Exporter().Export(root, 1);
+var chunk = new Effekseer.IO.Chunk();
+chunk.AddChunk("BIN_", raw);
+var dest = port + "/src/main/resources/assets/occ/aaa/forceedge_ribbon.efkefc";
+Directory.CreateDirectory(Path.GetDirectoryName(dest)!);
+using(var output = new BinaryWriter(File.Create(dest))) {
+ output.Write(System.Text.Encoding.ASCII.GetBytes("EFKE")); output.Write(0); output.Write(chunk.Save());
+}
+Core.SaveAsXmlDocument(root).Save(Path.ChangeExtension(dest, ".efkproj"));
+Console.WriteLine($"Exported {raw.Length} bytes, version {BitConverter.ToInt32(raw,4)}");

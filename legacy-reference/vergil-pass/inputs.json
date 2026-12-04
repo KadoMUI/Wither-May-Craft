@@ -1,0 +1,10 @@
+{
+  "occ_sha256": "f3ac0d845cfd7d163cc189c0250376092ed1a6acc77174c8173a3d4831c4aa10",
+  "nightfall_sha256": "44f8892e62824148e1484b3e5a250f2e0f8cf1ce9a88cd1bc7a8e2b8ceef7818",
+  "geo_sha256": "baa4640ade6cb5dabccafea2b842528e26462bb60ced2156a75f46c703a24a34",
+  "atlas_sha256": "923f76cc08c42a7b06f47d7848c85ace61d4e039dc1c3c554ad5c6b7efee61d7",
+  "nightfall_version": "3.4.2",
+  "nightfall_mod_id": "efn",
+  "nightfall_item": "efn:yamato_dmc",
+  "phase_progression": "four separate health bars"
+}

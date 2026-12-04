@@ -1,0 +1,226 @@
+Compiled from "Vergil2OnEntityTickUpdateProcedure.java"
+public class com.voidjam.occ.procedures.Vergil2OnEntityTickUpdateProcedure {
+  public com.voidjam.occ.procedures.Vergil2OnEntityTickUpdateProcedure();
+    Code:
+       0: aload_0
+       1: invokespecial #9                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void execute(net.minecraft.world.level.LevelAccessor, net.minecraft.world.entity.Entity);
+    Code:
+       0: aload_1
+       1: ifnonnull     5
+       4: return
+       5: aload_1
+       6: instanceof    #15                 // class net/minecraft/world/entity/LivingEntity
+       9: ifeq          27
+      12: aload_1
+      13: checkcast     #15                 // class net/minecraft/world/entity/LivingEntity
+      16: astore_2
+      17: aload_2
+      18: getstatic     #21                 // Field net/minecraft/world/entity/EquipmentSlot.HEAD:Lnet/minecraft/world/entity/EquipmentSlot;
+      21: invokevirtual #25                 // Method net/minecraft/world/entity/LivingEntity.m_6844_:(Lnet/minecraft/world/entity/EquipmentSlot;)Lnet/minecraft/world/item/ItemStack;
+      24: goto          30
+      27: getstatic     #31                 // Field net/minecraft/world/item/ItemStack.f_41583_:Lnet/minecraft/world/item/ItemStack;
+      30: invokevirtual #35                 // Method net/minecraft/world/item/ItemStack.m_41720_:()Lnet/minecraft/world/item/Item;
+      33: getstatic     #41                 // Field com/voidjam/occ/init/OccModItems.DTARMOR_HELMET:Lnet/minecraftforge/registries/RegistryObject;
+      36: invokevirtual #47                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      39: if_acmpne     127
+      42: aload_0
+      43: instanceof    #49                 // class net/minecraft/server/level/ServerLevel
+      46: ifeq          124
+      49: aload_0
+      50: checkcast     #49                 // class net/minecraft/server/level/ServerLevel
+      53: astore        6
+      55: aload         6
+      57: invokevirtual #53                 // Method net/minecraft/server/level/ServerLevel.m_142572_:()Lnet/minecraft/server/MinecraftServer;
+      60: invokevirtual #59                 // Method net/minecraft/server/MinecraftServer.m_129892_:()Lnet/minecraft/commands/Commands;
+      63: new           #61                 // class net/minecraft/commands/CommandSourceStack
+      66: dup
+      67: getstatic     #67                 // Field net/minecraft/commands/CommandSource.f_80164_:Lnet/minecraft/commands/CommandSource;
+      70: new           #69                 // class net/minecraft/world/phys/Vec3
+      73: dup
+      74: aload_1
+      75: invokevirtual #75                 // Method net/minecraft/world/entity/Entity.m_20185_:()D
+      78: aload_1
+      79: invokevirtual #78                 // Method net/minecraft/world/entity/Entity.m_20186_:()D
+      82: aload_1
+      83: invokevirtual #81                 // Method net/minecraft/world/entity/Entity.m_20189_:()D
+      86: invokespecial #84                 // Method net/minecraft/world/phys/Vec3."<init>":(DDD)V
+      89: getstatic     #90                 // Field net/minecraft/world/phys/Vec2.f_82462_:Lnet/minecraft/world/phys/Vec2;
+      92: aload         6
+      94: iconst_4
+      95: ldc           #92                 // String
+      97: new           #94                 // class net/minecraft/network/chat/TextComponent
+     100: dup
+     101: ldc           #92                 // String
+     103: invokespecial #97                 // Method net/minecraft/network/chat/TextComponent."<init>":(Ljava/lang/String;)V
+     106: aload         6
+     108: invokevirtual #53                 // Method net/minecraft/server/level/ServerLevel.m_142572_:()Lnet/minecraft/server/MinecraftServer;
+     111: aconst_null
+     112: invokespecial #100                // Method net/minecraft/commands/CommandSourceStack."<init>":(Lnet/minecraft/commands/CommandSource;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec2;Lnet/minecraft/server/level/ServerLevel;ILjava/lang/String;Lnet/minecraft/network/chat/Component;Lnet/minecraft/server/MinecraftServer;Lnet/minecraft/world/entity/Entity;)V
+     115: invokevirtual #104                // Method net/minecraft/commands/CommandSourceStack.m_81324_:()Lnet/minecraft/commands/CommandSourceStack;
+     118: ldc           #106                // String particle dust_color_transition 0.502 0.000 1.000 1 1.000 0.000 0.000 ~ ~.5 ~ 0.2 1 0.2 0 6 normal
+     120: invokevirtual #112                // Method net/minecraft/commands/Commands.m_82117_:(Lnet/minecraft/commands/CommandSourceStack;Ljava/lang/String;)I
+     123: pop
+     124: goto          494
+     127: aload_1
+     128: instanceof    #15                 // class net/minecraft/world/entity/LivingEntity
+     131: ifeq          149
+     134: aload_1
+     135: checkcast     #15                 // class net/minecraft/world/entity/LivingEntity
+     138: astore_3
+     139: aload_3
+     140: getstatic     #115                // Field net/minecraft/world/entity/EquipmentSlot.CHEST:Lnet/minecraft/world/entity/EquipmentSlot;
+     143: invokevirtual #25                 // Method net/minecraft/world/entity/LivingEntity.m_6844_:(Lnet/minecraft/world/entity/EquipmentSlot;)Lnet/minecraft/world/item/ItemStack;
+     146: goto          152
+     149: getstatic     #31                 // Field net/minecraft/world/item/ItemStack.f_41583_:Lnet/minecraft/world/item/ItemStack;
+     152: invokevirtual #35                 // Method net/minecraft/world/item/ItemStack.m_41720_:()Lnet/minecraft/world/item/Item;
+     155: getstatic     #118                // Field com/voidjam/occ/init/OccModItems.DTARMOR_CHESTPLATE:Lnet/minecraftforge/registries/RegistryObject;
+     158: invokevirtual #47                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     161: if_acmpne     249
+     164: aload_0
+     165: instanceof    #49                 // class net/minecraft/server/level/ServerLevel
+     168: ifeq          246
+     171: aload_0
+     172: checkcast     #49                 // class net/minecraft/server/level/ServerLevel
+     175: astore        6
+     177: aload         6
+     179: invokevirtual #53                 // Method net/minecraft/server/level/ServerLevel.m_142572_:()Lnet/minecraft/server/MinecraftServer;
+     182: invokevirtual #59                 // Method net/minecraft/server/MinecraftServer.m_129892_:()Lnet/minecraft/commands/Commands;
+     185: new           #61                 // class net/minecraft/commands/CommandSourceStack
+     188: dup
+     189: getstatic     #67                 // Field net/minecraft/commands/CommandSource.f_80164_:Lnet/minecraft/commands/CommandSource;
+     192: new           #69                 // class net/minecraft/world/phys/Vec3
+     195: dup
+     196: aload_1
+     197: invokevirtual #75                 // Method net/minecraft/world/entity/Entity.m_20185_:()D
+     200: aload_1
+     201: invokevirtual #78                 // Method net/minecraft/world/entity/Entity.m_20186_:()D
+     204: aload_1
+     205: invokevirtual #81                 // Method net/minecraft/world/entity/Entity.m_20189_:()D
+     208: invokespecial #84                 // Method net/minecraft/world/phys/Vec3."<init>":(DDD)V
+     211: getstatic     #90                 // Field net/minecraft/world/phys/Vec2.f_82462_:Lnet/minecraft/world/phys/Vec2;
+     214: aload         6
+     216: iconst_4
+     217: ldc           #92                 // String
+     219: new           #94                 // class net/minecraft/network/chat/TextComponent
+     222: dup
+     223: ldc           #92                 // String
+     225: invokespecial #97                 // Method net/minecraft/network/chat/TextComponent."<init>":(Ljava/lang/String;)V
+     228: aload         6
+     230: invokevirtual #53                 // Method net/minecraft/server/level/ServerLevel.m_142572_:()Lnet/minecraft/server/MinecraftServer;
+     233: aconst_null
+     234: invokespecial #100                // Method net/minecraft/commands/CommandSourceStack."<init>":(Lnet/minecraft/commands/CommandSource;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec2;Lnet/minecraft/server/level/ServerLevel;ILjava/lang/String;Lnet/minecraft/network/chat/Component;Lnet/minecraft/server/MinecraftServer;Lnet/minecraft/world/entity/Entity;)V
+     237: invokevirtual #104                // Method net/minecraft/commands/CommandSourceStack.m_81324_:()Lnet/minecraft/commands/CommandSourceStack;
+     240: ldc           #106                // String particle dust_color_transition 0.502 0.000 1.000 1 1.000 0.000 0.000 ~ ~.5 ~ 0.2 1 0.2 0 6 normal
+     242: invokevirtual #112                // Method net/minecraft/commands/Commands.m_82117_:(Lnet/minecraft/commands/CommandSourceStack;Ljava/lang/String;)I
+     245: pop
+     246: goto          494
+     249: aload_1
+     250: instanceof    #15                 // class net/minecraft/world/entity/LivingEntity
+     253: ifeq          273
+     256: aload_1
+     257: checkcast     #15                 // class net/minecraft/world/entity/LivingEntity
+     260: astore        4
+     262: aload         4
+     264: getstatic     #121                // Field net/minecraft/world/entity/EquipmentSlot.LEGS:Lnet/minecraft/world/entity/EquipmentSlot;
+     267: invokevirtual #25                 // Method net/minecraft/world/entity/LivingEntity.m_6844_:(Lnet/minecraft/world/entity/EquipmentSlot;)Lnet/minecraft/world/item/ItemStack;
+     270: goto          276
+     273: getstatic     #31                 // Field net/minecraft/world/item/ItemStack.f_41583_:Lnet/minecraft/world/item/ItemStack;
+     276: invokevirtual #35                 // Method net/minecraft/world/item/ItemStack.m_41720_:()Lnet/minecraft/world/item/Item;
+     279: getstatic     #124                // Field com/voidjam/occ/init/OccModItems.DTARMOR_LEGGINGS:Lnet/minecraftforge/registries/RegistryObject;
+     282: invokevirtual #47                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     285: if_acmpne     373
+     288: aload_0
+     289: instanceof    #49                 // class net/minecraft/server/level/ServerLevel
+     292: ifeq          370
+     295: aload_0
+     296: checkcast     #49                 // class net/minecraft/server/level/ServerLevel
+     299: astore        6
+     301: aload         6
+     303: invokevirtual #53                 // Method net/minecraft/server/level/ServerLevel.m_142572_:()Lnet/minecraft/server/MinecraftServer;
+     306: invokevirtual #59                 // Method net/minecraft/server/MinecraftServer.m_129892_:()Lnet/minecraft/commands/Commands;
+     309: new           #61                 // class net/minecraft/commands/CommandSourceStack
+     312: dup
+     313: getstatic     #67                 // Field net/minecraft/commands/CommandSource.f_80164_:Lnet/minecraft/commands/CommandSource;
+     316: new           #69                 // class net/minecraft/world/phys/Vec3
+     319: dup
+     320: aload_1
+     321: invokevirtual #75                 // Method net/minecraft/world/entity/Entity.m_20185_:()D
+     324: aload_1
+     325: invokevirtual #78                 // Method net/minecraft/world/entity/Entity.m_20186_:()D
+     328: aload_1
+     329: invokevirtual #81                 // Method net/minecraft/world/entity/Entity.m_20189_:()D
+     332: invokespecial #84                 // Method net/minecraft/world/phys/Vec3."<init>":(DDD)V
+     335: getstatic     #90                 // Field net/minecraft/world/phys/Vec2.f_82462_:Lnet/minecraft/world/phys/Vec2;
+     338: aload         6
+     340: iconst_4
+     341: ldc           #92                 // String
+     343: new           #94                 // class net/minecraft/network/chat/TextComponent
+     346: dup
+     347: ldc           #92                 // String
+     349: invokespecial #97                 // Method net/minecraft/network/chat/TextComponent."<init>":(Ljava/lang/String;)V
+     352: aload         6
+     354: invokevirtual #53                 // Method net/minecraft/server/level/ServerLevel.m_142572_:()Lnet/minecraft/server/MinecraftServer;
+     357: aconst_null
+     358: invokespecial #100                // Method net/minecraft/commands/CommandSourceStack."<init>":(Lnet/minecraft/commands/CommandSource;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec2;Lnet/minecraft/server/level/ServerLevel;ILjava/lang/String;Lnet/minecraft/network/chat/Component;Lnet/minecraft/server/MinecraftServer;Lnet/minecraft/world/entity/Entity;)V
+     361: invokevirtual #104                // Method net/minecraft/commands/CommandSourceStack.m_81324_:()Lnet/minecraft/commands/CommandSourceStack;
+     364: ldc           #106                // String particle dust_color_transition 0.502 0.000 1.000 1 1.000 0.000 0.000 ~ ~.5 ~ 0.2 1 0.2 0 6 normal
+     366: invokevirtual #112                // Method net/minecraft/commands/Commands.m_82117_:(Lnet/minecraft/commands/CommandSourceStack;Ljava/lang/String;)I
+     369: pop
+     370: goto          494
+     373: aload_1
+     374: instanceof    #15                 // class net/minecraft/world/entity/LivingEntity
+     377: ifeq          397
+     380: aload_1
+     381: checkcast     #15                 // class net/minecraft/world/entity/LivingEntity
+     384: astore        5
+     386: aload         5
+     388: getstatic     #127                // Field net/minecraft/world/entity/EquipmentSlot.FEET:Lnet/minecraft/world/entity/EquipmentSlot;
+     391: invokevirtual #25                 // Method net/minecraft/world/entity/LivingEntity.m_6844_:(Lnet/minecraft/world/entity/EquipmentSlot;)Lnet/minecraft/world/item/ItemStack;
+     394: goto          400
+     397: getstatic     #31                 // Field net/minecraft/world/item/ItemStack.f_41583_:Lnet/minecraft/world/item/ItemStack;
+     400: invokevirtual #35                 // Method net/minecraft/world/item/ItemStack.m_41720_:()Lnet/minecraft/world/item/Item;
+     403: getstatic     #130                // Field com/voidjam/occ/init/OccModItems.DTARMOR_BOOTS:Lnet/minecraftforge/registries/RegistryObject;
+     406: invokevirtual #47                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     409: if_acmpne     494
+     412: aload_0
+     413: instanceof    #49                 // class net/minecraft/server/level/ServerLevel
+     416: ifeq          494
+     419: aload_0
+     420: checkcast     #49                 // class net/minecraft/server/level/ServerLevel
+     423: astore        6
+     425: aload         6
+     427: invokevirtual #53                 // Method net/minecraft/server/level/ServerLevel.m_142572_:()Lnet/minecraft/server/MinecraftServer;
+     430: invokevirtual #59                 // Method net/minecraft/server/MinecraftServer.m_129892_:()Lnet/minecraft/commands/Commands;
+     433: new           #61                 // class net/minecraft/commands/CommandSourceStack
+     436: dup
+     437: getstatic     #67                 // Field net/minecraft/commands/CommandSource.f_80164_:Lnet/minecraft/commands/CommandSource;
+     440: new           #69                 // class net/minecraft/world/phys/Vec3
+     443: dup
+     444: aload_1
+     445: invokevirtual #75                 // Method net/minecraft/world/entity/Entity.m_20185_:()D
+     448: aload_1
+     449: invokevirtual #78                 // Method net/minecraft/world/entity/Entity.m_20186_:()D
+     452: aload_1
+     453: invokevirtual #81                 // Method net/minecraft/world/entity/Entity.m_20189_:()D
+     456: invokespecial #84                 // Method net/minecraft/world/phys/Vec3."<init>":(DDD)V
+     459: getstatic     #90                 // Field net/minecraft/world/phys/Vec2.f_82462_:Lnet/minecraft/world/phys/Vec2;
+     462: aload         6
+     464: iconst_4
+     465: ldc           #92                 // String
+     467: new           #94                 // class net/minecraft/network/chat/TextComponent
+     470: dup
+     471: ldc           #92                 // String
+     473: invokespecial #97                 // Method net/minecraft/network/chat/TextComponent."<init>":(Ljava/lang/String;)V
+     476: aload         6
+     478: invokevirtual #53                 // Method net/minecraft/server/level/ServerLevel.m_142572_:()Lnet/minecraft/server/MinecraftServer;
+     481: aconst_null
+     482: invokespecial #100                // Method net/minecraft/commands/CommandSourceStack."<init>":(Lnet/minecraft/commands/CommandSource;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec2;Lnet/minecraft/server/level/ServerLevel;ILjava/lang/String;Lnet/minecraft/network/chat/Component;Lnet/minecraft/server/MinecraftServer;Lnet/minecraft/world/entity/Entity;)V
+     485: invokevirtual #104                // Method net/minecraft/commands/CommandSourceStack.m_81324_:()Lnet/minecraft/commands/CommandSourceStack;
+     488: ldc           #106                // String particle dust_color_transition 0.502 0.000 1.000 1 1.000 0.000 0.000 ~ ~.5 ~ 0.2 1 0.2 0 6 normal
+     490: invokevirtual #112                // Method net/minecraft/commands/Commands.m_82117_:(Lnet/minecraft/commands/CommandSourceStack;Ljava/lang/String;)I
+     493: pop
+     494: return
+}

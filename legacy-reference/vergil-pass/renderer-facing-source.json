@@ -1,0 +1,5 @@
+{
+  "url": "https://github.com/Antikythera-Studios/epicfight/blob/1.20.1/src/main/java/yesman/epicfight/client/renderer/patched/entity/PatchedEntityRenderer.java",
+  "sha": "e61db32b8a343cbe81f24752b6638eaa845985cc",
+  "excerpt": "void mulPoseStack(PoseStack poseStack, Armature armature, E entity, T entitypatch, float partialTicks) {\n\t\tOpenMatrix4f modelMatrix = entitypatch.getModelMatrix(partialTicks);\n        poseStack.mulPose(QuaternionUtils.YP.rotationDegrees(180.0F));\n        MathUtils.mulStack(poseStack, modelMatrix);\n        \n        if (LivingEntityRenderer.isEntityUpsideDown(entity)) {\n        \tposeStack.translate(0.0D, entity.getBbHeight() + 0.1F, 0.0D);\n        \tposeStack.mulPose(QuaternionUtils.ZP.rotationDegrees(180.0F));\n\t\t}\n\t}\n\t\n\tpublic void setArmaturePose(T entitypatch, Armature armature, float partialTicks) {\n\t\tPose pose = entitypatch.getAnimator().getPose(partialTicks);\n        this.setJointTransfor"
+}

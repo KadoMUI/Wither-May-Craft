@@ -1,0 +1,1 @@
+        SWORD_MOUNT_ATTACK = new MountAttackAnimation(0.16f, 0.1f, 0.2f, 0.25f, 0.7f, null, biped.toolR, "biped/combat/sword_mount_attack", biped);

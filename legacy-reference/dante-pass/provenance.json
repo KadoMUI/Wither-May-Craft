@@ -1,0 +1,29 @@
+{
+  "skin_source": "User attachment 33063.png (01-33063.png)",
+  "skin_sha256": "753260ae0878e81794f774b3fca772ea6438ec6570bbb5a05db1952a7af13bc6",
+  "dimensions": [
+    64,
+    64
+  ],
+  "health": "500, equal to Vergil phase 1",
+  "animations": "Existing OCC Rebellion and Enderblaster; WOM 2.0.171 native Ender Step; Epic Fight native Phantom Ascent and longsword active guard",
+  "ai": "New OCC NPC decisions, range hysteresis and cooldowns; not a player SkillContainer",
+  "dt_skin_source": "User attachment 33072.png (01-33072.png)",
+  "dt_skin_sha256": "361fa5837187e75442959b8031e8060934bd789ec0740e143d01c1477e2a022e",
+  "phase_three": {
+    "item": "efn:nf_claw (EFNItem.NF_CLAW)",
+    "animation_class": "com.hm.efn.gameasset.animations.EFNClawAnimations_N",
+    "nightfall_sha256": "44f8892e62824148e1484b3e5a250f2e0f8cf1ce9a88cd1bc7a8e2b8ceef7818",
+    "skin": "Existing supplied human skin; DT skin remains Phase 2 only",
+    "stats": "Same 500 HP/+10% damage/+10% speed; omit extra roar stat buff"
+  },
+  "sdt_skin_sha256": "5eef30a19496e4ec4c7df2d75f09b8ce1ca74c48edf912f473b411331cdc37ec",
+  "sdt_skin_source": "01-33073.png",
+  "phase_four": {
+    "item": "occ:devil_sword_dante exclusively",
+    "stats": "500 HP, +20% total outgoing damage and movement speed over Phase 1",
+    "animations": "Native EFNYamatoAnimations Demon clips via existing YamatoNativeAnimations; original graph damage/conversion offsets",
+    "skin": "Exact user attachment 01-33073.png",
+    "callback_audit": "Nightfall 3.4.2 EFNYamatoAnimations and YamatoAttackAnimation bytecode in vergil-pass; ground slam Player casts guarded by instanceof, attack callback casts target capability only when it is a player; no player skill container invoked"
+  }
+}

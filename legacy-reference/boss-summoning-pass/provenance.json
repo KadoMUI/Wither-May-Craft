@@ -1,0 +1,12 @@
+{
+  "forge_source": {
+    "repository": "MinecraftForge/MinecraftForge",
+    "ref": "1.20.x",
+    "path": "src/main/java/net/minecraftforge/common/ForgeSpawnEggItem.java",
+    "blob_sha": "f90950ceefbfb6c9a026590eb4b85d7f85cf07c7",
+    "verified_contract": "Supplier<? extends EntityType<? extends Mob>> constructor, native color and dispenser registration."
+  },
+  "baseline": "OCC-0.13.21-Trish-Boss-Source.zip",
+  "baseline_sha256": "3d7a8c664da13423f8bcf40c850ed5ba2efa7dbf64bdcc600d0d18ddc0bfc51a",
+  "summoning_scope": "All five real bosses; no standalone Vergil Doppelganger egg."
+}

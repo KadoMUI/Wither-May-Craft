@@ -1,0 +1,44 @@
+[
+  {
+    "source": "https://github.com/Antikythera-Studios/epicfight/blob/1.20.1/src/main/java/yesman/epicfight/client/renderer/patched/entity/PatchedLivingEntityRenderer.java",
+    "blob_sha": "85d30de87987097268cb542df751ec6610660e33",
+    "ref": "1.20.1",
+    "note": "API review only; moving branch snapshot, not a pinned-binary compile"
+  },
+  {
+    "source": "https://github.com/Antikythera-Studios/epicfight/blob/1.20.1/src/main/java/yesman/epicfight/client/renderer/patched/entity/PHumanoidRenderer.java",
+    "blob_sha": "559ae0acc4cd52f2703799e6e9988fbd4065cbcb",
+    "ref": "1.20.1",
+    "note": "API review only; moving branch snapshot, not a pinned-binary compile"
+  },
+  {
+    "source": "https://github.com/Antikythera-Studios/epicfight/blob/1.20.1/src/main/java/yesman/epicfight/client/renderer/patched/layer/WearableItemLayer.java",
+    "blob_sha": "4f9aa6112320830ccd3a56c7b04d6d96086d51c7",
+    "ref": "1.20.1",
+    "note": "API review only; moving branch snapshot, not a pinned-binary compile"
+  },
+  {
+    "source": "https://github.com/Antikythera-Studios/epicfight/blob/1.20.1/src/main/java/yesman/epicfight/client/renderer/patched/layer/PatchedLayer.java",
+    "blob_sha": "097df22462bd9f9232e0b0135a57ab1f548c6083",
+    "ref": "1.20.1",
+    "note": "API review only; moving branch snapshot, not a pinned-binary compile"
+  },
+  {
+    "source": "https://github.com/Antikythera-Studios/epicfight/blob/1.20.1/src/main/java/yesman/epicfight/client/renderer/patched/entity/PPlayerRenderer.java",
+    "blob_sha": "96e7dfbba0755f581687aef2da62a2e70c2183a0",
+    "ref": "1.20.1",
+    "note": "API review only; moving branch snapshot, not a pinned-binary compile"
+  },
+  {
+    "source": "https://github.com/Antikythera-Studios/epicfight/blob/1.20.1/src/main/java/yesman/epicfight/client/renderer/FirstPersonRenderer.java",
+    "blob_sha": "4634d9a74332b0fad1be3562a33e3a12b62fbefe",
+    "ref": "1.20.1",
+    "note": "API review only; moving branch snapshot, not a pinned-binary compile"
+  },
+  {
+    "source": "https://github.com/Antikythera-Studios/epicfight/blob/1.20.1/src/main/java/yesman/epicfight/client/events/engine/RenderEngine.java",
+    "blob_sha": "9f919c4dfbef06c79cc5a9dd0247c2951f9b7080",
+    "ref": "1.20.1",
+    "note": "API review only; moving branch snapshot, not a pinned-binary compile"
+  }
+]

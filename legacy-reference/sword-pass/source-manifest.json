@@ -1,0 +1,66 @@
+[
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/SwordAnimations.java",
+    "sha256": "47cad111948839eaaa2b233338e323043af4a82b0c2a9574e5fba33711f3c773"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/SwordEvents.java",
+    "sha256": "9667dc2ddd36e1b3354fdb66408536c783d47343d78c987234c4488e38798210"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/LegacySwordSounds.java",
+    "sha256": "82cd18cbf5956c0a248b689c7353b3eba9fbd333230424d7cbc0dd258b3d2e7a"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/LegacyWeaponPresets.java",
+    "sha256": "c0f6c6ca77d337bc2818ca68e4d4a5c0018476e556123dee9ba91c1dd86166c6"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/LegacyLivingAnimations.java",
+    "sha256": "2d93f832299f64dda61031c19468c72e5038ffae34b4a0e2e9ab8d79ff89447d"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/LegacyParticles.java",
+    "sha256": "134e1f092fee2b5be958df24006bab330cc16a84158d503930b5fbbc52116664"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/animation/LegacyPlainAttackAnimation.java",
+    "sha256": "fd0f02b5dc95ace5d3986d8ef2b1a46c5c4b61302da474c58a1ac1377404b49d"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/OverbloodCutParticle.java",
+    "sha256": "4436b07cb32c65c8d98ce4a3768cc75894c5a0de12909bf1e5feca9d06ef31a8"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/OverbloodHitParticle.java",
+    "sha256": "82db9c059053b832985ff9573f4cf54d404e380b077c4b4bf9701c3ff72ac847"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/WOMGroundSlamParticle.java",
+    "sha256": "0288410062789cb6f317aaf81d8b8798e38db2e77ffb724a7e40e0ab720ed91f"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/LegacyShootingClient.java",
+    "sha256": "76d2e51f061d9160ff226db1b02d5e186cddf51c0da462f93a4c0578897cc710"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/swords/TrueBerserkSkill.java",
+    "sha256": "b672968f5fbb7007aa9c51a24d2641bf3c84ddbb68a44d502839593d6778ed12"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/swords/SwordSkills.java",
+    "sha256": "0166482d25663f01515c6d8330cd6393aa95ca043074d561a4b780c752b22aa4"
+  },
+  {
+    "source": "src/combatgametest/java/com/voidjam/wmc/port/epicfight/SwordMovesetGameTests.java",
+    "sha256": "6e58c9d7da451f82a72b27b38255ccad7228407fae012c67e146eaf8a58e1981"
+  },
+  {
+    "source": "src/clientaudit/java/com/voidjam/wmc/port/epicfight/TextureClientAudit.java",
+    "sha256": "8737b5df2ab27b696a84bf03054e03d5e9df5592f08f3e32899caad8beafde07"
+  },
+  {
+    "source": "scripts/validate_sword_movesets.py",
+    "sha256": "9abbeb4f235d1992d996008841930a11beed68b41a76497874e1b947e40ea001"
+  }
+]

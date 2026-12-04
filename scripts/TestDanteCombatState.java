@@ -1,0 +1,92 @@
+import com.voidjam.wmc.port.dante.DanteCombatState;
+import com.voidjam.wmc.port.dante.DantePhaseRules;
+import com.voidjam.wmc.port.dante.DanteCombatState.Weapon;
+public class TestDanteCombatState {
+ static void check(boolean result,String message){if(!result)throw new AssertionError(message);}
+ public static void main(String[] args){
+  var s=new DanteCombatState();
+  check(s.select(Weapon.REBELLION,100,true)==Weapon.REBELLION,"Cannot swap during an attack");
+  check(s.select(Weapon.REBELLION,37,false)==Weapon.PISTOLS,"Switch at range");
+  check(s.select(Weapon.PISTOLS,1,false)==Weapon.PISTOLS,"Swap cooldown prevents thrashing");
+  for(int i=0;i<40;i++)s.tick(true);
+  check(s.select(Weapon.PISTOLS,25,false)==Weapon.PISTOLS,"Hysteresis holds midrange");
+  check(s.select(Weapon.PISTOLS,9,false)==Weapon.REBELLION,"Close range sword");
+  check(!s.step(false)&&s.step(true)&&!s.step(true),"Step eligibility/cooldown");
+  check(!s.parry(4,true,-1,true)&&!s.parry(4,false,1,true)&&!s.parry(0,true,1,true),"Rear/environment/zero excluded");
+  check(s.parry(4,true,1,true)&&!s.parry(4,true,1,true),"Parry cooldown");
+  s.groundJump();check(s.ascent(false,false,true)&&!s.ascent(false,true,true),"Exactly one extra jump");
+  var restored=new DanteCombatState();restored.restore(s.save());check(!restored.ascent(false,true,true),"Reload preserves spent ascent");
+  check(restored.protectFall(2)&&!restored.protectFall(2),"One small fall protection");
+  s.tick(true);check(!s.ascent(true,false,true)&&s.ascent(false,true,true),"Landing replenishes; ledge fall accepted");
+  check(s.protectFall(3)==false&&!s.protectFall(1),"Large fall still consumes protection");
+  check(s.beginStabs(100),"Stabs begins");check(s.loopStabs(199,true)&&!s.loopStabs(200,true),"Exact 100 tick sustain cap");
+  check(!s.loopStabs(101,false)&&!s.beginStabs(101),"Interruption and cooldown");s.cancelStabs();check(!s.loopStabs(102,true),"Cancel stops sustain");
+  for(int i=0;i<200;i++)s.tick(true);check(s.beginStabs(400),"Stabs recovers");
+  restored.restore(s.save());check(!restored.loopStabs(401,true),"Reload cannot resurrect an animation");
+  var dt=new DanteCombatState();dt.phase(2);check(dt.step(true),"DT step starts");for(int i=0;i<15;i++)dt.tick(false);check(!dt.step(true),"DT cooldown not premature");dt.tick(false);check(dt.step(true),"DT step recovers in 16 ticks");
+  check(DantePhaseRules.transform(1,false)&&DantePhaseRules.transform(2,false)&&DantePhaseRules.transform(3,false)&&!DantePhaseRules.transform(4,false)&&!DantePhaseRules.transform(1,true),"Exactly three phase refills, kill bypass");
+  check(DantePhaseRules.damageMultiplier(2)==1.10F&&DantePhaseRules.speedBonus(2)==.10,"Exact DT boosts");
+  check(DantePhaseRules.recovery(2)<DantePhaseRules.recovery(1)&&DantePhaseRules.jumpChance(2)<DantePhaseRules.jumpChance(1),"DT aggression");
+
+  check(DantePhaseRules.damageMultiplier(3)==DantePhaseRules.damageMultiplier(2)&&DantePhaseRules.speedBonus(3)==DantePhaseRules.speedBonus(2),"Phase 3 retains stats");
+  check(DantePhaseRules.stepCooldown(3)<DantePhaseRules.stepCooldown(2)&&DantePhaseRules.parryCooldown(3)<DantePhaseRules.parryCooldown(2),"More frequent Phase 3 defenses");
+  var third=new DanteCombatState();third.phase(3);
+  check(third.select(Weapon.REBELLION,9,false)==Weapon.DSD,"Phase 3 removes Rebellion");
+  for(int i=0;i<20;i++)third.tick(true);
+  for(int i=0;i<2;i++)third.attackStarted(Weapon.DSD);
+  check(third.select(Weapon.DSD,9,false)==Weapon.DSD,"Two attacks hold sword");
+  third.attackStarted(Weapon.DSD);
+  check(third.select(Weapon.DSD,9,true)==Weapon.DSD,"Rotation cannot interrupt attacks");
+  check(third.select(Weapon.DSD,9,false)==Weapon.CLAWS,"Three attacks rotate to claws");
+  for(int i=0;i<20;i++)third.tick(true);
+  for(int i=0;i<3;i++)third.attackStarted(Weapon.CLAWS);
+  check(third.select(Weapon.CLAWS,9,false)==Weapon.DSD,"Claws rotate back to DSD");
+  for(int i=0;i<20;i++)third.tick(true);
+  check(third.select(Weapon.DSD,100,false)==Weapon.PISTOLS,"Phase 3 guns at range");
+  for(int i=0;i<20;i++)third.tick(true);
+  check(third.select(Weapon.PISTOLS,9,false)==Weapon.DSD,"Pistol approach restores DSD");
+  var ranged=new DanteCombatState();ranged.phase(3);
+  for(int i=0;i<3;i++)ranged.attackStarted(Weapon.PISTOLS);
+  check(ranged.select(Weapon.PISTOLS,100,true)==Weapon.PISTOLS,"Busy clips retain equipment");
+  check(ranged.select(Weapon.PISTOLS,100,false)==Weapon.CLAWS,"Three started volleys force claws even at stationary pistol range");
+  for(int i=0;i<30;i++)ranged.tick(true);
+  check(ranged.select(Weapon.CLAWS,100,false)==Weapon.CLAWS,"Claws stay selected while approaching");
+  check(ranged.select(Weapon.CLAWS,9,false)==Weapon.CLAWS,"Arriving keeps claws until attacks begin");
+  for(int i=0;i<3;i++)ranged.attackStarted(Weapon.CLAWS);
+  check(ranged.select(Weapon.CLAWS,9,false)==Weapon.DSD,"Interrupted started claw attacks still advance rotation");
+  check(third.parry(4,true,1,true),"Phase 3 parry");for(int i=0;i<7;i++)third.tick(false);check(!third.parry(4,true,1,true),"Eight-tick parry boundary");third.tick(false);check(third.parry(4,true,1,true),"More frequent parry");
+  check(DantePhaseRules.roarLostHealthDamage(20,20)==1&&DantePhaseRules.roarLostHealthDamage(200,100)==10&&DantePhaseRules.roarLostHealthDamage(1000,1)==30,"Native roar lost-health floor and cap");
+  check(DantePhaseRules.attackEnded(false,true,false),"ServerAnimator EMPTY handoff counts completion");
+  check(DantePhaseRules.attackEnded(true,false,true)&&!DantePhaseRules.attackEnded(true,false,false)&&!DantePhaseRules.attackEnded(false,false,true),"Running clips and stun replacements do not count");
+  var fourth=new DanteCombatState();fourth.phase(4);
+  for(var held:Weapon.values())for(double range:new double[]{1,25,100}){
+   check(fourth.select(held,range,false)==Weapon.DSD,"SDT exclusively DSD at every range");
+   check(fourth.select(held,range,true)==Weapon.DSD,"SDT cannot reintroduce earlier equipment");
+  }
+  check(DantePhaseRules.normalize(99)==4&&DantePhaseRules.normalize(-1)==1,"Four-phase save bounds");
+  check(DantePhaseRules.damageMultiplier(4)==1.20F&&DantePhaseRules.speedBonus(4)==.20,"Cumulative twenty percent SDT boosts");
+  check(DantePhaseRules.recovery(4)==0&&DantePhaseRules.defenseDecision(4)==12,"Relentless SDT decisions");
+  check(fourth.parry(4,true,1,true)&&fourth.step(true),"SDT defenses start");
+  for(int i=0;i<3;i++)fourth.tick(false);
+  check(!fourth.parry(4,true,1,true)&&!fourth.step(true),"SDT defenses cannot repeat before four ticks");
+  fourth.tick(false);check(fourth.parry(4,true,1,true)&&!fourth.step(true),"Parry remains fast while step stays locked");
+  for(int i=0;i<35;i++)fourth.tick(false);
+  check(!fourth.step(true),"Ender Step cannot repeat before forty ticks");
+  fourth.tick(false);check(fourth.step(true),"Ender Step recovers after forty ticks");
+  check(DantePhaseRules.sdtAirPreferred(0)&&DantePhaseRules.sdtAirPreferred(1)&&!DantePhaseRules.sdtAirPreferred(2)&&!DantePhaseRules.sdtAirPreferred(3)&&DantePhaseRules.sdtAirPreferred(4),"Flight and ground attack rotation");
+  check(!DantePhaseRules.sdtClosingStep(63)&&DantePhaseRules.sdtClosingStep(64)&&DantePhaseRules.sdtClosingStep(144)&&!DantePhaseRules.sdtClosingStep(145),"Only long-range closing steps");
+  check(DantePhaseRules.sdtDefenseStep(true,false,true)&&!DantePhaseRules.sdtDefenseStep(false,false,true)&&!DantePhaseRules.sdtDefenseStep(true,true,true),"No defensive steps during an attack or pending counter");
+  check(DantePhaseRules.sdtFlightSpeed(0)==0&&DantePhaseRules.sdtFlightSpeed(1)==.32&&DantePhaseRules.sdtFlightSpeed(99)==.82,"Flight accelerates with distance and is capped");
+  check(!fourth.parry(4,false,1,true)&&!fourth.parry(4,true,-1,true),"SDT retains damage-source exclusions");
+  var ids=new java.util.HashSet<String>();
+  for(int i=0;i<6;i++)ids.add(com.voidjam.wmc.port.vergil.DanteDemonRepertoire.ground(i));
+  for(int i=0;i<5;i++)ids.add(com.voidjam.wmc.port.vergil.DanteDemonRepertoire.air(i));
+  check(ids.equals(java.util.Set.of("v11","v12","v13","v14","volcano_full","v16","v18","mob_drive","v19")),"Every distinct Demon base/air attack reachable");
+  for(int i=0;i<6;i++)check(com.voidjam.wmc.port.vergil.YamatoRepertoire.get(com.voidjam.wmc.port.vergil.DanteDemonRepertoire.ground(i)).canStart(4,true),"Ground eligibility");
+  for(int i=0;i<5;i++)check(com.voidjam.wmc.port.vergil.YamatoRepertoire.get(com.voidjam.wmc.port.vergil.DanteDemonRepertoire.air(i)).canStart(4,false),"Air eligibility");
+  check(com.voidjam.wmc.port.vergil.DanteDemonRepertoire.continuation("v14",.69F,true)==null&&com.voidjam.wmc.port.vergil.DanteDemonRepertoire.continuation("v14",.7F,false)==null,"Volcano hold only at native threshold and deliberate charge");
+  check("Volcano_hold".equals(com.voidjam.wmc.port.vergil.DanteDemonRepertoire.continuation("v14",.7F,true)),"Native Volcano charged transition");
+  check(com.voidjam.wmc.port.vergil.DanteDemonRepertoire.hitFollowUp("v16",false)==null&&com.voidjam.wmc.port.vergil.DanteDemonRepertoire.hitFollowUp("v11",true)==null&&"killerbee_hit".equals(com.voidjam.wmc.port.vergil.DanteDemonRepertoire.hitFollowUp("v16",true)),"Killer Bee bounce requires real contact");
+  System.out.println("PASS: Dante range swaps, locked attacks, cooldowns, parry exclusions, ascent limits/reload and 100-tick Million Stabs.");
+ }
+}

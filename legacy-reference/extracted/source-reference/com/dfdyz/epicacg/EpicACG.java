@@ -1,0 +1,106 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  com.mojang.logging.LogUtils
+ *  net.minecraftforge.api.distmarker.Dist
+ *  net.minecraftforge.api.distmarker.OnlyIn
+ *  net.minecraftforge.client.event.RegisterClientReloadListenersEvent
+ *  net.minecraftforge.common.MinecraftForge
+ *  net.minecraftforge.eventbus.api.EventPriority
+ *  net.minecraftforge.eventbus.api.IEventBus
+ *  net.minecraftforge.fml.common.Mod
+ *  net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent
+ *  net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent
+ *  net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext
+ *  net.minecraftforge.fml.loading.FMLEnvironment
+ *  org.slf4j.Logger
+ */
+package com.dfdyz.epicacg;
+
+import com.dfdyz.epicacg.command.ClientCommands;
+import com.dfdyz.epicacg.config.ClientConfig;
+import com.dfdyz.epicacg.efmextra.skills.EpicACGSkillCategories;
+import com.dfdyz.epicacg.efmextra.skills.EpicACGSkillSlot;
+import com.dfdyz.epicacg.event.ControllerEvent;
+import com.dfdyz.epicacg.event.LoadingEvents;
+import com.dfdyz.epicacg.network.Netmgr;
+import com.dfdyz.epicacg.registry.Entities;
+import com.dfdyz.epicacg.registry.Items;
+import com.dfdyz.epicacg.registry.MobEffects;
+import com.dfdyz.epicacg.registry.MyAnimations;
+import com.dfdyz.epicacg.registry.MyModels;
+import com.dfdyz.epicacg.registry.MySkills;
+import com.dfdyz.epicacg.registry.Particles;
+import com.dfdyz.epicacg.registry.PostEffects;
+import com.dfdyz.epicacg.registry.WeaponTypes;
+import com.mojang.logging.LogUtils;
+import net.minecraftforge.api.distmarker.Dist;
+import net.minecraftforge.api.distmarker.OnlyIn;
+import net.minecraftforge.client.event.RegisterClientReloadListenersEvent;
+import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.eventbus.api.EventPriority;
+import net.minecraftforge.eventbus.api.IEventBus;
+import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
+import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
+import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+import net.minecraftforge.fml.loading.FMLEnvironment;
+import org.slf4j.Logger;
+
+@Mod(value="epicacg")
+public class EpicACG {
+    public static final String MODID = "epicacg";
+    public static final Logger LOGGER = LogUtils.getLogger();
+    public static final String VERSION = "18.5.21.3";
+
+    public EpicACG() {
+        IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
+        IEventBus fg_bus = MinecraftForge.EVENT_BUS;
+        bus.addListener(this::setupCommon);
+        if (FMLEnvironment.dist == Dist.CLIENT) {
+            bus.addListener(EventPriority.LOWEST, this::regClientReloader);
+            bus.addListener(Particles::registryParticles);
+            bus.addListener(PostEffects::register);
+            bus.addListener(this::setupClient);
+            bus.addListener(LoadingEvents::onModelBaked);
+            fg_bus.addListener(ClientCommands::registerClientCommands);
+        }
+        bus.addListener(MyAnimations::registerAnimations);
+        bus.addListener(WeaponTypes::register);
+        EpicACGSkillCategories.ENUM_MANAGER.loadPreemptive(EpicACGSkillCategories.class);
+        EpicACGSkillSlot.ENUM_MANAGER.loadPreemptive(EpicACGSkillSlot.class);
+        WeaponTypes.EpicACGWeaponCategories.ENUM_MANAGER.loadPreemptive(WeaponTypes.EpicACGWeaponCategories.class);
+        WeaponTypes.EpicACGStyles.ENUM_MANAGER.loadPreemptive(WeaponTypes.EpicACGStyles.class);
+        Items.ITEMS.register(bus);
+        Entities.ENTITIES.register(bus);
+        Particles.PARTICLES.register(bus);
+        MobEffects.EFFECTS.register(bus);
+        bus.register((Object)Netmgr.CHANNEL);
+        fg_bus.register((Object)this);
+        fg_bus.addListener(MySkills::BuildSkills);
+    }
+
+    private void setupCommon(FMLCommonSetupEvent event) {
+        event.enqueueWork(Netmgr::register);
+        MySkills.registerSkills();
+    }
+
+    private void setupClient(FMLClientSetupEvent event) {
+        ControllerEvent.EpicAddonKeyMapping.Reg();
+        MyAnimations.LoadCamAnims();
+        MyModels.LoadOtherModel();
+        event.enqueueWork(LoadingEvents::RegItemModelOverride);
+        try {
+            ClientConfig.Load(false);
+        }
+        catch (Exception e) {
+            throw new RuntimeException(e);
+        }
+    }
+
+    @OnlyIn(value=Dist.CLIENT)
+    public void regClientReloader(RegisterClientReloadListenersEvent event) {
+    }
+}
+

@@ -1,0 +1,838 @@
+Compiled from "EFNDodgeAnimations.java"
+public class com.hm.efn.gameasset.animations.EFNDodgeAnimations {
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.dodge.EFNDodgeAnimation_ROLL> DODGE_ROLL_F;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.dodge.EFNDodgeAnimation_ROLL> DODGE_ROLL_B;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.dodge.EFNDodgeAnimation_ROLL_MOB> DODGE_ROLL_F_MOB;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.dodge.EFNDodgeAnimation_ROLL_MOB> DODGE_ROLL_B_MOB;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.dodge.EFNDodgeAnimation_STEP> DODGE_STEP_F;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.dodge.EFNDodgeAnimation_STEP> DODGE_STEP_B;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.dodge.EFNDodgeAnimation_STEP> DODGE_STEP_L;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.dodge.EFNDodgeAnimation_STEP> DODGE_STEP_R;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.dodge.EFNDodgeAnimation_STEP_MOB> DODGE_STEP_F_MOB;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.dodge.EFNDodgeAnimation_STEP_MOB> DODGE_STEP_B_MOB;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.dodge.EFNDodgeAnimation_STEP_MOB> DODGE_STEP_L_MOB;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.dodge.EFNDodgeAnimation_STEP_MOB> DODGE_STEP_R_MOB;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.dodge.EFNDodgeAnimation_YAMATO> YAMATO_STEP_F;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.dodge.EFNDodgeAnimation_YAMATO> YAMATO_STEP_B;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.dodge.EFNDodgeAnimation_YAMATO> YAMATO_STEP_L;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.dodge.EFNDodgeAnimation_YAMATO> YAMATO_STEP_R;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.dodge.EFNDodgeAnimation_YAMATO> YAMATO_STEP_D;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.dodge.EFNDodgeAnimation_YAMATO> YAMATO_STEP_U;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.dodge.EFNDodgeAnimation_MURASAMA> MURASAMA_ROLL_F;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.dodge.EFNDodgeAnimation_MURASAMA> MURASAMA_ROLL_B;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.dodge.EFNDodgeAnimation_MURASAMA> MURASAMA_ROLL_F_AIR;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.dodge.EFNDodgeAnimation_MURASAMA> MURASAMA_ROLL_F_EX;
+
+  public com.hm.efn.gameasset.animations.EFNDodgeAnimations();
+    Code:
+       0: aload_0
+       1: invokespecial #105                // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void build(yesman.epicfight.api.animation.AnimationManager$AnimationBuilder);
+    Code:
+       0: aload_0
+       1: ldc           #111                // String biped/dodge/dodge_f
+       3: invokedynamic #130,  0            // InvokeDynamic #0:apply:()Ljava/util/function/Function;
+       8: invokevirtual #134                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      11: putstatic     #136                // Field DODGE_ROLL_F:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      14: aload_0
+      15: ldc           #138                // String biped/dodge/dodge_b
+      17: invokedynamic #143,  0            // InvokeDynamic #1:apply:()Ljava/util/function/Function;
+      22: invokevirtual #134                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      25: putstatic     #145                // Field DODGE_ROLL_B:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      28: aload_0
+      29: ldc           #147                // String biped/dodge_mob/dodge_f
+      31: invokedynamic #154,  0            // InvokeDynamic #2:apply:()Ljava/util/function/Function;
+      36: invokevirtual #134                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      39: putstatic     #156                // Field DODGE_ROLL_F_MOB:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      42: aload_0
+      43: ldc           #158                // String biped/dodge_mob/dodge_b
+      45: invokedynamic #163,  0            // InvokeDynamic #3:apply:()Ljava/util/function/Function;
+      50: invokevirtual #134                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      53: putstatic     #165                // Field DODGE_ROLL_B_MOB:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      56: aload_0
+      57: ldc           #167                // String biped/dodge/step_f
+      59: invokedynamic #174,  0            // InvokeDynamic #4:apply:()Ljava/util/function/Function;
+      64: invokevirtual #134                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      67: putstatic     #176                // Field DODGE_STEP_F:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      70: aload_0
+      71: ldc           #178                // String biped/dodge/step_b
+      73: invokedynamic #183,  0            // InvokeDynamic #5:apply:()Ljava/util/function/Function;
+      78: invokevirtual #134                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      81: putstatic     #185                // Field DODGE_STEP_B:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      84: aload_0
+      85: ldc           #187                // String biped/dodge/step_l
+      87: invokedynamic #192,  0            // InvokeDynamic #6:apply:()Ljava/util/function/Function;
+      92: invokevirtual #134                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      95: putstatic     #194                // Field DODGE_STEP_L:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      98: aload_0
+      99: ldc           #196                // String biped/dodge/step_r
+     101: invokedynamic #201,  0            // InvokeDynamic #7:apply:()Ljava/util/function/Function;
+     106: invokevirtual #134                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     109: putstatic     #203                // Field DODGE_STEP_R:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     112: aload_0
+     113: ldc           #205                // String biped/dodge_mob/step_f
+     115: invokedynamic #212,  0            // InvokeDynamic #8:apply:()Ljava/util/function/Function;
+     120: invokevirtual #134                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     123: putstatic     #214                // Field DODGE_STEP_F_MOB:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     126: aload_0
+     127: ldc           #216                // String biped/dodge_mob/step_b
+     129: invokedynamic #221,  0            // InvokeDynamic #9:apply:()Ljava/util/function/Function;
+     134: invokevirtual #134                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     137: putstatic     #223                // Field DODGE_STEP_B_MOB:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     140: aload_0
+     141: ldc           #225                // String biped/dodge_mob/step_l
+     143: invokedynamic #230,  0            // InvokeDynamic #10:apply:()Ljava/util/function/Function;
+     148: invokevirtual #134                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     151: putstatic     #232                // Field DODGE_STEP_L_MOB:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     154: aload_0
+     155: ldc           #234                // String biped/dodge_mob/step_r
+     157: invokedynamic #239,  0            // InvokeDynamic #11:apply:()Ljava/util/function/Function;
+     162: invokevirtual #134                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     165: putstatic     #241                // Field DODGE_STEP_R_MOB:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     168: aload_0
+     169: ldc           #243                // String biped/dodge/hf_murasama_dodge_f
+     171: invokedynamic #250,  0            // InvokeDynamic #12:apply:()Ljava/util/function/Function;
+     176: invokevirtual #134                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     179: putstatic     #252                // Field MURASAMA_ROLL_F:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     182: aload_0
+     183: ldc           #254                // String biped/dodge/hf_murasama_dodge_f_ex
+     185: invokedynamic #259,  0            // InvokeDynamic #13:apply:()Ljava/util/function/Function;
+     190: invokevirtual #134                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     193: putstatic     #261                // Field MURASAMA_ROLL_F_EX:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     196: aload_0
+     197: ldc_w         #263                // String biped/dodge/hf_murasama_dodge_f_air
+     200: invokedynamic #268,  0            // InvokeDynamic #14:apply:()Ljava/util/function/Function;
+     205: invokevirtual #134                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     208: putstatic     #270                // Field MURASAMA_ROLL_F_AIR:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     211: aload_0
+     212: ldc_w         #272                // String biped/dodge/hf_murasama_dodge_b
+     215: invokedynamic #277,  0            // InvokeDynamic #15:apply:()Ljava/util/function/Function;
+     220: invokevirtual #134                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     223: putstatic     #279                // Field MURASAMA_ROLL_B:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     226: aload_0
+     227: ldc_w         #281                // String biped/dodge/dmcyamato_dodge_f
+     230: invokedynamic #288,  0            // InvokeDynamic #16:apply:()Ljava/util/function/Function;
+     235: invokevirtual #134                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     238: putstatic     #290                // Field YAMATO_STEP_F:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     241: aload_0
+     242: ldc_w         #292                // String biped/dodge/dmcyamato_dodge_b
+     245: invokedynamic #297,  0            // InvokeDynamic #17:apply:()Ljava/util/function/Function;
+     250: invokevirtual #134                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     253: putstatic     #299                // Field YAMATO_STEP_B:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     256: aload_0
+     257: ldc_w         #301                // String biped/dodge/dmcyamato_dodge_l
+     260: invokedynamic #306,  0            // InvokeDynamic #18:apply:()Ljava/util/function/Function;
+     265: invokevirtual #134                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     268: putstatic     #308                // Field YAMATO_STEP_L:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     271: aload_0
+     272: ldc_w         #310                // String biped/dodge/dmcyamato_dodge_r
+     275: invokedynamic #315,  0            // InvokeDynamic #19:apply:()Ljava/util/function/Function;
+     280: invokevirtual #134                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     283: putstatic     #317                // Field YAMATO_STEP_R:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     286: aload_0
+     287: ldc_w         #319                // String biped/dodge/dmcyamato_dodge_down
+     290: invokedynamic #324,  0            // InvokeDynamic #20:apply:()Ljava/util/function/Function;
+     295: invokevirtual #134                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     298: putstatic     #326                // Field YAMATO_STEP_D:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     301: aload_0
+     302: ldc_w         #328                // String biped/dodge/dmcyamato_dodge_up
+     305: invokedynamic #333,  0            // InvokeDynamic #21:apply:()Ljava/util/function/Function;
+     310: invokevirtual #134                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     313: putstatic     #335                // Field YAMATO_STEP_U:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     316: return
+
+  private static com.hm.efn.animations.types.dodge.EFNDodgeAnimation_YAMATO lambda$build$30(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #339                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO
+       3: dup
+       4: ldc_w         #340                // float 0.1f
+       7: ldc_w         #341                // float 0.3f
+      10: aload_0
+      11: ldc_w         #342                // float 0.6f
+      14: ldc_w         #343                // float 1.65f
+      17: getstatic     #347                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      20: invokespecial #350                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO."<init>":(FFLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;FFLyesman/epicfight/api/asset/AssetAccessor;)V
+      23: getstatic     #354                // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.NO_GRAVITY_TIME:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+      26: iconst_2
+      27: newarray       float
+      29: dup
+      30: iconst_0
+      31: fconst_0
+      32: fastore
+      33: dup
+      34: iconst_1
+      35: ldc_w         #355                // float 0.4f
+      38: fastore
+      39: invokestatic  #361                // Method yesman/epicfight/api/utils/TimePairList.create:([F)Lyesman/epicfight/api/utils/TimePairList;
+      42: invokevirtual #365                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      45: getstatic     #368                // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.MOVE_VERTICAL:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+      48: iconst_1
+      49: invokestatic  #374                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      52: invokevirtual #377                // Method yesman/epicfight/api/animation/types/StaticAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      55: iconst_1
+      56: anewarray     #36                 // class yesman/epicfight/api/animation/property/AnimationEvent
+      59: dup
+      60: iconst_0
+      61: ldc_w         #378                // float 0.07f
+      64: invokedynamic #388,  0            // InvokeDynamic #22:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+      69: getstatic     #392                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.CLIENT:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+      72: invokestatic  #395                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+      75: aastore
+      76: invokevirtual #399                // Method yesman/epicfight/api/animation/types/StaticAnimation.addEvents:([Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      79: checkcast     #339                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO
+      82: areturn
+
+  private static void lambda$build$29(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: aload_0
+       1: invokevirtual #406                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+       4: checkcast     #408                // class net/minecraft/world/entity/LivingEntity
+       7: astore_3
+       8: aload_3
+       9: invokevirtual #412                // Method net/minecraft/world/entity/LivingEntity.m_9236_:()Lnet/minecraft/world/level/Level;
+      12: getstatic     #418                // Field com/hm/efn/particle/EFNParticles.NOWEAPON_AFTERIMAGE_BLUE:Lnet/minecraftforge/registries/RegistryObject;
+      15: invokevirtual #424                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      18: checkcast     #426                // class net/minecraft/core/particles/ParticleOptions
+      21: aload_3
+      22: invokevirtual #430                // Method net/minecraft/world/entity/LivingEntity.m_20185_:()D
+      25: aload_3
+      26: invokevirtual #433                // Method net/minecraft/world/entity/LivingEntity.m_20186_:()D
+      29: aload_3
+      30: invokevirtual #436                // Method net/minecraft/world/entity/LivingEntity.m_20189_:()D
+      33: aload_3
+      34: invokevirtual #440                // Method net/minecraft/world/entity/LivingEntity.m_19879_:()I
+      37: i2l
+      38: invokestatic  #446                // Method java/lang/Double.longBitsToDouble:(J)D
+      41: dconst_0
+      42: dconst_0
+      43: invokevirtual #452                // Method net/minecraft/world/level/Level.m_7106_:(Lnet/minecraft/core/particles/ParticleOptions;DDDDDD)V
+      46: return
+
+  private static com.hm.efn.animations.types.dodge.EFNDodgeAnimation_YAMATO lambda$build$28(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #339                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO
+       3: dup
+       4: ldc_w         #340                // float 0.1f
+       7: ldc_w         #341                // float 0.3f
+      10: aload_0
+      11: ldc_w         #342                // float 0.6f
+      14: ldc_w         #343                // float 1.65f
+      17: getstatic     #347                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      20: invokespecial #350                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO."<init>":(FFLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;FFLyesman/epicfight/api/asset/AssetAccessor;)V
+      23: getstatic     #354                // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.NO_GRAVITY_TIME:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+      26: iconst_2
+      27: newarray       float
+      29: dup
+      30: iconst_0
+      31: fconst_0
+      32: fastore
+      33: dup
+      34: iconst_1
+      35: ldc_w         #355                // float 0.4f
+      38: fastore
+      39: invokestatic  #361                // Method yesman/epicfight/api/utils/TimePairList.create:([F)Lyesman/epicfight/api/utils/TimePairList;
+      42: invokevirtual #365                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      45: getstatic     #368                // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.MOVE_VERTICAL:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+      48: iconst_1
+      49: invokestatic  #374                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      52: invokevirtual #377                // Method yesman/epicfight/api/animation/types/StaticAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      55: iconst_1
+      56: anewarray     #36                 // class yesman/epicfight/api/animation/property/AnimationEvent
+      59: dup
+      60: iconst_0
+      61: ldc_w         #378                // float 0.07f
+      64: invokedynamic #465,  0            // InvokeDynamic #23:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+      69: getstatic     #392                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.CLIENT:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+      72: invokestatic  #395                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+      75: aastore
+      76: invokevirtual #399                // Method yesman/epicfight/api/animation/types/StaticAnimation.addEvents:([Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      79: checkcast     #339                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO
+      82: areturn
+
+  private static void lambda$build$27(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: aload_0
+       1: invokevirtual #406                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+       4: checkcast     #408                // class net/minecraft/world/entity/LivingEntity
+       7: astore_3
+       8: aload_3
+       9: invokevirtual #412                // Method net/minecraft/world/entity/LivingEntity.m_9236_:()Lnet/minecraft/world/level/Level;
+      12: getstatic     #418                // Field com/hm/efn/particle/EFNParticles.NOWEAPON_AFTERIMAGE_BLUE:Lnet/minecraftforge/registries/RegistryObject;
+      15: invokevirtual #424                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      18: checkcast     #426                // class net/minecraft/core/particles/ParticleOptions
+      21: aload_3
+      22: invokevirtual #430                // Method net/minecraft/world/entity/LivingEntity.m_20185_:()D
+      25: aload_3
+      26: invokevirtual #433                // Method net/minecraft/world/entity/LivingEntity.m_20186_:()D
+      29: aload_3
+      30: invokevirtual #436                // Method net/minecraft/world/entity/LivingEntity.m_20189_:()D
+      33: aload_3
+      34: invokevirtual #440                // Method net/minecraft/world/entity/LivingEntity.m_19879_:()I
+      37: i2l
+      38: invokestatic  #446                // Method java/lang/Double.longBitsToDouble:(J)D
+      41: dconst_0
+      42: dconst_0
+      43: invokevirtual #452                // Method net/minecraft/world/level/Level.m_7106_:(Lnet/minecraft/core/particles/ParticleOptions;DDDDDD)V
+      46: return
+
+  private static com.hm.efn.animations.types.dodge.EFNDodgeAnimation_YAMATO lambda$build$26(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #339                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO
+       3: dup
+       4: ldc_w         #340                // float 0.1f
+       7: ldc_w         #341                // float 0.3f
+      10: aload_0
+      11: ldc_w         #342                // float 0.6f
+      14: ldc_w         #343                // float 1.65f
+      17: getstatic     #347                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      20: invokespecial #350                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO."<init>":(FFLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;FFLyesman/epicfight/api/asset/AssetAccessor;)V
+      23: getstatic     #354                // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.NO_GRAVITY_TIME:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+      26: iconst_2
+      27: newarray       float
+      29: dup
+      30: iconst_0
+      31: fconst_0
+      32: fastore
+      33: dup
+      34: iconst_1
+      35: ldc_w         #466                // float 0.7f
+      38: fastore
+      39: invokestatic  #361                // Method yesman/epicfight/api/utils/TimePairList.create:([F)Lyesman/epicfight/api/utils/TimePairList;
+      42: invokevirtual #365                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      45: iconst_1
+      46: anewarray     #36                 // class yesman/epicfight/api/animation/property/AnimationEvent
+      49: dup
+      50: iconst_0
+      51: ldc_w         #378                // float 0.07f
+      54: invokedynamic #471,  0            // InvokeDynamic #24:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+      59: getstatic     #392                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.CLIENT:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+      62: invokestatic  #395                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+      65: aastore
+      66: invokevirtual #399                // Method yesman/epicfight/api/animation/types/StaticAnimation.addEvents:([Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      69: checkcast     #339                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO
+      72: areturn
+
+  private static void lambda$build$25(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: aload_0
+       1: invokevirtual #406                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+       4: checkcast     #408                // class net/minecraft/world/entity/LivingEntity
+       7: astore_3
+       8: aload_3
+       9: invokevirtual #412                // Method net/minecraft/world/entity/LivingEntity.m_9236_:()Lnet/minecraft/world/level/Level;
+      12: getstatic     #418                // Field com/hm/efn/particle/EFNParticles.NOWEAPON_AFTERIMAGE_BLUE:Lnet/minecraftforge/registries/RegistryObject;
+      15: invokevirtual #424                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      18: checkcast     #426                // class net/minecraft/core/particles/ParticleOptions
+      21: aload_3
+      22: invokevirtual #430                // Method net/minecraft/world/entity/LivingEntity.m_20185_:()D
+      25: aload_3
+      26: invokevirtual #433                // Method net/minecraft/world/entity/LivingEntity.m_20186_:()D
+      29: aload_3
+      30: invokevirtual #436                // Method net/minecraft/world/entity/LivingEntity.m_20189_:()D
+      33: aload_3
+      34: invokevirtual #440                // Method net/minecraft/world/entity/LivingEntity.m_19879_:()I
+      37: i2l
+      38: invokestatic  #446                // Method java/lang/Double.longBitsToDouble:(J)D
+      41: dconst_0
+      42: dconst_0
+      43: invokevirtual #452                // Method net/minecraft/world/level/Level.m_7106_:(Lnet/minecraft/core/particles/ParticleOptions;DDDDDD)V
+      46: return
+
+  private static com.hm.efn.animations.types.dodge.EFNDodgeAnimation_YAMATO lambda$build$24(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #339                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO
+       3: dup
+       4: ldc_w         #340                // float 0.1f
+       7: ldc_w         #341                // float 0.3f
+      10: aload_0
+      11: ldc_w         #342                // float 0.6f
+      14: ldc_w         #343                // float 1.65f
+      17: getstatic     #347                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      20: invokespecial #350                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO."<init>":(FFLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;FFLyesman/epicfight/api/asset/AssetAccessor;)V
+      23: getstatic     #354                // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.NO_GRAVITY_TIME:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+      26: iconst_2
+      27: newarray       float
+      29: dup
+      30: iconst_0
+      31: fconst_0
+      32: fastore
+      33: dup
+      34: iconst_1
+      35: ldc_w         #466                // float 0.7f
+      38: fastore
+      39: invokestatic  #361                // Method yesman/epicfight/api/utils/TimePairList.create:([F)Lyesman/epicfight/api/utils/TimePairList;
+      42: invokevirtual #365                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      45: iconst_1
+      46: anewarray     #36                 // class yesman/epicfight/api/animation/property/AnimationEvent
+      49: dup
+      50: iconst_0
+      51: ldc_w         #378                // float 0.07f
+      54: invokedynamic #476,  0            // InvokeDynamic #25:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+      59: getstatic     #392                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.CLIENT:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+      62: invokestatic  #395                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+      65: aastore
+      66: invokevirtual #399                // Method yesman/epicfight/api/animation/types/StaticAnimation.addEvents:([Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      69: checkcast     #339                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO
+      72: areturn
+
+  private static void lambda$build$23(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: aload_0
+       1: invokevirtual #406                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+       4: checkcast     #408                // class net/minecraft/world/entity/LivingEntity
+       7: astore_3
+       8: aload_3
+       9: invokevirtual #412                // Method net/minecraft/world/entity/LivingEntity.m_9236_:()Lnet/minecraft/world/level/Level;
+      12: getstatic     #418                // Field com/hm/efn/particle/EFNParticles.NOWEAPON_AFTERIMAGE_BLUE:Lnet/minecraftforge/registries/RegistryObject;
+      15: invokevirtual #424                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      18: checkcast     #426                // class net/minecraft/core/particles/ParticleOptions
+      21: aload_3
+      22: invokevirtual #430                // Method net/minecraft/world/entity/LivingEntity.m_20185_:()D
+      25: aload_3
+      26: invokevirtual #433                // Method net/minecraft/world/entity/LivingEntity.m_20186_:()D
+      29: aload_3
+      30: invokevirtual #436                // Method net/minecraft/world/entity/LivingEntity.m_20189_:()D
+      33: aload_3
+      34: invokevirtual #440                // Method net/minecraft/world/entity/LivingEntity.m_19879_:()I
+      37: i2l
+      38: invokestatic  #446                // Method java/lang/Double.longBitsToDouble:(J)D
+      41: dconst_0
+      42: dconst_0
+      43: invokevirtual #452                // Method net/minecraft/world/level/Level.m_7106_:(Lnet/minecraft/core/particles/ParticleOptions;DDDDDD)V
+      46: return
+
+  private static com.hm.efn.animations.types.dodge.EFNDodgeAnimation_YAMATO lambda$build$22(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #339                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO
+       3: dup
+       4: ldc_w         #340                // float 0.1f
+       7: ldc_w         #341                // float 0.3f
+      10: aload_0
+      11: ldc_w         #342                // float 0.6f
+      14: ldc_w         #343                // float 1.65f
+      17: getstatic     #347                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      20: invokespecial #350                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO."<init>":(FFLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;FFLyesman/epicfight/api/asset/AssetAccessor;)V
+      23: getstatic     #354                // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.NO_GRAVITY_TIME:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+      26: iconst_2
+      27: newarray       float
+      29: dup
+      30: iconst_0
+      31: fconst_0
+      32: fastore
+      33: dup
+      34: iconst_1
+      35: ldc_w         #466                // float 0.7f
+      38: fastore
+      39: invokestatic  #361                // Method yesman/epicfight/api/utils/TimePairList.create:([F)Lyesman/epicfight/api/utils/TimePairList;
+      42: invokevirtual #365                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      45: iconst_1
+      46: anewarray     #36                 // class yesman/epicfight/api/animation/property/AnimationEvent
+      49: dup
+      50: iconst_0
+      51: ldc_w         #378                // float 0.07f
+      54: invokedynamic #481,  0            // InvokeDynamic #26:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+      59: getstatic     #392                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.CLIENT:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+      62: invokestatic  #395                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+      65: aastore
+      66: invokevirtual #399                // Method yesman/epicfight/api/animation/types/StaticAnimation.addEvents:([Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      69: checkcast     #339                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO
+      72: areturn
+
+  private static void lambda$build$21(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: aload_0
+       1: invokevirtual #406                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+       4: checkcast     #408                // class net/minecraft/world/entity/LivingEntity
+       7: astore_3
+       8: aload_3
+       9: invokevirtual #412                // Method net/minecraft/world/entity/LivingEntity.m_9236_:()Lnet/minecraft/world/level/Level;
+      12: getstatic     #418                // Field com/hm/efn/particle/EFNParticles.NOWEAPON_AFTERIMAGE_BLUE:Lnet/minecraftforge/registries/RegistryObject;
+      15: invokevirtual #424                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      18: checkcast     #426                // class net/minecraft/core/particles/ParticleOptions
+      21: aload_3
+      22: invokevirtual #430                // Method net/minecraft/world/entity/LivingEntity.m_20185_:()D
+      25: aload_3
+      26: invokevirtual #433                // Method net/minecraft/world/entity/LivingEntity.m_20186_:()D
+      29: aload_3
+      30: invokevirtual #436                // Method net/minecraft/world/entity/LivingEntity.m_20189_:()D
+      33: aload_3
+      34: invokevirtual #440                // Method net/minecraft/world/entity/LivingEntity.m_19879_:()I
+      37: i2l
+      38: invokestatic  #446                // Method java/lang/Double.longBitsToDouble:(J)D
+      41: dconst_0
+      42: dconst_0
+      43: invokevirtual #452                // Method net/minecraft/world/level/Level.m_7106_:(Lnet/minecraft/core/particles/ParticleOptions;DDDDDD)V
+      46: return
+
+  private static com.hm.efn.animations.types.dodge.EFNDodgeAnimation_YAMATO lambda$build$20(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #339                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO
+       3: dup
+       4: ldc_w         #340                // float 0.1f
+       7: ldc_w         #341                // float 0.3f
+      10: aload_0
+      11: ldc_w         #342                // float 0.6f
+      14: ldc_w         #343                // float 1.65f
+      17: getstatic     #347                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      20: invokespecial #350                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO."<init>":(FFLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;FFLyesman/epicfight/api/asset/AssetAccessor;)V
+      23: getstatic     #354                // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.NO_GRAVITY_TIME:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+      26: iconst_2
+      27: newarray       float
+      29: dup
+      30: iconst_0
+      31: fconst_0
+      32: fastore
+      33: dup
+      34: iconst_1
+      35: ldc_w         #466                // float 0.7f
+      38: fastore
+      39: invokestatic  #361                // Method yesman/epicfight/api/utils/TimePairList.create:([F)Lyesman/epicfight/api/utils/TimePairList;
+      42: invokevirtual #365                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      45: iconst_1
+      46: anewarray     #36                 // class yesman/epicfight/api/animation/property/AnimationEvent
+      49: dup
+      50: iconst_0
+      51: ldc_w         #378                // float 0.07f
+      54: invokedynamic #486,  0            // InvokeDynamic #27:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+      59: getstatic     #392                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.CLIENT:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+      62: invokestatic  #395                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+      65: aastore
+      66: invokevirtual #399                // Method yesman/epicfight/api/animation/types/StaticAnimation.addEvents:([Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      69: checkcast     #339                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_YAMATO
+      72: areturn
+
+  private static void lambda$build$19(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: aload_0
+       1: invokevirtual #406                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+       4: checkcast     #408                // class net/minecraft/world/entity/LivingEntity
+       7: astore_3
+       8: aload_3
+       9: invokevirtual #412                // Method net/minecraft/world/entity/LivingEntity.m_9236_:()Lnet/minecraft/world/level/Level;
+      12: getstatic     #418                // Field com/hm/efn/particle/EFNParticles.NOWEAPON_AFTERIMAGE_BLUE:Lnet/minecraftforge/registries/RegistryObject;
+      15: invokevirtual #424                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      18: checkcast     #426                // class net/minecraft/core/particles/ParticleOptions
+      21: aload_3
+      22: invokevirtual #430                // Method net/minecraft/world/entity/LivingEntity.m_20185_:()D
+      25: aload_3
+      26: invokevirtual #433                // Method net/minecraft/world/entity/LivingEntity.m_20186_:()D
+      29: aload_3
+      30: invokevirtual #436                // Method net/minecraft/world/entity/LivingEntity.m_20189_:()D
+      33: aload_3
+      34: invokevirtual #440                // Method net/minecraft/world/entity/LivingEntity.m_19879_:()I
+      37: i2l
+      38: invokestatic  #446                // Method java/lang/Double.longBitsToDouble:(J)D
+      41: dconst_0
+      42: dconst_0
+      43: invokevirtual #452                // Method net/minecraft/world/level/Level.m_7106_:(Lnet/minecraft/core/particles/ParticleOptions;DDDDDD)V
+      46: return
+
+  private static com.hm.efn.animations.types.dodge.EFNDodgeAnimation_MURASAMA lambda$build$18(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #488                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_MURASAMA
+       3: dup
+       4: ldc_w         #489                // float 0.05f
+       7: ldc_w         #490                // float 0.5f
+      10: aload_0
+      11: ldc_w         #342                // float 0.6f
+      14: ldc_w         #491                // float 0.8f
+      17: getstatic     #347                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      20: invokespecial #492                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_MURASAMA."<init>":(FFLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;FFLyesman/epicfight/api/asset/AssetAccessor;)V
+      23: areturn
+
+  private static com.hm.efn.animations.types.dodge.EFNDodgeAnimation_MURASAMA lambda$build$17(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #488                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_MURASAMA
+       3: dup
+       4: ldc_w         #340                // float 0.1f
+       7: ldc_w         #490                // float 0.5f
+      10: aload_0
+      11: ldc_w         #342                // float 0.6f
+      14: ldc_w         #491                // float 0.8f
+      17: getstatic     #347                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      20: invokespecial #492                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_MURASAMA."<init>":(FFLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;FFLyesman/epicfight/api/asset/AssetAccessor;)V
+      23: fconst_0
+      24: ldc_w         #493                // float 0.2f
+      27: invokevirtual #497                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_MURASAMA.newTimePair:(FF)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      30: getstatic     #501                // Field yesman/epicfight/api/animation/types/EntityState.CAN_BASIC_ATTACK:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      33: iconst_0
+      34: invokestatic  #374                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      37: invokevirtual #505                // Method yesman/epicfight/api/animation/types/StaticAnimation.addStateRemoveOld:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      40: getstatic     #354                // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.NO_GRAVITY_TIME:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+      43: iconst_2
+      44: newarray       float
+      46: dup
+      47: iconst_0
+      48: fconst_0
+      49: fastore
+      50: dup
+      51: iconst_1
+      52: ldc_w         #506                // float 9.223372E18f
+      55: fastore
+      56: invokestatic  #361                // Method yesman/epicfight/api/utils/TimePairList.create:([F)Lyesman/epicfight/api/utils/TimePairList;
+      59: invokevirtual #377                // Method yesman/epicfight/api/animation/types/StaticAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      62: checkcast     #488                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_MURASAMA
+      65: areturn
+
+  private static com.hm.efn.animations.types.dodge.EFNDodgeAnimation_MURASAMA lambda$build$16(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #488                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_MURASAMA
+       3: dup
+       4: ldc_w         #340                // float 0.1f
+       7: ldc_w         #490                // float 0.5f
+      10: aload_0
+      11: ldc_w         #342                // float 0.6f
+      14: ldc_w         #491                // float 0.8f
+      17: getstatic     #347                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      20: invokespecial #492                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_MURASAMA."<init>":(FFLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;FFLyesman/epicfight/api/asset/AssetAccessor;)V
+      23: fconst_0
+      24: ldc_w         #506                // float 9.223372E18f
+      27: invokevirtual #497                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_MURASAMA.newTimePair:(FF)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      30: getstatic     #509                // Field yesman/epicfight/api/animation/types/EntityState.TURNING_LOCKED:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      33: iconst_1
+      34: invokestatic  #374                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      37: invokevirtual #505                // Method yesman/epicfight/api/animation/types/StaticAnimation.addStateRemoveOld:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      40: getstatic     #512                // Field yesman/epicfight/api/animation/types/EntityState.LOCKON_ROTATE:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      43: iconst_1
+      44: invokestatic  #374                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      47: invokevirtual #505                // Method yesman/epicfight/api/animation/types/StaticAnimation.addStateRemoveOld:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      50: fconst_0
+      51: ldc_w         #340                // float 0.1f
+      54: invokevirtual #513                // Method yesman/epicfight/api/animation/types/StaticAnimation.newTimePair:(FF)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      57: getstatic     #501                // Field yesman/epicfight/api/animation/types/EntityState.CAN_BASIC_ATTACK:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      60: iconst_0
+      61: invokestatic  #374                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      64: invokevirtual #505                // Method yesman/epicfight/api/animation/types/StaticAnimation.addStateRemoveOld:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      67: getstatic     #516                // Field yesman/epicfight/api/animation/types/EntityState.CAN_SKILL_EXECUTION:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      70: iconst_0
+      71: invokestatic  #374                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      74: invokevirtual #505                // Method yesman/epicfight/api/animation/types/StaticAnimation.addStateRemoveOld:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      77: iconst_2
+      78: anewarray     #36                 // class yesman/epicfight/api/animation/property/AnimationEvent
+      81: dup
+      82: iconst_0
+      83: ldc_w         #489                // float 0.05f
+      86: getstatic     #520                // Field yesman/epicfight/gameasset/Animations$ReusableSources.PLAY_SOUND:Lyesman/epicfight/api/animation/property/AnimationEvent$E1;
+      89: getstatic     #523                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.SERVER:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+      92: invokestatic  #395                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+      95: getstatic     #528                // Field yesman/epicfight/gameasset/EpicFightSounds.ROLL:Lnet/minecraftforge/registries/RegistryObject;
+      98: invokevirtual #424                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     101: checkcast     #530                // class net/minecraft/sounds/SoundEvent
+     104: invokevirtual #533                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.params:(Ljava/lang/Object;)Lyesman/epicfight/api/animation/property/AnimationEvent;
+     107: aastore
+     108: dup
+     109: iconst_1
+     110: ldc_w         #534                // float 0.55f
+     113: invokedynamic #539,  0            // InvokeDynamic #28:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     118: getstatic     #542                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.LOCAL_CLIENT:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     121: invokestatic  #395                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     124: aastore
+     125: invokevirtual #399                // Method yesman/epicfight/api/animation/types/StaticAnimation.addEvents:([Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     128: getstatic     #546                // Field yesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty.ON_BEGIN_EVENTS:Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;
+     131: iconst_1
+     132: anewarray     #36                 // class yesman/epicfight/api/animation/property/AnimationEvent
+     135: dup
+     136: iconst_0
+     137: invokedynamic #551,  0            // InvokeDynamic #29:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     142: getstatic     #542                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.LOCAL_CLIENT:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     145: invokestatic  #554                // Method yesman/epicfight/api/animation/property/AnimationEvent$SimpleEvent.create:(Lyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$SimpleEvent;
+     148: aastore
+     149: invokevirtual #557                // Method yesman/epicfight/api/animation/types/StaticAnimation.addEvents:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;[Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     152: getstatic     #560                // Field yesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty.ON_END_EVENTS:Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;
+     155: iconst_1
+     156: anewarray     #36                 // class yesman/epicfight/api/animation/property/AnimationEvent
+     159: dup
+     160: iconst_0
+     161: invokedynamic #565,  0            // InvokeDynamic #30:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     166: getstatic     #542                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.LOCAL_CLIENT:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     169: invokestatic  #554                // Method yesman/epicfight/api/animation/property/AnimationEvent$SimpleEvent.create:(Lyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$SimpleEvent;
+     172: aastore
+     173: invokevirtual #557                // Method yesman/epicfight/api/animation/types/StaticAnimation.addEvents:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;[Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     176: checkcast     #488                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_MURASAMA
+     179: areturn
+
+  private static void lambda$build$15(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: invokestatic  #570                // Method com/hm/efn/util/CameraLockUtil.endLockOn:()V
+       3: return
+
+  private static void lambda$build$14(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: ldc_w         #574                // float 360.0f
+       3: ldc2_w        #575                // double 3.0d
+       6: invokestatic  #580                // Method com/hm/efn/util/CameraLockUtil.startLockOn:(FD)V
+       9: return
+
+  private static void lambda$build$13(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: invokestatic  #570                // Method com/hm/efn/util/CameraLockUtil.endLockOn:()V
+       3: return
+
+  private static com.hm.efn.animations.types.dodge.EFNDodgeAnimation_MURASAMA lambda$build$12(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #488                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_MURASAMA
+       3: dup
+       4: ldc_w         #489                // float 0.05f
+       7: ldc_w         #490                // float 0.5f
+      10: aload_0
+      11: ldc_w         #342                // float 0.6f
+      14: ldc_w         #491                // float 0.8f
+      17: getstatic     #347                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      20: invokespecial #492                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_MURASAMA."<init>":(FFLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;FFLyesman/epicfight/api/asset/AssetAccessor;)V
+      23: areturn
+
+  private static com.hm.efn.animations.types.dodge.EFNDodgeAnimation_STEP_MOB lambda$build$11(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #582                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_STEP_MOB
+       3: dup
+       4: ldc_w         #489                // float 0.05f
+       7: aload_0
+       8: getstatic     #347                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      11: invokespecial #585                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_STEP_MOB."<init>":(FLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;)V
+      14: areturn
+
+  private static com.hm.efn.animations.types.dodge.EFNDodgeAnimation_STEP_MOB lambda$build$10(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #582                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_STEP_MOB
+       3: dup
+       4: ldc_w         #489                // float 0.05f
+       7: aload_0
+       8: getstatic     #347                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      11: invokespecial #585                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_STEP_MOB."<init>":(FLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;)V
+      14: areturn
+
+  private static com.hm.efn.animations.types.dodge.EFNDodgeAnimation_STEP_MOB lambda$build$9(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #582                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_STEP_MOB
+       3: dup
+       4: ldc_w         #489                // float 0.05f
+       7: aload_0
+       8: getstatic     #347                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      11: invokespecial #585                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_STEP_MOB."<init>":(FLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;)V
+      14: areturn
+
+  private static com.hm.efn.animations.types.dodge.EFNDodgeAnimation_STEP_MOB lambda$build$8(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #582                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_STEP_MOB
+       3: dup
+       4: ldc_w         #489                // float 0.05f
+       7: aload_0
+       8: getstatic     #347                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      11: invokespecial #585                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_STEP_MOB."<init>":(FLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;)V
+      14: areturn
+
+  private static com.hm.efn.animations.types.dodge.EFNDodgeAnimation_STEP lambda$build$7(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #587                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_STEP
+       3: dup
+       4: ldc_w         #489                // float 0.05f
+       7: aload_0
+       8: ldc_w         #342                // float 0.6f
+      11: ldc_w         #343                // float 1.65f
+      14: getstatic     #347                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      17: invokespecial #590                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_STEP."<init>":(FLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;FFLyesman/epicfight/api/asset/AssetAccessor;)V
+      20: areturn
+
+  private static com.hm.efn.animations.types.dodge.EFNDodgeAnimation_STEP lambda$build$6(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #587                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_STEP
+       3: dup
+       4: ldc_w         #489                // float 0.05f
+       7: aload_0
+       8: ldc_w         #342                // float 0.6f
+      11: ldc_w         #343                // float 1.65f
+      14: getstatic     #347                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      17: invokespecial #590                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_STEP."<init>":(FLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;FFLyesman/epicfight/api/asset/AssetAccessor;)V
+      20: areturn
+
+  private static com.hm.efn.animations.types.dodge.EFNDodgeAnimation_STEP lambda$build$5(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #587                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_STEP
+       3: dup
+       4: ldc_w         #489                // float 0.05f
+       7: aload_0
+       8: ldc_w         #342                // float 0.6f
+      11: ldc_w         #343                // float 1.65f
+      14: getstatic     #347                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      17: invokespecial #590                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_STEP."<init>":(FLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;FFLyesman/epicfight/api/asset/AssetAccessor;)V
+      20: areturn
+
+  private static com.hm.efn.animations.types.dodge.EFNDodgeAnimation_STEP lambda$build$4(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #587                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_STEP
+       3: dup
+       4: ldc_w         #489                // float 0.05f
+       7: aload_0
+       8: ldc_w         #342                // float 0.6f
+      11: ldc_w         #343                // float 1.65f
+      14: getstatic     #347                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      17: invokespecial #590                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_STEP."<init>":(FLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;FFLyesman/epicfight/api/asset/AssetAccessor;)V
+      20: areturn
+
+  private static com.hm.efn.animations.types.dodge.EFNDodgeAnimation_ROLL_MOB lambda$build$3(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #592                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_ROLL_MOB
+       3: dup
+       4: ldc_w         #593                // float 0.01f
+       7: aload_0
+       8: getstatic     #347                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      11: invokespecial #594                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_ROLL_MOB."<init>":(FLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;)V
+      14: areturn
+
+  private static com.hm.efn.animations.types.dodge.EFNDodgeAnimation_ROLL_MOB lambda$build$2(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #592                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_ROLL_MOB
+       3: dup
+       4: ldc_w         #593                // float 0.01f
+       7: aload_0
+       8: getstatic     #347                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      11: invokespecial #594                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_ROLL_MOB."<init>":(FLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;)V
+      14: areturn
+
+  private static com.hm.efn.animations.types.dodge.EFNDodgeAnimation_ROLL lambda$build$1(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #596                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_ROLL
+       3: dup
+       4: ldc_w         #489                // float 0.05f
+       7: aload_0
+       8: ldc_w         #342                // float 0.6f
+      11: ldc_w         #491                // float 0.8f
+      14: getstatic     #347                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      17: invokespecial #597                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_ROLL."<init>":(FLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;FFLyesman/epicfight/api/asset/AssetAccessor;)V
+      20: areturn
+
+  private static com.hm.efn.animations.types.dodge.EFNDodgeAnimation_ROLL lambda$build$0(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #596                // class com/hm/efn/animations/types/dodge/EFNDodgeAnimation_ROLL
+       3: dup
+       4: ldc_w         #489                // float 0.05f
+       7: aload_0
+       8: ldc_w         #342                // float 0.6f
+      11: ldc_w         #491                // float 0.8f
+      14: getstatic     #347                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      17: invokespecial #597                // Method com/hm/efn/animations/types/dodge/EFNDodgeAnimation_ROLL."<init>":(FLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;FFLyesman/epicfight/api/asset/AssetAccessor;)V
+      20: areturn
+}

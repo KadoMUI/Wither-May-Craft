@@ -1,0 +1,25 @@
+{
+  "skin": "Nero-DMC4-on-planetminecraft-com.png",
+  "skin_sha256": "815cab0b3fb8b85306adcc1132c296eab89a3bd02f919ecf998adfba2045d1a2",
+  "previous_source": "OCC-0.13.18-Force-Edge-Angel-Style-Source.zip",
+  "devil_bringer": "New NPC-only cyan particle reach and physical pull. No damage or teleport.",
+  "animations": "Registered existing OCC Red Queen/Blue Rose and EF Step, longsword Guard/Parry and Phantom Ascent; NPC decisions, not player skill containers.",
+  "api_snapshot_note": "Official Epic Fight 1.20.1 branch snapshots verify method/accessor contracts; not a replacement for pinned 20.14.17 compilation.",
+  "api_sources": [
+    {
+      "repository": "Antikythera-Studios/epicfight",
+      "ref": "1.20.1",
+      "path": "src/main/java/yesman/epicfight/gameasset/Animations.java"
+    },
+    {
+      "repository": "Antikythera-Studios/epicfight",
+      "ref": "1.20.1",
+      "path": "src/main/java/yesman/epicfight/gameasset/EpicFightSkills.java"
+    },
+    {
+      "repository": "Antikythera-Studios/epicfight",
+      "ref": "1.20.1",
+      "path": "src/main/java/yesman/epicfight/world/capabilities/item/CapabilityItem.java"
+    }
+  ]
+}

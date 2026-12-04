@@ -1,0 +1,62 @@
+[
+  {
+    "original": "assets/epicacg/shaders/program/blit.fsh",
+    "target": "assets/occ/shaders/program/blit.fsh",
+    "original_sha256": "bb9351ccd461eef6a0b6780a8756691081fbc4b4e0fa34734fb1f5db37d92b18",
+    "target_sha256": "bb9351ccd461eef6a0b6780a8756691081fbc4b4e0fa34734fb1f5db37d92b18"
+  },
+  {
+    "original": "assets/epicacg/shaders/program/blit.json",
+    "target": "assets/occ/shaders/program/blit.json",
+    "original_sha256": "8812fae2d3f4ff495f1a59a39869ab2ba28bea51ce79e1cb11ce7e12825190b3",
+    "target_sha256": "53c41078550063ab6021a38ce1139e69a43b476f10ed8682adc4975675d7620b"
+  },
+  {
+    "original": "assets/epicacg/shaders/program/blit.vsh",
+    "target": "assets/occ/shaders/program/blit.vsh",
+    "original_sha256": "87b5456f4fbf4565af12da6db03cd756d748fbbdb07f6d46f761d8ac64449d19",
+    "target_sha256": "87b5456f4fbf4565af12da6db03cd756d748fbbdb07f6d46f761d8ac64449d19"
+  },
+  {
+    "original": "assets/epicacg/shaders/program/down_sampling.fsh",
+    "target": "assets/occ/shaders/program/down_sampling.fsh",
+    "original_sha256": "7ab273cf0bc8c93cb36fdf2e975a0971e52ad707306ace0da89a1e3598df04ad",
+    "target_sha256": "7ab273cf0bc8c93cb36fdf2e975a0971e52ad707306ace0da89a1e3598df04ad"
+  },
+  {
+    "original": "assets/epicacg/shaders/program/down_sampling.json",
+    "target": "assets/occ/shaders/program/down_sampling.json",
+    "original_sha256": "c86c9a3c9c1c8821ff025032e0ceafcd2f680bbb798e2d5e2ba67982f71bb4be",
+    "target_sha256": "5c40c168b6341fbabbd5781f9cde7ecda031c849f264bd536d908b3950559a31"
+  },
+  {
+    "original": "assets/epicacg/shaders/program/unity_composite.fsh",
+    "target": "assets/occ/shaders/program/unity_composite.fsh",
+    "original_sha256": "27434a9e1fbc624e192c3c6117f58d9d367b4b9870f9159d4b4743e047972ba8",
+    "target_sha256": "27434a9e1fbc624e192c3c6117f58d9d367b4b9870f9159d4b4743e047972ba8"
+  },
+  {
+    "original": "assets/epicacg/shaders/program/unity_composite.json",
+    "target": "assets/occ/shaders/program/unity_composite.json",
+    "original_sha256": "61f33a05e09e4c269203e823c8eb1a2bedd07d49b7e20f01db24816dd81aef1a",
+    "target_sha256": "ab7e83a4b2a7cfd17723f5174876715cd8065df7669e8c957e494f5742057a4c"
+  },
+  {
+    "original": "assets/epicacg/shaders/program/up_sampling.fsh",
+    "target": "assets/occ/shaders/program/up_sampling.fsh",
+    "original_sha256": "1e59ec8371be20e6de9aefee2d0aa0579bfe1b032ef19123f1db0e44e932bbf4",
+    "target_sha256": "1e59ec8371be20e6de9aefee2d0aa0579bfe1b032ef19123f1db0e44e932bbf4"
+  },
+  {
+    "original": "assets/epicacg/shaders/program/up_sampling.json",
+    "target": "assets/occ/shaders/program/up_sampling.json",
+    "original_sha256": "bb8503fec79a7e28f43de513493fd82344d5ac20693aa84f00f32b0fe9536728",
+    "target_sha256": "7f17ef0730a3b30e322045f852c5f164863fb17de326d32a4f2d235028e89dea"
+  },
+  {
+    "original": "assets/epicacg/textures/trail/trail2.png",
+    "target": "assets/occ/textures/trail/trail2.png",
+    "original_sha256": "574a463ac41d2515a53cffdfc55f5e32057f22c819b8e3876ff530162e054332",
+    "target_sha256": "574a463ac41d2515a53cffdfc55f5e32057f22c819b8e3876ff530162e054332"
+  }
+]

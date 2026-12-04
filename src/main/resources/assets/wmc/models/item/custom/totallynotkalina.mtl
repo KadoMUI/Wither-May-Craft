@@ -1,0 +1,9 @@
+newmtl pf89
+Ns 100
+Ka 0 0 0
+Ks 0 0 0
+Ke 0 0 0
+Ni 2
+d 1
+illum 3
+map_Kd wmc:items/totallynotkalinaweapontexture

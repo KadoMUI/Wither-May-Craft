@@ -1,0 +1,100 @@
+Compiled from "WeaponDodgeSkill.java"
+public abstract class com.hm.efn.skill.dodge.WeaponDodgeSkill extends yesman.epicfight.skill.dodge.DodgeSkill {
+  protected com.hm.efn.skill.dodge.WeaponDodgeSkill(yesman.epicfight.skill.dodge.DodgeSkill$Builder);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #17                 // Method yesman/epicfight/skill/dodge/DodgeSkill."<init>":(Lyesman/epicfight/skill/dodge/DodgeSkill$Builder;)V
+       5: return
+
+  public abstract int requestType();
+
+  public boolean isValidRequest(com.hm.efn.skill.dodge.WeaponDodgeRequest);
+    Code:
+       0: aload_1
+       1: ifnull        31
+       4: aload_1
+       5: invokevirtual #30                 // Method com/hm/efn/skill/dodge/WeaponDodgeRequest.type:()I
+       8: aload_0
+       9: invokevirtual #32                 // Method requestType:()I
+      12: if_icmpne     31
+      15: aload_1
+      16: invokevirtual #35                 // Method com/hm/efn/skill/dodge/WeaponDodgeRequest.direction:()I
+      19: aload_0
+      20: getfield      #39                 // Field animations:[Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      23: arraylength
+      24: if_icmpge     31
+      27: iconst_1
+      28: goto          32
+      31: iconst_0
+      32: ireturn
+
+  public abstract void updateDodgeState(yesman.epicfight.skill.SkillContainer);
+
+  protected static <T> void setDodgeData(yesman.epicfight.skill.SkillContainer, yesman.epicfight.skill.SkillDataKey<T>, T);
+    Code:
+       0: aload_0
+       1: invokevirtual #52                 // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+       4: invokevirtual #58                 // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.isLogicalClient:()Z
+       7: ifeq          22
+      10: aload_0
+      11: invokevirtual #62                 // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+      14: aload_1
+      15: aload_2
+      16: invokevirtual #68                 // Method yesman/epicfight/skill/SkillDataManager.setData:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+      19: goto          31
+      22: aload_0
+      23: invokevirtual #62                 // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+      26: aload_1
+      27: aload_2
+      28: invokevirtual #71                 // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+      31: return
+
+  public void updateContainer(yesman.epicfight.skill.SkillContainer);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #82                 // Method yesman/epicfight/skill/dodge/DodgeSkill.updateContainer:(Lyesman/epicfight/skill/SkillContainer;)V
+       5: aload_0
+       6: aload_1
+       7: invokevirtual #84                 // Method updateDodgeState:(Lyesman/epicfight/skill/SkillContainer;)V
+      10: return
+
+  public static yesman.epicfight.skill.SkillContainer getActiveContainer(yesman.epicfight.world.capabilities.entitypatch.player.PlayerPatch<?>);
+    Code:
+       0: aload_0
+       1: getstatic     #93                 // Field yesman/epicfight/skill/SkillSlots.WEAPON_INNATE:Lyesman/epicfight/skill/SkillSlots;
+       4: invokevirtual #97                 // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getSkill:(Lyesman/epicfight/skill/SkillSlot;)Lyesman/epicfight/skill/SkillContainer;
+       7: astore_1
+       8: aload_1
+       9: ifnull        39
+      12: aload_1
+      13: invokevirtual #100                // Method yesman/epicfight/skill/SkillContainer.getSkill:()Lyesman/epicfight/skill/Skill;
+      16: astore_3
+      17: aload_3
+      18: instanceof    #102                // class com/hm/efn/skill/WeaponDodgeInnateSkill
+      21: ifeq          39
+      24: aload_3
+      25: checkcast     #102                // class com/hm/efn/skill/WeaponDodgeInnateSkill
+      28: astore_2
+      29: aload_2
+      30: aload_1
+      31: invokevirtual #106                // Method com/hm/efn/skill/WeaponDodgeInnateSkill.ownsDodge:(Lyesman/epicfight/skill/SkillContainer;)Z
+      34: ifeq          39
+      37: aload_1
+      38: areturn
+      39: aload_0
+      40: getstatic     #109                // Field yesman/epicfight/skill/SkillSlots.DODGE:Lyesman/epicfight/skill/SkillSlots;
+      43: invokevirtual #97                 // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getSkill:(Lyesman/epicfight/skill/SkillSlot;)Lyesman/epicfight/skill/SkillContainer;
+      46: astore_2
+      47: aload_2
+      48: ifnull        65
+      51: aload_2
+      52: invokevirtual #100                // Method yesman/epicfight/skill/SkillContainer.getSkill:()Lyesman/epicfight/skill/Skill;
+      55: instanceof    #2                  // class com/hm/efn/skill/dodge/WeaponDodgeSkill
+      58: ifeq          65
+      61: aload_2
+      62: goto          66
+      65: aconst_null
+      66: areturn
+}

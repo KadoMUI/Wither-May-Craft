@@ -1,0 +1,334 @@
+{
+  "reference": "18.5.26",
+  "compared_versions": [
+    "18.5.21",
+    "18.5.22",
+    "18.5.23",
+    "18.5.24",
+    "18.5.26"
+  ],
+  "records": [
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/living/hold_greatsword.json",
+      "versions": {
+        "18.5.21": "1beb14ce754a7d0aff43909cf7eb9203f1ccc2d1936e30872ea95a372014f58d",
+        "18.5.22": "1beb14ce754a7d0aff43909cf7eb9203f1ccc2d1936e30872ea95a372014f58d",
+        "18.5.23": "1beb14ce754a7d0aff43909cf7eb9203f1ccc2d1936e30872ea95a372014f58d",
+        "18.5.24": "1beb14ce754a7d0aff43909cf7eb9203f1ccc2d1936e30872ea95a372014f58d",
+        "18.5.26": "1beb14ce754a7d0aff43909cf7eb9203f1ccc2d1936e30872ea95a372014f58d"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/living/data/hold_greatsword.json",
+      "versions": {
+        "18.5.21": "e754db8d3e74b7b47695f54cf0f41110c3faa4879c038c48ce7b1df29aa07023",
+        "18.5.22": "e754db8d3e74b7b47695f54cf0f41110c3faa4879c038c48ce7b1df29aa07023",
+        "18.5.23": "e754db8d3e74b7b47695f54cf0f41110c3faa4879c038c48ce7b1df29aa07023",
+        "18.5.24": "e754db8d3e74b7b47695f54cf0f41110c3faa4879c038c48ce7b1df29aa07023",
+        "18.5.26": "e754db8d3e74b7b47695f54cf0f41110c3faa4879c038c48ce7b1df29aa07023"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/living/hold_longsword.json",
+      "versions": {
+        "18.5.21": "856238ff1364f0a68f12be1fb1bffdd4274e580a456f09db422b74ef2acc2fa2",
+        "18.5.22": "856238ff1364f0a68f12be1fb1bffdd4274e580a456f09db422b74ef2acc2fa2",
+        "18.5.23": "856238ff1364f0a68f12be1fb1bffdd4274e580a456f09db422b74ef2acc2fa2",
+        "18.5.24": "856238ff1364f0a68f12be1fb1bffdd4274e580a456f09db422b74ef2acc2fa2",
+        "18.5.26": "856238ff1364f0a68f12be1fb1bffdd4274e580a456f09db422b74ef2acc2fa2"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/living/data/hold_longsword.json",
+      "versions": {
+        "18.5.21": "2a0d7ab0c4ddf1442b5bb503a87eb38a9399181b6b359488b5f72f4d8d385a20",
+        "18.5.22": "2a0d7ab0c4ddf1442b5bb503a87eb38a9399181b6b359488b5f72f4d8d385a20",
+        "18.5.23": "2a0d7ab0c4ddf1442b5bb503a87eb38a9399181b6b359488b5f72f4d8d385a20",
+        "18.5.24": "2a0d7ab0c4ddf1442b5bb503a87eb38a9399181b6b359488b5f72f4d8d385a20",
+        "18.5.26": "2a0d7ab0c4ddf1442b5bb503a87eb38a9399181b6b359488b5f72f4d8d385a20"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/living/swim.json",
+      "versions": {
+        "18.5.21": "381b04e92fd2959ef5ef02c06aec1cad43c7f9bdf0bcdd772b743aabe19e1f84",
+        "18.5.22": "381b04e92fd2959ef5ef02c06aec1cad43c7f9bdf0bcdd772b743aabe19e1f84",
+        "18.5.23": "381b04e92fd2959ef5ef02c06aec1cad43c7f9bdf0bcdd772b743aabe19e1f84",
+        "18.5.24": "381b04e92fd2959ef5ef02c06aec1cad43c7f9bdf0bcdd772b743aabe19e1f84",
+        "18.5.26": "381b04e92fd2959ef5ef02c06aec1cad43c7f9bdf0bcdd772b743aabe19e1f84"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/living/walk_longsword.json",
+      "versions": {
+        "18.5.21": "e858bfbc4e1a463d5112cfc953afd6b56ee7f6cb0f248a5cc26c1b3610634c48",
+        "18.5.22": "e858bfbc4e1a463d5112cfc953afd6b56ee7f6cb0f248a5cc26c1b3610634c48",
+        "18.5.23": "e858bfbc4e1a463d5112cfc953afd6b56ee7f6cb0f248a5cc26c1b3610634c48",
+        "18.5.24": "e858bfbc4e1a463d5112cfc953afd6b56ee7f6cb0f248a5cc26c1b3610634c48",
+        "18.5.26": "e858bfbc4e1a463d5112cfc953afd6b56ee7f6cb0f248a5cc26c1b3610634c48"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/living/data/walk_longsword.json",
+      "versions": {
+        "18.5.21": "25f9b2f27347a3a26d3e2aaeb975edbedd15b51e8381d12bcba9071fe7cbf2e7",
+        "18.5.22": "25f9b2f27347a3a26d3e2aaeb975edbedd15b51e8381d12bcba9071fe7cbf2e7",
+        "18.5.23": "25f9b2f27347a3a26d3e2aaeb975edbedd15b51e8381d12bcba9071fe7cbf2e7",
+        "18.5.24": "25f9b2f27347a3a26d3e2aaeb975edbedd15b51e8381d12bcba9071fe7cbf2e7",
+        "18.5.26": "25f9b2f27347a3a26d3e2aaeb975edbedd15b51e8381d12bcba9071fe7cbf2e7"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/greatsword_auto2.json",
+      "versions": {
+        "18.5.21": "8fd26e6f95ebc0d71203f14a89bffc2cf73d57219e924a2d65c35f78b5828aef",
+        "18.5.22": "8fd26e6f95ebc0d71203f14a89bffc2cf73d57219e924a2d65c35f78b5828aef",
+        "18.5.23": "8fd26e6f95ebc0d71203f14a89bffc2cf73d57219e924a2d65c35f78b5828aef",
+        "18.5.24": "8fd26e6f95ebc0d71203f14a89bffc2cf73d57219e924a2d65c35f78b5828aef",
+        "18.5.26": "8fd26e6f95ebc0d71203f14a89bffc2cf73d57219e924a2d65c35f78b5828aef"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/data/greatsword_auto2.json",
+      "versions": {
+        "18.5.21": "abdd46072f3ab652b14a1708de120f4836d55d84e567c51aca5f7562b37516f8",
+        "18.5.22": "abdd46072f3ab652b14a1708de120f4836d55d84e567c51aca5f7562b37516f8",
+        "18.5.23": "abdd46072f3ab652b14a1708de120f4836d55d84e567c51aca5f7562b37516f8",
+        "18.5.24": "abdd46072f3ab652b14a1708de120f4836d55d84e567c51aca5f7562b37516f8",
+        "18.5.26": "abdd46072f3ab652b14a1708de120f4836d55d84e567c51aca5f7562b37516f8"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/longsword_auto1.json",
+      "versions": {
+        "18.5.21": "251a3a3551f67bd53b2b3596f68cb102a6eeed3576ac637ded6581bc279eed6c",
+        "18.5.22": "251a3a3551f67bd53b2b3596f68cb102a6eeed3576ac637ded6581bc279eed6c",
+        "18.5.23": "251a3a3551f67bd53b2b3596f68cb102a6eeed3576ac637ded6581bc279eed6c",
+        "18.5.24": "251a3a3551f67bd53b2b3596f68cb102a6eeed3576ac637ded6581bc279eed6c",
+        "18.5.26": "251a3a3551f67bd53b2b3596f68cb102a6eeed3576ac637ded6581bc279eed6c"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/data/longsword_auto1.json",
+      "versions": {
+        "18.5.21": "a8294f30d2e8eba7604e1d61b17cc52b5ca6cd802483c2b523f6c65a0ec570bf",
+        "18.5.22": "a8294f30d2e8eba7604e1d61b17cc52b5ca6cd802483c2b523f6c65a0ec570bf",
+        "18.5.23": "a8294f30d2e8eba7604e1d61b17cc52b5ca6cd802483c2b523f6c65a0ec570bf",
+        "18.5.24": "a8294f30d2e8eba7604e1d61b17cc52b5ca6cd802483c2b523f6c65a0ec570bf",
+        "18.5.26": "a8294f30d2e8eba7604e1d61b17cc52b5ca6cd802483c2b523f6c65a0ec570bf"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/longsword_auto2.json",
+      "versions": {
+        "18.5.21": "a539b1d5751a46fb07a4cac3f5470b7ff9d40e602a64d49439eb6b5a96a312af",
+        "18.5.22": "a539b1d5751a46fb07a4cac3f5470b7ff9d40e602a64d49439eb6b5a96a312af",
+        "18.5.23": "a539b1d5751a46fb07a4cac3f5470b7ff9d40e602a64d49439eb6b5a96a312af",
+        "18.5.24": "a539b1d5751a46fb07a4cac3f5470b7ff9d40e602a64d49439eb6b5a96a312af",
+        "18.5.26": "a539b1d5751a46fb07a4cac3f5470b7ff9d40e602a64d49439eb6b5a96a312af"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/data/longsword_auto2.json",
+      "versions": {
+        "18.5.21": "a5f632b16660f88ce073c291a9604033faff208d7b709e6e029481c72b294d34",
+        "18.5.22": "a5f632b16660f88ce073c291a9604033faff208d7b709e6e029481c72b294d34",
+        "18.5.23": "a5f632b16660f88ce073c291a9604033faff208d7b709e6e029481c72b294d34",
+        "18.5.24": "a5f632b16660f88ce073c291a9604033faff208d7b709e6e029481c72b294d34",
+        "18.5.26": "a5f632b16660f88ce073c291a9604033faff208d7b709e6e029481c72b294d34"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/skill/guard_longsword.json",
+      "versions": {
+        "18.5.21": "41574da3ebdaecb669e3a6dba25ea8cc9f8c29ab4308dcf424a62812bb3cddac",
+        "18.5.22": "41574da3ebdaecb669e3a6dba25ea8cc9f8c29ab4308dcf424a62812bb3cddac",
+        "18.5.23": "41574da3ebdaecb669e3a6dba25ea8cc9f8c29ab4308dcf424a62812bb3cddac",
+        "18.5.24": "41574da3ebdaecb669e3a6dba25ea8cc9f8c29ab4308dcf424a62812bb3cddac",
+        "18.5.26": "41574da3ebdaecb669e3a6dba25ea8cc9f8c29ab4308dcf424a62812bb3cddac"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/skill/data/guard_longsword.json",
+      "versions": {
+        "18.5.21": "16c6a920c8c24553a7bd4bad71c728607f92b20333b6c4cd804dacd9afd2d9eb",
+        "18.5.22": "16c6a920c8c24553a7bd4bad71c728607f92b20333b6c4cd804dacd9afd2d9eb",
+        "18.5.23": "16c6a920c8c24553a7bd4bad71c728607f92b20333b6c4cd804dacd9afd2d9eb",
+        "18.5.24": "16c6a920c8c24553a7bd4bad71c728607f92b20333b6c4cd804dacd9afd2d9eb",
+        "18.5.26": "16c6a920c8c24553a7bd4bad71c728607f92b20333b6c4cd804dacd9afd2d9eb"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/sword_dual_dash.json",
+      "versions": {
+        "18.5.21": "84361a085185b44320b1c242350711ace3b4164277757ab85bdad852b7bcd47c",
+        "18.5.22": "84361a085185b44320b1c242350711ace3b4164277757ab85bdad852b7bcd47c",
+        "18.5.23": "84361a085185b44320b1c242350711ace3b4164277757ab85bdad852b7bcd47c",
+        "18.5.24": "84361a085185b44320b1c242350711ace3b4164277757ab85bdad852b7bcd47c",
+        "18.5.26": "84361a085185b44320b1c242350711ace3b4164277757ab85bdad852b7bcd47c"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/data/sword_dual_dash.json",
+      "versions": {
+        "18.5.21": "c8e6db0d254a473f66d1dd20ac17b27f5d5bddecd01117a4f1c66bab57873aae",
+        "18.5.22": "c8e6db0d254a473f66d1dd20ac17b27f5d5bddecd01117a4f1c66bab57873aae",
+        "18.5.23": "c8e6db0d254a473f66d1dd20ac17b27f5d5bddecd01117a4f1c66bab57873aae",
+        "18.5.24": "c8e6db0d254a473f66d1dd20ac17b27f5d5bddecd01117a4f1c66bab57873aae",
+        "18.5.26": "c8e6db0d254a473f66d1dd20ac17b27f5d5bddecd01117a4f1c66bab57873aae"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/sword_mount_attack.json",
+      "versions": {
+        "18.5.21": "ad85b6c093ef52d17ef50b359514f76ffaaccbd38ca4cdff900b1b4c57ca4afa",
+        "18.5.22": "ad85b6c093ef52d17ef50b359514f76ffaaccbd38ca4cdff900b1b4c57ca4afa",
+        "18.5.23": "ad85b6c093ef52d17ef50b359514f76ffaaccbd38ca4cdff900b1b4c57ca4afa",
+        "18.5.24": "ad85b6c093ef52d17ef50b359514f76ffaaccbd38ca4cdff900b1b4c57ca4afa",
+        "18.5.26": "ad85b6c093ef52d17ef50b359514f76ffaaccbd38ca4cdff900b1b4c57ca4afa"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/tachi_auto1.json",
+      "versions": {
+        "18.5.21": "d3b96857f02eb52ccffd331f8b410820acf258cdc5eac80de9486c8d94dd04c8",
+        "18.5.22": "d3b96857f02eb52ccffd331f8b410820acf258cdc5eac80de9486c8d94dd04c8",
+        "18.5.23": "d3b96857f02eb52ccffd331f8b410820acf258cdc5eac80de9486c8d94dd04c8",
+        "18.5.24": "d3b96857f02eb52ccffd331f8b410820acf258cdc5eac80de9486c8d94dd04c8",
+        "18.5.26": "d3b96857f02eb52ccffd331f8b410820acf258cdc5eac80de9486c8d94dd04c8"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/data/tachi_auto1.json",
+      "versions": {
+        "18.5.21": "d6d3674af840dfd6bb4de19fd4f2cb7e539afa86a211816c3cf8a4be09803bfb",
+        "18.5.22": "d6d3674af840dfd6bb4de19fd4f2cb7e539afa86a211816c3cf8a4be09803bfb",
+        "18.5.23": "d6d3674af840dfd6bb4de19fd4f2cb7e539afa86a211816c3cf8a4be09803bfb",
+        "18.5.24": "d6d3674af840dfd6bb4de19fd4f2cb7e539afa86a211816c3cf8a4be09803bfb",
+        "18.5.26": "d6d3674af840dfd6bb4de19fd4f2cb7e539afa86a211816c3cf8a4be09803bfb"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/tachi_auto2.json",
+      "versions": {
+        "18.5.21": "95eb70798359226542097b1fbc4306b2b3a23a722a67b57b79929702a1c0e88e",
+        "18.5.22": "95eb70798359226542097b1fbc4306b2b3a23a722a67b57b79929702a1c0e88e",
+        "18.5.23": "95eb70798359226542097b1fbc4306b2b3a23a722a67b57b79929702a1c0e88e",
+        "18.5.24": "95eb70798359226542097b1fbc4306b2b3a23a722a67b57b79929702a1c0e88e",
+        "18.5.26": "95eb70798359226542097b1fbc4306b2b3a23a722a67b57b79929702a1c0e88e"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/combat/data/tachi_auto2.json",
+      "versions": {
+        "18.5.21": "592d62324257bc200b250212d2ea1184e3b6d2731a080c6d613c06cfe6d489df",
+        "18.5.22": "592d62324257bc200b250212d2ea1184e3b6d2731a080c6d613c06cfe6d489df",
+        "18.5.23": "592d62324257bc200b250212d2ea1184e3b6d2731a080c6d613c06cfe6d489df",
+        "18.5.24": "592d62324257bc200b250212d2ea1184e3b6d2731a080c6d613c06cfe6d489df",
+        "18.5.26": "592d62324257bc200b250212d2ea1184e3b6d2731a080c6d613c06cfe6d489df"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/skill/tsunami_reinforced.json",
+      "versions": {
+        "18.5.21": "fe3b4df7b8e09176d08eb0cbd16124416ceb61a602c03600abbcf6b11fe9ab5a",
+        "18.5.22": "fe3b4df7b8e09176d08eb0cbd16124416ceb61a602c03600abbcf6b11fe9ab5a",
+        "18.5.23": "fe3b4df7b8e09176d08eb0cbd16124416ceb61a602c03600abbcf6b11fe9ab5a",
+        "18.5.24": "fe3b4df7b8e09176d08eb0cbd16124416ceb61a602c03600abbcf6b11fe9ab5a",
+        "18.5.26": "fe3b4df7b8e09176d08eb0cbd16124416ceb61a602c03600abbcf6b11fe9ab5a"
+      }
+    },
+    {
+      "path": "assets/epicfight/animmodels/animations/biped/skill/data/tsunami_reinforced.json",
+      "versions": {
+        "18.5.21": "4cc71286649c64cc912f9be5aba75c117261b101445f821134798d23bca3ccc4",
+        "18.5.22": "4cc71286649c64cc912f9be5aba75c117261b101445f821134798d23bca3ccc4",
+        "18.5.23": "4cc71286649c64cc912f9be5aba75c117261b101445f821134798d23bca3ccc4",
+        "18.5.24": "4cc71286649c64cc912f9be5aba75c117261b101445f821134798d23bca3ccc4",
+        "18.5.26": "4cc71286649c64cc912f9be5aba75c117261b101445f821134798d23bca3ccc4"
+      }
+    },
+    {
+      "path": "yesman/epicfight/gameasset/Animations.class",
+      "versions": {
+        "18.5.21": "0d13db52a4193e895c94b6ac253aaa16a7c124f34d2a025915e5f220c04a6149",
+        "18.5.22": "0d13db52a4193e895c94b6ac253aaa16a7c124f34d2a025915e5f220c04a6149",
+        "18.5.23": "0d13db52a4193e895c94b6ac253aaa16a7c124f34d2a025915e5f220c04a6149",
+        "18.5.24": "0d13db52a4193e895c94b6ac253aaa16a7c124f34d2a025915e5f220c04a6149",
+        "18.5.26": "0d13db52a4193e895c94b6ac253aaa16a7c124f34d2a025915e5f220c04a6149"
+      }
+    },
+    {
+      "path": "yesman/epicfight/api/animation/types/AttackAnimation.class",
+      "versions": {
+        "18.5.21": "7f195d7926ca1e26dee616b9e841d9a27240e8610ea0c5cb5906cc20ca762eab",
+        "18.5.22": "7f195d7926ca1e26dee616b9e841d9a27240e8610ea0c5cb5906cc20ca762eab",
+        "18.5.23": "7f195d7926ca1e26dee616b9e841d9a27240e8610ea0c5cb5906cc20ca762eab",
+        "18.5.24": "7f195d7926ca1e26dee616b9e841d9a27240e8610ea0c5cb5906cc20ca762eab",
+        "18.5.26": "7f195d7926ca1e26dee616b9e841d9a27240e8610ea0c5cb5906cc20ca762eab"
+      }
+    },
+    {
+      "path": "yesman/epicfight/api/animation/types/BasicAttackAnimation.class",
+      "versions": {
+        "18.5.21": "2acc6c92752442e2040c4e3a9c497f3d85c02e0ba58d5431d098773f1694e44f",
+        "18.5.22": "2acc6c92752442e2040c4e3a9c497f3d85c02e0ba58d5431d098773f1694e44f",
+        "18.5.23": "2acc6c92752442e2040c4e3a9c497f3d85c02e0ba58d5431d098773f1694e44f",
+        "18.5.24": "2acc6c92752442e2040c4e3a9c497f3d85c02e0ba58d5431d098773f1694e44f",
+        "18.5.26": "2acc6c92752442e2040c4e3a9c497f3d85c02e0ba58d5431d098773f1694e44f"
+      }
+    },
+    {
+      "path": "yesman/epicfight/skill/BasicAttack.class",
+      "versions": {
+        "18.5.21": "7b53378502e2d3c57844a6f5cf37ba4c5e98a37bd66943f829003f5ab04d29c0",
+        "18.5.22": "7b53378502e2d3c57844a6f5cf37ba4c5e98a37bd66943f829003f5ab04d29c0",
+        "18.5.23": "7b53378502e2d3c57844a6f5cf37ba4c5e98a37bd66943f829003f5ab04d29c0",
+        "18.5.24": "7b53378502e2d3c57844a6f5cf37ba4c5e98a37bd66943f829003f5ab04d29c0",
+        "18.5.26": "7b53378502e2d3c57844a6f5cf37ba4c5e98a37bd66943f829003f5ab04d29c0"
+      }
+    },
+    {
+      "path": "yesman/epicfight/skill/AirAttack.class",
+      "versions": {
+        "18.5.21": "5d7111525ae0111b4c949e00bfb9a55b58df3a871169e2dd1e7504abda64573a",
+        "18.5.22": "5d7111525ae0111b4c949e00bfb9a55b58df3a871169e2dd1e7504abda64573a",
+        "18.5.23": "5d7111525ae0111b4c949e00bfb9a55b58df3a871169e2dd1e7504abda64573a",
+        "18.5.24": "5d7111525ae0111b4c949e00bfb9a55b58df3a871169e2dd1e7504abda64573a",
+        "18.5.26": "5d7111525ae0111b4c949e00bfb9a55b58df3a871169e2dd1e7504abda64573a"
+      }
+    },
+    {
+      "path": "yesman/epicfight/gameasset/EpicFightSkills.class",
+      "versions": {
+        "18.5.21": "54c060c0ee983795120033860638b6f83653c7421099eb1d94eb3102b5663800",
+        "18.5.22": "54c060c0ee983795120033860638b6f83653c7421099eb1d94eb3102b5663800",
+        "18.5.23": "54c060c0ee983795120033860638b6f83653c7421099eb1d94eb3102b5663800",
+        "18.5.24": "54c060c0ee983795120033860638b6f83653c7421099eb1d94eb3102b5663800",
+        "18.5.26": "54c060c0ee983795120033860638b6f83653c7421099eb1d94eb3102b5663800"
+      }
+    },
+    {
+      "path": "yesman/epicfight/skill/weaponinnate/ConditionalWeaponInnateSkill.class",
+      "versions": {
+        "18.5.21": "5b6b2ec3d93b343b9b6b75afa47081fb91b622d4a858574b8143680592343796",
+        "18.5.22": "5b6b2ec3d93b343b9b6b75afa47081fb91b622d4a858574b8143680592343796",
+        "18.5.23": "5b6b2ec3d93b343b9b6b75afa47081fb91b622d4a858574b8143680592343796",
+        "18.5.24": "5b6b2ec3d93b343b9b6b75afa47081fb91b622d4a858574b8143680592343796",
+        "18.5.26": "5b6b2ec3d93b343b9b6b75afa47081fb91b622d4a858574b8143680592343796"
+      }
+    },
+    {
+      "path": "yesman/epicfight/world/capabilities/item/WeaponCapability.class",
+      "versions": {
+        "18.5.21": "0d69124e24b3c4e30a741b94dc2919ccce0be33cad22862a5bed7e7b8581d95d",
+        "18.5.22": "0d69124e24b3c4e30a741b94dc2919ccce0be33cad22862a5bed7e7b8581d95d",
+        "18.5.23": "0d69124e24b3c4e30a741b94dc2919ccce0be33cad22862a5bed7e7b8581d95d",
+        "18.5.24": "0d69124e24b3c4e30a741b94dc2919ccce0be33cad22862a5bed7e7b8581d95d",
+        "18.5.26": "0d69124e24b3c4e30a741b94dc2919ccce0be33cad22862a5bed7e7b8581d95d"
+      }
+    }
+  ],
+  "all_compared_records_identical": true,
+  "scope": "Selected Epic Fight animation resources and listed animation/skill/capability classes. This does not prove whole-pack equivalence or target parity."
+}

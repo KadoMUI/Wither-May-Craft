@@ -1,0 +1,2115 @@
+Compiled from "EFNSkillAnimations.java"
+public class com.hm.efn.gameasset.animations.EFNSkillAnimations {
+  public static final yesman.epicfight.api.collider.Collider STOMP_COLL;
+
+  public static final yesman.epicfight.api.collider.Collider EXECUTION_COLL;
+
+  public static final yesman.epicfight.api.animation.property.AnimationEvent$Event VEX_HUNT;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.merlin204.avalon.epicfight.animations.AvalonAttackAnimation> STOMP;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.merlin204.avalon.epicfight.animations.AvalonAttackAnimation> EXECUTION;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.EFNGuardAnimation> EFN_GUARD_ACTIVE_HIT1;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.EFNGuardAnimation> EFN_GUARD_ACTIVE_HIT2;
+
+  public static yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<com.hm.efn.animations.types.EFNGuardAnimation> EFN_GUARD_ACTIVE_HIT3;
+
+  public static yesman.epicfight.api.animation.property.AnimationEvent$InTimeEvent invokeLightning(int, float);
+    Code:
+       0: iload_0
+       1: i2f
+       2: ldc           #106                // float 60.0f
+       4: fdiv
+       5: fstore_2
+       6: fload_2
+       7: fload_1
+       8: invokedynamic #124,  0            // InvokeDynamic #0:fire:(F)Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+      13: getstatic     #128                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.SERVER:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+      16: invokestatic  #132                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+      19: areturn
+
+  private static net.minecraft.world.phys.Vec3 calculateSpawnPosition(net.minecraft.world.entity.LivingEntity, double, double, double);
+    Code:
+       0: aload_0
+       1: invokevirtual #145                // Method net/minecraft/world/entity/LivingEntity.m_146908_:()F
+       4: fneg
+       5: f2d
+       6: invokestatic  #151                // Method java/lang/Math.toRadians:(D)D
+       9: d2f
+      10: fstore        7
+      12: new           #153                // class net/minecraft/world/phys/Vec3
+      15: dup
+      16: fload         7
+      18: f2d
+      19: invokestatic  #156                // Method java/lang/Math.sin:(D)D
+      22: dconst_0
+      23: fload         7
+      25: f2d
+      26: invokestatic  #159                // Method java/lang/Math.cos:(D)D
+      29: invokespecial #163                // Method net/minecraft/world/phys/Vec3."<init>":(DDD)V
+      32: invokevirtual #167                // Method net/minecraft/world/phys/Vec3.m_82541_:()Lnet/minecraft/world/phys/Vec3;
+      35: astore        8
+      37: new           #153                // class net/minecraft/world/phys/Vec3
+      40: dup
+      41: fload         7
+      43: f2d
+      44: ldc2_w        #168                // double 1.5707963267948966d
+      47: dadd
+      48: invokestatic  #156                // Method java/lang/Math.sin:(D)D
+      51: dconst_0
+      52: fload         7
+      54: f2d
+      55: ldc2_w        #168                // double 1.5707963267948966d
+      58: dadd
+      59: invokestatic  #159                // Method java/lang/Math.cos:(D)D
+      62: invokespecial #163                // Method net/minecraft/world/phys/Vec3."<init>":(DDD)V
+      65: invokevirtual #167                // Method net/minecraft/world/phys/Vec3.m_82541_:()Lnet/minecraft/world/phys/Vec3;
+      68: astore        9
+      70: new           #153                // class net/minecraft/world/phys/Vec3
+      73: dup
+      74: dconst_0
+      75: dconst_1
+      76: dconst_0
+      77: invokespecial #163                // Method net/minecraft/world/phys/Vec3."<init>":(DDD)V
+      80: astore        10
+      82: aload_0
+      83: invokevirtual #172                // Method net/minecraft/world/entity/LivingEntity.m_20182_:()Lnet/minecraft/world/phys/Vec3;
+      86: dconst_0
+      87: aload_0
+      88: invokevirtual #175                // Method net/minecraft/world/entity/LivingEntity.m_20192_:()F
+      91: f2d
+      92: dconst_0
+      93: invokevirtual #179                // Method net/minecraft/world/phys/Vec3.m_82520_:(DDD)Lnet/minecraft/world/phys/Vec3;
+      96: astore        11
+      98: aload         11
+     100: aload         8
+     102: dload         5
+     104: invokevirtual #183                // Method net/minecraft/world/phys/Vec3.m_82490_:(D)Lnet/minecraft/world/phys/Vec3;
+     107: invokevirtual #187                // Method net/minecraft/world/phys/Vec3.m_82549_:(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+     110: aload         9
+     112: dload_1
+     113: invokevirtual #183                // Method net/minecraft/world/phys/Vec3.m_82490_:(D)Lnet/minecraft/world/phys/Vec3;
+     116: invokevirtual #187                // Method net/minecraft/world/phys/Vec3.m_82549_:(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+     119: aload         10
+     121: dload_3
+     122: invokevirtual #183                // Method net/minecraft/world/phys/Vec3.m_82490_:(D)Lnet/minecraft/world/phys/Vec3;
+     125: invokevirtual #187                // Method net/minecraft/world/phys/Vec3.m_82549_:(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+     128: areturn
+
+  public com.hm.efn.gameasset.animations.EFNSkillAnimations();
+    Code:
+       0: aload_0
+       1: invokespecial #202                // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void build(yesman.epicfight.api.animation.AnimationManager$AnimationBuilder);
+    Code:
+       0: aload_0
+       1: ldc           #208                // String biped/nf_skill/biped_flashblock1
+       3: invokedynamic #220,  0            // InvokeDynamic #1:apply:()Ljava/util/function/Function;
+       8: invokevirtual #224                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      11: putstatic     #226                // Field EFN_GUARD_ACTIVE_HIT1:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      14: aload_0
+      15: ldc           #228                // String biped/nf_skill/biped_flashblock2
+      17: invokedynamic #233,  0            // InvokeDynamic #2:apply:()Ljava/util/function/Function;
+      22: invokevirtual #224                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      25: putstatic     #235                // Field EFN_GUARD_ACTIVE_HIT2:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      28: aload_0
+      29: ldc           #237                // String biped/nf_skill/biped_flashblock3
+      31: invokedynamic #242,  0            // InvokeDynamic #3:apply:()Ljava/util/function/Function;
+      36: invokevirtual #224                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      39: putstatic     #244                // Field EFN_GUARD_ACTIVE_HIT3:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      42: aload_0
+      43: ldc           #246                // String biped/nf_skill/biped_execute
+      45: invokedynamic #253,  0            // InvokeDynamic #4:apply:()Ljava/util/function/Function;
+      50: invokevirtual #224                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      53: putstatic     #255                // Field EXECUTION:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      56: aload_0
+      57: ldc_w         #257                // String biped/nf_skill/biped_stomp
+      60: invokedynamic #262,  0            // InvokeDynamic #5:apply:()Ljava/util/function/Function;
+      65: invokevirtual #224                // Method yesman/epicfight/api/animation/AnimationManager$AnimationBuilder.nextAccessor:(Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      68: putstatic     #264                // Field STOMP:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      71: return
+
+  public static yesman.epicfight.api.animation.property.AnimationEvent$InPeriodEvent particleTrail(int, int, net.minecraft.world.InteractionHand, net.minecraft.world.phys.Vec3, net.minecraft.world.phys.Vec3, float, int, net.minecraft.core.particles.ParticleOptions, float);
+    Code:
+       0: iload_0
+       1: i2f
+       2: ldc           #106                // float 60.0f
+       4: fdiv
+       5: fstore        9
+       7: iload_1
+       8: i2f
+       9: ldc           #106                // float 60.0f
+      11: fdiv
+      12: fstore        10
+      14: aconst_null
+      15: astore        11
+      17: getstatic     #272                // Field com/hm/efn/gameasset/animations/EFNSkillAnimations$1.$SwitchMap$net$minecraft$world$InteractionHand:[I
+      20: aload_2
+      21: invokevirtual #278                // Method net/minecraft/world/InteractionHand.ordinal:()I
+      24: iaload
+      25: lookupswitch  { // 2
+                     1: 52
+                     2: 69
+               default: 83
+          }
+      52: getstatic     #284                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      55: invokevirtual #288                // Method yesman/epicfight/gameasset/Armatures$ArmatureAccessor.get:()Lyesman/epicfight/api/model/Armature;
+      58: checkcast     #290                // class yesman/epicfight/model/armature/HumanoidArmature
+      61: getfield      #294                // Field yesman/epicfight/model/armature/HumanoidArmature.handR:Lyesman/epicfight/api/animation/Joint;
+      64: astore        11
+      66: goto          83
+      69: getstatic     #284                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      72: invokevirtual #288                // Method yesman/epicfight/gameasset/Armatures$ArmatureAccessor.get:()Lyesman/epicfight/api/model/Armature;
+      75: checkcast     #290                // class yesman/epicfight/model/armature/HumanoidArmature
+      78: getfield      #297                // Field yesman/epicfight/model/armature/HumanoidArmature.handL:Lyesman/epicfight/api/animation/Joint;
+      81: astore        11
+      83: aload         11
+      85: astore        12
+      87: fload         9
+      89: fload         10
+      91: fload         5
+      93: aload_3
+      94: aload         4
+      96: iload         6
+      98: fload         8
+     100: aload         12
+     102: aload         7
+     104: invokedynamic #305,  0            // InvokeDynamic #6:fire:(FLnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;IFLyesman/epicfight/api/animation/Joint;Lnet/minecraft/core/particles/ParticleOptions;)Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     109: getstatic     #308                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.CLIENT:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     112: invokestatic  #311                // Method yesman/epicfight/api/animation/property/AnimationEvent$InPeriodEvent.create:(FFLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InPeriodEvent;
+     115: areturn
+
+  public static yesman.epicfight.api.animation.property.AnimationEvent$InTimeEvent createVerticalSonicBoom(int, yesman.epicfight.api.animation.Joint);
+    Code:
+       0: iload_0
+       1: i2f
+       2: ldc           #106                // float 60.0f
+       4: fdiv
+       5: fstore_2
+       6: fload_2
+       7: aload_1
+       8: invokedynamic #334,  0            // InvokeDynamic #7:fire:(Lyesman/epicfight/api/animation/Joint;)Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+      13: getstatic     #128                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.SERVER:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+      16: invokestatic  #132                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+      19: areturn
+
+  private static void generateSonicExplosion(net.minecraft.server.level.ServerLevel, yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch<?>, net.minecraft.world.phys.Vec3);
+    Code:
+       0: aload_0
+       1: aload_2
+       2: invokestatic  #342                // Method generateSonicCore:(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/phys/Vec3;)V
+       5: aload_0
+       6: aload_1
+       7: aload_2
+       8: invokestatic  #345                // Method generateSculkSoulBurst:(Lnet/minecraft/server/level/ServerLevel;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lnet/minecraft/world/phys/Vec3;)V
+      11: aload_0
+      12: aload_1
+      13: aload_2
+      14: invokestatic  #348                // Method generateFireAndFlash:(Lnet/minecraft/server/level/ServerLevel;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lnet/minecraft/world/phys/Vec3;)V
+      17: aload_0
+      18: aload_1
+      19: aload_2
+      20: invokestatic  #351                // Method generateSmokeEffect:(Lnet/minecraft/server/level/ServerLevel;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lnet/minecraft/world/phys/Vec3;)V
+      23: return
+
+  private static void generateSonicCore(net.minecraft.server.level.ServerLevel, net.minecraft.world.phys.Vec3);
+    Code:
+       0: aload_0
+       1: getstatic     #363                // Field net/minecraft/core/particles/ParticleTypes.f_235902_:Lnet/minecraft/core/particles/SimpleParticleType;
+       4: aload_1
+       5: getfield      #366                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+       8: aload_1
+       9: getfield      #369                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+      12: aload_1
+      13: getfield      #372                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+      16: iconst_1
+      17: dconst_0
+      18: dconst_0
+      19: dconst_0
+      20: dconst_0
+      21: invokevirtual #378                // Method net/minecraft/server/level/ServerLevel.m_8767_:(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I
+      24: pop
+      25: aload_0
+      26: getstatic     #381                // Field net/minecraft/core/particles/ParticleTypes.f_123747_:Lnet/minecraft/core/particles/SimpleParticleType;
+      29: aload_1
+      30: getfield      #366                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+      33: aload_1
+      34: getfield      #369                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+      37: aload_1
+      38: getfield      #372                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+      41: iconst_1
+      42: dconst_0
+      43: dconst_0
+      44: dconst_0
+      45: dconst_0
+      46: invokevirtual #378                // Method net/minecraft/server/level/ServerLevel.m_8767_:(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I
+      49: pop
+      50: aload_0
+      51: getstatic     #384                // Field net/minecraft/core/particles/ParticleTypes.f_123813_:Lnet/minecraft/core/particles/SimpleParticleType;
+      54: aload_1
+      55: getfield      #366                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+      58: aload_1
+      59: getfield      #369                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+      62: aload_1
+      63: getfield      #372                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+      66: iconst_1
+      67: dconst_0
+      68: dconst_0
+      69: dconst_0
+      70: dconst_0
+      71: invokevirtual #378                // Method net/minecraft/server/level/ServerLevel.m_8767_:(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I
+      74: pop
+      75: return
+
+  private static void generateSculkSoulBurst(net.minecraft.server.level.ServerLevel, yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch<?>, net.minecraft.world.phys.Vec3);
+    Code:
+       0: bipush        120
+       2: istore_3
+       3: ldc2_w        #385                // double 0.8d
+       6: dstore        4
+       8: ldc2_w        #387                // double 0.01d
+      11: dstore        6
+      13: iconst_0
+      14: istore        8
+      16: iload         8
+      18: iload_3
+      19: if_icmpge     239
+      22: ldc2_w        #391                // double 6.283185307179586d
+      25: invokestatic  #395                // Method java/lang/Math.random:()D
+      28: dmul
+      29: dstore        9
+      31: invokestatic  #395                // Method java/lang/Math.random:()D
+      34: ldc2_w        #396                // double 0.5d
+      37: dsub
+      38: ldc2_w        #398                // double 3.141592653589793d
+      41: dmul
+      42: dload         6
+      44: dmul
+      45: dload         4
+      47: ddiv
+      48: dstore        11
+      50: dload         4
+      52: dload         11
+      54: invokestatic  #159                // Method java/lang/Math.cos:(D)D
+      57: dmul
+      58: dload         9
+      60: invokestatic  #159                // Method java/lang/Math.cos:(D)D
+      63: dmul
+      64: dstore        13
+      66: dload         4
+      68: dload         11
+      70: invokestatic  #159                // Method java/lang/Math.cos:(D)D
+      73: dmul
+      74: dload         9
+      76: invokestatic  #156                // Method java/lang/Math.sin:(D)D
+      79: dmul
+      80: dstore        15
+      82: dload         4
+      84: dload         11
+      86: invokestatic  #156                // Method java/lang/Math.sin:(D)D
+      89: dmul
+      90: dstore        17
+      92: new           #401                // class yesman/epicfight/api/utils/math/Vec3f
+      95: dup
+      96: dload         13
+      98: d2f
+      99: dload         15
+     101: d2f
+     102: dload         17
+     104: d2f
+     105: invokespecial #404                // Method yesman/epicfight/api/utils/math/Vec3f."<init>":(FFF)V
+     108: astore        19
+     110: new           #406                // class yesman/epicfight/api/utils/math/OpenMatrix4f
+     113: dup
+     114: invokespecial #407                // Method yesman/epicfight/api/utils/math/OpenMatrix4f."<init>":()V
+     117: aload_1
+     118: invokevirtual #410                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getYRot:()F
+     121: f2d
+     122: invokestatic  #151                // Method java/lang/Math.toRadians:(D)D
+     125: dneg
+     126: d2f
+     127: new           #401                // class yesman/epicfight/api/utils/math/Vec3f
+     130: dup
+     131: fconst_0
+     132: fconst_1
+     133: fconst_0
+     134: invokespecial #404                // Method yesman/epicfight/api/utils/math/Vec3f."<init>":(FFF)V
+     137: invokevirtual #414                // Method yesman/epicfight/api/utils/math/OpenMatrix4f.rotate:(FLyesman/epicfight/api/utils/math/Vec3f;)Lyesman/epicfight/api/utils/math/OpenMatrix4f;
+     140: astore        20
+     142: aload         20
+     144: aload         19
+     146: aload         19
+     148: invokestatic  #418                // Method yesman/epicfight/api/utils/math/OpenMatrix4f.transform3v:(Lyesman/epicfight/api/utils/math/OpenMatrix4f;Lyesman/epicfight/api/utils/math/Vec3f;Lyesman/epicfight/api/utils/math/Vec3f;)Lyesman/epicfight/api/utils/math/Vec3f;
+     151: pop
+     152: aload_0
+     153: getstatic     #421                // Field net/minecraft/core/particles/ParticleTypes.f_235898_:Lnet/minecraft/core/particles/SimpleParticleType;
+     156: aload_2
+     157: getfield      #366                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+     160: aload         19
+     162: getfield      #424                // Field yesman/epicfight/api/utils/math/Vec3f.x:F
+     165: ldc_w         #425                // float 3.0f
+     168: fmul
+     169: f2d
+     170: dadd
+     171: aload_2
+     172: getfield      #369                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+     175: aload         19
+     177: getfield      #428                // Field yesman/epicfight/api/utils/math/Vec3f.y:F
+     180: ldc_w         #425                // float 3.0f
+     183: fmul
+     184: f2d
+     185: dadd
+     186: aload_2
+     187: getfield      #372                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+     190: aload         19
+     192: getfield      #431                // Field yesman/epicfight/api/utils/math/Vec3f.z:F
+     195: ldc_w         #425                // float 3.0f
+     198: fmul
+     199: f2d
+     200: dadd
+     201: iconst_1
+     202: aload         19
+     204: getfield      #424                // Field yesman/epicfight/api/utils/math/Vec3f.x:F
+     207: fconst_2
+     208: fmul
+     209: f2d
+     210: aload         19
+     212: getfield      #428                // Field yesman/epicfight/api/utils/math/Vec3f.y:F
+     215: fconst_2
+     216: fmul
+     217: f2d
+     218: aload         19
+     220: getfield      #431                // Field yesman/epicfight/api/utils/math/Vec3f.z:F
+     223: fconst_2
+     224: fmul
+     225: f2d
+     226: ldc2_w        #432                // double 0.15d
+     229: invokevirtual #378                // Method net/minecraft/server/level/ServerLevel.m_8767_:(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I
+     232: pop
+     233: iinc          8, 1
+     236: goto          16
+     239: bipush        80
+     241: istore_3
+     242: ldc2_w        #434                // double 1.2d
+     245: dstore        4
+     247: iconst_0
+     248: istore        8
+     250: iload         8
+     252: iload_3
+     253: if_icmpge     483
+     256: ldc2_w        #391                // double 6.283185307179586d
+     259: invokestatic  #395                // Method java/lang/Math.random:()D
+     262: dmul
+     263: dstore        9
+     265: invokestatic  #395                // Method java/lang/Math.random:()D
+     268: ldc2_w        #396                // double 0.5d
+     271: dsub
+     272: ldc2_w        #398                // double 3.141592653589793d
+     275: dmul
+     276: dload         6
+     278: dmul
+     279: dload         4
+     281: ddiv
+     282: dstore        11
+     284: dload         4
+     286: dload         11
+     288: invokestatic  #159                // Method java/lang/Math.cos:(D)D
+     291: dmul
+     292: dload         9
+     294: invokestatic  #159                // Method java/lang/Math.cos:(D)D
+     297: dmul
+     298: dstore        13
+     300: dload         4
+     302: dload         11
+     304: invokestatic  #159                // Method java/lang/Math.cos:(D)D
+     307: dmul
+     308: dload         9
+     310: invokestatic  #156                // Method java/lang/Math.sin:(D)D
+     313: dmul
+     314: dstore        15
+     316: dload         4
+     318: dload         11
+     320: invokestatic  #156                // Method java/lang/Math.sin:(D)D
+     323: dmul
+     324: dstore        17
+     326: new           #401                // class yesman/epicfight/api/utils/math/Vec3f
+     329: dup
+     330: dload         13
+     332: d2f
+     333: dload         15
+     335: d2f
+     336: dload         17
+     338: d2f
+     339: invokespecial #404                // Method yesman/epicfight/api/utils/math/Vec3f."<init>":(FFF)V
+     342: astore        19
+     344: new           #406                // class yesman/epicfight/api/utils/math/OpenMatrix4f
+     347: dup
+     348: invokespecial #407                // Method yesman/epicfight/api/utils/math/OpenMatrix4f."<init>":()V
+     351: aload_1
+     352: invokevirtual #410                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getYRot:()F
+     355: ldc_w         #436                // float 45.0f
+     358: fadd
+     359: f2d
+     360: invokestatic  #151                // Method java/lang/Math.toRadians:(D)D
+     363: dneg
+     364: d2f
+     365: new           #401                // class yesman/epicfight/api/utils/math/Vec3f
+     368: dup
+     369: fconst_0
+     370: fconst_1
+     371: fconst_0
+     372: invokespecial #404                // Method yesman/epicfight/api/utils/math/Vec3f."<init>":(FFF)V
+     375: invokevirtual #414                // Method yesman/epicfight/api/utils/math/OpenMatrix4f.rotate:(FLyesman/epicfight/api/utils/math/Vec3f;)Lyesman/epicfight/api/utils/math/OpenMatrix4f;
+     378: astore        20
+     380: aload         20
+     382: aload         19
+     384: aload         19
+     386: invokestatic  #418                // Method yesman/epicfight/api/utils/math/OpenMatrix4f.transform3v:(Lyesman/epicfight/api/utils/math/OpenMatrix4f;Lyesman/epicfight/api/utils/math/Vec3f;Lyesman/epicfight/api/utils/math/Vec3f;)Lyesman/epicfight/api/utils/math/Vec3f;
+     389: pop
+     390: aload_0
+     391: getstatic     #421                // Field net/minecraft/core/particles/ParticleTypes.f_235898_:Lnet/minecraft/core/particles/SimpleParticleType;
+     394: aload_2
+     395: getfield      #366                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+     398: aload         19
+     400: getfield      #424                // Field yesman/epicfight/api/utils/math/Vec3f.x:F
+     403: ldc_w         #437                // float 4.0f
+     406: fmul
+     407: f2d
+     408: dadd
+     409: aload_2
+     410: getfield      #369                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+     413: aload         19
+     415: getfield      #428                // Field yesman/epicfight/api/utils/math/Vec3f.y:F
+     418: ldc_w         #437                // float 4.0f
+     421: fmul
+     422: f2d
+     423: dadd
+     424: aload_2
+     425: getfield      #372                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+     428: aload         19
+     430: getfield      #431                // Field yesman/epicfight/api/utils/math/Vec3f.z:F
+     433: ldc_w         #437                // float 4.0f
+     436: fmul
+     437: f2d
+     438: dadd
+     439: iconst_1
+     440: aload         19
+     442: getfield      #424                // Field yesman/epicfight/api/utils/math/Vec3f.x:F
+     445: ldc_w         #438                // float 1.5f
+     448: fmul
+     449: f2d
+     450: aload         19
+     452: getfield      #428                // Field yesman/epicfight/api/utils/math/Vec3f.y:F
+     455: ldc_w         #438                // float 1.5f
+     458: fmul
+     459: f2d
+     460: aload         19
+     462: getfield      #431                // Field yesman/epicfight/api/utils/math/Vec3f.z:F
+     465: ldc_w         #438                // float 1.5f
+     468: fmul
+     469: f2d
+     470: ldc2_w        #439                // double 0.2d
+     473: invokevirtual #378                // Method net/minecraft/server/level/ServerLevel.m_8767_:(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I
+     476: pop
+     477: iinc          8, 1
+     480: goto          250
+     483: return
+
+  private static void generateFireAndFlash(net.minecraft.server.level.ServerLevel, yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch<?>, net.minecraft.world.phys.Vec3);
+    Code:
+       0: bipush        80
+       2: istore_3
+       3: ldc2_w        #451                // double 0.6d
+       6: dstore        4
+       8: iconst_0
+       9: istore        6
+      11: iload         6
+      13: iload_3
+      14: if_icmpge     211
+      17: ldc2_w        #391                // double 6.283185307179586d
+      20: invokestatic  #395                // Method java/lang/Math.random:()D
+      23: dmul
+      24: dstore        7
+      26: invokestatic  #395                // Method java/lang/Math.random:()D
+      29: invokestatic  #455                // Method java/lang/Math.acos:(D)D
+      32: dstore        9
+      34: dload         4
+      36: dload         9
+      38: invokestatic  #156                // Method java/lang/Math.sin:(D)D
+      41: dmul
+      42: dload         7
+      44: invokestatic  #159                // Method java/lang/Math.cos:(D)D
+      47: dmul
+      48: dstore        11
+      50: dload         4
+      52: dload         9
+      54: invokestatic  #156                // Method java/lang/Math.sin:(D)D
+      57: dmul
+      58: dload         7
+      60: invokestatic  #156                // Method java/lang/Math.sin:(D)D
+      63: dmul
+      64: dstore        13
+      66: dload         4
+      68: dload         9
+      70: invokestatic  #159                // Method java/lang/Math.cos:(D)D
+      73: dmul
+      74: dstore        15
+      76: invokestatic  #395                // Method java/lang/Math.random:()D
+      79: d2f
+      80: fstore        17
+      82: new           #401                // class yesman/epicfight/api/utils/math/Vec3f
+      85: dup
+      86: dload         11
+      88: d2f
+      89: fload         17
+      91: fmul
+      92: ldc_w         #438                // float 1.5f
+      95: fmul
+      96: dload         13
+      98: d2f
+      99: fload         17
+     101: fmul
+     102: ldc_w         #438                // float 1.5f
+     105: fmul
+     106: dload         15
+     108: d2f
+     109: fload         17
+     111: fmul
+     112: ldc_w         #425                // float 3.0f
+     115: fmul
+     116: invokespecial #404                // Method yesman/epicfight/api/utils/math/Vec3f."<init>":(FFF)V
+     119: astore        18
+     121: new           #406                // class yesman/epicfight/api/utils/math/OpenMatrix4f
+     124: dup
+     125: invokespecial #407                // Method yesman/epicfight/api/utils/math/OpenMatrix4f."<init>":()V
+     128: aload_1
+     129: invokevirtual #410                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getYRot:()F
+     132: f2d
+     133: invokestatic  #151                // Method java/lang/Math.toRadians:(D)D
+     136: dneg
+     137: d2f
+     138: new           #401                // class yesman/epicfight/api/utils/math/Vec3f
+     141: dup
+     142: fconst_0
+     143: fconst_1
+     144: fconst_0
+     145: invokespecial #404                // Method yesman/epicfight/api/utils/math/Vec3f."<init>":(FFF)V
+     148: invokevirtual #414                // Method yesman/epicfight/api/utils/math/OpenMatrix4f.rotate:(FLyesman/epicfight/api/utils/math/Vec3f;)Lyesman/epicfight/api/utils/math/OpenMatrix4f;
+     151: astore        19
+     153: aload         19
+     155: aload         18
+     157: aload         18
+     159: invokestatic  #418                // Method yesman/epicfight/api/utils/math/OpenMatrix4f.transform3v:(Lyesman/epicfight/api/utils/math/OpenMatrix4f;Lyesman/epicfight/api/utils/math/Vec3f;Lyesman/epicfight/api/utils/math/Vec3f;)Lyesman/epicfight/api/utils/math/Vec3f;
+     162: pop
+     163: aload_0
+     164: getstatic     #458                // Field net/minecraft/core/particles/ParticleTypes.f_123745_:Lnet/minecraft/core/particles/SimpleParticleType;
+     167: aload_2
+     168: getfield      #366                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+     171: aload_2
+     172: getfield      #369                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+     175: aload_2
+     176: getfield      #372                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+     179: iconst_1
+     180: aload         18
+     182: getfield      #424                // Field yesman/epicfight/api/utils/math/Vec3f.x:F
+     185: f2d
+     186: aload         18
+     188: getfield      #428                // Field yesman/epicfight/api/utils/math/Vec3f.y:F
+     191: f2d
+     192: aload         18
+     194: getfield      #431                // Field yesman/epicfight/api/utils/math/Vec3f.z:F
+     197: f2d
+     198: ldc2_w        #459                // double 0.08d
+     201: invokevirtual #378                // Method net/minecraft/server/level/ServerLevel.m_8767_:(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I
+     204: pop
+     205: iinc          6, 1
+     208: goto          11
+     211: bipush        50
+     213: istore_3
+     214: iconst_0
+     215: istore        6
+     217: iload         6
+     219: iload_3
+     220: if_icmpge     373
+     223: ldc2_w        #391                // double 6.283185307179586d
+     226: invokestatic  #395                // Method java/lang/Math.random:()D
+     229: dmul
+     230: dstore        7
+     232: invokestatic  #395                // Method java/lang/Math.random:()D
+     235: invokestatic  #455                // Method java/lang/Math.acos:(D)D
+     238: dstore        9
+     240: dload         4
+     242: dload         9
+     244: invokestatic  #156                // Method java/lang/Math.sin:(D)D
+     247: dmul
+     248: dload         7
+     250: invokestatic  #159                // Method java/lang/Math.cos:(D)D
+     253: dmul
+     254: dstore        11
+     256: dload         4
+     258: dload         9
+     260: invokestatic  #156                // Method java/lang/Math.sin:(D)D
+     263: dmul
+     264: dload         7
+     266: invokestatic  #156                // Method java/lang/Math.sin:(D)D
+     269: dmul
+     270: dstore        13
+     272: dload         4
+     274: dload         9
+     276: invokestatic  #159                // Method java/lang/Math.cos:(D)D
+     279: dmul
+     280: dstore        15
+     282: invokestatic  #395                // Method java/lang/Math.random:()D
+     285: d2f
+     286: fstore        17
+     288: new           #401                // class yesman/epicfight/api/utils/math/Vec3f
+     291: dup
+     292: dload         11
+     294: d2f
+     295: fload         17
+     297: fmul
+     298: ldc_w         #461                // float 1.2f
+     301: fmul
+     302: dload         13
+     304: d2f
+     305: fload         17
+     307: fmul
+     308: ldc_w         #461                // float 1.2f
+     311: fmul
+     312: dload         15
+     314: d2f
+     315: fload         17
+     317: fmul
+     318: fconst_2
+     319: fmul
+     320: invokespecial #404                // Method yesman/epicfight/api/utils/math/Vec3f."<init>":(FFF)V
+     323: astore        18
+     325: new           #406                // class yesman/epicfight/api/utils/math/OpenMatrix4f
+     328: dup
+     329: invokespecial #407                // Method yesman/epicfight/api/utils/math/OpenMatrix4f."<init>":()V
+     332: aload_1
+     333: invokevirtual #410                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getYRot:()F
+     336: f2d
+     337: invokestatic  #151                // Method java/lang/Math.toRadians:(D)D
+     340: dneg
+     341: d2f
+     342: new           #401                // class yesman/epicfight/api/utils/math/Vec3f
+     345: dup
+     346: fconst_0
+     347: fconst_1
+     348: fconst_0
+     349: invokespecial #404                // Method yesman/epicfight/api/utils/math/Vec3f."<init>":(FFF)V
+     352: invokevirtual #414                // Method yesman/epicfight/api/utils/math/OpenMatrix4f.rotate:(FLyesman/epicfight/api/utils/math/Vec3f;)Lyesman/epicfight/api/utils/math/OpenMatrix4f;
+     355: astore        19
+     357: aload         19
+     359: aload         18
+     361: aload         18
+     363: invokestatic  #418                // Method yesman/epicfight/api/utils/math/OpenMatrix4f.transform3v:(Lyesman/epicfight/api/utils/math/OpenMatrix4f;Lyesman/epicfight/api/utils/math/Vec3f;Lyesman/epicfight/api/utils/math/Vec3f;)Lyesman/epicfight/api/utils/math/Vec3f;
+     366: pop
+     367: iinc          6, 1
+     370: goto          217
+     373: return
+
+  private static void generateSmokeEffect(net.minecraft.server.level.ServerLevel, yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch<?>, net.minecraft.world.phys.Vec3);
+    Code:
+       0: bipush        60
+       2: istore_3
+       3: ldc2_w        #385                // double 0.8d
+       6: dstore        4
+       8: iconst_0
+       9: istore        6
+      11: iload         6
+      13: iload_3
+      14: if_icmpge     209
+      17: ldc2_w        #391                // double 6.283185307179586d
+      20: invokestatic  #395                // Method java/lang/Math.random:()D
+      23: dmul
+      24: dstore        7
+      26: invokestatic  #395                // Method java/lang/Math.random:()D
+      29: invokestatic  #455                // Method java/lang/Math.acos:(D)D
+      32: dstore        9
+      34: dload         4
+      36: dload         9
+      38: invokestatic  #156                // Method java/lang/Math.sin:(D)D
+      41: dmul
+      42: dload         7
+      44: invokestatic  #159                // Method java/lang/Math.cos:(D)D
+      47: dmul
+      48: dstore        11
+      50: dload         4
+      52: dload         9
+      54: invokestatic  #156                // Method java/lang/Math.sin:(D)D
+      57: dmul
+      58: dload         7
+      60: invokestatic  #156                // Method java/lang/Math.sin:(D)D
+      63: dmul
+      64: dstore        13
+      66: dload         4
+      68: dload         9
+      70: invokestatic  #159                // Method java/lang/Math.cos:(D)D
+      73: dmul
+      74: dstore        15
+      76: invokestatic  #395                // Method java/lang/Math.random:()D
+      79: d2f
+      80: fstore        17
+      82: new           #401                // class yesman/epicfight/api/utils/math/Vec3f
+      85: dup
+      86: dload         11
+      88: d2f
+      89: fload         17
+      91: fmul
+      92: ldc_w         #461                // float 1.2f
+      95: fmul
+      96: dload         13
+      98: d2f
+      99: fload         17
+     101: fmul
+     102: ldc_w         #461                // float 1.2f
+     105: fmul
+     106: dload         15
+     108: d2f
+     109: fload         17
+     111: fmul
+     112: fconst_2
+     113: fmul
+     114: invokespecial #404                // Method yesman/epicfight/api/utils/math/Vec3f."<init>":(FFF)V
+     117: astore        18
+     119: new           #406                // class yesman/epicfight/api/utils/math/OpenMatrix4f
+     122: dup
+     123: invokespecial #407                // Method yesman/epicfight/api/utils/math/OpenMatrix4f."<init>":()V
+     126: aload_1
+     127: invokevirtual #410                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getYRot:()F
+     130: f2d
+     131: invokestatic  #151                // Method java/lang/Math.toRadians:(D)D
+     134: dneg
+     135: d2f
+     136: new           #401                // class yesman/epicfight/api/utils/math/Vec3f
+     139: dup
+     140: fconst_0
+     141: fconst_1
+     142: fconst_0
+     143: invokespecial #404                // Method yesman/epicfight/api/utils/math/Vec3f."<init>":(FFF)V
+     146: invokevirtual #414                // Method yesman/epicfight/api/utils/math/OpenMatrix4f.rotate:(FLyesman/epicfight/api/utils/math/Vec3f;)Lyesman/epicfight/api/utils/math/OpenMatrix4f;
+     149: astore        19
+     151: aload         19
+     153: aload         18
+     155: aload         18
+     157: invokestatic  #418                // Method yesman/epicfight/api/utils/math/OpenMatrix4f.transform3v:(Lyesman/epicfight/api/utils/math/OpenMatrix4f;Lyesman/epicfight/api/utils/math/Vec3f;Lyesman/epicfight/api/utils/math/Vec3f;)Lyesman/epicfight/api/utils/math/Vec3f;
+     160: pop
+     161: aload_0
+     162: getstatic     #465                // Field net/minecraft/core/particles/ParticleTypes.f_123762_:Lnet/minecraft/core/particles/SimpleParticleType;
+     165: aload_2
+     166: getfield      #366                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+     169: aload_2
+     170: getfield      #369                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+     173: aload_2
+     174: getfield      #372                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+     177: iconst_1
+     178: aload         18
+     180: getfield      #424                // Field yesman/epicfight/api/utils/math/Vec3f.x:F
+     183: f2d
+     184: aload         18
+     186: getfield      #428                // Field yesman/epicfight/api/utils/math/Vec3f.y:F
+     189: f2d
+     190: aload         18
+     192: getfield      #431                // Field yesman/epicfight/api/utils/math/Vec3f.z:F
+     195: f2d
+     196: ldc2_w        #432                // double 0.15d
+     199: invokevirtual #378                // Method net/minecraft/server/level/ServerLevel.m_8767_:(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I
+     202: pop
+     203: iinc          6, 1
+     206: goto          11
+     209: bipush        30
+     211: istore_3
+     212: iconst_0
+     213: istore        6
+     215: iload         6
+     217: iload_3
+     218: if_icmpge     337
+     221: ldc2_w        #391                // double 6.283185307179586d
+     224: invokestatic  #395                // Method java/lang/Math.random:()D
+     227: dmul
+     228: dstore        7
+     230: invokestatic  #395                // Method java/lang/Math.random:()D
+     233: invokestatic  #455                // Method java/lang/Math.acos:(D)D
+     236: dstore        9
+     238: dload         4
+     240: dload         9
+     242: invokestatic  #156                // Method java/lang/Math.sin:(D)D
+     245: dmul
+     246: dload         7
+     248: invokestatic  #159                // Method java/lang/Math.cos:(D)D
+     251: dmul
+     252: dstore        11
+     254: dload         4
+     256: dload         9
+     258: invokestatic  #156                // Method java/lang/Math.sin:(D)D
+     261: dmul
+     262: dload         7
+     264: invokestatic  #156                // Method java/lang/Math.sin:(D)D
+     267: dmul
+     268: dstore        13
+     270: dload         4
+     272: dload         9
+     274: invokestatic  #159                // Method java/lang/Math.cos:(D)D
+     277: dmul
+     278: dstore        15
+     280: aload_0
+     281: getstatic     #468                // Field net/minecraft/core/particles/ParticleTypes.f_123746_:Lnet/minecraft/core/particles/SimpleParticleType;
+     284: aload_2
+     285: getfield      #366                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+     288: dload         11
+     290: dadd
+     291: aload_2
+     292: getfield      #369                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+     295: dload         13
+     297: dadd
+     298: aload_2
+     299: getfield      #372                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+     302: dload         15
+     304: dadd
+     305: iconst_1
+     306: dload         11
+     308: ldc2_w        #469                // double 0.4d
+     311: dmul
+     312: dload         13
+     314: ldc2_w        #469                // double 0.4d
+     317: dmul
+     318: dload         15
+     320: ldc2_w        #469                // double 0.4d
+     323: dmul
+     324: ldc2_w        #459                // double 0.08d
+     327: invokevirtual #378                // Method net/minecraft/server/level/ServerLevel.m_8767_:(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I
+     330: pop
+     331: iinc          6, 1
+     334: goto          215
+     337: return
+
+  private static void lambda$createVerticalSonicBoom$23(yesman.epicfight.api.animation.Joint, yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: aload_1
+       1: invokevirtual #474                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+       4: checkcast     #141                // class net/minecraft/world/entity/LivingEntity
+       7: invokevirtual #478                // Method net/minecraft/world/entity/LivingEntity.m_9236_:()Lnet/minecraft/world/level/Level;
+      10: invokevirtual #484                // Method net/minecraft/world/level/Level.m_5776_:()Z
+      13: ifne          110
+      16: aload_1
+      17: invokevirtual #474                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      20: checkcast     #141                // class net/minecraft/world/entity/LivingEntity
+      23: invokevirtual #478                // Method net/minecraft/world/entity/LivingEntity.m_9236_:()Lnet/minecraft/world/level/Level;
+      26: checkcast     #374                // class net/minecraft/server/level/ServerLevel
+      29: astore        4
+      31: aload_1
+      32: invokevirtual #474                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      35: checkcast     #141                // class net/minecraft/world/entity/LivingEntity
+      38: astore        5
+      40: aload_1
+      41: aload_0
+      42: invokestatic  #490                // Method com/merlin204/avalon/util/AvalonAnimationUtils.getJointWorldPos:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/animation/Joint;)Lnet/minecraft/world/phys/Vec3;
+      45: astore        6
+      47: aload         5
+      49: invokevirtual #493                // Method net/minecraft/world/entity/LivingEntity.m_20154_:()Lnet/minecraft/world/phys/Vec3;
+      52: astore        7
+      54: new           #153                // class net/minecraft/world/phys/Vec3
+      57: dup
+      58: aload         7
+      60: getfield      #366                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+      63: dconst_0
+      64: aload         7
+      66: getfield      #372                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+      69: invokespecial #163                // Method net/minecraft/world/phys/Vec3."<init>":(DDD)V
+      72: invokevirtual #167                // Method net/minecraft/world/phys/Vec3.m_82541_:()Lnet/minecraft/world/phys/Vec3;
+      75: astore        7
+      77: aload         7
+      79: ldc2_w        #494                // double 0.65d
+      82: invokevirtual #183                // Method net/minecraft/world/phys/Vec3.m_82490_:(D)Lnet/minecraft/world/phys/Vec3;
+      85: astore        8
+      87: aload         6
+      89: aload         8
+      91: invokevirtual #187                // Method net/minecraft/world/phys/Vec3.m_82549_:(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+      94: dconst_0
+      95: dconst_0
+      96: dconst_0
+      97: invokevirtual #179                // Method net/minecraft/world/phys/Vec3.m_82520_:(DDD)Lnet/minecraft/world/phys/Vec3;
+     100: astore        9
+     102: aload         4
+     104: aload_1
+     105: aload         9
+     107: invokestatic  #497                // Method generateSonicExplosion:(Lnet/minecraft/server/level/ServerLevel;Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lnet/minecraft/world/phys/Vec3;)V
+     110: return
+
+  private static void lambda$particleTrail$22(float, net.minecraft.world.phys.Vec3, net.minecraft.world.phys.Vec3, int, float, yesman.epicfight.api.animation.Joint, net.minecraft.core.particles.ParticleOptions, yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: aload         7
+       2: invokevirtual #510                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getAnimator:()Lyesman/epicfight/api/animation/Animator;
+       5: aconst_null
+       6: invokevirtual #516                // Method yesman/epicfight/api/animation/Animator.getPlayerFor:(Lyesman/epicfight/api/asset/AssetAccessor;)Lyesman/epicfight/api/animation/AnimationPlayer;
+       9: astore        10
+      11: aload         10
+      13: invokevirtual #521                // Method yesman/epicfight/api/animation/AnimationPlayer.getPrevElapsedTime:()F
+      16: fstore        11
+      18: aload         10
+      20: invokevirtual #524                // Method yesman/epicfight/api/animation/AnimationPlayer.getElapsedTime:()F
+      23: fstore        12
+      25: fload         12
+      27: fload         11
+      29: fsub
+      30: fload_0
+      31: fdiv
+      32: fstore        13
+      34: aload_1
+      35: astore        14
+      37: aload_2
+      38: astore        15
+      40: new           #401                // class yesman/epicfight/api/utils/math/Vec3f
+      43: dup
+      44: aload         15
+      46: getfield      #366                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+      49: aload         14
+      51: getfield      #366                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+      54: dsub
+      55: d2f
+      56: aload         15
+      58: getfield      #369                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+      61: aload         14
+      63: getfield      #369                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+      66: dsub
+      67: d2f
+      68: aload         15
+      70: getfield      #372                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+      73: aload         14
+      75: getfield      #372                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+      78: dsub
+      79: d2f
+      80: invokespecial #404                // Method yesman/epicfight/api/utils/math/Vec3f."<init>":(FFF)V
+      83: astore        16
+      85: fload         11
+      87: fstore        17
+      89: fload         17
+      91: fload         12
+      93: fcmpg
+      94: ifgt          302
+      97: iconst_0
+      98: istore        18
+     100: iload         18
+     102: iload_3
+     103: if_icmpgt     292
+     106: iload         18
+     108: i2f
+     109: iload_3
+     110: i2f
+     111: fdiv
+     112: fstore        19
+     114: new           #401                // class yesman/epicfight/api/utils/math/Vec3f
+     117: dup
+     118: aload         14
+     120: getfield      #366                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+     123: aload         16
+     125: getfield      #424                // Field yesman/epicfight/api/utils/math/Vec3f.x:F
+     128: fload         19
+     130: fmul
+     131: f2d
+     132: dadd
+     133: d2f
+     134: aload         14
+     136: getfield      #369                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+     139: aload         16
+     141: getfield      #428                // Field yesman/epicfight/api/utils/math/Vec3f.y:F
+     144: fload         19
+     146: fmul
+     147: f2d
+     148: dadd
+     149: d2f
+     150: aload         14
+     152: getfield      #372                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+     155: aload         16
+     157: getfield      #431                // Field yesman/epicfight/api/utils/math/Vec3f.z:F
+     160: fload         19
+     162: fmul
+     163: f2d
+     164: dadd
+     165: d2f
+     166: invokespecial #404                // Method yesman/epicfight/api/utils/math/Vec3f."<init>":(FFF)V
+     169: astore        20
+     171: invokestatic  #395                // Method java/lang/Math.random:()D
+     174: ldc2_w        #396                // double 0.5d
+     177: dsub
+     178: fload         4
+     180: f2d
+     181: dmul
+     182: dstore        21
+     184: invokestatic  #395                // Method java/lang/Math.random:()D
+     187: ldc2_w        #396                // double 0.5d
+     190: dsub
+     191: fload         4
+     193: f2d
+     194: dmul
+     195: dstore        23
+     197: invokestatic  #395                // Method java/lang/Math.random:()D
+     200: ldc2_w        #396                // double 0.5d
+     203: dsub
+     204: fload         4
+     206: f2d
+     207: dmul
+     208: dstore        25
+     210: aload         7
+     212: aload         5
+     214: fload         17
+     216: fload         13
+     218: fadd
+     219: aload         20
+     221: invokestatic  #534                // Method com/merlin204/avalon/util/AvalonAnimationUtils.getJointWorldRawPos:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;Lyesman/epicfight/api/animation/Joint;FLyesman/epicfight/api/utils/math/Vec3f;)Lnet/minecraft/world/phys/Vec3;
+     224: astore        27
+     226: aload         7
+     228: invokevirtual #474                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     231: checkcast     #141                // class net/minecraft/world/entity/LivingEntity
+     234: invokevirtual #478                // Method net/minecraft/world/entity/LivingEntity.m_9236_:()Lnet/minecraft/world/level/Level;
+     237: getfield      #538                // Field net/minecraft/world/level/Level.f_46443_:Z
+     240: ifeq          286
+     243: aload         7
+     245: invokevirtual #474                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     248: checkcast     #141                // class net/minecraft/world/entity/LivingEntity
+     251: invokevirtual #478                // Method net/minecraft/world/entity/LivingEntity.m_9236_:()Lnet/minecraft/world/level/Level;
+     254: aload         6
+     256: aload         27
+     258: getfield      #366                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+     261: dload         21
+     263: dadd
+     264: aload         27
+     266: getfield      #369                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+     269: dload         23
+     271: dadd
+     272: aload         27
+     274: getfield      #372                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+     277: dload         25
+     279: dadd
+     280: dconst_0
+     281: dconst_0
+     282: dconst_0
+     283: invokevirtual #542                // Method net/minecraft/world/level/Level.m_7106_:(Lnet/minecraft/core/particles/ParticleOptions;DDDDDD)V
+     286: iinc          18, 1
+     289: goto          100
+     292: fload         17
+     294: fload         13
+     296: fadd
+     297: fstore        17
+     299: goto          89
+     302: return
+
+  private static com.merlin204.avalon.epicfight.animations.AvalonAttackAnimation lambda$build$21(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #44                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation
+       3: dup
+       4: ldc_w         #558                // float 0.1f
+       7: aload_0
+       8: getstatic     #284                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      11: fconst_1
+      12: fconst_1
+      13: iconst_1
+      14: anewarray     #42                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase
+      17: dup
+      18: iconst_0
+      19: bipush        38
+      21: bipush        45
+      23: bipush        60
+      25: getstatic     #561                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+      28: fconst_1
+      29: fconst_1
+      30: getstatic     #284                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      33: invokevirtual #288                // Method yesman/epicfight/gameasset/Armatures$ArmatureAccessor.get:()Lyesman/epicfight/api/model/Armature;
+      36: checkcast     #290                // class yesman/epicfight/model/armature/HumanoidArmature
+      39: getfield      #564                // Field yesman/epicfight/model/armature/HumanoidArmature.rootJoint:Lyesman/epicfight/api/animation/Joint;
+      42: getstatic     #566                // Field STOMP_COLL:Lyesman/epicfight/api/collider/Collider;
+      45: invokestatic  #570                // Method com/merlin204/avalon/util/AvalonAnimationUtils.createSimplePhase:(IIILnet/minecraft/world/InteractionHand;FFLyesman/epicfight/api/animation/Joint;Lyesman/epicfight/api/collider/Collider;)Lcom/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase;
+      48: aastore
+      49: invokespecial #573                // Method com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation."<init>":(FLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;FF[Lcom/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase;)V
+      52: getstatic     #577                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty.MAX_STRIKES_MODIFIER:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;
+      55: ldc_w         #578                // float 10.0f
+      58: invokestatic  #584                // InterfaceMethod yesman/epicfight/api/utils/math/ValueModifier.setter:(F)Lyesman/epicfight/api/utils/math/ValueModifier;
+      61: invokevirtual #588                // Method com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/AttackAnimation;
+      64: getstatic     #591                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty.IMPACT_MODIFIER:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;
+      67: ldc_w         #578                // float 10.0f
+      70: invokestatic  #594                // InterfaceMethod yesman/epicfight/api/utils/math/ValueModifier.multiplier:(F)Lyesman/epicfight/api/utils/math/ValueModifier;
+      73: invokevirtual #597                // Method yesman/epicfight/api/animation/types/AttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/AttackAnimation;
+      76: getstatic     #600                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty.DAMAGE_MODIFIER:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;
+      79: ldc_w         #438                // float 1.5f
+      82: invokestatic  #594                // InterfaceMethod yesman/epicfight/api/utils/math/ValueModifier.multiplier:(F)Lyesman/epicfight/api/utils/math/ValueModifier;
+      85: invokevirtual #597                // Method yesman/epicfight/api/animation/types/AttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/AttackAnimation;
+      88: getstatic     #603                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty.STUN_TYPE:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;
+      91: getstatic     #609                // Field yesman/epicfight/world/damagesource/StunType.LONG:Lyesman/epicfight/world/damagesource/StunType;
+      94: invokevirtual #597                // Method yesman/epicfight/api/animation/types/AttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/AttackAnimation;
+      97: getstatic     #613                // Field yesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty.PLAY_SPEED_MODIFIER:Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;
+     100: invokedynamic #623,  0            // InvokeDynamic #8:modify:()Lyesman/epicfight/api/animation/property/AnimationProperty$PlaybackSpeedModifier;
+     105: invokevirtual #626                // Method yesman/epicfight/api/animation/types/AttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     108: bipush        8
+     110: anewarray     #17                 // class yesman/epicfight/api/animation/property/AnimationEvent
+     113: dup
+     114: iconst_0
+     115: bipush        45
+     117: bipush        15
+     119: ldc_w         #627                // float 5.0f
+     122: ldc_w         #425                // float 3.0f
+     125: ldc_w         #627                // float 5.0f
+     128: invokestatic  #633                // Method com/merlin204/avalon/util/AvalonEventUtils.simpleCameraShake:(IIFFF)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     131: aastore
+     132: dup
+     133: iconst_1
+     134: bipush        45
+     136: dconst_1
+     137: dconst_0
+     138: dconst_0
+     139: dconst_0
+     140: ldc_w         #634                // float 8.0f
+     143: iconst_1
+     144: invokestatic  #640                // Method com/hm/efn/util/ParticleEffectInvoker.simpleGroundSplit:(IDDDDFZ)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     147: aastore
+     148: dup
+     149: iconst_2
+     150: bipush        10
+     152: bipush        45
+     154: invokestatic  #644                // Method com/hm/efn/util/ParticleEffectInvoker.createSmokeRingEffect:(II)Lyesman/epicfight/api/animation/property/AnimationEvent$InPeriodEvent;
+     157: aastore
+     158: dup
+     159: iconst_3
+     160: ldc_w         #645                // float 0.7f
+     163: getstatic     #647                // Field VEX_HUNT:Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     166: getstatic     #128                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.SERVER:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     169: invokestatic  #132                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     172: aastore
+     173: dup
+     174: iconst_4
+     175: ldc_w         #648                // float 0.75f
+     178: invokedynamic #655,  0            // InvokeDynamic #9:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     183: getstatic     #128                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.SERVER:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     186: invokestatic  #132                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     189: aastore
+     190: dup
+     191: iconst_5
+     192: ldc_w         #656                // float 0.01f
+     195: invokedynamic #661,  0            // InvokeDynamic #10:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     200: getstatic     #128                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.SERVER:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     203: invokestatic  #132                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     206: aastore
+     207: dup
+     208: bipush        6
+     210: ldc_w         #648                // float 0.75f
+     213: invokedynamic #666,  0            // InvokeDynamic #11:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     218: getstatic     #128                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.SERVER:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     221: invokestatic  #132                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     224: aastore
+     225: dup
+     226: bipush        7
+     228: ldc_w         #648                // float 0.75f
+     231: invokedynamic #671,  0            // InvokeDynamic #12:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     236: getstatic     #128                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.SERVER:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     239: invokestatic  #132                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     242: aastore
+     243: invokevirtual #677                // Method yesman/epicfight/api/animation/types/StaticAnimation.addEvents:([Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     246: fconst_0
+     247: ldc_w         #678                // float 2.14748365E9f
+     250: invokevirtual #682                // Method yesman/epicfight/api/animation/types/StaticAnimation.newTimePair:(FF)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     253: getstatic     #686                // Field yesman/epicfight/api/animation/types/EntityState.ATTACK_RESULT:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+     256: invokedynamic #693,  0            // InvokeDynamic #13:apply:()Ljava/util/function/Function;
+     261: invokevirtual #697                // Method yesman/epicfight/api/animation/types/StaticAnimation.addStateRemoveOld:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     264: getstatic     #686                // Field yesman/epicfight/api/animation/types/EntityState.ATTACK_RESULT:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+     267: invokedynamic #702,  0            // InvokeDynamic #14:apply:()Ljava/util/function/Function;
+     272: invokevirtual #697                // Method yesman/epicfight/api/animation/types/StaticAnimation.addStateRemoveOld:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     275: checkcast     #44                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation
+     278: areturn
+
+  private static yesman.epicfight.api.utils.AttackResult$ResultType lambda$build$20(net.minecraft.world.damagesource.DamageSource);
+    Code:
+       0: getstatic     #707                // Field yesman/epicfight/api/utils/AttackResult$ResultType.BLOCKED:Lyesman/epicfight/api/utils/AttackResult$ResultType;
+       3: areturn
+
+  private static yesman.epicfight.api.utils.AttackResult$ResultType lambda$build$19(net.minecraft.world.damagesource.DamageSource);
+    Code:
+       0: getstatic     #712                // Field yesman/epicfight/api/utils/AttackResult$ResultType.MISSED:Lyesman/epicfight/api/utils/AttackResult$ResultType;
+       3: areturn
+
+  private static void lambda$build$18(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: aload_0
+       1: getstatic     #718                // Field net/minecraft/sounds/SoundEvents.f_12557_:Lnet/minecraft/sounds/SoundEvent;
+       4: ldc_w         #719                // float 1.35f
+       7: fconst_1
+       8: fconst_1
+       9: invokevirtual #723                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.playSound:(Lnet/minecraft/sounds/SoundEvent;FFF)V
+      12: return
+
+  private static void lambda$build$17(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: aload_0
+       1: getstatic     #727                // Field net/minecraft/sounds/SoundEvents.f_11913_:Lnet/minecraft/sounds/SoundEvent;
+       4: ldc_w         #719                // float 1.35f
+       7: fconst_1
+       8: fconst_1
+       9: invokevirtual #723                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.playSound:(Lnet/minecraft/sounds/SoundEvent;FFF)V
+      12: return
+
+  private static void lambda$build$16(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: aload_0
+       1: getstatic     #730                // Field net/minecraft/sounds/SoundEvents.f_12554_:Lnet/minecraft/sounds/SoundEvent;
+       4: fconst_1
+       5: fconst_1
+       6: fconst_1
+       7: invokevirtual #723                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.playSound:(Lnet/minecraft/sounds/SoundEvent;FFF)V
+      10: return
+
+  private static void lambda$build$15(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: aload_0
+       1: invokevirtual #474                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+       4: checkcast     #141                // class net/minecraft/world/entity/LivingEntity
+       7: invokevirtual #478                // Method net/minecraft/world/entity/LivingEntity.m_9236_:()Lnet/minecraft/world/level/Level;
+      10: invokevirtual #484                // Method net/minecraft/world/level/Level.m_5776_:()Z
+      13: ifne          321
+      16: aload_0
+      17: invokevirtual #474                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      20: checkcast     #141                // class net/minecraft/world/entity/LivingEntity
+      23: astore_3
+      24: aload_3
+      25: invokevirtual #478                // Method net/minecraft/world/entity/LivingEntity.m_9236_:()Lnet/minecraft/world/level/Level;
+      28: checkcast     #374                // class net/minecraft/server/level/ServerLevel
+      31: astore        4
+      33: aload_3
+      34: invokevirtual #733                // Method net/minecraft/world/entity/LivingEntity.m_20185_:()D
+      37: dstore        5
+      39: aload_3
+      40: invokevirtual #736                // Method net/minecraft/world/entity/LivingEntity.m_20186_:()D
+      43: dstore        7
+      45: aload_3
+      46: invokevirtual #739                // Method net/minecraft/world/entity/LivingEntity.m_20189_:()D
+      49: dstore        9
+      51: ldc2_w        #740                // double 10.0d
+      54: dstore        11
+      56: ldc2_w        #742                // double 25.0d
+      59: dstore        13
+      61: iconst_3
+      62: istore        15
+      64: bipush        80
+      66: istore        16
+      68: ldc2_w        #469                // double 0.4d
+      71: dstore        17
+      73: iconst_0
+      74: istore        19
+      76: iload         19
+      78: iload         15
+      80: if_icmpge     266
+      83: dload         11
+      85: dload         13
+      87: dload         11
+      89: dsub
+      90: iload         19
+      92: i2d
+      93: dmul
+      94: iload         15
+      96: iconst_1
+      97: isub
+      98: i2d
+      99: ddiv
+     100: dadd
+     101: dstore        20
+     103: iconst_0
+     104: istore        22
+     106: iload         22
+     108: iload         16
+     110: if_icmpge     260
+     113: ldc2_w        #391                // double 6.283185307179586d
+     116: iload         22
+     118: i2d
+     119: dmul
+     120: iload         16
+     122: i2d
+     123: ddiv
+     124: dstore        23
+     126: ldc2_w        #744                // double 0.3d
+     129: aload         4
+     131: getfield      #749                // Field net/minecraft/server/level/ServerLevel.f_46441_:Lnet/minecraft/util/RandomSource;
+     134: invokeinterface #754,  1          // InterfaceMethod net/minecraft/util/RandomSource.m_188500_:()D
+     139: ldc2_w        #396                // double 0.5d
+     142: dsub
+     143: dmul
+     144: dstore        25
+     146: dload         20
+     148: dload         23
+     150: invokestatic  #159                // Method java/lang/Math.cos:(D)D
+     153: dmul
+     154: dload         25
+     156: dadd
+     157: dstore        27
+     159: dload         20
+     161: dload         23
+     163: invokestatic  #156                // Method java/lang/Math.sin:(D)D
+     166: dmul
+     167: dload         25
+     169: dadd
+     170: dstore        29
+     172: dload         27
+     174: dload         17
+     176: dmul
+     177: dload         20
+     179: ddiv
+     180: dstore        31
+     182: dload         29
+     184: dload         17
+     186: dmul
+     187: dload         20
+     189: ddiv
+     190: dstore        33
+     192: ldc2_w        #396                // double 0.5d
+     195: dload         23
+     197: ldc2_w        #755                // double 2.0d
+     200: dmul
+     201: iload         19
+     203: i2d
+     204: ldc2_w        #396                // double 0.5d
+     207: dmul
+     208: dadd
+     209: invokestatic  #156                // Method java/lang/Math.sin:(D)D
+     212: dmul
+     213: dstore        35
+     215: aload         4
+     217: getstatic     #759                // Field net/minecraft/core/particles/ParticleTypes.f_123783_:Lnet/minecraft/core/particles/SimpleParticleType;
+     220: dload         5
+     222: dload         27
+     224: dadd
+     225: dload         7
+     227: ldc2_w        #760                // double 0.1d
+     230: dadd
+     231: dload         35
+     233: dadd
+     234: dload         9
+     236: dload         29
+     238: dadd
+     239: iconst_1
+     240: dload         31
+     242: ldc2_w        #762                // double 0.05d
+     245: dload         33
+     247: ldc2_w        #385                // double 0.8d
+     250: invokevirtual #378                // Method net/minecraft/server/level/ServerLevel.m_8767_:(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I
+     253: pop
+     254: iinc          22, 1
+     257: goto          106
+     260: iinc          19, 1
+     263: goto          76
+     266: aload         4
+     268: getstatic     #468                // Field net/minecraft/core/particles/ParticleTypes.f_123746_:Lnet/minecraft/core/particles/SimpleParticleType;
+     271: dload         5
+     273: dload         7
+     275: ldc2_w        #396                // double 0.5d
+     278: dadd
+     279: dload         9
+     281: bipush        50
+     283: ldc2_w        #764                // double 1.5d
+     286: ldc2_w        #396                // double 0.5d
+     289: ldc2_w        #764                // double 1.5d
+     292: ldc2_w        #766                // double 0.7d
+     295: invokevirtual #378                // Method net/minecraft/server/level/ServerLevel.m_8767_:(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I
+     298: pop
+     299: aload         4
+     301: getstatic     #381                // Field net/minecraft/core/particles/ParticleTypes.f_123747_:Lnet/minecraft/core/particles/SimpleParticleType;
+     304: dload         5
+     306: dload         7
+     308: dconst_1
+     309: dadd
+     310: dload         9
+     312: iconst_1
+     313: dconst_0
+     314: dconst_0
+     315: dconst_0
+     316: dconst_1
+     317: invokevirtual #378                // Method net/minecraft/server/level/ServerLevel.m_8767_:(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I
+     320: pop
+     321: return
+
+  private static float lambda$build$14(yesman.epicfight.api.animation.types.DynamicAnimation, yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, float, float, float);
+    Code:
+       0: fconst_1
+       1: freturn
+
+  private static com.merlin204.avalon.epicfight.animations.AvalonAttackAnimation lambda$build$13(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #44                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation
+       3: dup
+       4: ldc_w         #558                // float 0.1f
+       7: aload_0
+       8: getstatic     #284                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      11: fconst_1
+      12: fconst_1
+      13: iconst_1
+      14: anewarray     #42                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase
+      17: dup
+      18: iconst_0
+      19: bipush        76
+      21: bipush        85
+      23: bipush        96
+      25: getstatic     #561                // Field net/minecraft/world/InteractionHand.MAIN_HAND:Lnet/minecraft/world/InteractionHand;
+      28: ldc_w         #438                // float 1.5f
+      31: ldc_w         #438                // float 1.5f
+      34: getstatic     #284                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      37: invokevirtual #288                // Method yesman/epicfight/gameasset/Armatures$ArmatureAccessor.get:()Lyesman/epicfight/api/model/Armature;
+      40: checkcast     #290                // class yesman/epicfight/model/armature/HumanoidArmature
+      43: getfield      #564                // Field yesman/epicfight/model/armature/HumanoidArmature.rootJoint:Lyesman/epicfight/api/animation/Joint;
+      46: getstatic     #790                // Field EXECUTION_COLL:Lyesman/epicfight/api/collider/Collider;
+      49: invokestatic  #570                // Method com/merlin204/avalon/util/AvalonAnimationUtils.createSimplePhase:(IIILnet/minecraft/world/InteractionHand;FFLyesman/epicfight/api/animation/Joint;Lyesman/epicfight/api/collider/Collider;)Lcom/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase;
+      52: aastore
+      53: invokespecial #573                // Method com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation."<init>":(FLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;FF[Lcom/merlin204/avalon/epicfight/animations/AvalonAttackAnimation$AvalonPhase;)V
+      56: getstatic     #793                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty.SWING_SOUND:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;
+      59: getstatic     #799                // Field yesman/epicfight/gameasset/EpicFightSounds.WHOOSH_BIG:Lnet/minecraftforge/registries/RegistryObject;
+      62: invokevirtual #804                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      65: checkcast     #806                // class net/minecraft/sounds/SoundEvent
+      68: invokevirtual #588                // Method com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/AttackAnimation;
+      71: getstatic     #809                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty.HIT_SOUND:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;
+      74: getstatic     #812                // Field yesman/epicfight/gameasset/EpicFightSounds.BLADE_RUSH_FINISHER:Lnet/minecraftforge/registries/RegistryObject;
+      77: invokevirtual #804                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      80: checkcast     #806                // class net/minecraft/sounds/SoundEvent
+      83: invokevirtual #597                // Method yesman/epicfight/api/animation/types/AttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/AttackAnimation;
+      86: getstatic     #815                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty.PARTICLE:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;
+      89: getstatic     #820                // Field yesman/epicfight/particle/EpicFightParticles.BLADE_RUSH_SKILL:Lnet/minecraftforge/registries/RegistryObject;
+      92: invokevirtual #597                // Method yesman/epicfight/api/animation/types/AttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/AttackAnimation;
+      95: getstatic     #577                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty.MAX_STRIKES_MODIFIER:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;
+      98: ldc_w         #578                // float 10.0f
+     101: invokestatic  #584                // InterfaceMethod yesman/epicfight/api/utils/math/ValueModifier.setter:(F)Lyesman/epicfight/api/utils/math/ValueModifier;
+     104: invokevirtual #597                // Method yesman/epicfight/api/animation/types/AttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/AttackAnimation;
+     107: getstatic     #823                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty.ARMOR_NEGATION_MODIFIER:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;
+     110: ldc_w         #824                // float 100.0f
+     113: invokestatic  #584                // InterfaceMethod yesman/epicfight/api/utils/math/ValueModifier.setter:(F)Lyesman/epicfight/api/utils/math/ValueModifier;
+     116: invokevirtual #597                // Method yesman/epicfight/api/animation/types/AttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/AttackAnimation;
+     119: getstatic     #603                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty.STUN_TYPE:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;
+     122: getstatic     #609                // Field yesman/epicfight/world/damagesource/StunType.LONG:Lyesman/epicfight/world/damagesource/StunType;
+     125: invokevirtual #597                // Method yesman/epicfight/api/animation/types/AttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/AttackAnimation;
+     128: getstatic     #827                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty.EXTRA_DAMAGE:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;
+     131: getstatic     #831                // Field yesman/epicfight/world/damagesource/ExtraDamageInstance.EVISCERATE_LOST_HEALTH:Lyesman/epicfight/world/damagesource/ExtraDamageInstance$ExtraDamage;
+     134: iconst_1
+     135: newarray       float
+     137: dup
+     138: iconst_0
+     139: ldc_w         #832                // float 0.2f
+     142: fastore
+     143: invokevirtual #835                // Method yesman/epicfight/world/damagesource/ExtraDamageInstance$ExtraDamage.create:([F)Lyesman/epicfight/world/damagesource/ExtraDamageInstance;
+     146: invokestatic  #841                // InterfaceMethod java/util/Set.of:(Ljava/lang/Object;)Ljava/util/Set;
+     149: invokevirtual #597                // Method yesman/epicfight/api/animation/types/AttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$AttackPhaseProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/AttackAnimation;
+     152: getstatic     #845                // Field yesman/epicfight/api/animation/property/AnimationProperty$AttackAnimationProperty.REACH:Lyesman/epicfight/api/animation/property/AnimationProperty$AttackAnimationProperty;
+     155: ldc_w         #846                // float 0.5f
+     158: invokestatic  #852                // Method java/lang/Float.valueOf:(F)Ljava/lang/Float;
+     161: invokevirtual #626                // Method yesman/epicfight/api/animation/types/AttackAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     164: getstatic     #613                // Field yesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty.PLAY_SPEED_MODIFIER:Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;
+     167: invokedynamic #857,  0            // InvokeDynamic #15:modify:()Lyesman/epicfight/api/animation/property/AnimationProperty$PlaybackSpeedModifier;
+     172: invokevirtual #858                // Method yesman/epicfight/api/animation/types/StaticAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     175: getstatic     #862                // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.AFFECT_SPEED:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+     178: iconst_0
+     179: invokestatic  #867                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     182: invokevirtual #858                // Method yesman/epicfight/api/animation/types/StaticAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     185: fconst_0
+     186: ldc_w         #438                // float 1.5f
+     189: invokevirtual #682                // Method yesman/epicfight/api/animation/types/StaticAnimation.newTimePair:(FF)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     192: getstatic     #686                // Field yesman/epicfight/api/animation/types/EntityState.ATTACK_RESULT:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+     195: invokedynamic #872,  0            // InvokeDynamic #16:apply:()Ljava/util/function/Function;
+     200: invokevirtual #697                // Method yesman/epicfight/api/animation/types/StaticAnimation.addStateRemoveOld:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     203: getstatic     #686                // Field yesman/epicfight/api/animation/types/EntityState.ATTACK_RESULT:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+     206: invokedynamic #877,  0            // InvokeDynamic #17:apply:()Ljava/util/function/Function;
+     211: invokevirtual #697                // Method yesman/epicfight/api/animation/types/StaticAnimation.addStateRemoveOld:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     214: bipush        12
+     216: anewarray     #17                 // class yesman/epicfight/api/animation/property/AnimationEvent
+     219: dup
+     220: iconst_0
+     221: iconst_5
+     222: bipush        30
+     224: invokestatic  #880                // Method com/hm/efn/util/ParticleEffectInvoker.createSoulRingEffect:(II)Lyesman/epicfight/api/animation/property/AnimationEvent$InPeriodEvent;
+     227: aastore
+     228: dup
+     229: iconst_1
+     230: bipush        16
+     232: bipush        40
+     234: getstatic     #883                // Field net/minecraft/world/InteractionHand.OFF_HAND:Lnet/minecraft/world/InteractionHand;
+     237: new           #153                // class net/minecraft/world/phys/Vec3
+     240: dup
+     241: dconst_0
+     242: dconst_0
+     243: ldc2_w        #396                // double 0.5d
+     246: invokespecial #163                // Method net/minecraft/world/phys/Vec3."<init>":(DDD)V
+     249: new           #153                // class net/minecraft/world/phys/Vec3
+     252: dup
+     253: dconst_0
+     254: dconst_0
+     255: ldc2_w        #396                // double 0.5d
+     258: invokespecial #163                // Method net/minecraft/world/phys/Vec3."<init>":(DDD)V
+     261: fconst_1
+     262: iconst_2
+     263: getstatic     #458                // Field net/minecraft/core/particles/ParticleTypes.f_123745_:Lnet/minecraft/core/particles/SimpleParticleType;
+     266: ldc_w         #558                // float 0.1f
+     269: invokestatic  #885                // Method particleTrail:(IILnet/minecraft/world/InteractionHand;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;FILnet/minecraft/core/particles/ParticleOptions;F)Lyesman/epicfight/api/animation/property/AnimationEvent$InPeriodEvent;
+     272: aastore
+     273: dup
+     274: iconst_2
+     275: bipush        16
+     277: bipush        40
+     279: getstatic     #883                // Field net/minecraft/world/InteractionHand.OFF_HAND:Lnet/minecraft/world/InteractionHand;
+     282: new           #153                // class net/minecraft/world/phys/Vec3
+     285: dup
+     286: dconst_0
+     287: dconst_0
+     288: ldc2_w        #451                // double 0.6d
+     291: invokespecial #163                // Method net/minecraft/world/phys/Vec3."<init>":(DDD)V
+     294: new           #153                // class net/minecraft/world/phys/Vec3
+     297: dup
+     298: dconst_0
+     299: dconst_0
+     300: ldc2_w        #451                // double 0.6d
+     303: invokespecial #163                // Method net/minecraft/world/phys/Vec3."<init>":(DDD)V
+     306: fconst_1
+     307: iconst_3
+     308: getstatic     #465                // Field net/minecraft/core/particles/ParticleTypes.f_123762_:Lnet/minecraft/core/particles/SimpleParticleType;
+     311: ldc_w         #886                // float 0.25f
+     314: invokestatic  #885                // Method particleTrail:(IILnet/minecraft/world/InteractionHand;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;FILnet/minecraft/core/particles/ParticleOptions;F)Lyesman/epicfight/api/animation/property/AnimationEvent$InPeriodEvent;
+     317: aastore
+     318: dup
+     319: iconst_3
+     320: ldc_w         #887                // float 0.05f
+     323: invokedynamic #892,  0            // InvokeDynamic #18:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     328: getstatic     #128                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.SERVER:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     331: invokestatic  #132                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     334: aastore
+     335: dup
+     336: iconst_4
+     337: ldc_w         #558                // float 0.1f
+     340: invokedynamic #897,  0            // InvokeDynamic #19:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     345: getstatic     #128                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.SERVER:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     348: invokestatic  #132                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     351: aastore
+     352: dup
+     353: iconst_5
+     354: ldc_w         #846                // float 0.5f
+     357: invokedynamic #902,  0            // InvokeDynamic #20:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     362: getstatic     #128                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.SERVER:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     365: invokestatic  #132                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     368: aastore
+     369: dup
+     370: bipush        6
+     372: ldc_w         #461                // float 1.2f
+     375: invokedynamic #907,  0            // InvokeDynamic #21:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     380: getstatic     #128                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.SERVER:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     383: invokestatic  #132                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     386: aastore
+     387: dup
+     388: bipush        7
+     390: ldc_w         #908                // float 1.2666f
+     393: invokedynamic #913,  0            // InvokeDynamic #22:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+     398: getstatic     #128                // Field yesman/epicfight/api/animation/property/AnimationEvent$Side.SERVER:Lyesman/epicfight/api/animation/property/AnimationEvent$Side;
+     401: invokestatic  #132                // Method yesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent.create:(FLyesman/epicfight/api/animation/property/AnimationEvent$Event;Lyesman/epicfight/api/animation/property/AnimationEvent$Side;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     404: aastore
+     405: dup
+     406: bipush        8
+     408: bipush        70
+     410: fconst_1
+     411: invokestatic  #915                // Method invokeLightning:(IF)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     414: aastore
+     415: dup
+     416: bipush        9
+     418: bipush        74
+     420: getstatic     #284                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+     423: invokevirtual #288                // Method yesman/epicfight/gameasset/Armatures$ArmatureAccessor.get:()Lyesman/epicfight/api/model/Armature;
+     426: checkcast     #290                // class yesman/epicfight/model/armature/HumanoidArmature
+     429: getfield      #297                // Field yesman/epicfight/model/armature/HumanoidArmature.handL:Lyesman/epicfight/api/animation/Joint;
+     432: invokestatic  #917                // Method createVerticalSonicBoom:(ILyesman/epicfight/api/animation/Joint;)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     435: aastore
+     436: dup
+     437: bipush        10
+     439: bipush        74
+     441: bipush        20
+     443: ldc_w         #634                // float 8.0f
+     446: ldc_w         #437                // float 4.0f
+     449: ldc_w         #634                // float 8.0f
+     452: invokestatic  #633                // Method com/merlin204/avalon/util/AvalonEventUtils.simpleCameraShake:(IIFFF)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     455: aastore
+     456: dup
+     457: bipush        11
+     459: bipush        78
+     461: dconst_1
+     462: dconst_0
+     463: dconst_0
+     464: dconst_0
+     465: ldc_w         #918                // float 3.5f
+     468: iconst_1
+     469: invokestatic  #640                // Method com/hm/efn/util/ParticleEffectInvoker.simpleGroundSplit:(IDDDDFZ)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+     472: aastore
+     473: invokevirtual #677                // Method yesman/epicfight/api/animation/types/StaticAnimation.addEvents:([Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+     476: checkcast     #44                 // class com/merlin204/avalon/epicfight/animations/AvalonAttackAnimation
+     479: areturn
+
+  private static void lambda$build$12(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: aload_0
+       1: getstatic     #921                // Field net/minecraft/sounds/SoundEvents.f_215771_:Lnet/minecraft/sounds/SoundEvent;
+       4: ldc_w         #922                // float 1.6f
+       7: fconst_0
+       8: fconst_0
+       9: invokevirtual #723                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.playSound:(Lnet/minecraft/sounds/SoundEvent;FFF)V
+      12: return
+
+  private static void lambda$build$11(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: aload_0
+       1: invokevirtual #474                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+       4: checkcast     #141                // class net/minecraft/world/entity/LivingEntity
+       7: new           #924                // class net/minecraft/world/effect/MobEffectInstance
+      10: dup
+      11: getstatic     #930                // Field net/minecraft/world/effect/MobEffects.f_216964_:Lnet/minecraft/world/effect/MobEffect;
+      14: bipush        30
+      16: iconst_5
+      17: iconst_0
+      18: iconst_0
+      19: iconst_0
+      20: invokespecial #933                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/world/effect/MobEffect;IIZZZ)V
+      23: invokevirtual #937                // Method net/minecraft/world/entity/LivingEntity.m_7292_:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+      26: pop
+      27: return
+
+  private static void lambda$build$10(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: aload_0
+       1: getstatic     #940                // Field net/minecraft/sounds/SoundEvents.f_215768_:Lnet/minecraft/sounds/SoundEvent;
+       4: ldc_w         #941                // float 1.3f
+       7: fconst_0
+       8: fconst_0
+       9: invokevirtual #723                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.playSound:(Lnet/minecraft/sounds/SoundEvent;FFF)V
+      12: return
+
+  private static void lambda$build$9(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: aload_0
+       1: invokevirtual #474                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+       4: checkcast     #141                // class net/minecraft/world/entity/LivingEntity
+       7: new           #924                // class net/minecraft/world/effect/MobEffectInstance
+      10: dup
+      11: getstatic     #944                // Field net/minecraft/world/effect/MobEffects.f_19597_:Lnet/minecraft/world/effect/MobEffect;
+      14: bipush        13
+      16: bipush        10
+      18: iconst_0
+      19: iconst_0
+      20: iconst_0
+      21: invokespecial #933                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/world/effect/MobEffect;IIZZZ)V
+      24: invokevirtual #937                // Method net/minecraft/world/entity/LivingEntity.m_7292_:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+      27: pop
+      28: return
+
+  private static void lambda$build$8(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: aload_0
+       1: getstatic     #730                // Field net/minecraft/sounds/SoundEvents.f_12554_:Lnet/minecraft/sounds/SoundEvent;
+       4: ldc_w         #941                // float 1.3f
+       7: fconst_0
+       8: fconst_0
+       9: invokevirtual #723                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.playSound:(Lnet/minecraft/sounds/SoundEvent;FFF)V
+      12: return
+
+  private static yesman.epicfight.api.utils.AttackResult$ResultType lambda$build$7(net.minecraft.world.damagesource.DamageSource);
+    Code:
+       0: getstatic     #707                // Field yesman/epicfight/api/utils/AttackResult$ResultType.BLOCKED:Lyesman/epicfight/api/utils/AttackResult$ResultType;
+       3: areturn
+
+  private static yesman.epicfight.api.utils.AttackResult$ResultType lambda$build$6(net.minecraft.world.damagesource.DamageSource);
+    Code:
+       0: getstatic     #712                // Field yesman/epicfight/api/utils/AttackResult$ResultType.MISSED:Lyesman/epicfight/api/utils/AttackResult$ResultType;
+       3: areturn
+
+  private static float lambda$build$5(yesman.epicfight.api.animation.types.DynamicAnimation, yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, float, float, float);
+    Code:
+       0: fconst_1
+       1: freturn
+
+  private static com.hm.efn.animations.types.EFNGuardAnimation lambda$build$4(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #946                // class com/hm/efn/animations/types/EFNGuardAnimation
+       3: dup
+       4: ldc_w         #558                // float 0.1f
+       7: ldc_w         #947                // float 1.1f
+      10: aload_0
+      11: getstatic     #284                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      14: invokespecial #950                // Method com/hm/efn/animations/types/EFNGuardAnimation."<init>":(FFLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;)V
+      17: getstatic     #953                // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.MOVE_VERTICAL:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+      20: iconst_1
+      21: invokestatic  #867                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      24: invokevirtual #954                // Method com/hm/efn/animations/types/EFNGuardAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      27: getstatic     #957                // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.NO_GRAVITY_TIME:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+      30: iconst_2
+      31: newarray       float
+      33: dup
+      34: iconst_0
+      35: ldc_w         #558                // float 0.1f
+      38: fastore
+      39: dup
+      40: iconst_1
+      41: ldc_w         #832                // float 0.2f
+      44: fastore
+      45: invokestatic  #962                // Method yesman/epicfight/api/utils/TimePairList.create:([F)Lyesman/epicfight/api/utils/TimePairList;
+      48: invokevirtual #858                // Method yesman/epicfight/api/animation/types/StaticAnimation.addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      51: iconst_1
+      52: anewarray     #17                 // class yesman/epicfight/api/animation/property/AnimationEvent
+      55: dup
+      56: iconst_0
+      57: iconst_3
+      58: bipush        11
+      60: ldc_w         #963                // float 6.0f
+      63: ldc_w         #425                // float 3.0f
+      66: ldc_w         #963                // float 6.0f
+      69: invokestatic  #633                // Method com/merlin204/avalon/util/AvalonEventUtils.simpleCameraShake:(IIFFF)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+      72: aastore
+      73: invokevirtual #677                // Method yesman/epicfight/api/animation/types/StaticAnimation.addEvents:([Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      76: checkcast     #946                // class com/hm/efn/animations/types/EFNGuardAnimation
+      79: areturn
+
+  private static com.hm.efn.animations.types.EFNGuardAnimation lambda$build$3(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #946                // class com/hm/efn/animations/types/EFNGuardAnimation
+       3: dup
+       4: ldc_w         #964                // float 0.07f
+       7: ldc_w         #965                // float 0.35f
+      10: aload_0
+      11: getstatic     #284                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      14: invokespecial #950                // Method com/hm/efn/animations/types/EFNGuardAnimation."<init>":(FFLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;)V
+      17: iconst_1
+      18: anewarray     #17                 // class yesman/epicfight/api/animation/property/AnimationEvent
+      21: dup
+      22: iconst_0
+      23: iconst_2
+      24: bipush        6
+      26: ldc_w         #437                // float 4.0f
+      29: fconst_2
+      30: ldc_w         #437                // float 4.0f
+      33: invokestatic  #633                // Method com/merlin204/avalon/util/AvalonEventUtils.simpleCameraShake:(IIFFF)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+      36: aastore
+      37: invokevirtual #966                // Method com/hm/efn/animations/types/EFNGuardAnimation.addEvents:([Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      40: checkcast     #946                // class com/hm/efn/animations/types/EFNGuardAnimation
+      43: areturn
+
+  private static com.hm.efn.animations.types.EFNGuardAnimation lambda$build$2(yesman.epicfight.api.animation.AnimationManager$AnimationAccessor);
+    Code:
+       0: new           #946                // class com/hm/efn/animations/types/EFNGuardAnimation
+       3: dup
+       4: ldc_w         #964                // float 0.07f
+       7: ldc_w         #965                // float 0.35f
+      10: aload_0
+      11: getstatic     #284                // Field yesman/epicfight/gameasset/Armatures.BIPED:Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      14: invokespecial #950                // Method com/hm/efn/animations/types/EFNGuardAnimation."<init>":(FFLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;)V
+      17: iconst_1
+      18: anewarray     #17                 // class yesman/epicfight/api/animation/property/AnimationEvent
+      21: dup
+      22: iconst_0
+      23: iconst_2
+      24: bipush        6
+      26: ldc_w         #437                // float 4.0f
+      29: fconst_2
+      30: ldc_w         #437                // float 4.0f
+      33: invokestatic  #633                // Method com/merlin204/avalon/util/AvalonEventUtils.simpleCameraShake:(IIFFF)Lyesman/epicfight/api/animation/property/AnimationEvent$InTimeEvent;
+      36: aastore
+      37: invokevirtual #966                // Method com/hm/efn/animations/types/EFNGuardAnimation.addEvents:([Lyesman/epicfight/api/animation/property/AnimationEvent;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      40: checkcast     #946                // class com/hm/efn/animations/types/EFNGuardAnimation
+      43: areturn
+
+  private static void lambda$static$1(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: aload_0
+       1: ifnull        11
+       4: aload_0
+       5: invokevirtual #474                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+       8: ifnonnull     12
+      11: return
+      12: aload_0
+      13: invokevirtual #970                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.isLogicalClient:()Z
+      16: ifne          383
+      19: aload_0
+      20: invokevirtual #474                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      23: astore_3
+      24: aload_3
+      25: instanceof    #141                // class net/minecraft/world/entity/LivingEntity
+      28: ifeq          40
+      31: aload_3
+      32: checkcast     #141                // class net/minecraft/world/entity/LivingEntity
+      35: astore        4
+      37: goto          41
+      40: return
+      41: aload         4
+      43: instanceof    #972                // class net/minecraft/world/entity/player/Player
+      46: ifeq          59
+      49: aload         4
+      51: checkcast     #972                // class net/minecraft/world/entity/player/Player
+      54: astore        5
+      56: goto          60
+      59: return
+      60: aload         5
+      62: invokevirtual #973                // Method net/minecraft/world/entity/player/Player.m_9236_:()Lnet/minecraft/world/level/Level;
+      65: astore        6
+      67: new           #975                // class net/minecraft/world/phys/AABB
+      70: dup
+      71: aload         5
+      73: invokevirtual #976                // Method net/minecraft/world/entity/player/Player.m_20185_:()D
+      76: ldc2_w        #740                // double 10.0d
+      79: dsub
+      80: aload         5
+      82: invokevirtual #977                // Method net/minecraft/world/entity/player/Player.m_20186_:()D
+      85: ldc2_w        #740                // double 10.0d
+      88: dsub
+      89: aload         5
+      91: invokevirtual #978                // Method net/minecraft/world/entity/player/Player.m_20189_:()D
+      94: ldc2_w        #740                // double 10.0d
+      97: dsub
+      98: aload         5
+     100: invokevirtual #976                // Method net/minecraft/world/entity/player/Player.m_20185_:()D
+     103: ldc2_w        #740                // double 10.0d
+     106: dadd
+     107: aload         5
+     109: invokevirtual #977                // Method net/minecraft/world/entity/player/Player.m_20186_:()D
+     112: ldc2_w        #740                // double 10.0d
+     115: dadd
+     116: aload         5
+     118: invokevirtual #978                // Method net/minecraft/world/entity/player/Player.m_20189_:()D
+     121: ldc2_w        #740                // double 10.0d
+     124: dadd
+     125: invokespecial #981                // Method net/minecraft/world/phys/AABB."<init>":(DDDDDD)V
+     128: astore        7
+     130: aload         6
+     132: ldc_w         #983                // class net/minecraft/world/entity/monster/Vex
+     135: aload         7
+     137: invokevirtual #987                // Method net/minecraft/world/level/Level.m_45976_:(Ljava/lang/Class;Lnet/minecraft/world/phys/AABB;)Ljava/util/List;
+     140: astore        8
+     142: aload         8
+     144: invokeinterface #993,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     149: astore        9
+     151: aload         9
+     153: invokeinterface #998,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     158: ifeq          383
+     161: aload         9
+     163: invokeinterface #1001,  1         // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     168: checkcast     #983                // class net/minecraft/world/entity/monster/Vex
+     171: astore        10
+     173: aload         10
+     175: invokevirtual #1004               // Method net/minecraft/world/entity/monster/Vex.m_6084_:()Z
+     178: ifeq          380
+     181: aload         10
+     183: invokevirtual #1007               // Method net/minecraft/world/entity/monster/Vex.m_21233_:()F
+     186: fstore        11
+     188: fload         11
+     190: ldc_w         #846                // float 0.5f
+     193: fmul
+     194: fstore        12
+     196: aload         6
+     198: invokevirtual #1011               // Method net/minecraft/world/level/Level.m_269111_:()Lnet/minecraft/world/damagesource/DamageSources;
+     201: aload         5
+     203: invokevirtual #1017               // Method net/minecraft/world/damagesource/DamageSources.m_269075_:(Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/damagesource/DamageSource;
+     206: astore        13
+     208: aload         10
+     210: aload         13
+     212: fload         12
+     214: invokevirtual #1021               // Method net/minecraft/world/entity/monster/Vex.m_6469_:(Lnet/minecraft/world/damagesource/DamageSource;F)Z
+     217: pop
+     218: new           #924                // class net/minecraft/world/effect/MobEffectInstance
+     221: dup
+     222: getstatic     #944                // Field net/minecraft/world/effect/MobEffects.f_19597_:Lnet/minecraft/world/effect/MobEffect;
+     225: sipush        1000
+     228: sipush        255
+     231: iconst_0
+     232: iconst_0
+     233: iconst_0
+     234: invokespecial #933                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/world/effect/MobEffect;IIZZZ)V
+     237: astore        14
+     239: aload         10
+     241: aload         14
+     243: invokevirtual #1022               // Method net/minecraft/world/entity/monster/Vex.m_7292_:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+     246: pop
+     247: aload         10
+     249: iconst_0
+     250: invokevirtual #1026               // Method net/minecraft/world/entity/monster/Vex.m_20242_:(Z)V
+     253: aload         10
+     255: iconst_1
+     256: invokevirtual #1029               // Method net/minecraft/world/entity/monster/Vex.m_21557_:(Z)V
+     259: aload         5
+     261: invokevirtual #1030               // Method net/minecraft/world/entity/player/Player.m_20154_:()Lnet/minecraft/world/phys/Vec3;
+     264: astore        15
+     266: aload         5
+     268: invokevirtual #1031               // Method net/minecraft/world/entity/player/Player.m_20182_:()Lnet/minecraft/world/phys/Vec3;
+     271: dconst_0
+     272: aload         5
+     274: invokevirtual #1032               // Method net/minecraft/world/entity/player/Player.m_20192_:()F
+     277: f2d
+     278: ldc2_w        #439                // double 0.2d
+     281: dmul
+     282: dconst_0
+     283: invokevirtual #179                // Method net/minecraft/world/phys/Vec3.m_82520_:(DDD)Lnet/minecraft/world/phys/Vec3;
+     286: aload         15
+     288: dconst_1
+     289: invokevirtual #183                // Method net/minecraft/world/phys/Vec3.m_82490_:(D)Lnet/minecraft/world/phys/Vec3;
+     292: invokevirtual #187                // Method net/minecraft/world/phys/Vec3.m_82549_:(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+     295: astore        16
+     297: aload         10
+     299: aload         16
+     301: getfield      #366                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+     304: aload         16
+     306: getfield      #369                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+     309: aload         16
+     311: getfield      #372                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+     314: invokevirtual #1035               // Method net/minecraft/world/entity/monster/Vex.m_6034_:(DDD)V
+     317: aload         10
+     319: dconst_0
+     320: ldc2_w        #1036               // double -2.0d
+     323: dconst_0
+     324: invokevirtual #1040               // Method net/minecraft/world/entity/monster/Vex.m_20334_:(DDD)V
+     327: aload         6
+     329: instanceof    #374                // class net/minecraft/server/level/ServerLevel
+     332: ifeq          380
+     335: aload         6
+     337: checkcast     #374                // class net/minecraft/server/level/ServerLevel
+     340: astore        17
+     342: aload         17
+     344: getstatic     #1043               // Field net/minecraft/core/particles/ParticleTypes.f_123815_:Lnet/minecraft/core/particles/SimpleParticleType;
+     347: aload         10
+     349: invokevirtual #1044               // Method net/minecraft/world/entity/monster/Vex.m_20185_:()D
+     352: aload         10
+     354: invokevirtual #1045               // Method net/minecraft/world/entity/monster/Vex.m_20186_:()D
+     357: aload         10
+     359: invokevirtual #1046               // Method net/minecraft/world/entity/monster/Vex.m_20189_:()D
+     362: bipush        10
+     364: ldc2_w        #396                // double 0.5d
+     367: ldc2_w        #396                // double 0.5d
+     370: ldc2_w        #396                // double 0.5d
+     373: ldc2_w        #760                // double 0.1d
+     376: invokevirtual #378                // Method net/minecraft/server/level/ServerLevel.m_8767_:(Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDD)I
+     379: pop
+     380: goto          151
+     383: return
+
+  private static void lambda$invokeLightning$0(float, yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch, yesman.epicfight.api.asset.AssetAccessor, yesman.epicfight.api.animation.property.AnimationParameters);
+    Code:
+       0: aload_1
+       1: invokevirtual #474                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+       4: astore        4
+       6: aload         4
+       8: instanceof    #141                // class net/minecraft/world/entity/LivingEntity
+      11: ifeq          24
+      14: aload         4
+      16: checkcast     #141                // class net/minecraft/world/entity/LivingEntity
+      19: astore        5
+      21: goto          25
+      24: return
+      25: aload         5
+      27: invokevirtual #478                // Method net/minecraft/world/entity/LivingEntity.m_9236_:()Lnet/minecraft/world/level/Level;
+      30: astore        7
+      32: aload         7
+      34: instanceof    #374                // class net/minecraft/server/level/ServerLevel
+      37: ifeq          50
+      40: aload         7
+      42: checkcast     #374                // class net/minecraft/server/level/ServerLevel
+      45: astore        6
+      47: goto          51
+      50: return
+      51: aload_1
+      52: invokevirtual #1070               // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getTarget:()Lnet/minecraft/world/entity/LivingEntity;
+      55: astore        8
+      57: aload         8
+      59: ifnull        91
+      62: aload         5
+      64: aload         8
+      66: ldc2_w        #1071               // double 3.5d
+      69: invokestatic  #1078               // Method com/hm/efn/entity/EFNVFXManagers.isTargetInRange:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/Entity;D)Z
+      72: ifeq          91
+      75: aload         8
+      77: invokevirtual #1079               // Method net/minecraft/world/entity/Entity.m_20182_:()Lnet/minecraft/world/phys/Vec3;
+      80: dconst_0
+      81: dconst_0
+      82: dconst_0
+      83: invokevirtual #179                // Method net/minecraft/world/phys/Vec3.m_82520_:(DDD)Lnet/minecraft/world/phys/Vec3;
+      86: astore        7
+      88: goto          105
+      91: aload         5
+      93: ldc2_w        #755                // double 2.0d
+      96: ldc2_w        #1080               // double -1.2999999523162842d
+      99: dconst_0
+     100: invokestatic  #1084               // Method com/hm/efn/entity/EFNVFXManagers.calculateEffectPosition:(Lnet/minecraft/world/entity/LivingEntity;DDD)Lnet/minecraft/world/phys/Vec3;
+     103: astore        7
+     105: new           #1086               // class com/hm/efn/entity/geoEntity/SoulHuntLightning
+     108: dup
+     109: getstatic     #1091               // Field com/hm/efn/entity/EFNEntity.SOULHUNT_LIGHTNING:Lnet/minecraftforge/registries/RegistryObject;
+     112: invokevirtual #804                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     115: checkcast     #1093               // class net/minecraft/world/entity/EntityType
+     118: aload         6
+     120: aload         7
+     122: getfield      #366                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+     125: aload         7
+     127: getfield      #369                // Field net/minecraft/world/phys/Vec3.f_82480_:D
+     130: aload         7
+     132: getfield      #372                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+     135: invokespecial #1096               // Method com/hm/efn/entity/geoEntity/SoulHuntLightning."<init>":(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;DDD)V
+     138: astore        9
+     140: aload         9
+     142: aload         5
+     144: invokevirtual #1100               // Method com/hm/efn/entity/geoEntity/SoulHuntLightning.setOwner:(Lnet/minecraft/world/entity/LivingEntity;)V
+     147: aload         9
+     149: fload_0
+     150: invokevirtual #1104               // Method com/hm/efn/entity/geoEntity/SoulHuntLightning.setScale:(F)V
+     153: aload         9
+     155: fconst_0
+     156: invokevirtual #1107               // Method com/hm/efn/entity/geoEntity/SoulHuntLightning.setXRotOffset:(F)V
+     159: aload         9
+     161: aload         5
+     163: invokevirtual #145                // Method net/minecraft/world/entity/LivingEntity.m_146908_:()F
+     166: invokevirtual #1110               // Method com/hm/efn/entity/geoEntity/SoulHuntLightning.setYRotOffset:(F)V
+     169: aload         9
+     171: fconst_0
+     172: invokevirtual #1113               // Method com/hm/efn/entity/geoEntity/SoulHuntLightning.setZRotOffset:(F)V
+     175: aload         9
+     177: aload         5
+     179: invokevirtual #145                // Method net/minecraft/world/entity/LivingEntity.m_146908_:()F
+     182: invokevirtual #1116               // Method com/hm/efn/entity/geoEntity/SoulHuntLightning.setStartYRot:(F)V
+     185: aload         9
+     187: aload         5
+     189: invokevirtual #145                // Method net/minecraft/world/entity/LivingEntity.m_146908_:()F
+     192: invokevirtual #1119               // Method com/hm/efn/entity/geoEntity/SoulHuntLightning.m_146922_:(F)V
+     195: aload         9
+     197: aload         5
+     199: invokevirtual #145                // Method net/minecraft/world/entity/LivingEntity.m_146908_:()F
+     202: invokevirtual #1122               // Method com/hm/efn/entity/geoEntity/SoulHuntLightning.m_5618_:(F)V
+     205: aload         9
+     207: aload         5
+     209: invokevirtual #145                // Method net/minecraft/world/entity/LivingEntity.m_146908_:()F
+     212: invokevirtual #1125               // Method com/hm/efn/entity/geoEntity/SoulHuntLightning.m_5616_:(F)V
+     215: aload         9
+     217: fconst_0
+     218: invokevirtual #1128               // Method com/hm/efn/entity/geoEntity/SoulHuntLightning.m_146926_:(F)V
+     221: aload         6
+     223: aload         9
+     225: invokevirtual #1132               // Method net/minecraft/server/level/ServerLevel.m_7967_:(Lnet/minecraft/world/entity/Entity;)Z
+     228: pop
+     229: return
+
+  static {};
+    Code:
+       0: new           #1142               // class yesman/epicfight/api/collider/OBBCollider
+       3: dup
+       4: ldc2_w        #740                // double 10.0d
+       7: ldc2_w        #1143               // double 4.5d
+      10: ldc2_w        #740                // double 10.0d
+      13: dconst_0
+      14: ldc2_w        #1145               // double 3.2d
+      17: dconst_0
+      18: invokespecial #1147               // Method yesman/epicfight/api/collider/OBBCollider."<init>":(DDDDDD)V
+      21: putstatic     #566                // Field STOMP_COLL:Lyesman/epicfight/api/collider/Collider;
+      24: new           #1142               // class yesman/epicfight/api/collider/OBBCollider
+      27: dup
+      28: ldc2_w        #1148               // double 1.6d
+      31: ldc2_w        #755                // double 2.0d
+      34: ldc2_w        #1150               // double 2.5d
+      37: dconst_0
+      38: dconst_0
+      39: ldc2_w        #1152               // double -1.0d
+      42: invokespecial #1147               // Method yesman/epicfight/api/collider/OBBCollider."<init>":(DDDDDD)V
+      45: putstatic     #790                // Field EXECUTION_COLL:Lyesman/epicfight/api/collider/Collider;
+      48: invokedynamic #1157,  0           // InvokeDynamic #23:fire:()Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+      53: putstatic     #647                // Field VEX_HUNT:Lyesman/epicfight/api/animation/property/AnimationEvent$Event;
+      56: return
+}

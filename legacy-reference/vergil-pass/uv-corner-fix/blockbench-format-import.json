@@ -1,0 +1,5 @@
+{
+  "url": "https://github.com/JannisX11/blockbench/blob/master/js/io/format.ts",
+  "sha": "c77e0df4d60086edea4b229b73b1e6275063149d",
+  "excerpt": "\teuler_order: 'XYZ' | 'ZYX'\nnew Property(ModelFormat, 'enum', 'euler_order', {default: 'ZYX'});"
+}

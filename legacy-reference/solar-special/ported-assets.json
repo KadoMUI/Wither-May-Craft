@@ -1,0 +1,47 @@
+[
+  {
+    "original": "assets/wom/animmodels/animations/biped/skill/solar_brasero.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/animations/solar/biped/skill/solar_brasero.json",
+    "sha256": "173054ba253477d5fe757529ac4298fb6a9b2ccf30c44a5784be5fe3dea864f7"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar/hit_particle/solar_obscuridad_polvora/solar_obscuridad_hit_polvora_0000.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/solar/hit_particle/solar_obscuridad_polvora/solar_obscuridad_hit_polvora_0000.png",
+    "sha256": "2b1b3649bd1b3e7d434a366ffd692768adcd79ef42daaa468d788011222a8018"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar/hit_particle/solar_obscuridad_polvora/solar_obscuridad_hit_polvora_0001.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/solar/hit_particle/solar_obscuridad_polvora/solar_obscuridad_hit_polvora_0001.png",
+    "sha256": "6d01fc8d0bd83a5e92b52be16f615e267cc71f968ba852b2576db697837dfb86"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar/hit_particle/solar_obscuridad_polvora/solar_obscuridad_hit_polvora_0002.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/solar/hit_particle/solar_obscuridad_polvora/solar_obscuridad_hit_polvora_0002.png",
+    "sha256": "44400144a35c5d5640986d8d974e4d54ed7cf5abb5b720f78bc05a3b21476238"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar/hit_particle/solar_obscuridad_polvora/solar_obscuridad_hit_polvora_0003.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/solar/hit_particle/solar_obscuridad_polvora/solar_obscuridad_hit_polvora_0003.png",
+    "sha256": "096a30dced783df8347a4c96112db83fa82737367920766fb22b23293a0ce942"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar/hit_particle/solar_obscuridad_polvora/solar_obscuridad_hit_polvora_0004.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/solar/hit_particle/solar_obscuridad_polvora/solar_obscuridad_hit_polvora_0004.png",
+    "sha256": "b2cd22a1597fd69b9506abfaeed3bd855ea448f278805d8259247e220a793f4f"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar/hit_particle/solar_obscuridad_polvora/solar_obscuridad_hit_polvora_0005.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/solar/hit_particle/solar_obscuridad_polvora/solar_obscuridad_hit_polvora_0005.png",
+    "sha256": "324e56b0db343808fcef488c0017c51b2f645e33d313e9a036885f0e33af667a"
+  },
+  {
+    "original": "assets/wom/textures/particle/solar/hit_particle/solar_obscuridad_polvora/solar_obscuridad_hit_polvora_0006.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/solar/hit_particle/solar_obscuridad_polvora/solar_obscuridad_hit_polvora_0006.png",
+    "sha256": "a21828016107b6138c04b9794903a13af99768a8a1e2ff5ce90676e9576c6ca6"
+  },
+  {
+    "original": "assets/wom/textures/gui/skills/weapon_innate/solar_arcano.png",
+    "ported": "src/main/resources/assets/wmc/textures/gui/skills/weapon_innate/redqueen_solar_brasero.png",
+    "sha256": "65860ed880c812e6dc44ea043e3703712672d7d22d1d0be31eff9734dc2f7fbb"
+  }
+]

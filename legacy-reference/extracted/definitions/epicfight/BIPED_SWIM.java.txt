@@ -1,0 +1,1 @@
+        BIPED_SWIM = new MovementAnimation(true, "biped/living/swim", biped);

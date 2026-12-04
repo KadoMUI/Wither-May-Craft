@@ -1,0 +1,68 @@
+{
+  "collider": {
+    "number": 3,
+    "size": [
+      0.4,
+      0.4,
+      0.8
+    ],
+    "center": [
+      0.0,
+      0.0,
+      -0.75
+    ]
+  },
+  "hit_sound": "epicfight:entity.hit.blade",
+  "hit_particle": "efn:blood_hit",
+  "livingmotion_modifier": {
+    "common": {
+      "idle": "wom:biped/living/ruine_idle",
+      "run": "wom:biped/living/solar_obscuridad_run",
+      "block": "wom:biped/skill/ruine_guard",
+      "walk": "wom:biped/living/katana_walk"
+    }
+  },
+  "swing_sound": "devil_may_cry_weapons_reborn:rebellion.swing1",
+  "combos": {
+    "two_hand": [
+      "efn:biped/nf_tachi/nf_tachi_auto1",
+      "cdmoveset:biped/new/longsword/longsword_twohand_auto_2",
+	  "wom:biped/skill/napoleon_shoot_1",
+      "cdmoveset:biped/new/spear/spear_dash",
+      "reimportrob:biped/asanginxst_heartpiercer",
+      "wom:biped/combat/agony_auto_4",
+      "wom:biped/combat/herrscher_auto_2",
+      "efn:biped/nf_tachi/nf_tachi_airslash"
+    ],
+    "ochs": [
+      "cdmoveset:biped/new/dual_tachi/great_tachi_auto1",
+      "wom:biped/combat/herrscher_auto_3",
+      "wom:biped/skill/ruine_expiation",
+	  "wom:biped/combat/solar_obscuridad_auto_2",
+	  "wom:biped/skill/napoleon_reload_2",
+	  "wom:biped/skill/napoleon_reload_1",
+      "wom:biped/skill/napoleon_reload_3",
+      "wom:biped/combat/herrscher_befreiung",
+      "wom:biped/combat/herrscher_ausrottung"
+    ]
+  },
+  "styles": {
+    "default": "two_hand",
+    "cases": [
+      {
+        "style": "ochs",
+        "conditions": [
+          {
+            "predicate": "epicfight:skill_active",
+            "skill": "wom:true_berserk"
+          }
+        ]
+      }
+    ]
+  },
+  "category": "longsword",
+  "innate_skills": {
+    "common": "wom:true_berserk"
+  },
+  "usable_in_offhand": false
+}

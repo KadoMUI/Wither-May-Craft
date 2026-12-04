@@ -1,0 +1,102 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+version = '0.13.22-beta'
+group = 'com.voidjam.wmc'
+base { archivesName = 'wmc-1.20.1' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+if (project.hasProperty('gameTests')) {
+    sourceSets.main.java.srcDir 'src/gametest/java'
+    sourceSets.main.resources.srcDir 'src/gametest/resources'
+    if (project.hasProperty('combatRuntime')) {
+        sourceSets.main.java.srcDir 'src/combatgametest/java'
+    }
+}
+if (project.hasProperty('clientAudit')) { sourceSets.main.java.srcDir 'src/clientaudit/java' }
+// Editable Blockbench/Bedrock sources are kept in model-source/geo. The legacy
+// resource path must also be excluded when this archive is unpacked over an older source tree.
+sourceSets.main.resources.exclude 'assets/wmc/geo/**', 'assets/occ/**', 'data/occ/**', 'occ.mixins.json'
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        configureEach {
+            args '--mixin', 'wmc.mixins.json'
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${buildDir}/createSrgToMcp/output.srg"
+        }
+        client {
+            workingDirectory project.file('run')
+            mods { wmc { source sourceSets.main } }
+        }
+        server {
+            workingDirectory project.file('run-server')
+            args '--nogui'
+            mods { wmc { source sourceSets.main } }
+        }
+        gameTestServer {
+            workingDirectory project.file('run-gametest')
+            property 'forge.enabledGameTestNamespaces', 'wmc'
+            mods { wmc { source sourceSets.main } }
+        }
+    }
+}
+repositories {
+    mavenCentral()
+    maven { url = 'https://api.modrinth.com/maven'; content { includeGroup 'maven.modrinth' } }
+    maven { url = 'https://cursemaven.com'; content { includeGroupByRegex 'curse\\.maven' } }
+}
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.4'
+    compileOnly fg.deobf('maven.modrinth:vu3NZ5Ma:KEBfkBat')
+    implementation fg.deobf('curse.maven:weapons-of-miracles-epicfight-918614:8632596')
+    compileOnly fg.deobf('curse.maven:epicfight-nightfall-1307848:9015395')
+    compileOnly fg.deobf('curse.maven:epic-fight-avalon-1268823:8849430')
+    compileOnly fg.deobf('curse.maven:epic-fight-invincible-1184379:7437492')
+    implementation fg.deobf('maven.modrinth:aaa-particles:forge-1.20.1-2.2.3')
+    if (project.hasProperty('combatRuntime')) {
+        runtimeOnly fg.deobf('maven.modrinth:vu3NZ5Ma:KEBfkBat')
+        runtimeOnly fg.deobf('curse.maven:epicfight-nightfall-1307848:9015395')
+        runtimeOnly fg.deobf('curse.maven:epic-fight-invincible-1184379:7437492')
+        runtimeOnly fg.deobf('curse.maven:epic-fight-avalon-1268823:8849430')
+    }
+}
+tasks.named('jar', Jar).configure { finalizedBy 'reobfJar' }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+// Epic Fight's own class/method names are not Minecraft-obfuscated; no refmap is needed.
+tasks.named('jar', Jar).configure {
+    manifest.attributes('MixinConfigs': 'wmc.mixins.json')
+    exclude 'assets/wmc/geo/**', 'assets/occ/**', 'data/occ/**', 'occ.mixins.json'
+}
+
+// Keep releases self-contained: registered WMC files must exist before resources are copied.
+tasks.register('verifyWmcSoundAssets') {
+    inputs.file('src/main/resources/assets/wmc/sounds.json')
+    inputs.files(fileTree('src/main/resources/assets/wmc/sounds'))
+    doLast {
+        def definitions = new groovy.json.JsonSlurper().parse(file('src/main/resources/assets/wmc/sounds.json'))
+        def missing = []
+        definitions.each { eventName, definition ->
+            definition.sounds.each { entry ->
+                def isEvent = entry instanceof Map && entry.type == 'event'
+                def name = entry instanceof Map ? entry.name : entry
+                if (!isEvent && name instanceof String) {
+                    def location = name.split(':', 2)
+                    if (location.length == 2 && location[0] == 'wmc') {
+                        def asset = file('src/main/resources/assets/wmc/sounds/' + location[1] + '.ogg')
+                        if (!asset.isFile()) missing.add(eventName + ' -> ' + asset.name)
+                    }
+                }
+            }
+        }
+        if (!missing.isEmpty()) {
+            throw new GradleException('Missing WMC audio assets: ' + missing.unique().join(', ') +
+                '. Use the complete source bundle, which includes the sound files.')
+        }
+    }
+}
+tasks.named('processResources').configure { dependsOn 'verifyWmcSoundAssets' }
+tasks.named('processResources').configure {
+    // Clear obsolete copies from incremental builds before a development run.
+    doLast { project.delete(new File(destinationDir, 'assets/wmc/geo'), new File(destinationDir, 'assets/occ'), new File(destinationDir, 'data/occ'), new File(destinationDir, 'occ.mixins.json')) }
+}

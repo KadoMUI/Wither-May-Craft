@@ -1,0 +1,313 @@
+Compiled from "InvincibilityEffect.java"
+public class com.hm.efn.mobeffects.InvincibilityEffect {
+  private static volatile boolean isProcessingRemoval;
+
+  public com.hm.efn.mobeffects.InvincibilityEffect();
+    Code:
+       0: aload_0
+       1: invokespecial #30                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void onLivingAttack(net.minecraftforge.event.entity.living.LivingAttackEvent);
+    Code:
+       0: getstatic     #40                 // Field isProcessingRemoval:Z
+       3: ifeq          7
+       6: return
+       7: aload_0
+       8: invokevirtual #46                 // Method net/minecraftforge/event/entity/living/LivingAttackEvent.getEntity:()Lnet/minecraft/world/entity/LivingEntity;
+      11: astore_1
+      12: aload_0
+      13: invokevirtual #50                 // Method net/minecraftforge/event/entity/living/LivingAttackEvent.getSource:()Lnet/minecraft/world/damagesource/DamageSource;
+      16: astore_2
+      17: aload_1
+      18: invokestatic  #54                 // Method hasInvincibilityEffect:(Lnet/minecraft/world/entity/LivingEntity;)Z
+      21: ifeq          52
+      24: getstatic     #60                 // Field com/hm/efn/EFN.LOGGER:Lorg/apache/logging/log4j/Logger;
+      27: ldc           #62                 // String InvincibilityEffect: Blocking attack from {} to {}
+      29: aload_2
+      30: invokevirtual #68                 // Method net/minecraft/world/damagesource/DamageSource.m_19385_:()Ljava/lang/String;
+      33: aload_1
+      34: invokevirtual #74                 // Method net/minecraft/world/entity/LivingEntity.m_7755_:()Lnet/minecraft/network/chat/Component;
+      37: invokeinterface #79,  1           // InterfaceMethod net/minecraft/network/chat/Component.getString:()Ljava/lang/String;
+      42: invokeinterface #85,  4           // InterfaceMethod org/apache/logging/log4j/Logger.debug:(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V
+      47: aload_0
+      48: iconst_1
+      49: invokevirtual #89                 // Method net/minecraftforge/event/entity/living/LivingAttackEvent.setCanceled:(Z)V
+      52: return
+
+  public static void onLivingHurt(net.minecraftforge.event.entity.living.LivingHurtEvent);
+    Code:
+       0: getstatic     #40                 // Field isProcessingRemoval:Z
+       3: ifeq          7
+       6: return
+       7: aload_0
+       8: invokevirtual #100                // Method net/minecraftforge/event/entity/living/LivingHurtEvent.getEntity:()Lnet/minecraft/world/entity/LivingEntity;
+      11: astore_1
+      12: aload_1
+      13: invokestatic  #54                 // Method hasInvincibilityEffect:(Lnet/minecraft/world/entity/LivingEntity;)Z
+      16: ifeq          48
+      19: getstatic     #60                 // Field com/hm/efn/EFN.LOGGER:Lorg/apache/logging/log4j/Logger;
+      22: ldc           #102                // String InvincibilityEffect: Nullifying damage to {}
+      24: aload_1
+      25: invokevirtual #74                 // Method net/minecraft/world/entity/LivingEntity.m_7755_:()Lnet/minecraft/network/chat/Component;
+      28: invokeinterface #79,  1           // InterfaceMethod net/minecraft/network/chat/Component.getString:()Ljava/lang/String;
+      33: invokeinterface #105,  3          // InterfaceMethod org/apache/logging/log4j/Logger.debug:(Ljava/lang/String;Ljava/lang/Object;)V
+      38: aload_0
+      39: fconst_0
+      40: invokevirtual #109                // Method net/minecraftforge/event/entity/living/LivingHurtEvent.setAmount:(F)V
+      43: aload_0
+      44: iconst_1
+      45: invokevirtual #110                // Method net/minecraftforge/event/entity/living/LivingHurtEvent.setCanceled:(Z)V
+      48: return
+
+  public static void onLivingKnockback(net.minecraftforge.event.entity.living.LivingKnockBackEvent);
+    Code:
+       0: getstatic     #40                 // Field isProcessingRemoval:Z
+       3: ifeq          7
+       6: return
+       7: aload_0
+       8: invokevirtual #116                // Method net/minecraftforge/event/entity/living/LivingKnockBackEvent.getEntity:()Lnet/minecraft/world/entity/LivingEntity;
+      11: astore_1
+      12: aload_1
+      13: invokestatic  #54                 // Method hasInvincibilityEffect:(Lnet/minecraft/world/entity/LivingEntity;)Z
+      16: ifeq          43
+      19: getstatic     #60                 // Field com/hm/efn/EFN.LOGGER:Lorg/apache/logging/log4j/Logger;
+      22: ldc           #118                // String InvincibilityEffect: Preventing knockback to {}
+      24: aload_1
+      25: invokevirtual #74                 // Method net/minecraft/world/entity/LivingEntity.m_7755_:()Lnet/minecraft/network/chat/Component;
+      28: invokeinterface #79,  1           // InterfaceMethod net/minecraft/network/chat/Component.getString:()Ljava/lang/String;
+      33: invokeinterface #105,  3          // InterfaceMethod org/apache/logging/log4j/Logger.debug:(Ljava/lang/String;Ljava/lang/Object;)V
+      38: aload_0
+      39: iconst_1
+      40: invokevirtual #119                // Method net/minecraftforge/event/entity/living/LivingKnockBackEvent.setCanceled:(Z)V
+      43: return
+
+  public static void onPotionEffect(net.minecraftforge.event.entity.living.LivingEvent);
+    Code:
+       0: getstatic     #40                 // Field isProcessingRemoval:Z
+       3: ifeq          7
+       6: return
+       7: aload_0
+       8: instanceof    #124                // class net/minecraftforge/event/entity/living/LivingDamageEvent
+      11: ifeq          160
+      14: aload_0
+      15: checkcast     #124                // class net/minecraftforge/event/entity/living/LivingDamageEvent
+      18: astore_1
+      19: aload_1
+      20: invokevirtual #125                // Method net/minecraftforge/event/entity/living/LivingDamageEvent.getEntity:()Lnet/minecraft/world/entity/LivingEntity;
+      23: astore_2
+      24: aload_2
+      25: invokestatic  #54                 // Method hasInvincibilityEffect:(Lnet/minecraft/world/entity/LivingEntity;)Z
+      28: ifeq          160
+      31: aload_1
+      32: invokevirtual #126                // Method net/minecraftforge/event/entity/living/LivingDamageEvent.getSource:()Lnet/minecraft/world/damagesource/DamageSource;
+      35: astore_3
+      36: aload_3
+      37: getstatic     #132                // Field net/minecraft/world/damagesource/DamageTypes.f_268515_:Lnet/minecraft/resources/ResourceKey;
+      40: invokevirtual #136                // Method net/minecraft/world/damagesource/DamageSource.m_276093_:(Lnet/minecraft/resources/ResourceKey;)Z
+      43: ifne          136
+      46: aload_3
+      47: getstatic     #139                // Field net/minecraft/world/damagesource/DamageTypes.f_268565_:Lnet/minecraft/resources/ResourceKey;
+      50: invokevirtual #136                // Method net/minecraft/world/damagesource/DamageSource.m_276093_:(Lnet/minecraft/resources/ResourceKey;)Z
+      53: ifne          136
+      56: aload_3
+      57: getstatic     #145                // Field net/minecraft/tags/DamageTypeTags.f_268490_:Lnet/minecraft/tags/TagKey;
+      60: invokevirtual #149                // Method net/minecraft/world/damagesource/DamageSource.m_269533_:(Lnet/minecraft/tags/TagKey;)Z
+      63: ifne          136
+      66: aload_3
+      67: getstatic     #152                // Field net/minecraft/tags/DamageTypeTags.f_276146_:Lnet/minecraft/tags/TagKey;
+      70: invokevirtual #149                // Method net/minecraft/world/damagesource/DamageSource.m_269533_:(Lnet/minecraft/tags/TagKey;)Z
+      73: ifne          136
+      76: aload_3
+      77: getstatic     #155                // Field net/minecraft/tags/DamageTypeTags.f_268630_:Lnet/minecraft/tags/TagKey;
+      80: invokevirtual #149                // Method net/minecraft/world/damagesource/DamageSource.m_269533_:(Lnet/minecraft/tags/TagKey;)Z
+      83: ifne          136
+      86: aload_3
+      87: getstatic     #158                // Field net/minecraft/tags/DamageTypeTags.f_268745_:Lnet/minecraft/tags/TagKey;
+      90: invokevirtual #149                // Method net/minecraft/world/damagesource/DamageSource.m_269533_:(Lnet/minecraft/tags/TagKey;)Z
+      93: ifne          136
+      96: aload_3
+      97: getstatic     #161                // Field net/minecraft/tags/DamageTypeTags.f_268524_:Lnet/minecraft/tags/TagKey;
+     100: invokevirtual #149                // Method net/minecraft/world/damagesource/DamageSource.m_269533_:(Lnet/minecraft/tags/TagKey;)Z
+     103: ifne          136
+     106: aload_3
+     107: getstatic     #164                // Field net/minecraft/tags/DamageTypeTags.f_268725_:Lnet/minecraft/tags/TagKey;
+     110: invokevirtual #149                // Method net/minecraft/world/damagesource/DamageSource.m_269533_:(Lnet/minecraft/tags/TagKey;)Z
+     113: ifne          136
+     116: aload_3
+     117: getstatic     #167                // Field net/minecraft/tags/DamageTypeTags.f_268581_:Lnet/minecraft/tags/TagKey;
+     120: invokevirtual #149                // Method net/minecraft/world/damagesource/DamageSource.m_269533_:(Lnet/minecraft/tags/TagKey;)Z
+     123: ifne          136
+     126: aload_3
+     127: getstatic     #170                // Field net/minecraft/tags/DamageTypeTags.f_268738_:Lnet/minecraft/tags/TagKey;
+     130: invokevirtual #149                // Method net/minecraft/world/damagesource/DamageSource.m_269533_:(Lnet/minecraft/tags/TagKey;)Z
+     133: ifeq          160
+     136: getstatic     #60                 // Field com/hm/efn/EFN.LOGGER:Lorg/apache/logging/log4j/Logger;
+     139: ldc           #172                // String InvincibilityEffect: Blocking magical damage to {}
+     141: aload_2
+     142: invokevirtual #74                 // Method net/minecraft/world/entity/LivingEntity.m_7755_:()Lnet/minecraft/network/chat/Component;
+     145: invokeinterface #79,  1           // InterfaceMethod net/minecraft/network/chat/Component.getString:()Ljava/lang/String;
+     150: invokeinterface #105,  3          // InterfaceMethod org/apache/logging/log4j/Logger.debug:(Ljava/lang/String;Ljava/lang/Object;)V
+     155: aload_1
+     156: iconst_1
+     157: invokevirtual #173                // Method net/minecraftforge/event/entity/living/LivingDamageEvent.setCanceled:(Z)V
+     160: return
+
+  public static void onEpicFightDamage(net.minecraftforge.event.entity.living.LivingAttackEvent);
+    Code:
+       0: getstatic     #40                 // Field isProcessingRemoval:Z
+       3: ifeq          7
+       6: return
+       7: aload_0
+       8: invokevirtual #50                 // Method net/minecraftforge/event/entity/living/LivingAttackEvent.getSource:()Lnet/minecraft/world/damagesource/DamageSource;
+      11: instanceof    #179                // class yesman/epicfight/world/damagesource/EpicFightDamageSource
+      14: ifeq          53
+      17: aload_0
+      18: invokevirtual #46                 // Method net/minecraftforge/event/entity/living/LivingAttackEvent.getEntity:()Lnet/minecraft/world/entity/LivingEntity;
+      21: astore_1
+      22: aload_1
+      23: invokestatic  #54                 // Method hasInvincibilityEffect:(Lnet/minecraft/world/entity/LivingEntity;)Z
+      26: ifeq          53
+      29: getstatic     #60                 // Field com/hm/efn/EFN.LOGGER:Lorg/apache/logging/log4j/Logger;
+      32: ldc           #181                // String InvincibilityEffect: Blocking EpicFight damage to {}
+      34: aload_1
+      35: invokevirtual #74                 // Method net/minecraft/world/entity/LivingEntity.m_7755_:()Lnet/minecraft/network/chat/Component;
+      38: invokeinterface #79,  1           // InterfaceMethod net/minecraft/network/chat/Component.getString:()Ljava/lang/String;
+      43: invokeinterface #105,  3          // InterfaceMethod org/apache/logging/log4j/Logger.debug:(Ljava/lang/String;Ljava/lang/Object;)V
+      48: aload_0
+      49: iconst_1
+      50: invokevirtual #89                 // Method net/minecraftforge/event/entity/living/LivingAttackEvent.setCanceled:(Z)V
+      53: return
+
+  public static void onEffectRemoved(net.minecraftforge.event.entity.living.MobEffectEvent$Remove);
+    Code:
+       0: aload_0
+       1: invokevirtual #187                // Method net/minecraftforge/event/entity/living/MobEffectEvent$Remove.getEffect:()Lnet/minecraft/world/effect/MobEffect;
+       4: instanceof    #10                 // class com/hm/efn/mobeffects/InvincibilityEffect$InvincibilityMobEffect
+       7: ifeq          52
+      10: iconst_1
+      11: putstatic     #40                 // Field isProcessingRemoval:Z
+      14: aload_0
+      15: invokevirtual #188                // Method net/minecraftforge/event/entity/living/MobEffectEvent$Remove.getEntity:()Lnet/minecraft/world/entity/LivingEntity;
+      18: astore_1
+      19: getstatic     #60                 // Field com/hm/efn/EFN.LOGGER:Lorg/apache/logging/log4j/Logger;
+      22: ldc           #190                // String InvincibilityEffect: Removed from {}
+      24: aload_1
+      25: invokevirtual #74                 // Method net/minecraft/world/entity/LivingEntity.m_7755_:()Lnet/minecraft/network/chat/Component;
+      28: invokeinterface #79,  1           // InterfaceMethod net/minecraft/network/chat/Component.getString:()Ljava/lang/String;
+      33: invokeinterface #105,  3          // InterfaceMethod org/apache/logging/log4j/Logger.debug:(Ljava/lang/String;Ljava/lang/Object;)V
+      38: iconst_0
+      39: putstatic     #40                 // Field isProcessingRemoval:Z
+      42: goto          52
+      45: astore_2
+      46: iconst_0
+      47: putstatic     #40                 // Field isProcessingRemoval:Z
+      50: aload_2
+      51: athrow
+      52: return
+    Exception table:
+       from    to  target type
+          14    38    45   any
+
+  public static void onEffectExpired(net.minecraftforge.event.entity.living.MobEffectEvent$Expired);
+    Code:
+       0: aload_0
+       1: invokevirtual #200                // Method net/minecraftforge/event/entity/living/MobEffectEvent$Expired.getEffectInstance:()Lnet/minecraft/world/effect/MobEffectInstance;
+       4: ifnull        62
+       7: aload_0
+       8: invokevirtual #200                // Method net/minecraftforge/event/entity/living/MobEffectEvent$Expired.getEffectInstance:()Lnet/minecraft/world/effect/MobEffectInstance;
+      11: invokevirtual #205                // Method net/minecraft/world/effect/MobEffectInstance.m_19544_:()Lnet/minecraft/world/effect/MobEffect;
+      14: instanceof    #10                 // class com/hm/efn/mobeffects/InvincibilityEffect$InvincibilityMobEffect
+      17: ifeq          62
+      20: iconst_1
+      21: putstatic     #40                 // Field isProcessingRemoval:Z
+      24: aload_0
+      25: invokevirtual #206                // Method net/minecraftforge/event/entity/living/MobEffectEvent$Expired.getEntity:()Lnet/minecraft/world/entity/LivingEntity;
+      28: astore_1
+      29: getstatic     #60                 // Field com/hm/efn/EFN.LOGGER:Lorg/apache/logging/log4j/Logger;
+      32: ldc           #208                // String InvincibilityEffect: Expired for {}
+      34: aload_1
+      35: invokevirtual #74                 // Method net/minecraft/world/entity/LivingEntity.m_7755_:()Lnet/minecraft/network/chat/Component;
+      38: invokeinterface #79,  1           // InterfaceMethod net/minecraft/network/chat/Component.getString:()Ljava/lang/String;
+      43: invokeinterface #105,  3          // InterfaceMethod org/apache/logging/log4j/Logger.debug:(Ljava/lang/String;Ljava/lang/Object;)V
+      48: iconst_0
+      49: putstatic     #40                 // Field isProcessingRemoval:Z
+      52: goto          62
+      55: astore_2
+      56: iconst_0
+      57: putstatic     #40                 // Field isProcessingRemoval:Z
+      60: aload_2
+      61: athrow
+      62: return
+    Exception table:
+       from    to  target type
+          24    48    55   any
+
+  public static void onLivingDeath(net.minecraftforge.event.entity.living.LivingDeathEvent);
+    Code:
+       0: aload_0
+       1: invokevirtual #214                // Method net/minecraftforge/event/entity/living/LivingDeathEvent.getEntity:()Lnet/minecraft/world/entity/LivingEntity;
+       4: astore_1
+       5: aload_1
+       6: invokestatic  #54                 // Method hasInvincibilityEffect:(Lnet/minecraft/world/entity/LivingEntity;)Z
+       9: ifeq          49
+      12: iconst_1
+      13: putstatic     #40                 // Field isProcessingRemoval:Z
+      16: getstatic     #60                 // Field com/hm/efn/EFN.LOGGER:Lorg/apache/logging/log4j/Logger;
+      19: ldc           #216                // String InvincibilityEffect: Entity died with invincibility effect - {}
+      21: aload_1
+      22: invokevirtual #74                 // Method net/minecraft/world/entity/LivingEntity.m_7755_:()Lnet/minecraft/network/chat/Component;
+      25: invokeinterface #79,  1           // InterfaceMethod net/minecraft/network/chat/Component.getString:()Ljava/lang/String;
+      30: invokeinterface #105,  3          // InterfaceMethod org/apache/logging/log4j/Logger.debug:(Ljava/lang/String;Ljava/lang/Object;)V
+      35: iconst_0
+      36: putstatic     #40                 // Field isProcessingRemoval:Z
+      39: goto          49
+      42: astore_2
+      43: iconst_0
+      44: putstatic     #40                 // Field isProcessingRemoval:Z
+      47: aload_2
+      48: athrow
+      49: return
+    Exception table:
+       from    to  target type
+          16    35    42   any
+
+  private static boolean hasInvincibilityEffect(net.minecraft.world.entity.LivingEntity);
+    Code:
+       0: getstatic     #40                 // Field isProcessingRemoval:Z
+       3: ifeq          8
+       6: iconst_0
+       7: ireturn
+       8: aload_0
+       9: ifnull        19
+      12: aload_0
+      13: invokevirtual #223                // Method net/minecraft/world/entity/LivingEntity.m_6084_:()Z
+      16: ifne          21
+      19: iconst_0
+      20: ireturn
+      21: aload_0
+      22: getstatic     #229                // Field com/hm/efn/registries/EFNMobEffectRegistry.INVINCIBILITY_EFFECT:Lnet/minecraftforge/registries/RegistryObject;
+      25: invokevirtual #235                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      28: checkcast     #237                // class net/minecraft/world/effect/MobEffect
+      31: invokevirtual #241                // Method net/minecraft/world/entity/LivingEntity.m_21023_:(Lnet/minecraft/world/effect/MobEffect;)Z
+      34: ireturn
+      35: astore_1
+      36: getstatic     #60                 // Field com/hm/efn/EFN.LOGGER:Lorg/apache/logging/log4j/Logger;
+      39: ldc           #243                // String InvincibilityEffect: Error checking effect status for {}
+      41: aload_0
+      42: invokevirtual #74                 // Method net/minecraft/world/entity/LivingEntity.m_7755_:()Lnet/minecraft/network/chat/Component;
+      45: invokeinterface #79,  1           // InterfaceMethod net/minecraft/network/chat/Component.getString:()Ljava/lang/String;
+      50: aload_1
+      51: invokeinterface #246,  4          // InterfaceMethod org/apache/logging/log4j/Logger.warn:(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V
+      56: iconst_0
+      57: ireturn
+    Exception table:
+       from    to  target type
+          21    34    35   Class java/lang/Exception
+
+  static {};
+    Code:
+       0: iconst_0
+       1: putstatic     #40                 // Field isProcessingRemoval:Z
+       4: return
+}

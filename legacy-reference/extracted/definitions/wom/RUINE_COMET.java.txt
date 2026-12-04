@@ -1,0 +1,24 @@
+        RUINE_COMET = new BasicMultipleAttackAnimation(0.05f, 0.25f, 0.55f, 0.75f, WOMColliders.RUINE_COMET, biped.toolR, "biped/combat/ruine_comet", (Armature)biped).addProperty(AnimationProperty.AttackPhaseProperty.DAMAGE_MODIFIER, ValueModifier.multiplier((float)1.0f)).addProperty(AnimationProperty.AttackPhaseProperty.EXTRA_DAMAGE, Set.of(WOMExtraDamageInstance.WOM_TARGET_CURRENT_HEALTH.create(new float[]{0.05f}))).addProperty(AnimationProperty.AttackPhaseProperty.IMPACT_MODIFIER, (Object)ValueModifier.multiplier((float)1.8f)).addProperty(AnimationProperty.AttackPhaseProperty.STUN_TYPE, (Object)StunType.HOLD).addProperty(AnimationProperty.AttackAnimationProperty.EXTRA_COLLIDERS, (Object)20).addProperty(AnimationProperty.AttackAnimationProperty.BASIS_ATTACK_SPEED, (Object)Float.valueOf(1.25f)).addProperty(AnimationProperty.ActionAnimationProperty.MOVE_VERTICAL, (Object)true).addProperty(AnimationProperty.ActionAnimationProperty.STOP_MOVEMENT, (Object)false).addProperty(AnimationProperty.ActionAnimationProperty.CANCELABLE_MOVE, (Object)false).addProperty(AnimationProperty.ActionAnimationProperty.NO_GRAVITY_TIME, (Object)TimePairList.create((float[])new float[]{0.0f, 0.3f})).addProperty(AnimationProperty.StaticAnimationProperty.PLAY_SPEED_MODIFIER, (self, entitypatch, speed, elapsedTime) -> {
+            if (elapsedTime >= 0.35f && elapsedTime < 0.45f) {
+                float dpx = (float)((LivingEntity)entitypatch.getOriginal()).m_20185_();
+                float dpy = (float)((LivingEntity)entitypatch.getOriginal()).m_20186_();
+                float dpz = (float)((LivingEntity)entitypatch.getOriginal()).m_20189_();
+                BlockState block = ((LivingEntity)entitypatch.getOriginal()).f_19853_.m_8055_((BlockPos)new BlockPos.MutableBlockPos((double)dpx, (double)dpy, (double)dpz));
+                while ((block.m_60734_() instanceof BushBlock || block.m_60795_()) && !block.m_60713_(Blocks.f_50626_)) {
+                    block = ((LivingEntity)entitypatch.getOriginal()).f_19853_.m_8055_((BlockPos)new BlockPos.MutableBlockPos((double)dpx, (double)(dpy -= 1.0f), (double)dpz));
+                }
+                float distanceToGround = (float)Math.max(Math.abs(((LivingEntity)entitypatch.getOriginal()).m_20186_() - (double)dpy) - 1.0, 0.0);
+                LivingEntity livingentity = (LivingEntity)entitypatch.getOriginal();
+                Vec3f direction = new Vec3f(2.5f, -0.25f, 0.0f);
+                OpenMatrix4f rotation = new OpenMatrix4f().rotate(-((float)Math.toRadians(((LivingEntity)entitypatch.getOriginal()).f_20884_ + 90.0f)), new Vec3f(0.0f, 1.0f, 0.0f));
+                OpenMatrix4f.transform3v((OpenMatrix4f)rotation, (Vec3f)direction, (Vec3f)direction);
+                AABB box = AABB.m_165882_((Vec3)((LivingEntity)entitypatch.getOriginal()).m_20318_(1.0f), (double)3.0, (double)3.0, (double)3.0);
+                List list = ((LivingEntity)entitypatch.getOriginal()).f_19853_.m_45933_(entitypatch.getOriginal(), box);
+                if (distanceToGround > 0.5f && list.size() == 0) {
+                    livingentity.m_6478_(MoverType.SELF, direction.toDoubleVector());
+                    return 0.05f;
+                }
+                return 1.0f;
+            }
+            return 1.0f;
+        }).addEvents(new AnimationEvent.TimeStampedEvent[]{AnimationEvent.TimeStampedEvent.create((float)0.25f, (AnimationEvent.AnimationEventConsumer)ReuseableEvents.RUINE_COMET_AIRBURST, (AnimationEvent.Side)AnimationEvent.Side.CLIENT), AnimationEvent.TimeStampedEvent.create((float)0.5f, (AnimationEvent.AnimationEventConsumer)ReuseableEvents.RUINE_COMET_GROUNDTHRUST, (AnimationEvent.Side)AnimationEvent.Side.CLIENT)});

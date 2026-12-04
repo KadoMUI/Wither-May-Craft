@@ -1,0 +1,1 @@
+        RUINE_BLOCK = new StaticAnimation(0.05f, true, "biped/skill/ruine_block", (Armature)biped);

@@ -1,0 +1,1576 @@
+Compiled from "NapoleonBusterPassive.java"
+public class reascer.wom.skill.weaponpassive.NapoleonBusterPassive extends yesman.epicfight.skill.passive.PassiveSkill {
+  private static final java.util.UUID EVENT_UUID;
+
+  public reascer.wom.skill.weaponpassive.NapoleonBusterPassive(yesman.epicfight.skill.SkillBuilder<? extends yesman.epicfight.skill.passive.PassiveSkill>);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: getstatic     #39                 // Field yesman/epicfight/skill/Skill$ActivateType.DURATION_INFINITE:Lyesman/epicfight/skill/Skill$ActivateType;
+       5: invokevirtual #45                 // Method yesman/epicfight/skill/SkillBuilder.setActivateType:(Lyesman/epicfight/skill/Skill$ActivateType;)Lyesman/epicfight/skill/SkillBuilder;
+       8: invokespecial #47                 // Method yesman/epicfight/skill/passive/PassiveSkill."<init>":(Lyesman/epicfight/skill/SkillBuilder;)V
+      11: return
+
+  public void onInitiate(yesman.epicfight.skill.SkillContainer);
+    Code:
+       0: aload_1
+       1: invokevirtual #60                 // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+       4: invokevirtual #66                 // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getEventListener:()Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener;
+       7: getstatic     #70                 // Field yesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType.SERVER_ITEM_USE_EVENT:Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;
+      10: getstatic     #72                 // Field EVENT_UUID:Ljava/util/UUID;
+      13: aload_1
+      14: invokedynamic #92,  0             // InvokeDynamic #0:accept:(Lyesman/epicfight/skill/SkillContainer;)Ljava/util/function/Consumer;
+      19: invokevirtual #96                 // Method yesman/epicfight/world/entity/eventlistener/PlayerEventListener.addEventListener:(Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;Ljava/util/UUID;Ljava/util/function/Consumer;)V
+      22: aload_1
+      23: invokevirtual #60                 // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+      26: invokevirtual #66                 // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getEventListener:()Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener;
+      29: getstatic     #99                 // Field yesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType.DEAL_DAMAGE_EVENT_HURT:Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;
+      32: getstatic     #72                 // Field EVENT_UUID:Ljava/util/UUID;
+      35: aload_1
+      36: invokedynamic #107,  0            // InvokeDynamic #1:accept:(Lyesman/epicfight/skill/SkillContainer;)Ljava/util/function/Consumer;
+      41: invokevirtual #96                 // Method yesman/epicfight/world/entity/eventlistener/PlayerEventListener.addEventListener:(Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;Ljava/util/UUID;Ljava/util/function/Consumer;)V
+      44: return
+
+  public void onRemoved(yesman.epicfight.skill.SkillContainer);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #112                // Method yesman/epicfight/skill/passive/PassiveSkill.onRemoved:(Lyesman/epicfight/skill/SkillContainer;)V
+       5: aload_1
+       6: invokevirtual #60                 // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+       9: invokevirtual #66                 // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getEventListener:()Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener;
+      12: getstatic     #70                 // Field yesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType.SERVER_ITEM_USE_EVENT:Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;
+      15: getstatic     #72                 // Field EVENT_UUID:Ljava/util/UUID;
+      18: invokevirtual #116                // Method yesman/epicfight/world/entity/eventlistener/PlayerEventListener.removeListener:(Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;Ljava/util/UUID;)V
+      21: aload_1
+      22: invokevirtual #60                 // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+      25: invokevirtual #66                 // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getEventListener:()Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener;
+      28: getstatic     #99                 // Field yesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType.DEAL_DAMAGE_EVENT_HURT:Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;
+      31: getstatic     #72                 // Field EVENT_UUID:Ljava/util/UUID;
+      34: invokevirtual #116                // Method yesman/epicfight/world/entity/eventlistener/PlayerEventListener.removeListener:(Lyesman/epicfight/world/entity/eventlistener/PlayerEventListener$EventType;Ljava/util/UUID;)V
+      37: return
+
+  public boolean shouldDraw(yesman.epicfight.skill.SkillContainer);
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public void drawOnGui(yesman.epicfight.client.gui.BattleModeGui, yesman.epicfight.skill.SkillContainer, net.minecraft.client.gui.GuiGraphics, float, float, float);
+    Code:
+       0: aload_3
+       1: invokevirtual #130                // Method net/minecraft/client/gui/GuiGraphics.m_280168_:()Lcom/mojang/blaze3d/vertex/PoseStack;
+       4: astore        7
+       6: aload         7
+       8: invokevirtual #136                // Method com/mojang/blaze3d/vertex/PoseStack.m_85836_:()V
+      11: aload         7
+      13: fconst_0
+      14: aload_1
+      15: invokevirtual #142                // Method yesman/epicfight/client/gui/BattleModeGui.getSlidingProgression:()I
+      18: i2f
+      19: fconst_0
+      20: invokevirtual #146                // Method com/mojang/blaze3d/vertex/PoseStack.m_252880_:(FFF)V
+      23: invokestatic  #152                // Method net/minecraft/client/Minecraft.m_91087_:()Lnet/minecraft/client/Minecraft;
+      26: invokevirtual #156                // Method net/minecraft/client/Minecraft.m_91268_:()Lcom/mojang/blaze3d/platform/Window;
+      29: astore        8
+      31: aload         8
+      33: invokevirtual #161                // Method com/mojang/blaze3d/platform/Window.m_85445_:()I
+      36: istore        9
+      38: aload         8
+      40: invokevirtual #164                // Method com/mojang/blaze3d/platform/Window.m_85446_:()I
+      43: istore        10
+      45: bipush        32
+      47: istore        11
+      49: bipush        6
+      51: istore        12
+      53: aload_2
+      54: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+      57: getstatic     #174                // Field reascer/wom/skill/WOMSkillDataKeys.PERFECT_RELOAD:Lnet/minecraftforge/registries/RegistryObject;
+      60: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      63: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+      66: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+      69: checkcast     #190                // class java/lang/Boolean
+      72: invokevirtual #194                // Method java/lang/Boolean.booleanValue:()Z
+      75: istore        13
+      77: aload_2
+      78: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+      81: getstatic     #197                // Field reascer/wom/skill/WOMSkillDataKeys.BULLET_LOADED:Lnet/minecraftforge/registries/RegistryObject;
+      84: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      87: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+      90: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+      93: checkcast     #199                // class java/lang/Integer
+      96: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+      99: istore        14
+     101: aload_2
+     102: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     105: getstatic     #205                // Field reascer/wom/skill/WOMSkillDataKeys.BULLET_LOADED_OLD:Lnet/minecraftforge/registries/RegistryObject;
+     108: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     111: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     114: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     117: checkcast     #199                // class java/lang/Integer
+     120: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     123: istore        15
+     125: aload_2
+     126: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     129: getstatic     #208                // Field reascer/wom/skill/WOMSkillDataKeys.BULLET_OVERLOADED:Lnet/minecraftforge/registries/RegistryObject;
+     132: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     135: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     138: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     141: checkcast     #199                // class java/lang/Integer
+     144: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     147: istore        16
+     149: aload_2
+     150: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     153: getstatic     #211                // Field reascer/wom/skill/WOMSkillDataKeys.SHELL_NUMBER:Lnet/minecraftforge/registries/RegistryObject;
+     156: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     159: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     162: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     165: checkcast     #199                // class java/lang/Integer
+     168: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     171: istore        17
+     173: aload_2
+     174: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     177: getstatic     #214                // Field reascer/wom/skill/WOMSkillDataKeys.SHELL_ANIM:Lnet/minecraftforge/registries/RegistryObject;
+     180: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     183: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     186: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     189: checkcast     #199                // class java/lang/Integer
+     192: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     195: istore        18
+     197: aload_2
+     198: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     201: getstatic     #217                // Field reascer/wom/skill/WOMSkillDataKeys.SHELL_DELAY:Lnet/minecraftforge/registries/RegistryObject;
+     204: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     207: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     210: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     213: checkcast     #199                // class java/lang/Integer
+     216: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     219: istore        19
+     221: bipush        11
+     223: newarray       int
+     225: dup
+     226: iconst_0
+     227: iconst_0
+     228: iastore
+     229: dup
+     230: iconst_1
+     231: iconst_0
+     232: iastore
+     233: dup
+     234: iconst_2
+     235: iconst_0
+     236: iastore
+     237: dup
+     238: iconst_3
+     239: iconst_1
+     240: iastore
+     241: dup
+     242: iconst_4
+     243: iconst_1
+     244: iastore
+     245: dup
+     246: iconst_5
+     247: iconst_2
+     248: iastore
+     249: dup
+     250: bipush        6
+     252: iconst_3
+     253: iastore
+     254: dup
+     255: bipush        7
+     257: iconst_3
+     258: iastore
+     259: dup
+     260: bipush        8
+     262: iconst_3
+     263: iastore
+     264: dup
+     265: bipush        9
+     267: iconst_2
+     268: iastore
+     269: dup
+     270: bipush        10
+     272: iconst_1
+     273: iastore
+     274: astore        20
+     276: bipush        11
+     278: newarray       int
+     280: dup
+     281: iconst_0
+     282: iconst_0
+     283: iastore
+     284: dup
+     285: iconst_1
+     286: iconst_1
+     287: iastore
+     288: dup
+     289: iconst_2
+     290: iconst_1
+     291: iastore
+     292: dup
+     293: iconst_3
+     294: iconst_2
+     295: iastore
+     296: dup
+     297: iconst_4
+     298: iconst_3
+     299: iastore
+     300: dup
+     301: iconst_5
+     302: iconst_4
+     303: iastore
+     304: dup
+     305: bipush        6
+     307: iconst_5
+     308: iastore
+     309: dup
+     310: bipush        7
+     312: iconst_5
+     313: iastore
+     314: dup
+     315: bipush        8
+     317: iconst_5
+     318: iastore
+     319: dup
+     320: bipush        9
+     322: iconst_4
+     323: iastore
+     324: dup
+     325: bipush        10
+     327: iconst_2
+     328: iastore
+     329: astore        21
+     331: bipush        11
+     333: newarray       int
+     335: dup
+     336: iconst_0
+     337: iconst_0
+     338: iastore
+     339: dup
+     340: iconst_1
+     341: iconst_1
+     342: iastore
+     343: dup
+     344: iconst_2
+     345: iconst_1
+     346: iastore
+     347: dup
+     348: iconst_3
+     349: iconst_2
+     350: iastore
+     351: dup
+     352: iconst_4
+     353: iconst_2
+     354: iastore
+     355: dup
+     356: iconst_5
+     357: iconst_3
+     358: iastore
+     359: dup
+     360: bipush        6
+     362: iconst_4
+     363: iastore
+     364: dup
+     365: bipush        7
+     367: iconst_5
+     368: iastore
+     369: dup
+     370: bipush        8
+     372: bipush        6
+     374: iastore
+     375: dup
+     376: bipush        9
+     378: bipush        7
+     380: iastore
+     381: dup
+     382: bipush        10
+     384: bipush        10
+     386: iastore
+     387: astore        22
+     389: bipush        6
+     391: newarray       int
+     393: dup
+     394: iconst_0
+     395: iconst_0
+     396: iastore
+     397: dup
+     398: iconst_1
+     399: iconst_0
+     400: iastore
+     401: dup
+     402: iconst_2
+     403: iconst_0
+     404: iastore
+     405: dup
+     406: iconst_3
+     407: iconst_0
+     408: iastore
+     409: dup
+     410: iconst_4
+     411: iconst_0
+     412: iastore
+     413: dup
+     414: iconst_5
+     415: iconst_0
+     416: iastore
+     417: astore        23
+     419: iconst_0
+     420: istore        24
+     422: iload         24
+     424: iload         12
+     426: if_icmpge     526
+     429: iload         14
+     431: iload         15
+     433: if_icmpeq     462
+     436: iload         14
+     438: iload         24
+     440: if_icmple     462
+     443: iload         24
+     445: iconst_1
+     446: iadd
+     447: iload         15
+     449: if_icmple     462
+     452: aload         23
+     454: iload         24
+     456: aload         20
+     458: iload         18
+     460: iaload
+     461: iastore
+     462: iload         16
+     464: ifle          520
+     467: iload         15
+     469: iload         17
+     471: iadd
+     472: bipush        6
+     474: if_icmple     520
+     477: iload         16
+     479: iload         14
+     481: isub
+     482: iload         24
+     484: iadd
+     485: iconst_1
+     486: iadd
+     487: ifle          520
+     490: iload         24
+     492: iconst_1
+     493: iadd
+     494: bipush        6
+     496: iload         16
+     498: isub
+     499: iload         17
+     501: iadd
+     502: if_icmpgt     520
+     505: iload         18
+     507: ifle          520
+     510: aload         23
+     512: iload         24
+     514: aload         21
+     516: iload         18
+     518: iaload
+     519: iastore
+     520: iinc          24, 1
+     523: goto          422
+     526: aload_2
+     527: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     530: getstatic     #222                // Field reascer/wom/skill/WOMSkillDataKeys.CHARGE:Lnet/minecraftforge/registries/RegistryObject;
+     533: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     536: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     539: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     542: checkcast     #199                // class java/lang/Integer
+     545: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     548: sipush        1000
+     551: invokestatic  #228                // Method java/lang/Math.min:(II)I
+     554: istore        24
+     556: aload_3
+     557: ldc           #230                // String textures/gui/skills/weapon_innate/geistcharge_background.png
+     559: invokestatic  #236                // Method reascer/wom/main/WeaponsOfMinecraft.identifier:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+     562: iload         9
+     564: bipush        101
+     566: isub
+     567: bipush        14
+     569: isub
+     570: iload         10
+     572: iload         11
+     574: isub
+     575: bipush        47
+     577: isub
+     578: bipush        104
+     580: bipush        32
+     582: fconst_1
+     583: fconst_0
+     584: iconst_1
+     585: iconst_1
+     586: iconst_1
+     587: iconst_1
+     588: invokevirtual #240                // Method net/minecraft/client/gui/GuiGraphics.m_280411_:(Lnet/minecraft/resources/ResourceLocation;IIIIFFIIII)V
+     591: aload_2
+     592: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     595: getstatic     #243                // Field reascer/wom/skill/WOMSkillDataKeys.CHARGED:Lnet/minecraftforge/registries/RegistryObject;
+     598: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     601: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     604: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     607: checkcast     #190                // class java/lang/Boolean
+     610: invokevirtual #194                // Method java/lang/Boolean.booleanValue:()Z
+     613: ifeq          659
+     616: aload_3
+     617: ldc           #245                // String textures/gui/skills/weapon_innate/geistcharge_soulmeter.png
+     619: invokestatic  #236                // Method reascer/wom/main/WeaponsOfMinecraft.identifier:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+     622: iload         9
+     624: bipush        110
+     626: isub
+     627: iload         10
+     629: iload         11
+     631: isub
+     632: bipush        38
+     634: isub
+     635: ldc           #246                // float 94.0f
+     637: iload         24
+     639: i2f
+     640: ldc           #247                // float 1000.0f
+     642: fdiv
+     643: fmul
+     644: f2i
+     645: bipush        15
+     647: fconst_1
+     648: fconst_0
+     649: iconst_1
+     650: iconst_1
+     651: iconst_1
+     652: iconst_1
+     653: invokevirtual #240                // Method net/minecraft/client/gui/GuiGraphics.m_280411_:(Lnet/minecraft/resources/ResourceLocation;IIIIFFIIII)V
+     656: goto          699
+     659: aload_3
+     660: ldc           #249                // String textures/gui/skills/weapon_innate/geistcharge_meter.png
+     662: invokestatic  #236                // Method reascer/wom/main/WeaponsOfMinecraft.identifier:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+     665: iload         9
+     667: bipush        110
+     669: isub
+     670: iload         10
+     672: iload         11
+     674: isub
+     675: bipush        38
+     677: isub
+     678: ldc           #246                // float 94.0f
+     680: iload         24
+     682: i2f
+     683: ldc           #247                // float 1000.0f
+     685: fdiv
+     686: fmul
+     687: f2i
+     688: bipush        15
+     690: fconst_1
+     691: fconst_0
+     692: iconst_1
+     693: iconst_1
+     694: iconst_1
+     695: iconst_1
+     696: invokevirtual #240                // Method net/minecraft/client/gui/GuiGraphics.m_280411_:(Lnet/minecraft/resources/ResourceLocation;IIIIFFIIII)V
+     699: aload_3
+     700: ldc           #251                // String textures/gui/skills/weapon_innate/geistcharge.png
+     702: invokestatic  #236                // Method reascer/wom/main/WeaponsOfMinecraft.identifier:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+     705: iload         9
+     707: bipush        101
+     709: isub
+     710: bipush        14
+     712: isub
+     713: iload         10
+     715: iload         11
+     717: isub
+     718: bipush        47
+     720: isub
+     721: bipush        104
+     723: bipush        32
+     725: fconst_1
+     726: fconst_0
+     727: iconst_1
+     728: iconst_1
+     729: iconst_1
+     730: iconst_1
+     731: invokevirtual #240                // Method net/minecraft/client/gui/GuiGraphics.m_280411_:(Lnet/minecraft/resources/ResourceLocation;IIIIFFIIII)V
+     734: aload_2
+     735: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     738: getstatic     #254                // Field reascer/wom/skill/WOMSkillDataKeys.ACTIVE:Lnet/minecraftforge/registries/RegistryObject;
+     741: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     744: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     747: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     750: checkcast     #190                // class java/lang/Boolean
+     753: invokevirtual #194                // Method java/lang/Boolean.booleanValue:()Z
+     756: ifeq          871
+     759: fconst_1
+     760: fstore        25
+     762: iload         14
+     764: ifne          807
+     767: fconst_1
+     768: aload_2
+     769: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     772: getstatic     #214                // Field reascer/wom/skill/WOMSkillDataKeys.SHELL_ANIM:Lnet/minecraftforge/registries/RegistryObject;
+     775: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     778: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     781: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     784: checkcast     #199                // class java/lang/Integer
+     787: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     790: i2f
+     791: ldc           #255                // float 10.0f
+     793: fdiv
+     794: fsub
+     795: fstore        25
+     797: iload         9
+     799: aload         22
+     801: iload         18
+     803: iaload
+     804: iadd
+     805: istore        9
+     807: ldc_w         #256                // float 0.5f
+     810: ldc_w         #257                // float 0.2f
+     813: ldc_w         #258                // float 0.8f
+     816: fload         25
+     818: invokestatic  #264                // Method com/mojang/blaze3d/systems/RenderSystem.setShaderColor:(FFFF)V
+     821: aload_3
+     822: ldc_w         #266                // String textures/gui/skills/weapon_innate/bullet_phantom.png
+     825: invokestatic  #236                // Method reascer/wom/main/WeaponsOfMinecraft.identifier:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+     828: iload         9
+     830: bipush        101
+     832: isub
+     833: bipush        14
+     835: isub
+     836: iload         10
+     838: iload         11
+     840: isub
+     841: bipush        106
+     843: isub
+     844: bipush        102
+     846: bipush        28
+     848: fconst_0
+     849: fconst_0
+     850: iconst_1
+     851: iconst_1
+     852: iconst_1
+     853: iconst_1
+     854: invokevirtual #240                // Method net/minecraft/client/gui/GuiGraphics.m_280411_:(Lnet/minecraft/resources/ResourceLocation;IIIIFFIIII)V
+     857: fconst_1
+     858: fconst_1
+     859: fconst_1
+     860: fconst_1
+     861: invokestatic  #264                // Method com/mojang/blaze3d/systems/RenderSystem.setShaderColor:(FFFF)V
+     864: aload         8
+     866: invokevirtual #161                // Method com/mojang/blaze3d/platform/Window.m_85445_:()I
+     869: istore        9
+     871: iconst_0
+     872: istore        25
+     874: iload         25
+     876: iload         12
+     878: if_icmpge     1118
+     881: aload         8
+     883: invokevirtual #164                // Method com/mojang/blaze3d/platform/Window.m_85446_:()I
+     886: bipush        25
+     888: isub
+     889: istore        10
+     891: iload         10
+     893: aload         23
+     895: iload         25
+     897: iaload
+     898: isub
+     899: istore        10
+     901: iload         14
+     903: iload         25
+     905: isub
+     906: ifle          1071
+     909: iload         16
+     911: iload         14
+     913: isub
+     914: iload         25
+     916: iadd
+     917: iconst_1
+     918: iadd
+     919: ifle          1027
+     922: ldc_w         #256                // float 0.5f
+     925: ldc_w         #256                // float 0.5f
+     928: ldc_w         #256                // float 0.5f
+     931: fconst_1
+     932: invokestatic  #264                // Method com/mojang/blaze3d/systems/RenderSystem.setShaderColor:(FFFF)V
+     935: aload_3
+     936: ldc_w         #268                // String textures/gui/skills/weapon_innate/bullet_overloaded_shell.png
+     939: invokestatic  #236                // Method reascer/wom/main/WeaponsOfMinecraft.identifier:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+     942: iload         9
+     944: iload         11
+     946: isub
+     947: iconst_5
+     948: isub
+     949: bipush        17
+     951: iload         25
+     953: imul
+     954: isub
+     955: iload         10
+     957: iload         11
+     959: isub
+     960: bipush        50
+     962: isub
+     963: iload         11
+     965: iload         11
+     967: fconst_0
+     968: fconst_0
+     969: iconst_1
+     970: iconst_1
+     971: iconst_1
+     972: iconst_1
+     973: invokevirtual #240                // Method net/minecraft/client/gui/GuiGraphics.m_280411_:(Lnet/minecraft/resources/ResourceLocation;IIIIFFIIII)V
+     976: fconst_1
+     977: fconst_1
+     978: fconst_1
+     979: fconst_1
+     980: invokestatic  #264                // Method com/mojang/blaze3d/systems/RenderSystem.setShaderColor:(FFFF)V
+     983: aload_3
+     984: ldc_w         #270                // String textures/gui/skills/weapon_innate/bullet_empty_shell.png
+     987: invokestatic  #236                // Method reascer/wom/main/WeaponsOfMinecraft.identifier:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+     990: iload         9
+     992: iload         11
+     994: isub
+     995: iconst_5
+     996: isub
+     997: bipush        17
+     999: iload         25
+    1001: imul
+    1002: isub
+    1003: iload         10
+    1005: iload         11
+    1007: isub
+    1008: bipush        50
+    1010: isub
+    1011: iload         11
+    1013: iload         11
+    1015: fconst_0
+    1016: fconst_0
+    1017: iconst_1
+    1018: iconst_1
+    1019: iconst_1
+    1020: iconst_1
+    1021: invokevirtual #240                // Method net/minecraft/client/gui/GuiGraphics.m_280411_:(Lnet/minecraft/resources/ResourceLocation;IIIIFFIIII)V
+    1024: goto          1112
+    1027: aload_3
+    1028: ldc_w         #272                // String textures/gui/skills/weapon_innate/bullet_loaded_shell.png
+    1031: invokestatic  #236                // Method reascer/wom/main/WeaponsOfMinecraft.identifier:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+    1034: iload         9
+    1036: iload         11
+    1038: isub
+    1039: iconst_5
+    1040: isub
+    1041: bipush        17
+    1043: iload         25
+    1045: imul
+    1046: isub
+    1047: iload         10
+    1049: iload         11
+    1051: isub
+    1052: bipush        50
+    1054: isub
+    1055: iload         11
+    1057: iload         11
+    1059: fconst_0
+    1060: fconst_0
+    1061: iconst_1
+    1062: iconst_1
+    1063: iconst_1
+    1064: iconst_1
+    1065: invokevirtual #240                // Method net/minecraft/client/gui/GuiGraphics.m_280411_:(Lnet/minecraft/resources/ResourceLocation;IIIIFFIIII)V
+    1068: goto          1112
+    1071: aload_3
+    1072: ldc_w         #270                // String textures/gui/skills/weapon_innate/bullet_empty_shell.png
+    1075: invokestatic  #236                // Method reascer/wom/main/WeaponsOfMinecraft.identifier:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+    1078: iload         9
+    1080: iload         11
+    1082: isub
+    1083: iconst_5
+    1084: isub
+    1085: bipush        17
+    1087: iload         25
+    1089: imul
+    1090: isub
+    1091: iload         10
+    1093: iload         11
+    1095: isub
+    1096: bipush        50
+    1098: isub
+    1099: iload         11
+    1101: iload         11
+    1103: fconst_0
+    1104: fconst_0
+    1105: iconst_1
+    1106: iconst_1
+    1107: iconst_1
+    1108: iconst_1
+    1109: invokevirtual #240                // Method net/minecraft/client/gui/GuiGraphics.m_280411_:(Lnet/minecraft/resources/ResourceLocation;IIIIFFIIII)V
+    1112: iinc          25, 1
+    1115: goto          874
+    1118: fconst_1
+    1119: fconst_1
+    1120: fconst_1
+    1121: fconst_1
+    1122: invokestatic  #264                // Method com/mojang/blaze3d/systems/RenderSystem.setShaderColor:(FFFF)V
+    1125: iload         13
+    1127: ifeq          1171
+    1130: aload_3
+    1131: aload_1
+    1132: invokevirtual #276                // Method yesman/epicfight/client/gui/BattleModeGui.getFont:()Lnet/minecraft/client/gui/Font;
+    1135: ldc_w         #278                // String x2
+    1138: iload         9
+    1140: bipush        122
+    1142: isub
+    1143: aload_1
+    1144: invokevirtual #276                // Method yesman/epicfight/client/gui/BattleModeGui.getFont:()Lnet/minecraft/client/gui/Font;
+    1147: ldc_w         #278                // String x2
+    1150: invokevirtual #284                // Method net/minecraft/client/gui/Font.m_92895_:(Ljava/lang/String;)I
+    1153: iconst_2
+    1154: idiv
+    1155: isub
+    1156: i2f
+    1157: fload         5
+    1159: ldc_w         #285                // float 56.0f
+    1162: fsub
+    1163: ldc_w         #286                // int 16777215
+    1166: iconst_1
+    1167: invokevirtual #290                // Method net/minecraft/client/gui/GuiGraphics.drawString:(Lnet/minecraft/client/gui/Font;Ljava/lang/String;FFIZ)I
+    1170: pop
+    1171: aload         7
+    1173: invokevirtual #293                // Method com/mojang/blaze3d/vertex/PoseStack.m_85849_:()V
+    1176: return
+
+  public void updateContainer(yesman.epicfight.skill.SkillContainer);
+    Code:
+       0: aload_1
+       1: invokevirtual #60                 // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+       4: invokevirtual #329                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.isLogicalClient:()Z
+       7: ifne          886
+      10: aload_1
+      11: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+      14: getstatic     #214                // Field reascer/wom/skill/WOMSkillDataKeys.SHELL_ANIM:Lnet/minecraftforge/registries/RegistryObject;
+      17: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      20: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+      23: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+      26: checkcast     #199                // class java/lang/Integer
+      29: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+      32: ifle          143
+      35: aload_1
+      36: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+      39: getstatic     #214                // Field reascer/wom/skill/WOMSkillDataKeys.SHELL_ANIM:Lnet/minecraftforge/registries/RegistryObject;
+      42: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      45: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+      48: aload_1
+      49: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+      52: getstatic     #214                // Field reascer/wom/skill/WOMSkillDataKeys.SHELL_ANIM:Lnet/minecraftforge/registries/RegistryObject;
+      55: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      58: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+      61: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+      64: checkcast     #199                // class java/lang/Integer
+      67: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+      70: iconst_1
+      71: isub
+      72: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      75: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+      78: aload_1
+      79: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+      82: getstatic     #214                // Field reascer/wom/skill/WOMSkillDataKeys.SHELL_ANIM:Lnet/minecraftforge/registries/RegistryObject;
+      85: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      88: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+      91: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+      94: checkcast     #199                // class java/lang/Integer
+      97: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     100: ifne          143
+     103: aload_1
+     104: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     107: getstatic     #211                // Field reascer/wom/skill/WOMSkillDataKeys.SHELL_NUMBER:Lnet/minecraftforge/registries/RegistryObject;
+     110: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     113: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     116: iconst_0
+     117: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     120: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     123: aload_1
+     124: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     127: getstatic     #217                // Field reascer/wom/skill/WOMSkillDataKeys.SHELL_DELAY:Lnet/minecraftforge/registries/RegistryObject;
+     130: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     133: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     136: iconst_0
+     137: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     140: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     143: aload_1
+     144: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     147: getstatic     #214                // Field reascer/wom/skill/WOMSkillDataKeys.SHELL_ANIM:Lnet/minecraftforge/registries/RegistryObject;
+     150: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     153: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     156: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     159: checkcast     #199                // class java/lang/Integer
+     162: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     165: ifge          276
+     168: aload_1
+     169: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     172: getstatic     #214                // Field reascer/wom/skill/WOMSkillDataKeys.SHELL_ANIM:Lnet/minecraftforge/registries/RegistryObject;
+     175: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     178: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     181: aload_1
+     182: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     185: getstatic     #214                // Field reascer/wom/skill/WOMSkillDataKeys.SHELL_ANIM:Lnet/minecraftforge/registries/RegistryObject;
+     188: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     191: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     194: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     197: checkcast     #199                // class java/lang/Integer
+     200: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     203: iconst_1
+     204: iadd
+     205: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     208: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     211: aload_1
+     212: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     215: getstatic     #214                // Field reascer/wom/skill/WOMSkillDataKeys.SHELL_ANIM:Lnet/minecraftforge/registries/RegistryObject;
+     218: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     221: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     224: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     227: checkcast     #199                // class java/lang/Integer
+     230: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     233: ifne          276
+     236: aload_1
+     237: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     240: getstatic     #211                // Field reascer/wom/skill/WOMSkillDataKeys.SHELL_NUMBER:Lnet/minecraftforge/registries/RegistryObject;
+     243: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     246: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     249: iconst_0
+     250: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     253: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     256: aload_1
+     257: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     260: getstatic     #217                // Field reascer/wom/skill/WOMSkillDataKeys.SHELL_DELAY:Lnet/minecraftforge/registries/RegistryObject;
+     263: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     266: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     269: iconst_0
+     270: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     273: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     276: aload_1
+     277: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     280: getstatic     #340                // Field reascer/wom/skill/WOMSkillDataKeys.CYCLE:Lnet/minecraftforge/registries/RegistryObject;
+     283: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     286: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     289: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     292: checkcast     #199                // class java/lang/Integer
+     295: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     298: ifle          886
+     301: aload_1
+     302: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     305: getstatic     #340                // Field reascer/wom/skill/WOMSkillDataKeys.CYCLE:Lnet/minecraftforge/registries/RegistryObject;
+     308: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     311: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     314: aload_1
+     315: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     318: getstatic     #340                // Field reascer/wom/skill/WOMSkillDataKeys.CYCLE:Lnet/minecraftforge/registries/RegistryObject;
+     321: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     324: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     327: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     330: checkcast     #199                // class java/lang/Integer
+     333: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     336: iconst_1
+     337: isub
+     338: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     341: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     344: aload_1
+     345: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     348: getstatic     #243                // Field reascer/wom/skill/WOMSkillDataKeys.CHARGED:Lnet/minecraftforge/registries/RegistryObject;
+     351: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     354: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     357: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     360: checkcast     #190                // class java/lang/Boolean
+     363: invokevirtual #194                // Method java/lang/Boolean.booleanValue:()Z
+     366: ifeq          416
+     369: aload_1
+     370: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     373: getstatic     #222                // Field reascer/wom/skill/WOMSkillDataKeys.CHARGE:Lnet/minecraftforge/registries/RegistryObject;
+     376: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     379: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     382: aload_1
+     383: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     386: getstatic     #222                // Field reascer/wom/skill/WOMSkillDataKeys.CHARGE:Lnet/minecraftforge/registries/RegistryObject;
+     389: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     392: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     395: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     398: checkcast     #199                // class java/lang/Integer
+     401: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     404: iconst_2
+     405: isub
+     406: iconst_0
+     407: invokestatic  #343                // Method java/lang/Math.max:(II)I
+     410: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     413: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     416: aload_1
+     417: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     420: getstatic     #340                // Field reascer/wom/skill/WOMSkillDataKeys.CYCLE:Lnet/minecraftforge/registries/RegistryObject;
+     423: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     426: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     429: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     432: checkcast     #199                // class java/lang/Integer
+     435: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     438: ifne          886
+     441: aload_1
+     442: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     445: getstatic     #243                // Field reascer/wom/skill/WOMSkillDataKeys.CHARGED:Lnet/minecraftforge/registries/RegistryObject;
+     448: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     451: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     454: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     457: checkcast     #190                // class java/lang/Boolean
+     460: invokevirtual #194                // Method java/lang/Boolean.booleanValue:()Z
+     463: ifne          516
+     466: aload_1
+     467: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     470: getstatic     #222                // Field reascer/wom/skill/WOMSkillDataKeys.CHARGE:Lnet/minecraftforge/registries/RegistryObject;
+     473: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     476: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     479: aload_1
+     480: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     483: getstatic     #222                // Field reascer/wom/skill/WOMSkillDataKeys.CHARGE:Lnet/minecraftforge/registries/RegistryObject;
+     486: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     489: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     492: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     495: checkcast     #199                // class java/lang/Integer
+     498: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     501: iconst_5
+     502: isub
+     503: iconst_0
+     504: invokestatic  #343                // Method java/lang/Math.max:(II)I
+     507: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     510: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     513: goto          865
+     516: aload_1
+     517: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     520: astore_2
+     521: aload_2
+     522: getstatic     #197                // Field reascer/wom/skill/WOMSkillDataKeys.BULLET_LOADED:Lnet/minecraftforge/registries/RegistryObject;
+     525: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     528: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     531: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     534: checkcast     #199                // class java/lang/Integer
+     537: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     540: istore_3
+     541: aload_2
+     542: getstatic     #208                // Field reascer/wom/skill/WOMSkillDataKeys.BULLET_OVERLOADED:Lnet/minecraftforge/registries/RegistryObject;
+     545: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     548: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     551: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     554: checkcast     #199                // class java/lang/Integer
+     557: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     560: istore        4
+     562: aload_2
+     563: getstatic     #174                // Field reascer/wom/skill/WOMSkillDataKeys.PERFECT_RELOAD:Lnet/minecraftforge/registries/RegistryObject;
+     566: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     569: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     572: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     575: checkcast     #190                // class java/lang/Boolean
+     578: invokevirtual #194                // Method java/lang/Boolean.booleanValue:()Z
+     581: istore        5
+     583: iconst_1
+     584: istore        6
+     586: iconst_0
+     587: istore        7
+     589: iload         5
+     591: ifeq          600
+     594: iload         6
+     596: iconst_2
+     597: imul
+     598: istore        6
+     600: iload_3
+     601: iload         6
+     603: iadd
+     604: bipush        6
+     606: if_icmple     657
+     609: iload         6
+     611: bipush        6
+     613: iload_3
+     614: isub
+     615: isub
+     616: istore        7
+     618: bipush        6
+     620: iload_3
+     621: isub
+     622: istore        6
+     624: iload_3
+     625: bipush        6
+     627: if_icmpge     630
+     630: iload         4
+     632: iload         7
+     634: iadd
+     635: bipush        6
+     637: if_icmpne     640
+     640: iload         7
+     642: iload         4
+     644: iadd
+     645: bipush        6
+     647: if_icmple     657
+     650: bipush        6
+     652: iload         4
+     654: isub
+     655: istore        7
+     657: iload         6
+     659: istore        8
+     661: iload         7
+     663: ifle          670
+     666: iload         7
+     668: istore        8
+     670: aload_1
+     671: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     674: getstatic     #174                // Field reascer/wom/skill/WOMSkillDataKeys.PERFECT_RELOAD:Lnet/minecraftforge/registries/RegistryObject;
+     677: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     680: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     683: iload         5
+     685: invokestatic  #346                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     688: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     691: aload_1
+     692: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     695: getstatic     #211                // Field reascer/wom/skill/WOMSkillDataKeys.SHELL_NUMBER:Lnet/minecraftforge/registries/RegistryObject;
+     698: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     701: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     704: iload         8
+     706: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     709: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     712: aload_1
+     713: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     716: getstatic     #214                // Field reascer/wom/skill/WOMSkillDataKeys.SHELL_ANIM:Lnet/minecraftforge/registries/RegistryObject;
+     719: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     722: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     725: bipush        10
+     727: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     730: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     733: aload_1
+     734: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     737: getstatic     #217                // Field reascer/wom/skill/WOMSkillDataKeys.SHELL_DELAY:Lnet/minecraftforge/registries/RegistryObject;
+     740: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     743: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     746: iconst_0
+     747: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     750: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     753: aload_1
+     754: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     757: getstatic     #205                // Field reascer/wom/skill/WOMSkillDataKeys.BULLET_LOADED_OLD:Lnet/minecraftforge/registries/RegistryObject;
+     760: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     763: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     766: iload_3
+     767: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     770: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     773: aload_1
+     774: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     777: getstatic     #197                // Field reascer/wom/skill/WOMSkillDataKeys.BULLET_LOADED:Lnet/minecraftforge/registries/RegistryObject;
+     780: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     783: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     786: iload_3
+     787: iload         6
+     789: iadd
+     790: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     793: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     796: aload_1
+     797: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     800: getstatic     #208                // Field reascer/wom/skill/WOMSkillDataKeys.BULLET_OVERLOADED:Lnet/minecraftforge/registries/RegistryObject;
+     803: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     806: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     809: iload         4
+     811: iload         7
+     813: iadd
+     814: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     817: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     820: aload_1
+     821: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     824: getstatic     #222                // Field reascer/wom/skill/WOMSkillDataKeys.CHARGE:Lnet/minecraftforge/registries/RegistryObject;
+     827: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     830: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     833: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     836: checkcast     #199                // class java/lang/Integer
+     839: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     842: ifne          865
+     845: aload_1
+     846: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     849: getstatic     #243                // Field reascer/wom/skill/WOMSkillDataKeys.CHARGED:Lnet/minecraftforge/registries/RegistryObject;
+     852: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     855: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     858: iconst_0
+     859: invokestatic  #346                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     862: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     865: aload_1
+     866: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     869: getstatic     #340                // Field reascer/wom/skill/WOMSkillDataKeys.CYCLE:Lnet/minecraftforge/registries/RegistryObject;
+     872: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     875: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     878: bipush        20
+     880: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     883: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     886: return
+
+  private static void lambda$onInitiate$1(yesman.epicfight.skill.SkillContainer, yesman.epicfight.world.entity.eventlistener.DealDamageEvent$Hurt);
+    Code:
+       0: aload_1
+       1: invokevirtual #357                // Method yesman/epicfight/world/entity/eventlistener/DealDamageEvent$Hurt.getDamageSource:()Lyesman/epicfight/world/damagesource/EpicFightDamageSource;
+       4: invokevirtual #363                // Method yesman/epicfight/world/damagesource/EpicFightDamageSource.getAnimation:()Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+       7: getstatic     #369                // Field reascer/wom/gameasset/animations/weapons/AnimsNapoleon.NAPOLEON_SHOT:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      10: invokevirtual #375                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+      13: ifeq          181
+      16: aload_0
+      17: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+      20: getstatic     #243                // Field reascer/wom/skill/WOMSkillDataKeys.CHARGED:Lnet/minecraftforge/registries/RegistryObject;
+      23: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      26: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+      29: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+      32: checkcast     #190                // class java/lang/Boolean
+      35: invokevirtual #194                // Method java/lang/Boolean.booleanValue:()Z
+      38: ifne          181
+      41: aload_0
+      42: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+      45: getstatic     #222                // Field reascer/wom/skill/WOMSkillDataKeys.CHARGE:Lnet/minecraftforge/registries/RegistryObject;
+      48: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      51: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+      54: aload_0
+      55: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+      58: getstatic     #222                // Field reascer/wom/skill/WOMSkillDataKeys.CHARGE:Lnet/minecraftforge/registries/RegistryObject;
+      61: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      64: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+      67: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+      70: checkcast     #199                // class java/lang/Integer
+      73: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+      76: bipush        80
+      78: iadd
+      79: sipush        1000
+      82: invokestatic  #228                // Method java/lang/Math.min:(II)I
+      85: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      88: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+      91: aload_0
+      92: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+      95: getstatic     #340                // Field reascer/wom/skill/WOMSkillDataKeys.CYCLE:Lnet/minecraftforge/registries/RegistryObject;
+      98: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     101: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     104: bipush        80
+     106: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     109: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     112: aload_0
+     113: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     116: getstatic     #222                // Field reascer/wom/skill/WOMSkillDataKeys.CHARGE:Lnet/minecraftforge/registries/RegistryObject;
+     119: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     122: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     125: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     128: checkcast     #199                // class java/lang/Integer
+     131: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     134: sipush        1000
+     137: if_icmpne     181
+     140: aload_0
+     141: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     144: getstatic     #243                // Field reascer/wom/skill/WOMSkillDataKeys.CHARGED:Lnet/minecraftforge/registries/RegistryObject;
+     147: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     150: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     153: iconst_1
+     154: invokestatic  #346                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     157: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     160: aload_0
+     161: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     164: getstatic     #340                // Field reascer/wom/skill/WOMSkillDataKeys.CYCLE:Lnet/minecraftforge/registries/RegistryObject;
+     167: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     170: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     173: bipush        20
+     175: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     178: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     181: aload_1
+     182: invokevirtual #357                // Method yesman/epicfight/world/entity/eventlistener/DealDamageEvent$Hurt.getDamageSource:()Lyesman/epicfight/world/damagesource/EpicFightDamageSource;
+     185: invokevirtual #363                // Method yesman/epicfight/world/damagesource/EpicFightDamageSource.getAnimation:()Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     188: getstatic     #378                // Field reascer/wom/gameasset/animations/weapons/AnimsNapoleon.NAPOLEON_OVERLOADED_SHOT:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     191: invokevirtual #375                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     194: ifeq          363
+     197: aload_0
+     198: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     201: getstatic     #243                // Field reascer/wom/skill/WOMSkillDataKeys.CHARGED:Lnet/minecraftforge/registries/RegistryObject;
+     204: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     207: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     210: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     213: checkcast     #190                // class java/lang/Boolean
+     216: invokevirtual #194                // Method java/lang/Boolean.booleanValue:()Z
+     219: ifne          363
+     222: aload_0
+     223: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     226: getstatic     #222                // Field reascer/wom/skill/WOMSkillDataKeys.CHARGE:Lnet/minecraftforge/registries/RegistryObject;
+     229: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     232: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     235: aload_0
+     236: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     239: getstatic     #222                // Field reascer/wom/skill/WOMSkillDataKeys.CHARGE:Lnet/minecraftforge/registries/RegistryObject;
+     242: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     245: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     248: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     251: checkcast     #199                // class java/lang/Integer
+     254: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     257: sipush        160
+     260: iadd
+     261: sipush        1000
+     264: invokestatic  #228                // Method java/lang/Math.min:(II)I
+     267: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     270: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     273: aload_0
+     274: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     277: getstatic     #340                // Field reascer/wom/skill/WOMSkillDataKeys.CYCLE:Lnet/minecraftforge/registries/RegistryObject;
+     280: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     283: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     286: bipush        80
+     288: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     291: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     294: aload_0
+     295: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     298: getstatic     #222                // Field reascer/wom/skill/WOMSkillDataKeys.CHARGE:Lnet/minecraftforge/registries/RegistryObject;
+     301: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     304: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     307: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     310: checkcast     #199                // class java/lang/Integer
+     313: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     316: sipush        1000
+     319: if_icmpne     363
+     322: aload_0
+     323: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     326: getstatic     #243                // Field reascer/wom/skill/WOMSkillDataKeys.CHARGED:Lnet/minecraftforge/registries/RegistryObject;
+     329: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     332: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     335: iconst_1
+     336: invokestatic  #346                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     339: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     342: aload_0
+     343: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     346: getstatic     #340                // Field reascer/wom/skill/WOMSkillDataKeys.CYCLE:Lnet/minecraftforge/registries/RegistryObject;
+     349: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     352: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     355: bipush        20
+     357: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     360: invokevirtual #337                // Method yesman/epicfight/skill/SkillDataManager.setDataSync:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     363: return
+
+  private static void lambda$onInitiate$0(yesman.epicfight.skill.SkillContainer, yesman.epicfight.world.entity.eventlistener.RightClickItemEvent);
+    Code:
+       0: aload_0
+       1: invokevirtual #60                 // Method yesman/epicfight/skill/SkillContainer.getExecutor:()Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;
+       4: checkcast     #382                // class yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch
+       7: astore_2
+       8: aload_2
+       9: invokevirtual #386                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      12: checkcast     #388                // class net/minecraft/server/level/ServerPlayer
+      15: astore_3
+      16: aload_2
+      17: invokevirtual #392                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getServerAnimator:()Lyesman/epicfight/api/animation/ServerAnimator;
+      20: getfield      #398                // Field yesman/epicfight/api/animation/ServerAnimator.animationPlayer:Lyesman/epicfight/api/animation/AnimationPlayer;
+      23: invokevirtual #403                // Method yesman/epicfight/api/animation/AnimationPlayer.getAnimation:()Lyesman/epicfight/api/asset/AssetAccessor;
+      26: invokeinterface #406,  1          // InterfaceMethod yesman/epicfight/api/asset/AssetAccessor.get:()Ljava/lang/Object;
+      31: instanceof    #408                // class reascer/wom/animation/dodges/CancelableDodgeAnimation
+      34: istore        4
+      36: aload_2
+      37: getstatic     #414                // Field yesman/epicfight/skill/SkillSlots.BASIC_ATTACK:Lyesman/epicfight/skill/SkillSlots;
+      40: invokevirtual #418                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getSkill:(Lyesman/epicfight/skill/SkillSlot;)Lyesman/epicfight/skill/SkillContainer;
+      43: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+      46: getstatic     #423                // Field yesman/epicfight/skill/SkillDataKeys.COMBO_COUNTER:Lnet/minecraftforge/registries/RegistryObject;
+      49: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      52: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+      55: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+      58: checkcast     #199                // class java/lang/Integer
+      61: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+      64: istore        5
+      66: aload_2
+      67: getstatic     #429                // Field reascer/wom/gameasset/WOMSkills.NAPOLEON_PASSIVE:Lyesman/epicfight/skill/Skill;
+      70: invokevirtual #432                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getSkill:(Lyesman/epicfight/skill/Skill;)Lyesman/epicfight/skill/SkillContainer;
+      73: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+      76: getstatic     #197                // Field reascer/wom/skill/WOMSkillDataKeys.BULLET_LOADED:Lnet/minecraftforge/registries/RegistryObject;
+      79: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      82: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+      85: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+      88: checkcast     #199                // class java/lang/Integer
+      91: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+      94: istore        6
+      96: iload         6
+      98: ifgt          157
+     101: aload_2
+     102: getstatic     #429                // Field reascer/wom/gameasset/WOMSkills.NAPOLEON_PASSIVE:Lyesman/epicfight/skill/Skill;
+     105: invokevirtual #432                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getSkill:(Lyesman/epicfight/skill/Skill;)Lyesman/epicfight/skill/SkillContainer;
+     108: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     111: getstatic     #254                // Field reascer/wom/skill/WOMSkillDataKeys.ACTIVE:Lnet/minecraftforge/registries/RegistryObject;
+     114: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     117: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     120: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     123: checkcast     #190                // class java/lang/Boolean
+     126: invokevirtual #194                // Method java/lang/Boolean.booleanValue:()Z
+     129: ifeq          816
+     132: iload         5
+     134: iconst_4
+     135: if_icmpne     816
+     138: aload_2
+     139: invokevirtual #392                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getServerAnimator:()Lyesman/epicfight/api/animation/ServerAnimator;
+     142: getfield      #398                // Field yesman/epicfight/api/animation/ServerAnimator.animationPlayer:Lyesman/epicfight/api/animation/AnimationPlayer;
+     145: invokevirtual #403                // Method yesman/epicfight/api/animation/AnimationPlayer.getAnimation:()Lyesman/epicfight/api/asset/AssetAccessor;
+     148: getstatic     #435                // Field reascer/wom/gameasset/animations/weapons/AnimsNapoleon.NAPOLEON_VERDUN:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     151: invokevirtual #375                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     154: ifne          816
+     157: aload_2
+     158: invokevirtual #441                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getEntityState:()Lyesman/epicfight/api/animation/types/EntityState;
+     161: invokevirtual #446                // Method yesman/epicfight/api/animation/types/EntityState.canUseSkill:()Z
+     164: ifeq          708
+     167: aload_3
+     168: invokevirtual #449                // Method net/minecraft/server/level/ServerPlayer.m_20096_:()Z
+     171: ifne          240
+     174: aload_3
+     175: invokevirtual #452                // Method net/minecraft/server/level/ServerPlayer.m_20069_:()Z
+     178: ifne          240
+     181: aload_3
+     182: getfield      #455                // Field net/minecraft/server/level/ServerPlayer.f_19789_:F
+     185: ldc_w         #456                // float 0.1f
+     188: fcmpg
+     189: ifge          240
+     192: aload_3
+     193: invokevirtual #460                // Method net/minecraft/server/level/ServerPlayer.m_9236_:()Lnet/minecraft/world/level/Level;
+     196: aload_3
+     197: invokevirtual #464                // Method net/minecraft/server/level/ServerPlayer.m_20183_:()Lnet/minecraft/core/BlockPos;
+     200: invokevirtual #469                // Method net/minecraft/core/BlockPos.m_7495_:()Lnet/minecraft/core/BlockPos;
+     203: invokevirtual #475                // Method net/minecraft/world/level/Level.m_46859_:(Lnet/minecraft/core/BlockPos;)Z
+     206: ifne          229
+     209: aload_3
+     210: getfield      #479                // Field net/minecraft/server/level/ServerPlayer.f_19855_:D
+     213: aload_3
+     214: invokevirtual #464                // Method net/minecraft/server/level/ServerPlayer.m_20183_:()Lnet/minecraft/core/BlockPos;
+     217: invokevirtual #482                // Method net/minecraft/core/BlockPos.m_123342_:()I
+     220: i2d
+     221: dsub
+     222: ldc2_w        #483                // double 0.2d
+     225: dcmpl
+     226: ifle          240
+     229: aload_2
+     230: getstatic     #487                // Field reascer/wom/gameasset/animations/weapons/AnimsNapoleon.NAPOLEON_WATERLOW_SHOOT:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     233: fconst_0
+     234: invokevirtual #491                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.playAnimationSynchronized:(Lyesman/epicfight/api/asset/AssetAccessor;F)V
+     237: goto          708
+     240: aload_2
+     241: invokevirtual #386                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     244: checkcast     #388                // class net/minecraft/server/level/ServerPlayer
+     247: invokevirtual #494                // Method net/minecraft/server/level/ServerPlayer.m_20142_:()Z
+     250: ifne          258
+     253: iload         4
+     255: ifeq          428
+     258: aload_2
+     259: invokevirtual #392                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getServerAnimator:()Lyesman/epicfight/api/animation/ServerAnimator;
+     262: getfield      #398                // Field yesman/epicfight/api/animation/ServerAnimator.animationPlayer:Lyesman/epicfight/api/animation/AnimationPlayer;
+     265: invokevirtual #403                // Method yesman/epicfight/api/animation/AnimationPlayer.getAnimation:()Lyesman/epicfight/api/asset/AssetAccessor;
+     268: getstatic     #497                // Field reascer/wom/gameasset/animations/weapons/AnimsNapoleon.NAPOLEON_AUSTERLITZ_SHOOT:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     271: invokevirtual #375                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     274: ifne          428
+     277: aload_2
+     278: getstatic     #429                // Field reascer/wom/gameasset/WOMSkills.NAPOLEON_PASSIVE:Lyesman/epicfight/skill/Skill;
+     281: invokevirtual #432                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getSkill:(Lyesman/epicfight/skill/Skill;)Lyesman/epicfight/skill/SkillContainer;
+     284: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     287: astore        7
+     289: aload         7
+     291: getstatic     #197                // Field reascer/wom/skill/WOMSkillDataKeys.BULLET_LOADED:Lnet/minecraftforge/registries/RegistryObject;
+     294: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     297: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     300: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     303: checkcast     #199                // class java/lang/Integer
+     306: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     309: istore        8
+     311: aload         7
+     313: getstatic     #208                // Field reascer/wom/skill/WOMSkillDataKeys.BULLET_OVERLOADED:Lnet/minecraftforge/registries/RegistryObject;
+     316: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     319: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     322: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     325: checkcast     #199                // class java/lang/Integer
+     328: invokevirtual #202                // Method java/lang/Integer.intValue:()I
+     331: istore        9
+     333: iload         8
+     335: ifle          392
+     338: aload_2
+     339: invokevirtual #386                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     342: checkcast     #388                // class net/minecraft/server/level/ServerPlayer
+     345: invokevirtual #460                // Method net/minecraft/server/level/ServerPlayer.m_9236_:()Lnet/minecraft/world/level/Level;
+     348: aconst_null
+     349: aload_3
+     350: getstatic     #502                // Field reascer/wom/gameasset/WOMSounds.NAPOLEON_SHOOT:Lnet/minecraftforge/registries/RegistryObject;
+     353: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     356: checkcast     #504                // class net/minecraft/sounds/SoundEvent
+     359: getstatic     #510                // Field net/minecraft/sounds/SoundSource.PLAYERS:Lnet/minecraft/sounds/SoundSource;
+     362: iload         9
+     364: ifle          371
+     367: fconst_1
+     368: goto          374
+     371: ldc_w         #511                // float 0.7f
+     374: iload         9
+     376: ifle          383
+     379: fconst_1
+     380: goto          386
+     383: ldc_w         #512                // float 1.2f
+     386: invokevirtual #516                // Method net/minecraft/world/level/Level.m_6269_:(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V
+     389: goto          417
+     392: aload_2
+     393: invokevirtual #386                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+     396: checkcast     #388                // class net/minecraft/server/level/ServerPlayer
+     399: invokevirtual #460                // Method net/minecraft/server/level/ServerPlayer.m_9236_:()Lnet/minecraft/world/level/Level;
+     402: aconst_null
+     403: aload_3
+     404: getstatic     #522                // Field net/minecraft/sounds/SoundEvents.f_11797_:Lnet/minecraft/sounds/SoundEvent;
+     407: getstatic     #510                // Field net/minecraft/sounds/SoundSource.PLAYERS:Lnet/minecraft/sounds/SoundSource;
+     410: ldc_w         #523                // float 1.5f
+     413: fconst_1
+     414: invokevirtual #516                // Method net/minecraft/world/level/Level.m_6269_:(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V
+     417: aload_2
+     418: getstatic     #497                // Field reascer/wom/gameasset/animations/weapons/AnimsNapoleon.NAPOLEON_AUSTERLITZ_SHOOT:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     421: fconst_0
+     422: invokevirtual #491                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.playAnimationSynchronized:(Lyesman/epicfight/api/asset/AssetAccessor;F)V
+     425: goto          708
+     428: aload_3
+     429: invokevirtual #449                // Method net/minecraft/server/level/ServerPlayer.m_20096_:()Z
+     432: ifeq          708
+     435: iload         5
+     437: iconst_1
+     438: if_icmpeq     479
+     441: aload_2
+     442: invokevirtual #392                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getServerAnimator:()Lyesman/epicfight/api/animation/ServerAnimator;
+     445: getfield      #398                // Field yesman/epicfight/api/animation/ServerAnimator.animationPlayer:Lyesman/epicfight/api/animation/AnimationPlayer;
+     448: invokevirtual #403                // Method yesman/epicfight/api/animation/AnimationPlayer.getAnimation:()Lyesman/epicfight/api/asset/AssetAccessor;
+     451: getstatic     #526                // Field reascer/wom/gameasset/animations/weapons/AnimsNapoleon.NAPOLEON_AUSTERLITZ:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     454: invokevirtual #375                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     457: ifne          479
+     460: aload_2
+     461: invokevirtual #392                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getServerAnimator:()Lyesman/epicfight/api/animation/ServerAnimator;
+     464: getfield      #398                // Field yesman/epicfight/api/animation/ServerAnimator.animationPlayer:Lyesman/epicfight/api/animation/AnimationPlayer;
+     467: invokevirtual #403                // Method yesman/epicfight/api/animation/AnimationPlayer.getAnimation:()Lyesman/epicfight/api/asset/AssetAccessor;
+     470: getstatic     #529                // Field reascer/wom/gameasset/animations/weapons/AnimsNapoleon.NAPOLEON_RELOAD_1:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     473: invokevirtual #375                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     476: ifeq          532
+     479: aload_2
+     480: invokevirtual #392                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getServerAnimator:()Lyesman/epicfight/api/animation/ServerAnimator;
+     483: getfield      #398                // Field yesman/epicfight/api/animation/ServerAnimator.animationPlayer:Lyesman/epicfight/api/animation/AnimationPlayer;
+     486: invokevirtual #403                // Method yesman/epicfight/api/animation/AnimationPlayer.getAnimation:()Lyesman/epicfight/api/asset/AssetAccessor;
+     489: getstatic     #532                // Field reascer/wom/gameasset/animations/weapons/AnimsNapoleon.NAPOLEON_SHOOT_1:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     492: invokevirtual #375                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     495: ifne          532
+     498: aload_2
+     499: getstatic     #532                // Field reascer/wom/gameasset/animations/weapons/AnimsNapoleon.NAPOLEON_SHOOT_1:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     502: fconst_0
+     503: invokevirtual #491                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.playAnimationSynchronized:(Lyesman/epicfight/api/asset/AssetAccessor;F)V
+     506: aload_2
+     507: getstatic     #414                // Field yesman/epicfight/skill/SkillSlots.BASIC_ATTACK:Lyesman/epicfight/skill/SkillSlots;
+     510: invokevirtual #418                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getSkill:(Lyesman/epicfight/skill/SkillSlot;)Lyesman/epicfight/skill/SkillContainer;
+     513: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     516: getstatic     #423                // Field yesman/epicfight/skill/SkillDataKeys.COMBO_COUNTER:Lnet/minecraftforge/registries/RegistryObject;
+     519: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     522: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     525: iconst_2
+     526: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     529: invokevirtual #535                // Method yesman/epicfight/skill/SkillDataManager.setData:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     532: iload         5
+     534: iconst_2
+     535: if_icmpne     591
+     538: aload_2
+     539: invokevirtual #392                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getServerAnimator:()Lyesman/epicfight/api/animation/ServerAnimator;
+     542: getfield      #398                // Field yesman/epicfight/api/animation/ServerAnimator.animationPlayer:Lyesman/epicfight/api/animation/AnimationPlayer;
+     545: invokevirtual #403                // Method yesman/epicfight/api/animation/AnimationPlayer.getAnimation:()Lyesman/epicfight/api/asset/AssetAccessor;
+     548: getstatic     #538                // Field reascer/wom/gameasset/animations/weapons/AnimsNapoleon.NAPOLEON_SHOOT_2:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     551: invokevirtual #375                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     554: ifne          591
+     557: aload_2
+     558: getstatic     #538                // Field reascer/wom/gameasset/animations/weapons/AnimsNapoleon.NAPOLEON_SHOOT_2:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     561: fconst_0
+     562: invokevirtual #491                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.playAnimationSynchronized:(Lyesman/epicfight/api/asset/AssetAccessor;F)V
+     565: aload_2
+     566: getstatic     #414                // Field yesman/epicfight/skill/SkillSlots.BASIC_ATTACK:Lyesman/epicfight/skill/SkillSlots;
+     569: invokevirtual #418                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getSkill:(Lyesman/epicfight/skill/SkillSlot;)Lyesman/epicfight/skill/SkillContainer;
+     572: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     575: getstatic     #423                // Field yesman/epicfight/skill/SkillDataKeys.COMBO_COUNTER:Lnet/minecraftforge/registries/RegistryObject;
+     578: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     581: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     584: iconst_3
+     585: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     588: invokevirtual #535                // Method yesman/epicfight/skill/SkillDataManager.setData:(Lyesman/epicfight/skill/SkillDataKey;Ljava/lang/Object;)V
+     591: iload         5
+     593: iconst_3
+     594: if_icmpne     624
+     597: aload_2
+     598: invokevirtual #392                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getServerAnimator:()Lyesman/epicfight/api/animation/ServerAnimator;
+     601: getfield      #398                // Field yesman/epicfight/api/animation/ServerAnimator.animationPlayer:Lyesman/epicfight/api/animation/AnimationPlayer;
+     604: invokevirtual #403                // Method yesman/epicfight/api/animation/AnimationPlayer.getAnimation:()Lyesman/epicfight/api/asset/AssetAccessor;
+     607: getstatic     #541                // Field reascer/wom/gameasset/animations/weapons/AnimsNapoleon.NAPOLEON_SHOOT_3:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     610: invokevirtual #375                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     613: ifne          624
+     616: aload_2
+     617: getstatic     #541                // Field reascer/wom/gameasset/animations/weapons/AnimsNapoleon.NAPOLEON_SHOOT_3:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     620: fconst_0
+     621: invokevirtual #491                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.playAnimationSynchronized:(Lyesman/epicfight/api/asset/AssetAccessor;F)V
+     624: iload         5
+     626: ifne          708
+     629: aload_2
+     630: invokevirtual #392                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getServerAnimator:()Lyesman/epicfight/api/animation/ServerAnimator;
+     633: getfield      #398                // Field yesman/epicfight/api/animation/ServerAnimator.animationPlayer:Lyesman/epicfight/api/animation/AnimationPlayer;
+     636: invokevirtual #403                // Method yesman/epicfight/api/animation/AnimationPlayer.getAnimation:()Lyesman/epicfight/api/asset/AssetAccessor;
+     639: getstatic     #435                // Field reascer/wom/gameasset/animations/weapons/AnimsNapoleon.NAPOLEON_VERDUN:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     642: invokevirtual #375                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     645: ifne          708
+     648: aload_2
+     649: invokevirtual #392                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getServerAnimator:()Lyesman/epicfight/api/animation/ServerAnimator;
+     652: getfield      #398                // Field yesman/epicfight/api/animation/ServerAnimator.animationPlayer:Lyesman/epicfight/api/animation/AnimationPlayer;
+     655: invokevirtual #403                // Method yesman/epicfight/api/animation/AnimationPlayer.getAnimation:()Lyesman/epicfight/api/asset/AssetAccessor;
+     658: getstatic     #544                // Field reascer/wom/gameasset/animations/weapons/AnimsNapoleon.NAPOLEON_AUTO_4:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     661: invokevirtual #375                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     664: ifeq          708
+     667: aload_2
+     668: getstatic     #429                // Field reascer/wom/gameasset/WOMSkills.NAPOLEON_PASSIVE:Lyesman/epicfight/skill/Skill;
+     671: invokevirtual #432                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getSkill:(Lyesman/epicfight/skill/Skill;)Lyesman/epicfight/skill/SkillContainer;
+     674: invokevirtual #168                // Method yesman/epicfight/skill/SkillContainer.getDataManager:()Lyesman/epicfight/skill/SkillDataManager;
+     677: getstatic     #254                // Field reascer/wom/skill/WOMSkillDataKeys.ACTIVE:Lnet/minecraftforge/registries/RegistryObject;
+     680: invokevirtual #180                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     683: checkcast     #182                // class yesman/epicfight/skill/SkillDataKey
+     686: invokevirtual #188                // Method yesman/epicfight/skill/SkillDataManager.getDataValue:(Lyesman/epicfight/skill/SkillDataKey;)Ljava/lang/Object;
+     689: checkcast     #190                // class java/lang/Boolean
+     692: invokevirtual #194                // Method java/lang/Boolean.booleanValue:()Z
+     695: ifeq          708
+     698: aload_2
+     699: getstatic     #435                // Field reascer/wom/gameasset/animations/weapons/AnimsNapoleon.NAPOLEON_VERDUN:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     702: ldc_w         #456                // float 0.1f
+     705: invokevirtual #491                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.playAnimationSynchronized:(Lyesman/epicfight/api/asset/AssetAccessor;F)V
+     708: aload_2
+     709: invokevirtual #392                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getServerAnimator:()Lyesman/epicfight/api/animation/ServerAnimator;
+     712: getfield      #398                // Field yesman/epicfight/api/animation/ServerAnimator.animationPlayer:Lyesman/epicfight/api/animation/AnimationPlayer;
+     715: invokevirtual #403                // Method yesman/epicfight/api/animation/AnimationPlayer.getAnimation:()Lyesman/epicfight/api/asset/AssetAccessor;
+     718: getstatic     #547                // Field reascer/wom/gameasset/animations/weapons/AnimsNapoleon.NAPOLEON_AUTO_3:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     721: invokevirtual #375                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     724: ifne          746
+     727: aload_2
+     728: invokevirtual #392                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.getServerAnimator:()Lyesman/epicfight/api/animation/ServerAnimator;
+     731: getfield      #398                // Field yesman/epicfight/api/animation/ServerAnimator.animationPlayer:Lyesman/epicfight/api/animation/AnimationPlayer;
+     734: invokevirtual #403                // Method yesman/epicfight/api/animation/AnimationPlayer.getAnimation:()Lyesman/epicfight/api/asset/AssetAccessor;
+     737: getstatic     #538                // Field reascer/wom/gameasset/animations/weapons/AnimsNapoleon.NAPOLEON_SHOOT_2:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     740: invokevirtual #375                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     743: ifeq          816
+     746: aload_3
+     747: invokevirtual #449                // Method net/minecraft/server/level/ServerPlayer.m_20096_:()Z
+     750: ifne          816
+     753: aload_3
+     754: invokevirtual #452                // Method net/minecraft/server/level/ServerPlayer.m_20069_:()Z
+     757: ifne          816
+     760: aload_3
+     761: getfield      #455                // Field net/minecraft/server/level/ServerPlayer.f_19789_:F
+     764: ldc_w         #456                // float 0.1f
+     767: fcmpg
+     768: ifge          816
+     771: aload_3
+     772: invokevirtual #460                // Method net/minecraft/server/level/ServerPlayer.m_9236_:()Lnet/minecraft/world/level/Level;
+     775: aload_3
+     776: invokevirtual #464                // Method net/minecraft/server/level/ServerPlayer.m_20183_:()Lnet/minecraft/core/BlockPos;
+     779: invokevirtual #469                // Method net/minecraft/core/BlockPos.m_7495_:()Lnet/minecraft/core/BlockPos;
+     782: invokevirtual #475                // Method net/minecraft/world/level/Level.m_46859_:(Lnet/minecraft/core/BlockPos;)Z
+     785: ifne          808
+     788: aload_3
+     789: getfield      #479                // Field net/minecraft/server/level/ServerPlayer.f_19855_:D
+     792: aload_3
+     793: invokevirtual #464                // Method net/minecraft/server/level/ServerPlayer.m_20183_:()Lnet/minecraft/core/BlockPos;
+     796: invokevirtual #482                // Method net/minecraft/core/BlockPos.m_123342_:()I
+     799: i2d
+     800: dsub
+     801: ldc2_w        #483                // double 0.2d
+     804: dcmpl
+     805: ifle          816
+     808: aload_2
+     809: getstatic     #487                // Field reascer/wom/gameasset/animations/weapons/AnimsNapoleon.NAPOLEON_WATERLOW_SHOOT:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     812: fconst_0
+     813: invokevirtual #491                // Method yesman/epicfight/world/capabilities/entitypatch/player/ServerPlayerPatch.playAnimationSynchronized:(Lyesman/epicfight/api/asset/AssetAccessor;F)V
+     816: return
+
+  static {};
+    Code:
+       0: ldc_w         #557                // String 13118679-312b-4dfa-bdf8-cc58ea9c5b07
+       3: invokestatic  #563                // Method java/util/UUID.fromString:(Ljava/lang/String;)Ljava/util/UUID;
+       6: putstatic     #72                 // Field EVENT_UUID:Ljava/util/UUID;
+       9: return
+}

@@ -1,0 +1,17 @@
+{
+  "src/main/java/com/voidjam/wmc/port/epicfight/acg/LegacyACGAnimations.java": "legacy-reference/retired-acg/src/main/java/com/voidjam/wmc/port/epicfight/acg/LegacyACGAnimations.java",
+  "src/main/java/com/voidjam/wmc/port/epicfight/acg/LegacyACGBasicAttackAnimation.java": "legacy-reference/retired-acg/src/main/java/com/voidjam/wmc/port/epicfight/acg/LegacyACGBasicAttackAnimation.java",
+  "src/main/java/com/voidjam/wmc/port/epicfight/acg/LegacyACGMoveCoord.java": "legacy-reference/retired-acg/src/main/java/com/voidjam/wmc/port/epicfight/acg/LegacyACGMoveCoord.java",
+  "src/main/java/com/voidjam/wmc/port/epicfight/acg/LegacyACGSkill.java": "legacy-reference/retired-acg/src/main/java/com/voidjam/wmc/port/epicfight/acg/LegacyACGSkill.java",
+  "src/main/java/com/voidjam/wmc/port/epicfight/client/LegacyACGAfterImageParticle.java": "legacy-reference/retired-acg/src/main/java/com/voidjam/wmc/port/epicfight/client/LegacyACGAfterImageParticle.java",
+  "src/main/java/com/voidjam/wmc/port/epicfight/client/LegacyACGBlackKnightParticle.java": "legacy-reference/retired-acg/src/main/java/com/voidjam/wmc/port/epicfight/client/LegacyACGBlackKnightParticle.java",
+  "src/main/java/com/voidjam/wmc/port/epicfight/client/LegacyACGRenderTypes.java": "legacy-reference/retired-acg/src/main/java/com/voidjam/wmc/port/epicfight/client/LegacyACGRenderTypes.java",
+  "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/battle_scythe/battle_scythe_sa1.json": "legacy-reference/retired-acg/src/main/resources/assets/wmc/animmodels/animations/legacy/biped/battle_scythe/battle_scythe_sa1.json",
+  "src/main/resources/assets/wmc/animmodels/animations/legacy/biped/battle_scythe/data/battle_scythe_sa1.json": "legacy-reference/retired-acg/src/main/resources/assets/wmc/animmodels/animations/legacy/biped/battle_scythe/data/battle_scythe_sa1.json",
+  "src/main/resources/assets/wmc/particles/legacy_after_image_ex.json": "legacy-reference/retired-acg/src/main/resources/assets/wmc/particles/legacy_after_image_ex.json",
+  "src/main/resources/assets/wmc/particles/legacy_blackknight_hit.json": "legacy-reference/retired-acg/src/main/resources/assets/wmc/particles/legacy_blackknight_hit.json",
+  "src/main/resources/assets/wmc/textures/gui/skills/legacy_battle_scythe_sa.png": "legacy-reference/retired-acg/src/main/resources/assets/wmc/textures/gui/skills/legacy_battle_scythe_sa.png",
+  "src/main/resources/assets/wmc/textures/legacy/acg/none.png": "legacy-reference/retired-acg/src/main/resources/assets/wmc/textures/legacy/acg/none.png",
+  "src/main/resources/assets/wmc/textures/legacy/acg/particle/blackknight_hit.png": "legacy-reference/retired-acg/src/main/resources/assets/wmc/textures/legacy/acg/particle/blackknight_hit.png",
+  "src/main/resources/data/wmc/skill_parameters/legacy_battle_scythe_sa.json": "legacy-reference/retired-acg/src/main/resources/data/wmc/skill_parameters/legacy_battle_scythe_sa.json"
+}

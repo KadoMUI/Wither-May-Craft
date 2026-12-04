@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "com.voidjam.wmc.port.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": ["VergilSummonedSwordOwnerMixin", "DsdDemonDamageMixin", "TrishAntitheusSoundMixin", "ChaosFireballReflectionMixin"],
+  "client": ["RedQueenDodgeControlMixin", "RebellionAttackInputMixin"],
+  "injectors": {"defaultRequire": 1}
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/rebellion/RebellionSkills.java",
+    "sha256": "3c296a9825fcc5ca1e2d5d1acabd4847cc5211912866aac20c15ff9882122d3b"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/rebellion/RuinePassive.java",
+    "sha256": "2cc5fbd58543a2ca0d48cdcd3e133031afee667e8ecc835e75dea152db80f421"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/rebellion/SoulSnatchSkill.java",
+    "sha256": "b0b62e8ba31d26968def4d303bf33046729f49657fa2283576271e50d8d11688"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/RebellionAnimations.java",
+    "sha256": "06cb0c2bb5b55847106d87fc33a8cfcea9fed425754885c00879fc8eaec71d20"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/RebellionEvents.java",
+    "sha256": "24e3e99fb62575752268e81683feaa10b8544d6561e4c9efac837867207b26b0"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/LegacyWeaponPresets.java",
+    "sha256": "c0f6c6ca77d337bc2818ca68e4d4a5c0018476e556123dee9ba91c1dd86166c6"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/EbonyIvoryRenderer.java",
+    "sha256": "58485da17e1df65c9eb6fa283ae896b8f5fab367cfe404bb36c9ffd95036cdc6"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/RuinePlunderSwordParticle.java",
+    "sha256": "e3027aec77ef1cea4e47f8e2143bc685d7de7c31e8693efd940667ffb1b40ef1"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/LegacyWhiteAfterImageParticle.java",
+    "sha256": "00817126448a04f7f4fdd220356bde97e82e7e7ed0166bd33bcb663c38c78c84"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/LegacyWhiteAfterImageRenderType.java",
+    "sha256": "f75366042e135252c01f2a7721f0677b50b3c9eefa39028d5cc9748d745fcf23"
+  },
+  {
+    "source": "src/combatgametest/java/com/voidjam/wmc/port/epicfight/SelectedMovesetGameTests.java",
+    "sha256": "496d103ad8cc99ed9ffe30f74d552d11056eb8c0420c3c87ffb4d8c1e566837f"
+  },
+  {
+    "source": "src/clientaudit/java/com/voidjam/wmc/port/epicfight/TextureClientAudit.java",
+    "sha256": "8737b5df2ab27b696a84bf03054e03d5e9df5592f08f3e32899caad8beafde07"
+  },
+  {
+    "source": "src/main/resources/assets/minecraft/atlases/blocks.json",
+    "sha256": "3145b4080ff39ac36633087eae718e8cdd0a284e1cc5cbbe1dc9e4e384be3a6a"
+  }
+]

@@ -1,0 +1,326 @@
+Compiled from "EFNMouseInputHandle.java"
+public class com.hm.efn.client.input.control.EFNMouseInputHandle {
+  private static final net.minecraft.client.Minecraft MC;
+
+  private static final int MAX_COOLDOWN;
+
+  private static double lastMouseX;
+
+  private static double lastMouseY;
+
+  private static double deltaMouseX;
+
+  private static double movedDistance;
+
+  private static double lastMovedDistanceX;
+
+  private static double lastMovedDistanceY;
+
+  private static int startTick;
+
+  private static int cooldownRemaining;
+
+  private com.hm.efn.client.input.control.EFNMouseInputHandle();
+    Code:
+       0: aload_0
+       1: invokespecial #48                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void onClientTick(net.minecraftforge.event.TickEvent$ClientTickEvent);
+    Code:
+       0: aload_0
+       1: getfield      #57                 // Field net/minecraftforge/event/TickEvent$ClientTickEvent.phase:Lnet/minecraftforge/event/TickEvent$Phase;
+       4: getstatic     #60                 // Field net/minecraftforge/event/TickEvent$Phase.START:Lnet/minecraftforge/event/TickEvent$Phase;
+       7: if_acmpeq     11
+      10: return
+      11: getstatic     #62                 // Field MC:Lnet/minecraft/client/Minecraft;
+      14: getfield      #68                 // Field net/minecraft/client/Minecraft.f_91080_:Lnet/minecraft/client/gui/screens/Screen;
+      17: ifnonnull     38
+      20: getstatic     #62                 // Field MC:Lnet/minecraft/client/Minecraft;
+      23: getfield      #72                 // Field net/minecraft/client/Minecraft.f_91074_:Lnet/minecraft/client/player/LocalPlayer;
+      26: ifnull        38
+      29: getstatic     #62                 // Field MC:Lnet/minecraft/client/Minecraft;
+      32: getfield      #76                 // Field net/minecraft/client/Minecraft.f_91073_:Lnet/minecraft/client/multiplayer/ClientLevel;
+      35: ifnonnull     39
+      38: return
+      39: invokestatic  #79                 // Method handleMouseInput:()V
+      42: return
+
+  private static void handleMouseInput();
+    Code:
+       0: getstatic     #83                 // Field cooldownRemaining:I
+       3: ifle          27
+       6: getstatic     #83                 // Field cooldownRemaining:I
+       9: iconst_1
+      10: isub
+      11: putstatic     #83                 // Field cooldownRemaining:I
+      14: getstatic     #62                 // Field MC:Lnet/minecraft/client/Minecraft;
+      17: getfield      #87                 // Field net/minecraft/client/Minecraft.f_91067_:Lnet/minecraft/client/MouseHandler;
+      20: invokevirtual #93                 // Method net/minecraft/client/MouseHandler.m_91589_:()D
+      23: putstatic     #95                 // Field lastMouseX:D
+      26: return
+      27: getstatic     #62                 // Field MC:Lnet/minecraft/client/Minecraft;
+      30: getfield      #87                 // Field net/minecraft/client/Minecraft.f_91067_:Lnet/minecraft/client/MouseHandler;
+      33: invokevirtual #93                 // Method net/minecraft/client/MouseHandler.m_91589_:()D
+      36: dstore_0
+      37: getstatic     #62                 // Field MC:Lnet/minecraft/client/Minecraft;
+      40: getfield      #87                 // Field net/minecraft/client/Minecraft.f_91067_:Lnet/minecraft/client/MouseHandler;
+      43: invokevirtual #98                 // Method net/minecraft/client/MouseHandler.m_91594_:()D
+      46: dstore_2
+      47: dload_0
+      48: getstatic     #95                 // Field lastMouseX:D
+      51: dsub
+      52: dstore        4
+      54: dload_2
+      55: getstatic     #100                // Field lastMouseY:D
+      58: dsub
+      59: dstore        6
+      61: dload         4
+      63: dconst_0
+      64: dcmpl
+      65: ifne          72
+      68: dconst_0
+      69: goto          85
+      72: dload         4
+      74: dconst_0
+      75: dcmpl
+      76: ifle          83
+      79: iconst_1
+      80: goto          84
+      83: iconst_m1
+      84: i2d
+      85: dstore        8
+      87: getstatic     #102                // Field lastMovedDistanceX:D
+      90: dload         4
+      92: ldc2_w        #103                // double 5.0d
+      95: ddiv
+      96: invokestatic  #110                // Method net/minecraft/util/Mth.m_14175_:(D)D
+      99: dadd
+     100: putstatic     #102                // Field lastMovedDistanceX:D
+     103: getstatic     #112                // Field lastMovedDistanceY:D
+     106: dload         6
+     108: ldc2_w        #103                // double 5.0d
+     111: ddiv
+     112: invokestatic  #110                // Method net/minecraft/util/Mth.m_14175_:(D)D
+     115: dadd
+     116: putstatic     #112                // Field lastMovedDistanceY:D
+     119: getstatic     #114                // Field movedDistance:D
+     122: dload         4
+     124: invokestatic  #119                // Method java/lang/Math.abs:(D)D
+     127: dadd
+     128: putstatic     #114                // Field movedDistance:D
+     131: dconst_0
+     132: dstore        10
+     134: getstatic     #62                 // Field MC:Lnet/minecraft/client/Minecraft;
+     137: getfield      #72                 // Field net/minecraft/client/Minecraft.f_91074_:Lnet/minecraft/client/player/LocalPlayer;
+     140: ifnull        165
+     143: getstatic     #114                // Field movedDistance:D
+     146: getstatic     #62                 // Field MC:Lnet/minecraft/client/Minecraft;
+     149: getfield      #72                 // Field net/minecraft/client/Minecraft.f_91074_:Lnet/minecraft/client/player/LocalPlayer;
+     152: getfield      #124                // Field net/minecraft/client/player/LocalPlayer.f_19797_:I
+     155: getstatic     #126                // Field startTick:I
+     158: isub
+     159: iconst_1
+     160: iadd
+     161: i2d
+     162: ddiv
+     163: dstore        10
+     165: dload_0
+     166: dload         8
+     168: dload         10
+     170: invokestatic  #130                // Method shouldResetMouseDetection:(DDD)Z
+     173: ifeq          179
+     176: invokestatic  #133                // Method resetMouseDetection:()V
+     179: invokestatic  #137                // Method shouldTriggerEvent:()Z
+     182: ifeq          190
+     185: dload         8
+     187: invokestatic  #141                // Method onMouseInputTriggered:(D)V
+     190: dload_0
+     191: dload_2
+     192: dload         8
+     194: invokestatic  #145                // Method updateStateVariables:(DDD)V
+     197: return
+
+  private static boolean shouldResetMouseDetection(double, double, double);
+    Code:
+       0: dload_0
+       1: getstatic     #95                 // Field lastMouseX:D
+       4: dcmpl
+       5: ifeq          33
+       8: getstatic     #153                // Field deltaMouseX:D
+      11: dconst_0
+      12: dcmpl
+      13: ifeq          24
+      16: dload_2
+      17: getstatic     #153                // Field deltaMouseX:D
+      20: dcmpl
+      21: ifne          33
+      24: dload         4
+      26: invokestatic  #156                // Method getMinMouseSpeed:()D
+      29: dcmpg
+      30: ifge          37
+      33: iconst_1
+      34: goto          38
+      37: iconst_0
+      38: ireturn
+
+  private static void resetMouseDetection();
+    Code:
+       0: dconst_0
+       1: putstatic     #114                // Field movedDistance:D
+       4: getstatic     #62                 // Field MC:Lnet/minecraft/client/Minecraft;
+       7: getfield      #72                 // Field net/minecraft/client/Minecraft.f_91074_:Lnet/minecraft/client/player/LocalPlayer;
+      10: ifnull        25
+      13: getstatic     #62                 // Field MC:Lnet/minecraft/client/Minecraft;
+      16: getfield      #72                 // Field net/minecraft/client/Minecraft.f_91074_:Lnet/minecraft/client/player/LocalPlayer;
+      19: getfield      #124                // Field net/minecraft/client/player/LocalPlayer.f_19797_:I
+      22: putstatic     #126                // Field startTick:I
+      25: return
+
+  private static boolean shouldTriggerEvent();
+    Code:
+       0: getstatic     #114                // Field movedDistance:D
+       3: invokestatic  #159                // Method getChangeDistance:()D
+       6: dcmpl
+       7: iflt          14
+      10: iconst_1
+      11: goto          15
+      14: iconst_0
+      15: ireturn
+
+  private static void onMouseInputTriggered(double);
+    Code:
+       0: dconst_0
+       1: putstatic     #114                // Field movedDistance:D
+       4: iconst_1
+       5: putstatic     #83                 // Field cooldownRemaining:I
+       8: return
+
+  private static void updateStateVariables(double, double, double);
+    Code:
+       0: dload         4
+       2: putstatic     #153                // Field deltaMouseX:D
+       5: dload_0
+       6: putstatic     #95                 // Field lastMouseX:D
+       9: dload_2
+      10: putstatic     #100                // Field lastMouseY:D
+      13: return
+
+  private static double getChangeDistance();
+    Code:
+       0: ldc2_w        #160                // double 2.0d
+       3: dreturn
+
+  private static double getMinMouseSpeed();
+    Code:
+       0: ldc2_w        #160                // double 2.0d
+       3: dreturn
+
+  public static float getLastMovedDistanceX();
+    Code:
+       0: getstatic     #102                // Field lastMovedDistanceX:D
+       3: d2f
+       4: freturn
+
+  public static void setLastMovedDistanceX(float);
+    Code:
+       0: fload_0
+       1: f2d
+       2: putstatic     #102                // Field lastMovedDistanceX:D
+       5: return
+
+  public static float getLastMovedDistanceY();
+    Code:
+       0: getstatic     #112                // Field lastMovedDistanceY:D
+       3: d2f
+       4: freturn
+
+  public static void setLastMovedDistanceY(float);
+    Code:
+       0: fload_0
+       1: f2d
+       2: putstatic     #112                // Field lastMovedDistanceY:D
+       5: return
+
+  public static double getMovedDistance();
+    Code:
+       0: getstatic     #114                // Field movedDistance:D
+       3: dreturn
+
+  public static double getCurrentMouseSpeed();
+    Code:
+       0: getstatic     #62                 // Field MC:Lnet/minecraft/client/Minecraft;
+       3: getfield      #72                 // Field net/minecraft/client/Minecraft.f_91074_:Lnet/minecraft/client/player/LocalPlayer;
+       6: ifnonnull     11
+       9: dconst_0
+      10: dreturn
+      11: getstatic     #114                // Field movedDistance:D
+      14: getstatic     #62                 // Field MC:Lnet/minecraft/client/Minecraft;
+      17: getfield      #72                 // Field net/minecraft/client/Minecraft.f_91074_:Lnet/minecraft/client/player/LocalPlayer;
+      20: getfield      #124                // Field net/minecraft/client/player/LocalPlayer.f_19797_:I
+      23: getstatic     #126                // Field startTick:I
+      26: isub
+      27: iconst_1
+      28: iadd
+      29: i2d
+      30: ddiv
+      31: dreturn
+
+  public static int getStartTick();
+    Code:
+       0: getstatic     #126                // Field startTick:I
+       3: ireturn
+
+  public static int getPlayerTickCount();
+    Code:
+       0: getstatic     #62                 // Field MC:Lnet/minecraft/client/Minecraft;
+       3: getfield      #72                 // Field net/minecraft/client/Minecraft.f_91074_:Lnet/minecraft/client/player/LocalPlayer;
+       6: ifnull        21
+       9: getstatic     #62                 // Field MC:Lnet/minecraft/client/Minecraft;
+      12: getfield      #72                 // Field net/minecraft/client/Minecraft.f_91074_:Lnet/minecraft/client/player/LocalPlayer;
+      15: getfield      #124                // Field net/minecraft/client/player/LocalPlayer.f_19797_:I
+      18: goto          22
+      21: iconst_0
+      22: ireturn
+
+  public static double getDeltaMouseX();
+    Code:
+       0: getstatic     #153                // Field deltaMouseX:D
+       3: dreturn
+
+  public static boolean isInCooldown();
+    Code:
+       0: getstatic     #83                 // Field cooldownRemaining:I
+       3: ifle          10
+       6: iconst_1
+       7: goto          11
+      10: iconst_0
+      11: ireturn
+
+  public static int getCooldownRemaining();
+    Code:
+       0: getstatic     #83                 // Field cooldownRemaining:I
+       3: ireturn
+
+  static {};
+    Code:
+       0: invokestatic  #182                // Method net/minecraft/client/Minecraft.m_91087_:()Lnet/minecraft/client/Minecraft;
+       3: putstatic     #62                 // Field MC:Lnet/minecraft/client/Minecraft;
+       6: dconst_0
+       7: putstatic     #95                 // Field lastMouseX:D
+      10: dconst_0
+      11: putstatic     #100                // Field lastMouseY:D
+      14: dconst_0
+      15: putstatic     #153                // Field deltaMouseX:D
+      18: dconst_0
+      19: putstatic     #114                // Field movedDistance:D
+      22: dconst_0
+      23: putstatic     #102                // Field lastMovedDistanceX:D
+      26: dconst_0
+      27: putstatic     #112                // Field lastMovedDistanceY:D
+      30: iconst_0
+      31: putstatic     #126                // Field startTick:I
+      34: iconst_0
+      35: putstatic     #83                 // Field cooldownRemaining:I
+      38: return
+}

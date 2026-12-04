@@ -1,0 +1,72 @@
+[
+  {
+    "original": "assets/wom/textures/particle/enderbullet_blast0007.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/enderbullet_blast0007.png",
+    "sha256": "7c3af1c3c755bc586eaf22e4c2b9c5167c06581f53e2a9fa91b6d1d706ef3c5d"
+  },
+  {
+    "original": "assets/wom/textures/particle/enderbullet_blast0002.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/enderbullet_blast0002.png",
+    "sha256": "3eb49a74e719fae071c8978be84ae697513fb39eb20a3f7698e310e31ed3cbab"
+  },
+  {
+    "original": "assets/wom/textures/particle/enderbullet_blast0000.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/enderbullet_blast0000.png",
+    "sha256": "5b5012294bcd50d4ea1bb345d00270dc1ee7042da19b709dd781f6270294eecf"
+  },
+  {
+    "original": "assets/wom/textures/particle/enderbullet_blast0001.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/enderbullet_blast0001.png",
+    "sha256": "6827eb30767d10a4e1bc34a004df44a98a4569935711b8d9496067d6f68407ef"
+  },
+  {
+    "original": "assets/wom/textures/particle/enderbullet_blast0005.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/enderbullet_blast0005.png",
+    "sha256": "cd31dfcd300a6c2a042f899653cefa988352e5f910efabd812d6e949ca421fb9"
+  },
+  {
+    "original": "assets/wom/textures/particle/enderbullet_blast0011.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/enderbullet_blast0011.png",
+    "sha256": "e2ae0a3be7a295bd517d77d920f184ab01cee052c4ba03dffeea494101e06bdd"
+  },
+  {
+    "original": "assets/wom/textures/particle/enderbullet_blast0008.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/enderbullet_blast0008.png",
+    "sha256": "5e29a73b3fa308fa1ff14b5115287962591d9aac126a32badf912906d10892ef"
+  },
+  {
+    "original": "assets/wom/textures/particle/enderbullet_blast0004.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/enderbullet_blast0004.png",
+    "sha256": "f0ada059528021b75a38084941b5ca9fbf4fe48c39102b41509c0b1ffc10c030"
+  },
+  {
+    "original": "assets/wom/textures/particle/enderbullet_blast0006.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/enderbullet_blast0006.png",
+    "sha256": "a0f24a63e49e8a2d49f7442bec8ee587191755dc887b57a046119a03937b05b2"
+  },
+  {
+    "original": "assets/wom/textures/particle/enderbullet_blast0010.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/enderbullet_blast0010.png",
+    "sha256": "8791d4c89661bd67abbced200021f4dd3cb9d1d9b284d2cab8b64fc7781c0111"
+  },
+  {
+    "original": "assets/wom/textures/particle/enderbullet_blast0003.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/enderbullet_blast0003.png",
+    "sha256": "1f23c8860103e67d602cefddf756fa39d4a8abbb2180e1f3a2233d6a7c00b80d"
+  },
+  {
+    "original": "assets/wom/textures/particle/enderbullet_blast0009.png",
+    "ported": "src/main/resources/assets/wmc/textures/particle/legacy/enderbullet_blast0009.png",
+    "sha256": "58988352679a6c4b6ac8a4d437268616d376ab5b038c9e2cba92e55c582683dc"
+  },
+  {
+    "original": "assets/wom/animmodels/entity/enderbullet.json",
+    "ported": "src/main/resources/assets/wmc/animmodels/legacy/entity/enderbullet.json",
+    "sha256": "1d3693f6e2f5afd69b196f754bb61d3e0b0591e04e099799d6f93089ecdceb8f"
+  },
+  {
+    "original": "assets/wom/textures/item/ruine_texture.png",
+    "ported": "src/main/resources/assets/wmc/textures/legacy/ruine_texture.png",
+    "sha256": "6c72599b7f3dc28f417b6c744f8f8483949babf117f14e5b66b709a71f2c278e"
+  }
+]

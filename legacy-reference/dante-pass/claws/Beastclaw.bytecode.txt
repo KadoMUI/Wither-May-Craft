@@ -1,0 +1,264 @@
+Compiled from "Beastclaw.java"
+public class com.hm.efn.gameasset.combos.Beastclaw {
+  public static yesman.epicfight.skill.Skill beastclaw;
+
+  public static com.p1nero.invincible.api.skill.ComboNode DodgeCounter;
+
+  public com.hm.efn.gameasset.combos.Beastclaw();
+    Code:
+       0: aload_0
+       1: invokespecial #47                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void BuildSkills(yesman.epicfight.api.forgeevent.SkillBuildEvent);
+    Code:
+       0: aload_0
+       1: ldc           #53                 // String efn
+       3: invokevirtual #57                 // Method yesman/epicfight/api/forgeevent/SkillBuildEvent.createRegistryWorker:(Ljava/lang/String;)Lyesman/epicfight/api/forgeevent/SkillBuildEvent$ModRegistryWorker;
+       6: astore_1
+       7: invokestatic  #63                 // Method com/p1nero/invincible/api/skill/ComboNode.create:()Lcom/p1nero/invincible/api/skill/ComboNode;
+      10: astore_2
+      11: getstatic     #69                 // Field com/hm/efn/gameasset/animations/EFNClawAnimations.NF_CLAW_DASH:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      14: invokestatic  #73                 // Method com/p1nero/invincible/api/skill/ComboNode.createNode:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/p1nero/invincible/api/skill/ComboNode;
+      17: iconst_5
+      18: invokevirtual #77                 // Method com/p1nero/invincible/api/skill/ComboNode.setPriority:(I)Lcom/p1nero/invincible/api/skill/ComboNode;
+      21: new           #79                 // class com/p1nero/invincible/conditions/SprintingCondition
+      24: dup
+      25: invokespecial #80                 // Method com/p1nero/invincible/conditions/SprintingCondition."<init>":()V
+      28: invokevirtual #84                 // Method com/p1nero/invincible/api/skill/ComboNode.addCondition:(Lyesman/epicfight/data/conditions/Condition;)Lcom/p1nero/invincible/api/skill/ComboNode;
+      31: astore_3
+      32: getstatic     #87                 // Field com/hm/efn/gameasset/animations/EFNClawAnimations.NF_CLAW_AIRSLASH:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      35: invokestatic  #73                 // Method com/p1nero/invincible/api/skill/ComboNode.createNode:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/p1nero/invincible/api/skill/ComboNode;
+      38: bipush        6
+      40: invokevirtual #77                 // Method com/p1nero/invincible/api/skill/ComboNode.setPriority:(I)Lcom/p1nero/invincible/api/skill/ComboNode;
+      43: new           #89                 // class com/hm/efn/comboevents/condition/state/EFNAirborneCondition
+      46: dup
+      47: iconst_0
+      48: fconst_0
+      49: invokespecial #92                 // Method com/hm/efn/comboevents/condition/state/EFNAirborneCondition."<init>":(ZF)V
+      52: invokevirtual #84                 // Method com/p1nero/invincible/api/skill/ComboNode.addCondition:(Lyesman/epicfight/data/conditions/Condition;)Lcom/p1nero/invincible/api/skill/ComboNode;
+      55: new           #94                 // class com/hm/efn/comboevents/condition/state/EFNStaminaCondition
+      58: dup
+      59: fconst_1
+      60: iconst_1
+      61: invokespecial #97                 // Method com/hm/efn/comboevents/condition/state/EFNStaminaCondition."<init>":(FZ)V
+      64: invokevirtual #84                 // Method com/p1nero/invincible/api/skill/ComboNode.addCondition:(Lyesman/epicfight/data/conditions/Condition;)Lcom/p1nero/invincible/api/skill/ComboNode;
+      67: ldc           #98                 // float 0.95f
+      69: invokestatic  #104                // Method com/hm/efn/comboevents/TimeEvents.TimeSimulationAttackEvent:(F)Lcom/p1nero/invincible/api/events/TimeStampedEvent;
+      72: invokevirtual #108                // Method com/p1nero/invincible/api/skill/ComboNode.addTimeEvent:(Lcom/p1nero/invincible/api/events/TimeStampedEvent;)Lcom/p1nero/invincible/api/skill/ComboNode;
+      75: ldc           #109                // float 0.2f
+      77: fconst_1
+      78: invokestatic  #113                // Method com/hm/efn/comboevents/TimeEvents.timeConsumeStamina:(FF)Lcom/p1nero/invincible/api/events/TimeStampedEvent;
+      81: invokevirtual #108                // Method com/p1nero/invincible/api/skill/ComboNode.addTimeEvent:(Lcom/p1nero/invincible/api/events/TimeStampedEvent;)Lcom/p1nero/invincible/api/skill/ComboNode;
+      84: astore        4
+      86: getstatic     #116                // Field com/hm/efn/gameasset/animations/EFNClawAnimations.NF_CLAW_AUTO1:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      89: invokestatic  #73                 // Method com/p1nero/invincible/api/skill/ComboNode.createNode:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/p1nero/invincible/api/skill/ComboNode;
+      92: iconst_1
+      93: invokevirtual #77                 // Method com/p1nero/invincible/api/skill/ComboNode.setPriority:(I)Lcom/p1nero/invincible/api/skill/ComboNode;
+      96: ldc           #117                // float 0.7f
+      98: invokestatic  #104                // Method com/hm/efn/comboevents/TimeEvents.TimeSimulationAttackEvent:(F)Lcom/p1nero/invincible/api/events/TimeStampedEvent;
+     101: invokevirtual #108                // Method com/p1nero/invincible/api/skill/ComboNode.addTimeEvent:(Lcom/p1nero/invincible/api/events/TimeStampedEvent;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     104: astore        5
+     106: getstatic     #120                // Field com/hm/efn/gameasset/animations/EFNClawAnimations.NF_CLAW_AUTO2:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     109: invokestatic  #73                 // Method com/p1nero/invincible/api/skill/ComboNode.createNode:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     112: ldc           #121                // float 1.13f
+     114: invokestatic  #104                // Method com/hm/efn/comboevents/TimeEvents.TimeSimulationAttackEvent:(F)Lcom/p1nero/invincible/api/events/TimeStampedEvent;
+     117: invokevirtual #108                // Method com/p1nero/invincible/api/skill/ComboNode.addTimeEvent:(Lcom/p1nero/invincible/api/events/TimeStampedEvent;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     120: astore        6
+     122: getstatic     #124                // Field com/hm/efn/gameasset/animations/EFNClawAnimations.NF_CLAW_AUTO3:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     125: invokestatic  #73                 // Method com/p1nero/invincible/api/skill/ComboNode.createNode:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     128: ldc           #121                // float 1.13f
+     130: invokestatic  #104                // Method com/hm/efn/comboevents/TimeEvents.TimeSimulationAttackEvent:(F)Lcom/p1nero/invincible/api/events/TimeStampedEvent;
+     133: invokevirtual #108                // Method com/p1nero/invincible/api/skill/ComboNode.addTimeEvent:(Lcom/p1nero/invincible/api/events/TimeStampedEvent;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     136: astore        7
+     138: getstatic     #127                // Field com/hm/efn/gameasset/animations/EFNClawAnimations.NF_CLAW_BEASTROAR:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     141: invokestatic  #73                 // Method com/p1nero/invincible/api/skill/ComboNode.createNode:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     144: new           #129                // class com/hm/efn/comboevents/condition/state/EFNStackCondition
+     147: dup
+     148: iconst_1
+     149: ldc           #130                // int 2147483647
+     151: invokespecial #133                // Method com/hm/efn/comboevents/condition/state/EFNStackCondition."<init>":(II)V
+     154: invokevirtual #84                 // Method com/p1nero/invincible/api/skill/ComboNode.addCondition:(Lyesman/epicfight/data/conditions/Condition;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     157: ldc           #109                // float 0.2f
+     159: iconst_1
+     160: invokestatic  #137                // Method com/hm/efn/comboevents/TimeEvents.timeConsumeStack:(FI)Lcom/p1nero/invincible/api/events/TimeStampedEvent;
+     163: invokevirtual #108                // Method com/p1nero/invincible/api/skill/ComboNode.addTimeEvent:(Lcom/p1nero/invincible/api/events/TimeStampedEvent;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     166: iconst_1
+     167: invokevirtual #141                // Method com/p1nero/invincible/api/skill/ComboNode.setNotCharge:(Z)Lcom/p1nero/invincible/api/skill/ComboNode;
+     170: iconst_0
+     171: invokevirtual #144                // Method com/p1nero/invincible/api/skill/ComboNode.setCanBeInterrupt:(Z)Lcom/p1nero/invincible/api/skill/ComboNode;
+     174: new           #146                // class com/p1nero/invincible/api/events/TimeStampedEvent
+     177: dup
+     178: ldc           #147                // float 0.1f
+     180: invokedynamic #166,  0            // InvokeDynamic #0:accept:()Ljava/util/function/Consumer;
+     185: invokespecial #169                // Method com/p1nero/invincible/api/events/TimeStampedEvent."<init>":(FLjava/util/function/Consumer;)V
+     188: invokevirtual #108                // Method com/p1nero/invincible/api/skill/ComboNode.addTimeEvent:(Lcom/p1nero/invincible/api/events/TimeStampedEvent;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     191: new           #146                // class com/p1nero/invincible/api/events/TimeStampedEvent
+     194: dup
+     195: ldc           #147                // float 0.1f
+     197: invokedynamic #174,  0            // InvokeDynamic #1:accept:()Ljava/util/function/Consumer;
+     202: invokespecial #169                // Method com/p1nero/invincible/api/events/TimeStampedEvent."<init>":(FLjava/util/function/Consumer;)V
+     205: invokevirtual #108                // Method com/p1nero/invincible/api/skill/ComboNode.addTimeEvent:(Lcom/p1nero/invincible/api/events/TimeStampedEvent;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     208: ldc           #147                // float 0.1f
+     210: invokestatic  #180                // Method com/hm/efn/comboevents/HitEvents.createLostHealthDamage:(F)Lcom/p1nero/invincible/api/events/BaseEvent;
+     213: invokevirtual #184                // Method com/p1nero/invincible/api/skill/ComboNode.addHitEvent:(Lcom/p1nero/invincible/api/events/BaseEvent;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     216: astore        8
+     218: getstatic     #69                 // Field com/hm/efn/gameasset/animations/EFNClawAnimations.NF_CLAW_DASH:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     221: invokestatic  #73                 // Method com/p1nero/invincible/api/skill/ComboNode.createNode:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     224: iconst_5
+     225: invokevirtual #77                 // Method com/p1nero/invincible/api/skill/ComboNode.setPriority:(I)Lcom/p1nero/invincible/api/skill/ComboNode;
+     228: ldc           #185                // float -0.1f
+     230: invokevirtual #189                // Method com/p1nero/invincible/api/skill/ComboNode.setConvertTime:(F)Lcom/p1nero/invincible/api/skill/ComboNode;
+     233: astore        9
+     235: invokestatic  #63                 // Method com/p1nero/invincible/api/skill/ComboNode.create:()Lcom/p1nero/invincible/api/skill/ComboNode;
+     238: putstatic     #191                // Field DodgeCounter:Lcom/p1nero/invincible/api/skill/ComboNode;
+     241: invokestatic  #63                 // Method com/p1nero/invincible/api/skill/ComboNode.create:()Lcom/p1nero/invincible/api/skill/ComboNode;
+     244: aload_3
+     245: invokevirtual #195                // Method com/p1nero/invincible/api/skill/ComboNode.addConditionNode:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     248: aload         4
+     250: invokevirtual #195                // Method com/p1nero/invincible/api/skill/ComboNode.addConditionNode:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     253: aload         5
+     255: invokevirtual #195                // Method com/p1nero/invincible/api/skill/ComboNode.addConditionNode:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     258: astore        10
+     260: invokestatic  #63                 // Method com/p1nero/invincible/api/skill/ComboNode.create:()Lcom/p1nero/invincible/api/skill/ComboNode;
+     263: aload_3
+     264: invokevirtual #195                // Method com/p1nero/invincible/api/skill/ComboNode.addConditionNode:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     267: aload         4
+     269: invokevirtual #195                // Method com/p1nero/invincible/api/skill/ComboNode.addConditionNode:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     272: aload         6
+     274: invokevirtual #195                // Method com/p1nero/invincible/api/skill/ComboNode.addConditionNode:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     277: astore        11
+     279: invokestatic  #63                 // Method com/p1nero/invincible/api/skill/ComboNode.create:()Lcom/p1nero/invincible/api/skill/ComboNode;
+     282: aload_3
+     283: invokevirtual #195                // Method com/p1nero/invincible/api/skill/ComboNode.addConditionNode:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     286: aload         4
+     288: invokevirtual #195                // Method com/p1nero/invincible/api/skill/ComboNode.addConditionNode:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     291: aload         7
+     293: invokevirtual #195                // Method com/p1nero/invincible/api/skill/ComboNode.addConditionNode:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     296: astore        12
+     298: invokestatic  #63                 // Method com/p1nero/invincible/api/skill/ComboNode.create:()Lcom/p1nero/invincible/api/skill/ComboNode;
+     301: aload         8
+     303: invokevirtual #195                // Method com/p1nero/invincible/api/skill/ComboNode.addConditionNode:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     306: astore        13
+     308: aload_2
+     309: aload         10
+     311: invokevirtual #198                // Method com/p1nero/invincible/api/skill/ComboNode.key1:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     314: pop
+     315: aload_2
+     316: aload         13
+     318: invokevirtual #201                // Method com/p1nero/invincible/api/skill/ComboNode.key3:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     321: pop
+     322: aload_3
+     323: aload         10
+     325: invokevirtual #198                // Method com/p1nero/invincible/api/skill/ComboNode.key1:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     328: pop
+     329: aload_3
+     330: aload         13
+     332: invokevirtual #201                // Method com/p1nero/invincible/api/skill/ComboNode.key3:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     335: pop
+     336: aload         4
+     338: aload         11
+     340: invokevirtual #198                // Method com/p1nero/invincible/api/skill/ComboNode.key1:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     343: pop
+     344: aload         4
+     346: aload         13
+     348: invokevirtual #201                // Method com/p1nero/invincible/api/skill/ComboNode.key3:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     351: pop
+     352: aload         8
+     354: aload         10
+     356: invokevirtual #198                // Method com/p1nero/invincible/api/skill/ComboNode.key1:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     359: pop
+     360: aload         8
+     362: aload         13
+     364: invokevirtual #201                // Method com/p1nero/invincible/api/skill/ComboNode.key3:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     367: pop
+     368: getstatic     #191                // Field DodgeCounter:Lcom/p1nero/invincible/api/skill/ComboNode;
+     371: aload         9
+     373: invokevirtual #198                // Method com/p1nero/invincible/api/skill/ComboNode.key1:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     376: pop
+     377: getstatic     #191                // Field DodgeCounter:Lcom/p1nero/invincible/api/skill/ComboNode;
+     380: aload         13
+     382: invokevirtual #201                // Method com/p1nero/invincible/api/skill/ComboNode.key3:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     385: pop
+     386: aload         9
+     388: aload         10
+     390: invokevirtual #198                // Method com/p1nero/invincible/api/skill/ComboNode.key1:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     393: pop
+     394: aload         9
+     396: aload         13
+     398: invokevirtual #201                // Method com/p1nero/invincible/api/skill/ComboNode.key3:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     401: pop
+     402: aload         5
+     404: aload         11
+     406: invokevirtual #198                // Method com/p1nero/invincible/api/skill/ComboNode.key1:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     409: pop
+     410: aload         5
+     412: aload         13
+     414: invokevirtual #201                // Method com/p1nero/invincible/api/skill/ComboNode.key3:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     417: pop
+     418: aload         6
+     420: aload         12
+     422: invokevirtual #198                // Method com/p1nero/invincible/api/skill/ComboNode.key1:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     425: pop
+     426: aload         6
+     428: aload         13
+     430: invokevirtual #201                // Method com/p1nero/invincible/api/skill/ComboNode.key3:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     433: pop
+     434: aload         7
+     436: aload         10
+     438: invokevirtual #198                // Method com/p1nero/invincible/api/skill/ComboNode.key1:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     441: pop
+     442: aload         7
+     444: aload         13
+     446: invokevirtual #201                // Method com/p1nero/invincible/api/skill/ComboNode.key3:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/api/skill/ComboNode;
+     449: pop
+     450: aload_1
+     451: ldc           #202                // String beastclaw
+     453: invokedynamic #216,  0            // InvokeDynamic #2:apply:()Ljava/util/function/Function;
+     458: invokestatic  #220                // Method com/p1nero/invincible/skill/ComboBasicAttack.createComboBasicAttack:()Lcom/p1nero/invincible/skill/ComboBasicAttack$Builder;
+     461: bipush        7
+     463: invokevirtual #224                // Method com/p1nero/invincible/skill/ComboBasicAttack$Builder.setResetTime:(I)Lcom/p1nero/invincible/skill/ComboBasicAttack$Builder;
+     466: iconst_1
+     467: invokevirtual #227                // Method com/p1nero/invincible/skill/ComboBasicAttack$Builder.setMaxPressTime:(I)Lcom/p1nero/invincible/skill/ComboBasicAttack$Builder;
+     470: aload_2
+     471: invokevirtual #231                // Method com/p1nero/invincible/skill/ComboBasicAttack$Builder.setCombo:(Lcom/p1nero/invincible/api/skill/ComboNode;)Lcom/p1nero/invincible/skill/ComboBasicAttack$Builder;
+     474: iconst_1
+     475: invokevirtual #235                // Method com/p1nero/invincible/skill/ComboBasicAttack$Builder.setShouldDrawGui:(Z)Lcom/p1nero/invincible/skill/ComboBasicAttack$Builder;
+     478: invokevirtual #239                // Method yesman/epicfight/api/forgeevent/SkillBuildEvent$ModRegistryWorker.build:(Ljava/lang/String;Ljava/util/function/Function;Lyesman/epicfight/skill/SkillBuilder;)Lyesman/epicfight/skill/Skill;
+     481: putstatic     #241                // Field beastclaw:Lyesman/epicfight/skill/Skill;
+     484: return
+
+  private static void lambda$BuildSkills$1(yesman.epicfight.world.capabilities.entitypatch.player.PlayerPatch);
+    Code:
+       0: aload_0
+       1: invokevirtual #263                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+       4: checkcast     #265                // class net/minecraft/world/entity/player/Player
+       7: new           #267                // class net/minecraft/world/effect/MobEffectInstance
+      10: dup
+      11: getstatic     #273                // Field com/hm/efn/registries/EFNMobEffectRegistry.SIN_STUN_IMMUNITY:Lnet/minecraftforge/registries/RegistryObject;
+      14: invokevirtual #279                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      17: checkcast     #281                // class net/minecraft/world/effect/MobEffect
+      20: sipush        200
+      23: iconst_0
+      24: invokespecial #284                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/world/effect/MobEffect;II)V
+      27: invokevirtual #288                // Method net/minecraft/world/entity/player/Player.m_7292_:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+      30: pop
+      31: return
+
+  private static void lambda$BuildSkills$0(yesman.epicfight.world.capabilities.entitypatch.player.PlayerPatch);
+    Code:
+       0: aload_0
+       1: invokevirtual #263                // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+       4: checkcast     #265                // class net/minecraft/world/entity/player/Player
+       7: new           #267                // class net/minecraft/world/effect/MobEffectInstance
+      10: dup
+      11: getstatic     #293                // Field com/hm/efn/registries/EFNMobEffectRegistry.CLAW:Lnet/minecraftforge/registries/RegistryObject;
+      14: invokevirtual #279                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      17: checkcast     #281                // class net/minecraft/world/effect/MobEffect
+      20: sipush        600
+      23: iconst_0
+      24: invokespecial #284                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/world/effect/MobEffect;II)V
+      27: invokevirtual #288                // Method net/minecraft/world/entity/player/Player.m_7292_:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+      30: pop
+      31: return
+}

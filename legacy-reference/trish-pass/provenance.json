@@ -1,0 +1,17 @@
+{
+  "wom_sha256": "9dc14661ab2604dfc68c233b928519ed111aa0eda26d2b45627a2a858cff4e4c",
+  "skin_sha256": "65ff1f296deeca651eda3afe2f2b35a34c2b43a90e0748ac705e17204f84f8bc",
+  "skin_model": "alex/slim",
+  "native_scythe_slots": [
+    "ANTITHEUS_AUTO_1",
+    "ANTITHEUS_AUTO_2",
+    "ANTITHEUS_AUTO_3",
+    "ANTITHEUS_AUTO_4",
+    "ANTITHEUS_AGRESSION",
+    "ANTITHEUS_GUILLOTINE"
+  ],
+  "sound_callback_adapters": [
+    "lambda$build$178",
+    "lambda$build$176"
+  ]
+}

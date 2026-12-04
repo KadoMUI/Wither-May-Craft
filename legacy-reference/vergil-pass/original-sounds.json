@@ -1,0 +1,159 @@
+{
+  "vergil_1": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "occ:vergilauto1",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_2": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "occ:vergilauto2",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_rapid": {
+    "category": "master",
+    "subtitle": "subtitles.vergil_rapid",
+    "sounds": [
+      {
+        "name": "occ:vergilrapid",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_breaker": {
+    "category": "master",
+    "subtitle": "subtitles.vergil_breaker",
+    "sounds": [
+      {
+        "name": "occ:vergilbreaker",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_stinger": {
+    "category": "master",
+    "subtitle": "subtitles.vergil_stinger",
+    "sounds": [
+      {
+        "name": "occ:vergilstinger",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_finish": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "occ:vergiliadio",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_taunt": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "occ:vergiltaunt",
+        "stream": false
+      }
+    ]
+  },
+  "cutsfx": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "occ:cutsfx",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_death": {
+    "category": "master",
+    "subtitle": "subtitles.vergil_death",
+    "sounds": [
+      {
+        "name": "occ:vergildeath",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_hurt1": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "occ:vergilhurt1",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_hurt2": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "occ:vergilhurt2",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_hurt3": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "occ:vergilhurt3",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_hurt4": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "occ:vergilhurt4",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_cut2": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "occ:vergiljc2",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_cut3": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "occ:vergiljc3",
+        "stream": false
+      }
+    ]
+  },
+  "vergil_cut1": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "occ:vergiljc1",
+        "stream": false
+      }
+    ]
+  },
+  "vergiltheme": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "occ:vergiltheme",
+        "stream": false
+      }
+    ]
+  }
+}

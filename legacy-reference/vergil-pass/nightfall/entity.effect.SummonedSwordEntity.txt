@@ -1,0 +1,326 @@
+Compiled from "SummonedSwordEntity.java"
+public class com.hm.efn.entity.effect.SummonedSwordEntity extends com.merlin204.avalon.entity.vfx.VFXEntity {
+  private final float targetYRot;
+
+  private int tickCount;
+
+  private boolean hasAppliedTargetRotation;
+
+  public com.hm.efn.entity.effect.SummonedSwordEntity(net.minecraft.world.entity.LivingEntity, float, net.minecraft.world.phys.Vec3);
+    Code:
+       0: aload_0
+       1: getstatic     #51                 // Field com/hm/efn/entity/EFNEntity.SUMMONED_SWORD:Lnet/minecraftforge/registries/RegistryObject;
+       4: invokevirtual #57                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+       7: checkcast     #59                 // class net/minecraft/world/entity/EntityType
+      10: aload_1
+      11: fload_2
+      12: invokespecial #62                 // Method com/merlin204/avalon/entity/vfx/VFXEntity."<init>":(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/entity/LivingEntity;F)V
+      15: aload_0
+      16: fconst_0
+      17: putfield      #64                 // Field targetYRot:F
+      20: aload_0
+      21: iconst_0
+      22: putfield      #66                 // Field tickCount:I
+      25: aload_0
+      26: iconst_0
+      27: putfield      #68                 // Field hasAppliedTargetRotation:Z
+      30: aload_0
+      31: iconst_1
+      32: putfield      #71                 // Field f_19811_:Z
+      35: aload_0
+      36: iconst_1
+      37: putfield      #74                 // Field f_19794_:Z
+      40: aload_0
+      41: iconst_1
+      42: invokevirtual #78                 // Method m_20242_:(Z)V
+      45: return
+
+  public com.hm.efn.entity.effect.SummonedSwordEntity(net.minecraft.world.entity.EntityType<? extends com.merlin204.avalon.entity.vfx.VFXEntity>, net.minecraft.world.level.Level);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokespecial #89                 // Method com/merlin204/avalon/entity/vfx/VFXEntity."<init>":(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V
+       6: aload_0
+       7: fconst_0
+       8: putfield      #64                 // Field targetYRot:F
+      11: aload_0
+      12: iconst_0
+      13: putfield      #66                 // Field tickCount:I
+      16: aload_0
+      17: iconst_0
+      18: putfield      #68                 // Field hasAppliedTargetRotation:Z
+      21: aload_0
+      22: iconst_1
+      23: putfield      #71                 // Field f_19811_:Z
+      26: aload_0
+      27: iconst_1
+      28: putfield      #74                 // Field f_19794_:Z
+      31: aload_0
+      32: iconst_1
+      33: invokevirtual #78                 // Method m_20242_:(Z)V
+      36: return
+
+  private static float normalizeAngle(float);
+    Code:
+       0: fload_0
+       1: ldc           #97                 // float 360.0f
+       3: frem
+       4: fstore_0
+       5: fload_0
+       6: ldc           #98                 // float 180.0f
+       8: fcmpl
+       9: ifle          20
+      12: fload_0
+      13: ldc           #97                 // float 360.0f
+      15: fsub
+      16: fstore_0
+      17: goto          32
+      20: fload_0
+      21: ldc           #99                 // float -180.0f
+      23: fcmpg
+      24: ifge          32
+      27: fload_0
+      28: ldc           #97                 // float 360.0f
+      30: fadd
+      31: fstore_0
+      32: fload_0
+      33: freturn
+
+  private static float calculateTargetYRotation(net.minecraft.world.phys.Vec3, net.minecraft.world.entity.LivingEntity, net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: aload_1
+       1: ifnull        46
+       4: aload_1
+       5: invokevirtual #108                // Method net/minecraft/world/entity/LivingEntity.m_146892_:()Lnet/minecraft/world/phys/Vec3;
+       8: astore_3
+       9: aload_3
+      10: aload_0
+      11: invokevirtual #114                // Method net/minecraft/world/phys/Vec3.m_82546_:(Lnet/minecraft/world/phys/Vec3;)Lnet/minecraft/world/phys/Vec3;
+      14: astore        4
+      16: aload         4
+      18: getfield      #118                // Field net/minecraft/world/phys/Vec3.f_82479_:D
+      21: aload         4
+      23: getfield      #121                // Field net/minecraft/world/phys/Vec3.f_82481_:D
+      26: invokestatic  #127                // Method java/lang/Math.atan2:(DD)D
+      29: invokestatic  #131                // Method java/lang/Math.toDegrees:(D)D
+      32: d2f
+      33: fstore        5
+      35: fload         5
+      37: fneg
+      38: fstore        6
+      40: fload         6
+      42: invokestatic  #133                // Method normalizeAngle:(F)F
+      45: freturn
+      46: aload_2
+      47: invokevirtual #139                // Method net/minecraft/server/level/ServerPlayer.m_146908_:()F
+      50: freturn
+
+  private static boolean isHostileMob(net.minecraft.world.entity.Entity);
+    Code:
+       0: aload_0
+       1: instanceof    #104                // class net/minecraft/world/entity/LivingEntity
+       4: ifne          9
+       7: iconst_0
+       8: ireturn
+       9: aload_0
+      10: instanceof    #151                // class com/hm/efn/entity/doppelganger/DoppelgangerEntity
+      13: ifeq          18
+      16: iconst_0
+      17: ireturn
+      18: aload_0
+      19: instanceof    #153                // class net/minecraft/world/entity/monster/Enemy
+      22: ifne          72
+      25: aload_0
+      26: instanceof    #155                // class net/minecraft/world/entity/monster/Monster
+      29: ifne          72
+      32: aload_0
+      33: invokevirtual #161                // Method net/minecraft/world/entity/Entity.m_6095_:()Lnet/minecraft/world/entity/EntityType;
+      36: getstatic     #164                // Field net/minecraft/world/entity/EntityType.f_20526_:Lnet/minecraft/world/entity/EntityType;
+      39: if_acmpeq     72
+      42: aload_0
+      43: invokevirtual #161                // Method net/minecraft/world/entity/Entity.m_6095_:()Lnet/minecraft/world/entity/EntityType;
+      46: getstatic     #167                // Field net/minecraft/world/entity/EntityType.f_20468_:Lnet/minecraft/world/entity/EntityType;
+      49: if_acmpeq     72
+      52: aload_0
+      53: invokevirtual #161                // Method net/minecraft/world/entity/Entity.m_6095_:()Lnet/minecraft/world/entity/EntityType;
+      56: getstatic     #170                // Field net/minecraft/world/entity/EntityType.f_20509_:Lnet/minecraft/world/entity/EntityType;
+      59: if_acmpeq     72
+      62: aload_0
+      63: invokevirtual #161                // Method net/minecraft/world/entity/Entity.m_6095_:()Lnet/minecraft/world/entity/EntityType;
+      66: getstatic     #173                // Field net/minecraft/world/entity/EntityType.f_20453_:Lnet/minecraft/world/entity/EntityType;
+      69: if_acmpne     76
+      72: iconst_1
+      73: goto          77
+      76: iconst_0
+      77: ireturn
+
+  public void m_8119_();
+    Code:
+       0: aload_0
+       1: invokespecial #179                // Method com/merlin204/avalon/entity/vfx/VFXEntity.m_8119_:()V
+       4: aload_0
+       5: dup
+       6: getfield      #66                 // Field tickCount:I
+       9: iconst_1
+      10: iadd
+      11: putfield      #66                 // Field tickCount:I
+      14: aload_0
+      15: invokevirtual #183                // Method m_9236_:()Lnet/minecraft/world/level/Level;
+      18: getfield      #188                // Field net/minecraft/world/level/Level.f_46443_:Z
+      21: ifne          44
+      24: aload_0
+      25: getfield      #68                 // Field hasAppliedTargetRotation:Z
+      28: ifne          44
+      31: aload_0
+      32: getfield      #66                 // Field tickCount:I
+      35: bipush        20
+      37: if_icmpgt     44
+      40: aload_0
+      41: invokevirtual #191                // Method applyTargetRotation:()V
+      44: return
+
+  private void applyTargetRotation();
+    Code:
+       0: aload_0
+       1: invokevirtual #192                // Method m_146908_:()F
+       4: fstore_1
+       5: fload_1
+       6: invokestatic  #133                // Method normalizeAngle:(F)F
+       9: fstore_2
+      10: fconst_0
+      11: invokestatic  #133                // Method normalizeAngle:(F)F
+      14: fstore_3
+      15: aload_0
+      16: fload_2
+      17: fload_3
+      18: invokevirtual #196                // Method calculateShortestRotation:(FF)F
+      21: fstore        4
+      23: fload_2
+      24: fload         4
+      26: ldc           #197                // float 0.3f
+      28: fmul
+      29: fadd
+      30: fstore        5
+      32: aload_0
+      33: fload         5
+      35: invokevirtual #201                // Method m_146922_:(F)V
+      38: aload_0
+      39: fload         5
+      41: invokevirtual #204                // Method m_5618_:(F)V
+      44: aload_0
+      45: fload         5
+      47: invokevirtual #207                // Method m_5616_:(F)V
+      50: aload_0
+      51: fload         5
+      53: fload_3
+      54: invokevirtual #196                // Method calculateShortestRotation:(FF)F
+      57: fstore        6
+      59: fload         6
+      61: invokestatic  #210                // Method java/lang/Math.abs:(F)F
+      64: ldc           #211                // float 0.5f
+      66: fcmpg
+      67: iflt          79
+      70: aload_0
+      71: getfield      #66                 // Field tickCount:I
+      74: bipush        20
+      76: if_icmpgt     99
+      79: aload_0
+      80: fload_3
+      81: invokevirtual #201                // Method m_146922_:(F)V
+      84: aload_0
+      85: fload_3
+      86: invokevirtual #204                // Method m_5618_:(F)V
+      89: aload_0
+      90: fload_3
+      91: invokevirtual #207                // Method m_5616_:(F)V
+      94: aload_0
+      95: iconst_1
+      96: putfield      #68                 // Field hasAppliedTargetRotation:Z
+      99: return
+
+  private float calculateShortestRotation(float, float);
+    Code:
+       0: fload_2
+       1: fload_1
+       2: fsub
+       3: fstore_3
+       4: fload_3
+       5: ldc           #98                 // float 180.0f
+       7: fcmpl
+       8: ifle          19
+      11: fload_3
+      12: ldc           #97                 // float 360.0f
+      14: fsub
+      15: fstore_3
+      16: goto          31
+      19: fload_3
+      20: ldc           #99                 // float -180.0f
+      22: fcmpg
+      23: ifge          31
+      26: fload_3
+      27: ldc           #97                 // float 360.0f
+      29: fadd
+      30: fstore_3
+      31: fload_3
+      32: freturn
+
+  public float getTargetYRot();
+    Code:
+       0: fconst_0
+       1: freturn
+
+  public boolean hasAppliedTargetRotation();
+    Code:
+       0: aload_0
+       1: getfield      #68                 // Field hasAppliedTargetRotation:Z
+       4: ireturn
+
+  public yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<? extends yesman.epicfight.api.animation.types.StaticAnimation> getIdleAnimation();
+    Code:
+       0: getstatic     #231                // Field com/hm/efn/gameasset/EFNAnimations.SUMMONED_SWORD_IDLE:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+       3: areturn
+
+  public yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<? extends yesman.epicfight.api.animation.types.StaticAnimation> getDefaultAnimation();
+    Code:
+       0: getstatic     #231                // Field com/hm/efn/gameasset/EFNAnimations.SUMMONED_SWORD_IDLE:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+       3: areturn
+
+  public yesman.epicfight.api.model.Armature getArmature();
+    Code:
+       0: ldc           #236                // String efn
+       2: ldc           #238                // String entity/effect/summoned_sword
+       4: invokedynamic #257,  0            // InvokeDynamic #0:invoke:()Lyesman/epicfight/gameasset/Armatures$ArmatureContructor;
+       9: invokestatic  #261                // Method yesman/epicfight/gameasset/Armatures$ArmatureAccessor.create:(Ljava/lang/String;Ljava/lang/String;Lyesman/epicfight/gameasset/Armatures$ArmatureContructor;)Lyesman/epicfight/gameasset/Armatures$ArmatureAccessor;
+      12: invokevirtual #263                // Method yesman/epicfight/gameasset/Armatures$ArmatureAccessor.get:()Lyesman/epicfight/api/model/Armature;
+      15: areturn
+
+  public yesman.epicfight.api.asset.AssetAccessor<? extends yesman.epicfight.api.client.model.SkinnedMesh> getMesh();
+    Code:
+       0: ldc           #236                // String efn
+       2: ldc           #238                // String entity/effect/summoned_sword
+       4: invokedynamic #278,  0            // InvokeDynamic #1:apply:()Ljava/util/function/Function;
+       9: invokestatic  #281                // Method yesman/epicfight/api/client/model/Meshes$MeshAccessor.create:(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Function;)Lyesman/epicfight/api/client/model/Meshes$MeshAccessor;
+      12: areturn
+
+  public net.minecraft.resources.ResourceLocation getTexture();
+    Code:
+       0: ldc           #236                // String efn
+       2: ldc_w         #285                // String textures/entity/summoned_sword.png
+       5: invokestatic  #291                // Method net/minecraft/resources/ResourceLocation.fromNamespaceAndPath:(Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+       8: areturn
+
+  public net.minecraft.resources.ResourceLocation getLitTexture();
+    Code:
+       0: ldc           #236                // String efn
+       2: ldc_w         #285                // String textures/entity/summoned_sword.png
+       5: invokestatic  #291                // Method net/minecraft/resources/ResourceLocation.fromNamespaceAndPath:(Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+       8: areturn
+
+  private static yesman.epicfight.api.client.model.SkinnedMesh lambda$getMesh$0(yesman.epicfight.api.asset.JsonAssetLoader);
+    Code:
+       0: aload_0
+       1: invokedynamic #305,  0            // InvokeDynamic #2:invoke:()Lyesman/epicfight/api/client/model/Meshes$MeshContructor;
+       6: invokevirtual #311                // Method yesman/epicfight/api/asset/JsonAssetLoader.loadSkinnedMesh:(Lyesman/epicfight/api/client/model/Meshes$MeshContructor;)Lyesman/epicfight/api/client/model/SkinnedMesh;
+       9: areturn
+}

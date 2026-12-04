@@ -1,0 +1,1 @@
+        HERRSCHER_WALK = new MovementAnimation(0.1f, true, "biped/living/herrscher_walk", (Armature)biped);

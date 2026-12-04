@@ -1,0 +1,90 @@
+{
+  "cubes": 312,
+  "faces": 1872,
+  "vertices": 7488,
+  "texture_size": [
+    256,
+    240
+  ],
+  "origin_translation_pixels": [
+    0,
+    -8,
+    0
+  ],
+  "coordinate_transform": {
+    "bedrock_source_front": "-X",
+    "blockbench_front": "+X",
+    "minecraft_model_front": "-Z",
+    "renderer_yaw_degrees": 180,
+    "world_yaw_zero_front": "+Z",
+    "blender_mesh_axes": [
+      "blockbenchZ",
+      "blockbenchX",
+      "blockbenchY-8"
+    ],
+    "handedness_reflection": false
+  },
+  "bedrock_import": {
+    "reflect_x_bounds_and_pivots": true,
+    "rotation_signs": [
+      -1,
+      -1,
+      1
+    ],
+    "euler_order": "ZYX",
+    "reverse_up_down_uv_endpoints": true,
+    "preserve_signed_uv_sizes": true,
+    "face_uv_rotation": true
+  },
+  "bindings": {
+    "0-head.base": [
+      "head",
+      9
+    ],
+    "1-chest.base": [
+      "torso",
+      8
+    ],
+    "2-chest.leftArm": [
+      "leftArm",
+      16
+    ],
+    "3-chest.leftArm2": [
+      "leftArm",
+      17
+    ],
+    "4-chest.rightArm": [
+      "rightArm",
+      11
+    ],
+    "5-chest.rightArm2": [
+      "rightArm",
+      12
+    ],
+    "6-legs.leftLeg": [
+      "leftLeg",
+      4
+    ],
+    "7-legs.leftLeg2": [
+      "leftLeg",
+      5
+    ],
+    "8-legs.rightLeg": [
+      "rightLeg",
+      1
+    ],
+    "9-legs.rightLeg2": [
+      "rightLeg",
+      2
+    ],
+    "10-feet.leftFoot": [
+      "leftLeg",
+      5
+    ],
+    "11-feet.rightFoot": [
+      "rightLeg",
+      2
+    ]
+  },
+  "geometry_simplified": false
+}

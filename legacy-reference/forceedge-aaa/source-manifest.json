@@ -1,0 +1,50 @@
+[
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/forceedge/ForceEdgeTrailParticle.java",
+    "sha256": "de3d74cdf2549037a3d980e0eea7e638e185701cd9e6de8bbddb3a618c82dd3e"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/forceedge/ForceEdgeTrailModel.java",
+    "sha256": "d29052e7ee493cdd8ca5027d7b3455f03fbb3cd915c51014b181f5a27eb6deee"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/forceedge/ForceEdgeAAARenderer.java",
+    "sha256": "de33363c41ff1f0c619d30ba9e3b5452ddcb33278155c2eee92bc5392e744ee1"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/forceedge/ForceEdgeBloom.java",
+    "sha256": "9f2642fbc0854dc644a7aa5f01af246245650e736304b3e3e6266021e3ac92d1"
+  },
+  {
+    "source": "src/combatgametest/java/com/voidjam/wmc/port/epicfight/ForceEdgeAAAGameTests.java",
+    "sha256": "9562b6159d8f42fccec8bf4722089266be1e04d1e3fe2ae0a4f12d6cc76edfee"
+  },
+  {
+    "source": "src/main/resources/assets/wmc/item_skins/forceedge.json",
+    "sha256": "4a45c5d855ee7d743c88a0f08e7eb90435b9aab90e28797a23f8417c68de2b63"
+  },
+  {
+    "source": "src/main/resources/assets/wmc/aaa/forceedge_ribbon.efkefc",
+    "sha256": "019206c2fdbbad152f2ec7c77f7e4acb492ce619192eda8c2a3075d4113aaac8"
+  },
+  {
+    "source": "src/main/resources/META-INF/mods.toml",
+    "sha256": "f5670b51944e1d9c12b6f7e6205037b4a5dfdaddf8d783ae31e540b61d807acf"
+  },
+  {
+    "source": "build.gradle",
+    "sha256": "e881ca58e64d2292986c762677af0714e1c7340766f090e15981513c2dfa9edd"
+  },
+  {
+    "source": "src/main/resources/assets/wmc/shaders/program/forceedge_coverage.vsh",
+    "sha256": "9808ac320d66c059e5dd37fdf6af00c754c8c5e1a4d72c33d95b6933467694f7"
+  },
+  {
+    "source": "src/main/resources/assets/wmc/shaders/program/forceedge_coverage.json",
+    "sha256": "4a9585008db5e45f644b66651472260fdc55f3d6cfee9ae902cc026fba4ce0a4"
+  },
+  {
+    "source": "src/main/resources/assets/wmc/shaders/program/forceedge_coverage.fsh",
+    "sha256": "db5b0f54b62c71a9c1905f15ef651b9575a75b072b769a18294300a39801a387"
+  }
+]

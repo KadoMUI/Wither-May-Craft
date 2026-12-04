@@ -1,0 +1,91 @@
+Compiled from "AntitheusItem.java"
+public class reascer.wom.world.item.AntitheusItem extends yesman.epicfight.world.item.WeaponItem {
+  private final float attackDamage;
+
+  private final double attackSpeed;
+
+  public reascer.wom.world.item.AntitheusItem(net.minecraft.world.item.Item$Properties);
+    Code:
+       0: aload_0
+       1: getstatic     #32                 // Field yesman/epicfight/world/item/EpicFightItemTier.UCHIGATANA:Lyesman/epicfight/world/item/EpicFightItemTier;
+       4: iconst_0
+       5: ldc           #33                 // float -2.1f
+       7: aload_1
+       8: sipush        6666
+      11: invokevirtual #37                 // Method net/minecraft/world/item/Item$Properties.m_41499_:(I)Lnet/minecraft/world/item/Item$Properties;
+      14: invokespecial #40                 // Method yesman/epicfight/world/item/WeaponItem."<init>":(Lnet/minecraft/world/item/Tier;IFLnet/minecraft/world/item/Item$Properties;)V
+      17: aload_0
+      18: ldc           #41                 // float 7.0f
+      20: putfield      #43                 // Field attackDamage:F
+      23: aload_0
+      24: ldc2_w        #44                 // double -2.0999999046325684d
+      27: putfield      #47                 // Field attackSpeed:D
+      30: return
+
+  public boolean m_6832_(net.minecraft.world.item.ItemStack, net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_2
+       1: invokevirtual #60                 // Method net/minecraft/world/item/ItemStack.m_41720_:()Lnet/minecraft/world/item/Item;
+       4: getstatic     #66                 // Field reascer/wom/world/item/WOMItems.DEMON_SEAL:Ljava/util/function/Supplier;
+       7: invokeinterface #72,  1           // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+      12: if_acmpne     19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public void m_7373_(net.minecraft.world.item.ItemStack, net.minecraft.world.level.Level, java.util.List<net.minecraft.network.chat.Component>, net.minecraft.world.item.TooltipFlag);
+    Code:
+       0: aload_3
+       1: ldc           #81                 // String
+       3: invokestatic  #87                 // InterfaceMethod net/minecraft/network/chat/Component.m_237113_:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+       6: invokeinterface #93,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      11: pop
+      12: aload_3
+      13: ldc           #95                 // String item.wom.antitheus.tooltip
+      15: invokestatic  #98                 // InterfaceMethod net/minecraft/network/chat/Component.m_237115_:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+      18: invokeinterface #93,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      23: pop
+      24: return
+
+  public com.google.common.collect.Multimap<net.minecraft.world.entity.ai.attributes.Attribute, net.minecraft.world.entity.ai.attributes.AttributeModifier> getAttributeModifiers(net.minecraft.world.entity.EquipmentSlot, net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_1
+       1: getstatic     #115                // Field net/minecraft/world/entity/EquipmentSlot.MAINHAND:Lnet/minecraft/world/entity/EquipmentSlot;
+       4: if_acmpne     71
+       7: invokestatic  #119                // Method com/google/common/collect/ImmutableMultimap.builder:()Lcom/google/common/collect/ImmutableMultimap$Builder;
+      10: astore_3
+      11: aload_3
+      12: getstatic     #125                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22281_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+      15: new           #19                 // class net/minecraft/world/entity/ai/attributes/AttributeModifier
+      18: dup
+      19: getstatic     #129                // Field f_41374_:Ljava/util/UUID;
+      22: ldc           #131                // String Weapon modifier
+      24: aload_0
+      25: getfield      #43                 // Field attackDamage:F
+      28: f2d
+      29: getstatic     #135                // Field net/minecraft/world/entity/ai/attributes/AttributeModifier$Operation.ADDITION:Lnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;
+      32: invokespecial #138                // Method net/minecraft/world/entity/ai/attributes/AttributeModifier."<init>":(Ljava/util/UUID;Ljava/lang/String;DLnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;)V
+      35: invokevirtual #142                // Method com/google/common/collect/ImmutableMultimap$Builder.put:(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMultimap$Builder;
+      38: pop
+      39: aload_3
+      40: getstatic     #145                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22283_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+      43: new           #19                 // class net/minecraft/world/entity/ai/attributes/AttributeModifier
+      46: dup
+      47: getstatic     #148                // Field f_41375_:Ljava/util/UUID;
+      50: ldc           #131                // String Weapon modifier
+      52: aload_0
+      53: getfield      #47                 // Field attackSpeed:D
+      56: getstatic     #135                // Field net/minecraft/world/entity/ai/attributes/AttributeModifier$Operation.ADDITION:Lnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;
+      59: invokespecial #138                // Method net/minecraft/world/entity/ai/attributes/AttributeModifier."<init>":(Ljava/util/UUID;Ljava/lang/String;DLnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;)V
+      62: invokevirtual #142                // Method com/google/common/collect/ImmutableMultimap$Builder.put:(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMultimap$Builder;
+      65: pop
+      66: aload_3
+      67: invokevirtual #151                // Method com/google/common/collect/ImmutableMultimap$Builder.build:()Lcom/google/common/collect/ImmutableMultimap;
+      70: areturn
+      71: aload_0
+      72: aload_1
+      73: aload_2
+      74: invokespecial #153                // Method yesman/epicfight/world/item/WeaponItem.getAttributeModifiers:(Lnet/minecraft/world/entity/EquipmentSlot;Lnet/minecraft/world/item/ItemStack;)Lcom/google/common/collect/Multimap;
+      77: areturn
+}

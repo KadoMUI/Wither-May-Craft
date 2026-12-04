@@ -1,0 +1,48 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="GPL-3.0-only (software); All Rights Reserved (models and textures)"
+[[mods]]
+modId="wmc"
+version="0.13.22-beta"
+displayName="Wither May Craft"
+authors="Jeredacted, Overlegen; original assets and code by their respective authors"
+description='''Minecraft 1.20.1 WMC source port with firearms, legacy weapon movesets and a four-phase Vergil encounter using EpicFight Nightfall's Yamato. Original player Yamato remains excluded. Runtime verification remains in progress.'''
+[[dependencies.wmc]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.0,48)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.wmc]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.wmc]]
+modId="epicfight"
+mandatory=true
+versionRange="[20.14.17,21)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.wmc]]
+modId="efn"
+mandatory=true
+versionRange="[3.4.2,3.4.3)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.wmc]]
+modId="aaa_particles"
+mandatory=true
+versionRange="[2.2.3,2.3)"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.wmc]]
+modId="wom"
+mandatory=true
+versionRange="[2.0.171,2.0.172)"
+ordering="AFTER"
+side="BOTH"

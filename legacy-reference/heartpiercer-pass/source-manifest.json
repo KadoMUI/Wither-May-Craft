@@ -1,0 +1,42 @@
+[
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/heartpiercer/HeartpiercerAnimations.java",
+    "sha256": "e99618a88adc45d359a288d213356326b01cc22a760a778494184bd8b3b35990"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/heartpiercer/HeartpiercerNetwork.java",
+    "sha256": "7749c4b656820cddc8b6cf7a39800b08f876666ce03c0b1fcfcc65aaf87788f4"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/HeartpiercerClient.java",
+    "sha256": "9e77e9b2e0c92ec8192098f1249c100829b364e392bc6c4ecf71c4d81e9398ff"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/WMCContentPort.java",
+    "sha256": "d767f19524a2a69d431d88ba845da94d7a7e6129db5143bf2750bd7ae3341860"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/LegacyLivingAnimations.java",
+    "sha256": "2d93f832299f64dda61031c19468c72e5038ffae34b4a0e2e9ab8d79ff89447d"
+  },
+  {
+    "source": "src/combatgametest/java/com/voidjam/wmc/port/epicfight/HeartpiercerGameTests.java",
+    "sha256": "ef13988656b8cf966f28d889535ecf797e31ef53d9b71feff776ffa7bbbb53a0"
+  },
+  {
+    "source": "src/clientaudit/java/com/voidjam/wmc/port/epicfight/TextureClientAudit.java",
+    "sha256": "8737b5df2ab27b696a84bf03054e03d5e9df5592f08f3e32899caad8beafde07"
+  },
+  {
+    "source": "src/main/resources/assets/wmc/animmodels/animations/heartpiercer/biped/asanginxst_heartpiercer.json",
+    "sha256": "e7a5b7fc1993e7cb6f8152eb6c9511c1f8a8cb2ca83b0c3abc525e5b87cf01b5"
+  },
+  {
+    "source": "src/main/resources/assets/wmc/animmodels/animations/heartpiercer/biped/data/asanginxst_heartpiercer.json",
+    "sha256": "89a06eb0eb2c29a66953c12e17a14d88f38255b384073b0d539127d2d29b4a96"
+  },
+  {
+    "source": "src/main/resources/assets/wmc/licenses/heartpiercer.txt",
+    "sha256": "b10cd8fffc3c524a00b83b47a354bcb6677f068ee2be803d4a9d4409fc1d5238"
+  }
+]

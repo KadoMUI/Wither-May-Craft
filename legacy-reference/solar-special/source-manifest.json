@@ -1,0 +1,22 @@
+[
+  {
+    "source": "src/combatgametest/java/com/voidjam/wmc/port/epicfight/RedQueenSolarGameTests.java",
+    "sha256": "4e017e996caf29347f0770878132d30b893b10a44899105c2b737405c38bca92"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/SolarBraseroHitParticle.java",
+    "sha256": "61c3d160bc3052d1a385eaba5701ec450303ea9c2cf6a0a51f035b744237eafe"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/client/SolarBraseroParticle.java",
+    "sha256": "c5cebfa6aaea54cce40dd86263491df3073bab3cf83a060f9de861418dd9beeb"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/solar/RedQueenSolarSpecial.java",
+    "sha256": "a22db33102a38ed8fcf55daeabe1da3cbbe838da880ff33508e24af161ef8a03"
+  },
+  {
+    "source": "src/main/java/com/voidjam/wmc/port/epicfight/solar/SolarBraseroAnimation.java",
+    "sha256": "7617550f02626ac68caa60f3fc3d4b3e68e25b49f501627be57d57298137cdb8"
+  }
+]

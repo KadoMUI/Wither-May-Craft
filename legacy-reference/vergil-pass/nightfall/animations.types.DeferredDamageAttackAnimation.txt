@@ -1,0 +1,251 @@
+Compiled from "DeferredDamageAttackAnimation.java"
+public class com.hm.efn.animations.types.DeferredDamageAttackAnimation extends com.hm.efn.animations.types.ScanAttackAnimation {
+  boolean hasSheathed;
+
+  public com.hm.efn.animations.types.DeferredDamageAttackAnimation(float, float, float, float, float, yesman.epicfight.api.collider.Collider, yesman.epicfight.api.animation.Joint, yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<? extends com.hm.efn.animations.types.DeferredDamageAttackAnimation>, yesman.epicfight.api.asset.AssetAccessor<? extends yesman.epicfight.api.model.Armature>);
+    Code:
+       0: aload_0
+       1: fload_1
+       2: fload_2
+       3: fload_3
+       4: fload         4
+       6: fload         5
+       8: aload         6
+      10: aload         7
+      12: aload         8
+      14: aload         9
+      16: invokespecial #41                 // Method com/hm/efn/animations/types/ScanAttackAnimation."<init>":(FFFFFLyesman/epicfight/api/collider/Collider;Lyesman/epicfight/api/animation/Joint;Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;)V
+      19: aload_0
+      20: iconst_0
+      21: putfield      #43                 // Field hasSheathed:Z
+      24: return
+
+  public com.hm.efn.animations.types.DeferredDamageAttackAnimation(float, float, float, float, float, net.minecraft.world.InteractionHand, yesman.epicfight.api.collider.Collider, yesman.epicfight.api.animation.Joint, yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<? extends com.hm.efn.animations.types.DeferredDamageAttackAnimation>, yesman.epicfight.api.asset.AssetAccessor<? extends yesman.epicfight.api.model.Armature>);
+    Code:
+       0: aload_0
+       1: fload_1
+       2: fload_2
+       3: fload_3
+       4: fload         4
+       6: fload         5
+       8: aload         6
+      10: aload         7
+      12: aload         8
+      14: aload         9
+      16: aload         10
+      18: invokespecial #65                 // Method com/hm/efn/animations/types/ScanAttackAnimation."<init>":(FFFFFLnet/minecraft/world/InteractionHand;Lyesman/epicfight/api/collider/Collider;Lyesman/epicfight/api/animation/Joint;Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;)V
+      21: aload_0
+      22: iconst_0
+      23: putfield      #43                 // Field hasSheathed:Z
+      26: return
+
+  public com.hm.efn.animations.types.DeferredDamageAttackAnimation(float, yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<? extends com.hm.efn.animations.types.DeferredDamageAttackAnimation>, yesman.epicfight.api.asset.AssetAccessor<? extends yesman.epicfight.api.model.Armature>, yesman.epicfight.api.animation.types.AttackAnimation$Phase...);
+    Code:
+       0: aload_0
+       1: fload_1
+       2: aload_2
+       3: aload_3
+       4: aload         4
+       6: invokespecial #71                 // Method com/hm/efn/animations/types/ScanAttackAnimation."<init>":(FLyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;[Lyesman/epicfight/api/animation/types/AttackAnimation$Phase;)V
+       9: aload_0
+      10: iconst_0
+      11: putfield      #43                 // Field hasSheathed:Z
+      14: return
+
+  public com.hm.efn.animations.types.DeferredDamageAttackAnimation(float, float, float, float, net.minecraft.world.InteractionHand, yesman.epicfight.api.collider.Collider, yesman.epicfight.api.animation.Joint, yesman.epicfight.api.animation.AnimationManager$AnimationAccessor<? extends com.hm.efn.animations.types.DeferredDamageAttackAnimation>, yesman.epicfight.api.asset.AssetAccessor<? extends yesman.epicfight.api.model.Armature>);
+    Code:
+       0: aload_0
+       1: fload_1
+       2: fload_2
+       3: fload_3
+       4: fload         4
+       6: aload         5
+       8: aload         6
+      10: aload         7
+      12: aload         8
+      14: aload         9
+      16: invokespecial #77                 // Method com/hm/efn/animations/types/ScanAttackAnimation."<init>":(FFFFLnet/minecraft/world/InteractionHand;Lyesman/epicfight/api/collider/Collider;Lyesman/epicfight/api/animation/Joint;Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/asset/AssetAccessor;)V
+      19: aload_0
+      20: iconst_0
+      21: putfield      #43                 // Field hasSheathed:Z
+      24: aload_0
+      25: getstatic     #81                 // Field yesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty.CANCELABLE_MOVE:Lyesman/epicfight/api/animation/property/AnimationProperty$ActionAnimationProperty;
+      28: iconst_0
+      29: invokestatic  #87                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      32: invokevirtual #91                 // Method addProperty:(Lyesman/epicfight/api/animation/property/AnimationProperty$StaticAnimationProperty;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StaticAnimation;
+      35: pop
+      36: return
+
+  public yesman.epicfight.api.animation.AnimationClip getAnimationClip();
+    Code:
+       0: aload_0
+       1: invokespecial #96                 // Method com/hm/efn/animations/types/ScanAttackAnimation.getAnimationClip:()Lyesman/epicfight/api/animation/AnimationClip;
+       4: areturn
+
+  public void attackTick(yesman.epicfight.world.capabilities.entitypatch.LivingEntityPatch<?>, yesman.epicfight.api.asset.AssetAccessor<? extends yesman.epicfight.api.animation.types.DynamicAnimation>);
+    Code:
+       0: aload_1
+       1: invokevirtual #105                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getAnimator:()Lyesman/epicfight/api/animation/Animator;
+       4: aload_0
+       5: invokevirtual #109                // Method getAccessor:()Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+       8: invokevirtual #115                // Method yesman/epicfight/api/animation/Animator.getPlayerFor:(Lyesman/epicfight/api/asset/AssetAccessor;)Lyesman/epicfight/api/animation/AnimationPlayer;
+      11: astore_3
+      12: aload_3
+      13: invokevirtual #121                // Method yesman/epicfight/api/animation/AnimationPlayer.getElapsedTime:()F
+      16: fstore        4
+      18: aload_3
+      19: invokevirtual #124                // Method yesman/epicfight/api/animation/AnimationPlayer.getPrevElapsedTime:()F
+      22: fstore        5
+      24: aload_0
+      25: aload_1
+      26: fload         4
+      28: invokevirtual #128                // Method getState:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;F)Lyesman/epicfight/api/animation/types/EntityState;
+      31: astore        6
+      33: aload_0
+      34: aload_1
+      35: fload         5
+      37: invokevirtual #128                // Method getState:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;F)Lyesman/epicfight/api/animation/types/EntityState;
+      40: astore        7
+      42: aload_0
+      43: fload         4
+      45: invokevirtual #132                // Method getPhaseByTime:(F)Lyesman/epicfight/api/animation/types/AttackAnimation$Phase;
+      48: astore        8
+      50: aload         6
+      52: invokevirtual #136                // Method yesman/epicfight/api/animation/types/EntityState.getLevel:()I
+      55: iconst_1
+      56: if_icmpne     127
+      59: aload         6
+      61: invokevirtual #140                // Method yesman/epicfight/api/animation/types/EntityState.turningLocked:()Z
+      64: ifne          127
+      67: aload_1
+      68: instanceof    #142                // class yesman/epicfight/world/capabilities/entitypatch/MobPatch
+      71: ifeq          127
+      74: aload_1
+      75: checkcast     #142                // class yesman/epicfight/world/capabilities/entitypatch/MobPatch
+      78: astore        9
+      80: aload         9
+      82: invokevirtual #146                // Method yesman/epicfight/world/capabilities/entitypatch/MobPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      85: checkcast     #148                // class net/minecraft/world/entity/Mob
+      88: invokevirtual #152                // Method net/minecraft/world/entity/Mob.m_21573_:()Lnet/minecraft/world/entity/ai/navigation/PathNavigation;
+      91: invokevirtual #158                // Method net/minecraft/world/entity/ai/navigation/PathNavigation.m_26573_:()V
+      94: aload_1
+      95: invokevirtual #159                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+      98: checkcast     #161                // class net/minecraft/world/entity/LivingEntity
+     101: fconst_2
+     102: putfield      #164                // Field net/minecraft/world/entity/LivingEntity.f_20921_:F
+     105: aload_1
+     106: invokevirtual #168                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getTarget:()Lnet/minecraft/world/entity/LivingEntity;
+     109: astore        10
+     111: aload         10
+     113: ifnull        127
+     116: aload_1
+     117: aload         10
+     119: aload_1
+     120: invokevirtual #171                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.getYRotLimit:()F
+     123: iconst_0
+     124: invokevirtual #175                // Method yesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch.rotateTo:(Lnet/minecraft/world/entity/Entity;FZ)V
+     127: aload         7
+     129: invokevirtual #180                // Method yesman/epicfight/api/animation/types/EntityState.attacking:()Z
+     132: ifne          161
+     135: aload         6
+     137: invokevirtual #180                // Method yesman/epicfight/api/animation/types/EntityState.attacking:()Z
+     140: ifne          161
+     143: aload         7
+     145: invokevirtual #136                // Method yesman/epicfight/api/animation/types/EntityState.getLevel:()I
+     148: iconst_2
+     149: if_icmpge     176
+     152: aload         6
+     154: invokevirtual #136                // Method yesman/epicfight/api/animation/types/EntityState.getLevel:()I
+     157: iconst_2
+     158: if_icmple     176
+     161: aload_0
+     162: aload_1
+     163: fload         5
+     165: fload         4
+     167: aload         7
+     169: aload         6
+     171: aload         8
+     173: invokevirtual #184                // Method ScanTarget:(Lyesman/epicfight/world/capabilities/entitypatch/LivingEntityPatch;FFLyesman/epicfight/api/animation/types/EntityState;Lyesman/epicfight/api/animation/types/EntityState;Lyesman/epicfight/api/animation/types/AttackAnimation$Phase;)V
+     176: return
+
+  protected void bindPhaseState(yesman.epicfight.api.animation.types.AttackAnimation$Phase);
+    Code:
+       0: aload_0
+       1: getfield      #209                // Field stateSpectrumBlueprint:Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+       4: aload_1
+       5: getfield      #212                // Field yesman/epicfight/api/animation/types/AttackAnimation$Phase.start:F
+       8: aload_1
+       9: getfield      #214                // Field yesman/epicfight/api/animation/types/AttackAnimation$Phase.preDelay:F
+      12: invokevirtual #218                // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.newTimePair:(FF)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      15: getstatic     #222                // Field yesman/epicfight/api/animation/types/EntityState.PHASE_LEVEL:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      18: iconst_1
+      19: invokestatic  #227                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      22: invokevirtual #231                // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      25: aload_1
+      26: getfield      #212                // Field yesman/epicfight/api/animation/types/AttackAnimation$Phase.start:F
+      29: aload_1
+      30: getfield      #233                // Field yesman/epicfight/api/animation/types/AttackAnimation$Phase.recovery:F
+      33: invokevirtual #218                // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.newTimePair:(FF)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      36: getstatic     #236                // Field yesman/epicfight/api/animation/types/EntityState.MOVEMENT_LOCKED:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      39: iconst_1
+      40: invokestatic  #87                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      43: invokevirtual #231                // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      46: getstatic     #239                // Field yesman/epicfight/api/animation/types/EntityState.UPDATE_LIVING_MOTION:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      49: iconst_0
+      50: invokestatic  #87                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      53: invokevirtual #231                // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      56: getstatic     #242                // Field yesman/epicfight/api/animation/types/EntityState.CAN_BASIC_ATTACK:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      59: iconst_0
+      60: invokestatic  #87                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      63: invokevirtual #231                // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      66: getstatic     #245                // Field yesman/epicfight/api/animation/types/EntityState.CAN_SKILL_EXECUTION:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      69: iconst_0
+      70: invokestatic  #87                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      73: invokevirtual #231                // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      76: aload_1
+      77: getfield      #212                // Field yesman/epicfight/api/animation/types/AttackAnimation$Phase.start:F
+      80: aload_1
+      81: getfield      #248                // Field yesman/epicfight/api/animation/types/AttackAnimation$Phase.end:F
+      84: invokevirtual #218                // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.newTimePair:(FF)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      87: getstatic     #251                // Field yesman/epicfight/api/animation/types/EntityState.INACTION:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+      90: iconst_1
+      91: invokestatic  #87                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      94: invokevirtual #231                // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+      97: aload_1
+      98: getfield      #214                // Field yesman/epicfight/api/animation/types/AttackAnimation$Phase.preDelay:F
+     101: aload_1
+     102: getfield      #253                // Field yesman/epicfight/api/animation/types/AttackAnimation$Phase.contact:F
+     105: ldc           #254                // float 0.01f
+     107: fadd
+     108: invokevirtual #218                // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.newTimePair:(FF)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+     111: getstatic     #257                // Field yesman/epicfight/api/animation/types/EntityState.ATTACKING:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+     114: iconst_1
+     115: invokestatic  #87                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     118: invokevirtual #231                // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+     121: getstatic     #222                // Field yesman/epicfight/api/animation/types/EntityState.PHASE_LEVEL:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+     124: iconst_2
+     125: invokestatic  #227                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     128: invokevirtual #231                // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+     131: aload_1
+     132: getfield      #253                // Field yesman/epicfight/api/animation/types/AttackAnimation$Phase.contact:F
+     135: ldc           #254                // float 0.01f
+     137: fadd
+     138: aload_1
+     139: getfield      #248                // Field yesman/epicfight/api/animation/types/AttackAnimation$Phase.end:F
+     142: invokevirtual #218                // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.newTimePair:(FF)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+     145: getstatic     #222                // Field yesman/epicfight/api/animation/types/EntityState.PHASE_LEVEL:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+     148: iconst_3
+     149: invokestatic  #227                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     152: invokevirtual #231                // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+     155: aload_1
+     156: getfield      #212                // Field yesman/epicfight/api/animation/types/AttackAnimation$Phase.start:F
+     159: aload_1
+     160: getfield      #248                // Field yesman/epicfight/api/animation/types/AttackAnimation$Phase.end:F
+     163: invokevirtual #218                // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.newTimePair:(FF)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+     166: getstatic     #260                // Field yesman/epicfight/api/animation/types/EntityState.TURNING_LOCKED:Lyesman/epicfight/api/animation/types/EntityState$StateFactor;
+     169: iconst_1
+     170: invokestatic  #87                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     173: invokevirtual #231                // Method yesman/epicfight/api/animation/types/StateSpectrum$Blueprint.addState:(Lyesman/epicfight/api/animation/types/EntityState$StateFactor;Ljava/lang/Object;)Lyesman/epicfight/api/animation/types/StateSpectrum$Blueprint;
+     176: pop
+     177: return
+}

@@ -1,0 +1,33 @@
+        ENDERBLASTER_ONEHAND_SHOOT_3 = new SpecialAttackAnimation(0.05f, 0.7f, 0.7f, 0.75f, 1.2f, WOMColliders.ENDER_LASER, biped.toolR, "biped/skill/enderblaster_onehand_shoot_3", (Armature)biped).addProperty(AnimationProperty.AttackPhaseProperty.DAMAGE_MODIFIER, ValueModifier.multiplier((float)2.0f)).addProperty(AnimationProperty.AttackPhaseProperty.EXTRA_DAMAGE, Set.of(WOMExtraDamageInstance.WOM_SWEEPING_EDGE_ENCHANTMENT.create(new float[]{1.0f}))).addProperty(AnimationProperty.AttackPhaseProperty.MAX_STRIKES_MODIFIER, (Object)ValueModifier.multiplier((float)4.0f)).addProperty(AnimationProperty.AttackPhaseProperty.STUN_TYPE, (Object)StunType.NONE).addProperty(AnimationProperty.AttackPhaseProperty.SWING_SOUND, (Object)SoundEvents.f_11705_).addProperty(AnimationProperty.AttackPhaseProperty.HIT_SOUND, (Object)SoundEvents.f_11928_).addProperty(AnimationProperty.AttackPhaseProperty.PARTICLE, WOMParticles.ENDERBLASTER_BULLET_HIT).addProperty(AnimationProperty.AttackPhaseProperty.SOURCE_TAG, Set.of(SourceTags.WEAPON_INNATE)).addProperty(AnimationProperty.AttackAnimationProperty.BASIS_ATTACK_SPEED, (Object)Float.valueOf(2.0f)).addProperty(AnimationProperty.AttackAnimationProperty.ATTACK_SPEED_FACTOR, (Object)Float.valueOf(1.0f)).addProperty(AnimationProperty.AttackAnimationProperty.FIXED_MOVE_DISTANCE, (Object)true).addProperty(AnimationProperty.ActionAnimationProperty.CANCELABLE_MOVE, (Object)false).addEvents(new AnimationEvent.TimeStampedEvent[]{AnimationEvent.TimeStampedEvent.create((float)0.0f, (entitypatch, self, params) -> {
+            if (entitypatch instanceof PlayerPatch) {
+                ((LivingEntity)entitypatch.getOriginal()).f_19853_.m_6269_((Player)entitypatch.getOriginal(), entitypatch.getOriginal(), EpicFightSounds.BUZZ, SoundSource.PLAYERS, 0.6f, 1.5f);
+            }
+        }, (AnimationEvent.Side)AnimationEvent.Side.CLIENT), AnimationEvent.TimeStampedEvent.create((float)0.75f, (entitypatch, self, params) -> {
+            if (entitypatch instanceof PlayerPatch) {
+                ((LivingEntity)entitypatch.getOriginal()).f_19853_.m_6269_((Player)entitypatch.getOriginal(), entitypatch.getOriginal(), EpicFightSounds.LASER_BLAST, SoundSource.PLAYERS, 0.7f, 1.0f);
+            }
+            OpenMatrix4f transformMatrix = entitypatch.getArmature().getBindedTransformFor(entitypatch.getArmature().getPose(1.0f), Armatures.BIPED.toolR);
+            OpenMatrix4f transformMatrix2 = entitypatch.getArmature().getBindedTransformFor(entitypatch.getArmature().getPose(1.0f), Armatures.BIPED.toolR);
+            transformMatrix.translate(new Vec3f(0.0f, -0.6f, -0.3f));
+            transformMatrix2.translate(new Vec3f(0.0f, -0.8f, -0.3f));
+            OpenMatrix4f CORRECTION = new OpenMatrix4f().rotate(-((float)Math.toRadians(((LivingEntity)entitypatch.getOriginal()).f_19859_ + 180.0f)), new Vec3f(0.0f, 1.0f, 0.0f));
+            OpenMatrix4f.mul((OpenMatrix4f)CORRECTION, (OpenMatrix4f)transformMatrix, (OpenMatrix4f)transformMatrix);
+            OpenMatrix4f.mul((OpenMatrix4f)CORRECTION, (OpenMatrix4f)transformMatrix2, (OpenMatrix4f)transformMatrix2);
+            int n = 40;
+            double r = 0.2;
+            double t = 0.01;
+            for (int i = 0; i < n; ++i) {
+                double theta = Math.PI * 2 * new Random().nextDouble();
+                double phi = (new Random().nextDouble() - 0.5) * Math.PI * t / r;
+                double x = r * Math.cos(phi) * Math.cos(theta);
+                double y = r * Math.cos(phi) * Math.sin(theta);
+                double z = r * Math.sin(phi);
+                Vec3f direction = new Vec3f((float)x, (float)y, (float)z);
+                OpenMatrix4f rotation = new OpenMatrix4f().rotate(-((float)Math.toRadians(((LivingEntity)entitypatch.getOriginal()).f_20884_)), new Vec3f(0.0f, 1.0f, 0.0f));
+                rotation.rotate((transformMatrix.m11 + 0.07f) * 1.5f, new Vec3f(1.0f, 0.0f, 0.0f));
+                OpenMatrix4f.transform3v((OpenMatrix4f)rotation, (Vec3f)direction, (Vec3f)direction);
+                ((LivingEntity)entitypatch.getOriginal()).f_19853_.m_7106_((ParticleOptions)ParticleTypes.f_123799_, (double)transformMatrix.m30 + ((LivingEntity)entitypatch.getOriginal()).m_20185_(), (double)transformMatrix.m31 + ((LivingEntity)entitypatch.getOriginal()).m_20186_(), (double)transformMatrix.m32 + ((LivingEntity)entitypatch.getOriginal()).m_20189_(), (double)(transformMatrix2.m30 - transformMatrix.m30 + direction.x), (double)(transformMatrix2.m31 - transformMatrix.m31 + direction.y), (double)(transformMatrix2.m32 - transformMatrix.m32 + direction.z));
+            }
+            HitResult ray = ((LivingEntity)entitypatch.getOriginal()).m_19907_(10.0, 0.7f, false);
+            ((LivingEntity)entitypatch.getOriginal()).f_19853_.m_7106_((ParticleOptions)EpicFightParticles.LASER.get(), (double)transformMatrix.m30 + ((LivingEntity)entitypatch.getOriginal()).m_20185_(), (double)transformMatrix.m31 + ((LivingEntity)entitypatch.getOriginal()).m_20186_(), (double)transformMatrix.m32 + ((LivingEntity)entitypatch.getOriginal()).m_20189_(), ray.m_82450_().f_82479_, ray.m_82450_().f_82480_, ray.m_82450_().f_82481_);
+        }, (AnimationEvent.Side)AnimationEvent.Side.CLIENT)});

@@ -1,0 +1,282 @@
+Compiled from "EFNAirborneCondition.java"
+public class com.hm.efn.comboevents.condition.state.EFNAirborneCondition implements yesman.epicfight.data.conditions.Condition<yesman.epicfight.world.capabilities.entitypatch.player.PlayerPatch<?>> {
+  private final boolean strictMode;
+
+  private final float minAirborneDistance;
+
+  public com.hm.efn.comboevents.condition.state.EFNAirborneCondition();
+    Code:
+       0: aload_0
+       1: iconst_1
+       2: ldc           #23                 // float 0.5f
+       4: invokespecial #26                 // Method "<init>":(ZF)V
+       7: return
+
+  public com.hm.efn.comboevents.condition.state.EFNAirborneCondition(boolean, float);
+    Code:
+       0: aload_0
+       1: invokespecial #30                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: iload_1
+       6: putfield      #32                 // Field strictMode:Z
+       9: aload_0
+      10: fload_2
+      11: putfield      #34                 // Field minAirborneDistance:F
+      14: return
+
+  public yesman.epicfight.data.conditions.Condition<yesman.epicfight.world.capabilities.entitypatch.player.PlayerPatch<?>> read(net.minecraft.nbt.CompoundTag);
+    Code:
+       0: aload_1
+       1: ldc           #38                 // String strictMode
+       3: invokevirtual #44                 // Method net/minecraft/nbt/CompoundTag.m_128441_:(Ljava/lang/String;)Z
+       6: ifeq          18
+       9: aload_1
+      10: ldc           #38                 // String strictMode
+      12: invokevirtual #47                 // Method net/minecraft/nbt/CompoundTag.m_128471_:(Ljava/lang/String;)Z
+      15: ifeq          22
+      18: iconst_1
+      19: goto          23
+      22: iconst_0
+      23: istore_2
+      24: aload_1
+      25: ldc           #49                 // String minDistance
+      27: invokevirtual #44                 // Method net/minecraft/nbt/CompoundTag.m_128441_:(Ljava/lang/String;)Z
+      30: ifeq          42
+      33: aload_1
+      34: ldc           #49                 // String minDistance
+      36: invokevirtual #53                 // Method net/minecraft/nbt/CompoundTag.m_128457_:(Ljava/lang/String;)F
+      39: goto          44
+      42: ldc           #54                 // float 1.7f
+      44: fstore_3
+      45: new           #2                  // class com/hm/efn/comboevents/condition/state/EFNAirborneCondition
+      48: dup
+      49: iload_2
+      50: fload_3
+      51: invokespecial #26                 // Method "<init>":(ZF)V
+      54: areturn
+
+  public net.minecraft.nbt.CompoundTag serializePredicate();
+    Code:
+       0: new           #40                 // class net/minecraft/nbt/CompoundTag
+       3: dup
+       4: invokespecial #61                 // Method net/minecraft/nbt/CompoundTag."<init>":()V
+       7: astore_1
+       8: aload_1
+       9: ldc           #38                 // String strictMode
+      11: aload_0
+      12: getfield      #32                 // Field strictMode:Z
+      15: invokevirtual #65                 // Method net/minecraft/nbt/CompoundTag.m_128379_:(Ljava/lang/String;Z)V
+      18: aload_1
+      19: ldc           #49                 // String minDistance
+      21: aload_0
+      22: getfield      #34                 // Field minAirborneDistance:F
+      25: invokevirtual #69                 // Method net/minecraft/nbt/CompoundTag.m_128350_:(Ljava/lang/String;F)V
+      28: aload_1
+      29: areturn
+
+  public boolean predicate(yesman.epicfight.world.capabilities.entitypatch.player.PlayerPatch<?>);
+    Code:
+       0: aload_1
+       1: invokevirtual #79                 // Method yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch.getOriginal:()Lnet/minecraft/world/entity/Entity;
+       4: checkcast     #81                 // class net/minecraft/world/entity/player/Player
+       7: astore_2
+       8: aload_0
+       9: aload_2
+      10: invokevirtual #85                 // Method isFloatingInFluid:(Lnet/minecraft/world/entity/player/Player;)Z
+      13: ifeq          18
+      16: iconst_1
+      17: ireturn
+      18: aload_2
+      19: invokevirtual #89                 // Method net/minecraft/world/entity/player/Player.m_20096_:()Z
+      22: ifeq          27
+      25: iconst_0
+      26: ireturn
+      27: aload_2
+      28: getstatic     #95                 // Field com/hm/efn/registries/EFNMobEffectRegistry.VERTICALSTOP:Lnet/minecraftforge/registries/RegistryObject;
+      31: invokevirtual #101                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      34: checkcast     #103                // class net/minecraft/world/effect/MobEffect
+      37: invokevirtual #107                // Method net/minecraft/world/entity/player/Player.m_21023_:(Lnet/minecraft/world/effect/MobEffect;)Z
+      40: ifeq          45
+      43: iconst_1
+      44: ireturn
+      45: aload_0
+      46: getfield      #32                 // Field strictMode:Z
+      49: ifeq          68
+      52: aload_0
+      53: aload_2
+      54: invokevirtual #110                // Method checkStrictAirborne:(Lnet/minecraft/world/entity/player/Player;)Z
+      57: ifeq          72
+      60: aload_0
+      61: aload_2
+      62: invokevirtual #113                // Method checkAirborneDistance:(Lnet/minecraft/world/entity/player/Player;)Z
+      65: ifeq          72
+      68: iconst_1
+      69: goto          73
+      72: iconst_0
+      73: ireturn
+
+  private boolean isFloatingInFluid(net.minecraft.world.entity.player.Player);
+    Code:
+       0: aload_1
+       1: invokevirtual #121                // Method net/minecraft/world/entity/player/Player.m_20069_:()Z
+       4: istore_2
+       5: aload_1
+       6: invokevirtual #124                // Method net/minecraft/world/entity/player/Player.m_20077_:()Z
+       9: istore_3
+      10: iload_2
+      11: ifne          20
+      14: iload_3
+      15: ifne          20
+      18: iconst_0
+      19: ireturn
+      20: aload_1
+      21: invokevirtual #128                // Method net/minecraft/world/entity/player/Player.m_20185_:()D
+      24: aload_1
+      25: invokevirtual #131                // Method net/minecraft/world/entity/player/Player.m_20186_:()D
+      28: ldc2_w        #132                // double 0.1d
+      31: dsub
+      32: aload_1
+      33: invokevirtual #136                // Method net/minecraft/world/entity/player/Player.m_20189_:()D
+      36: invokestatic  #140                // Method net/minecraft/core/BlockPos.m_274561_:(DDD)Lnet/minecraft/core/BlockPos;
+      39: astore        4
+      41: aload_1
+      42: invokevirtual #144                // Method net/minecraft/world/entity/player/Player.m_9236_:()Lnet/minecraft/world/level/Level;
+      45: aload         4
+      47: invokevirtual #150                // Method net/minecraft/world/level/Level.m_8055_:(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/level/block/state/BlockState;
+      50: astore        5
+      52: aload         5
+      54: invokevirtual #156                // Method net/minecraft/world/level/block/state/BlockState.m_60819_:()Lnet/minecraft/world/level/material/FluidState;
+      57: astore        6
+      59: aload         6
+      61: invokevirtual #161                // Method net/minecraft/world/level/material/FluidState.m_76178_:()Z
+      64: ifne          71
+      67: iconst_1
+      68: goto          72
+      71: iconst_0
+      72: istore        7
+      74: aload         5
+      76: invokevirtual #164                // Method net/minecraft/world/level/block/state/BlockState.m_60795_:()Z
+      79: istore        8
+      81: aload_1
+      82: invokevirtual #168                // Method net/minecraft/world/entity/player/Player.m_20184_:()Lnet/minecraft/world/phys/Vec3;
+      85: astore        9
+      87: aload         9
+      89: invokevirtual #173                // Method net/minecraft/world/phys/Vec3.m_82556_:()D
+      92: ldc2_w        #174                // double 0.001d
+      95: dcmpl
+      96: ifle          103
+      99: iconst_1
+     100: goto          104
+     103: iconst_0
+     104: istore        10
+     106: iload         7
+     108: ifne          121
+     111: iload         8
+     113: ifne          121
+     116: iload         10
+     118: ifeq          132
+     121: aload_1
+     122: invokevirtual #89                 // Method net/minecraft/world/entity/player/Player.m_20096_:()Z
+     125: ifne          132
+     128: iconst_1
+     129: goto          133
+     132: iconst_0
+     133: ireturn
+
+  private boolean checkStrictAirborne(net.minecraft.world.entity.player.Player);
+    Code:
+       0: aload_1
+       1: invokevirtual #121                // Method net/minecraft/world/entity/player/Player.m_20069_:()Z
+       4: ifne          49
+       7: aload_1
+       8: invokevirtual #191                // Method net/minecraft/world/entity/player/Player.m_6147_:()Z
+      11: ifne          49
+      14: aload_1
+      15: invokevirtual #194                // Method net/minecraft/world/entity/player/Player.m_20159_:()Z
+      18: ifne          49
+      21: aload_1
+      22: invokevirtual #197                // Method net/minecraft/world/entity/player/Player.m_21255_:()Z
+      25: ifne          49
+      28: aload_1
+      29: invokevirtual #124                // Method net/minecraft/world/entity/player/Player.m_20077_:()Z
+      32: ifne          49
+      35: aload_1
+      36: invokevirtual #201                // Method net/minecraft/world/entity/player/Player.m_150110_:()Lnet/minecraft/world/entity/player/Abilities;
+      39: getfield      #206                // Field net/minecraft/world/entity/player/Abilities.f_35935_:Z
+      42: ifne          49
+      45: iconst_1
+      46: goto          50
+      49: iconst_0
+      50: ireturn
+
+  private boolean checkAirborneDistance(net.minecraft.world.entity.player.Player);
+    Code:
+       0: new           #10                 // class net/minecraft/core/BlockPos$MutableBlockPos
+       3: dup
+       4: aload_1
+       5: invokevirtual #128                // Method net/minecraft/world/entity/player/Player.m_20185_:()D
+       8: aload_1
+       9: invokevirtual #131                // Method net/minecraft/world/entity/player/Player.m_20186_:()D
+      12: ldc2_w        #132                // double 0.1d
+      15: dsub
+      16: aload_1
+      17: invokevirtual #136                // Method net/minecraft/world/entity/player/Player.m_20189_:()D
+      20: invokespecial #209                // Method net/minecraft/core/BlockPos$MutableBlockPos."<init>":(DDD)V
+      23: astore_2
+      24: iconst_0
+      25: istore        4
+      27: aload_1
+      28: invokevirtual #144                // Method net/minecraft/world/entity/player/Player.m_9236_:()Lnet/minecraft/world/level/Level;
+      31: aload_2
+      32: invokevirtual #150                // Method net/minecraft/world/level/Level.m_8055_:(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/level/block/state/BlockState;
+      35: astore_3
+      36: aload_2
+      37: iconst_0
+      38: iconst_m1
+      39: iconst_0
+      40: invokevirtual #213                // Method net/minecraft/core/BlockPos$MutableBlockPos.m_122184_:(III)Lnet/minecraft/core/BlockPos$MutableBlockPos;
+      43: pop
+      44: iinc          4, 1
+      47: aload_3
+      48: invokevirtual #164                // Method net/minecraft/world/level/block/state/BlockState.m_60795_:()Z
+      51: ifne          64
+      54: aload_3
+      55: invokevirtual #217                // Method net/minecraft/world/level/block/state/BlockState.m_60734_:()Lnet/minecraft/world/level/block/Block;
+      58: instanceof    #219                // class net/minecraft/world/level/block/BushBlock
+      61: ifeq          71
+      64: iload         4
+      66: bipush        10
+      68: if_icmplt     27
+      71: aload_1
+      72: invokevirtual #131                // Method net/minecraft/world/entity/player/Player.m_20186_:()D
+      75: aload_2
+      76: invokevirtual #223                // Method net/minecraft/core/BlockPos$MutableBlockPos.m_123342_:()I
+      79: i2d
+      80: dsub
+      81: dconst_1
+      82: dsub
+      83: d2f
+      84: fstore        5
+      86: fload         5
+      88: aload_0
+      89: getfield      #34                 // Field minAirborneDistance:F
+      92: fcmpl
+      93: iflt          100
+      96: iconst_1
+      97: goto          101
+     100: iconst_0
+     101: ireturn
+
+  public java.util.List<yesman.epicfight.data.conditions.Condition$ParameterEditor> getAcceptingParameters(net.minecraft.client.gui.screens.Screen);
+    Code:
+       0: aconst_null
+       1: areturn
+
+  public boolean predicate(java.lang.Object);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #75                 // class yesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch
+       5: invokevirtual #235                // Method predicate:(Lyesman/epicfight/world/capabilities/entitypatch/player/PlayerPatch;)Z
+       8: ireturn
+}

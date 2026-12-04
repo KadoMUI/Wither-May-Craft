@@ -1,0 +1,135 @@
+Compiled from "EFNKeyMappings.java"
+public class com.hm.efn.client.input.keymapping.EFNKeyMappings {
+  public static final net.minecraft.client.KeyMapping DOPPELGANGER;
+
+  public static final net.minecraft.client.KeyMapping DOPPELGANGER_DELAY;
+
+  public static final net.minecraft.client.KeyMapping ANGEL;
+
+  public static final net.minecraft.client.KeyMapping DEMON;
+
+  public static final net.minecraft.client.KeyMapping EFN_ARTS;
+
+  public static final net.minecraft.client.KeyMapping SUMMONED_SWORD;
+
+  public static final net.minecraft.client.KeyMapping ZANSETSU_INPUT_SWITCH;
+
+  public com.hm.efn.client.input.keymapping.EFNKeyMappings();
+    Code:
+       0: aload_0
+       1: invokespecial #37                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void registerKeys(net.minecraftforge.client.event.RegisterKeyMappingsEvent);
+    Code:
+       0: aload_0
+       1: getstatic     #44                 // Field DOPPELGANGER:Lnet/minecraft/client/KeyMapping;
+       4: invokevirtual #50                 // Method net/minecraftforge/client/event/RegisterKeyMappingsEvent.register:(Lnet/minecraft/client/KeyMapping;)V
+       7: aload_0
+       8: getstatic     #52                 // Field DOPPELGANGER_DELAY:Lnet/minecraft/client/KeyMapping;
+      11: invokevirtual #50                 // Method net/minecraftforge/client/event/RegisterKeyMappingsEvent.register:(Lnet/minecraft/client/KeyMapping;)V
+      14: aload_0
+      15: getstatic     #54                 // Field SUMMONED_SWORD:Lnet/minecraft/client/KeyMapping;
+      18: invokevirtual #50                 // Method net/minecraftforge/client/event/RegisterKeyMappingsEvent.register:(Lnet/minecraft/client/KeyMapping;)V
+      21: aload_0
+      22: getstatic     #56                 // Field ZANSETSU_INPUT_SWITCH:Lnet/minecraft/client/KeyMapping;
+      25: invokevirtual #50                 // Method net/minecraftforge/client/event/RegisterKeyMappingsEvent.register:(Lnet/minecraft/client/KeyMapping;)V
+      28: aload_0
+      29: getstatic     #58                 // Field EFN_ARTS:Lnet/minecraft/client/KeyMapping;
+      32: invokevirtual #50                 // Method net/minecraftforge/client/event/RegisterKeyMappingsEvent.register:(Lnet/minecraft/client/KeyMapping;)V
+      35: aload_0
+      36: getstatic     #60                 // Field ANGEL:Lnet/minecraft/client/KeyMapping;
+      39: invokevirtual #50                 // Method net/minecraftforge/client/event/RegisterKeyMappingsEvent.register:(Lnet/minecraft/client/KeyMapping;)V
+      42: aload_0
+      43: getstatic     #62                 // Field DEMON:Lnet/minecraft/client/KeyMapping;
+      46: invokevirtual #50                 // Method net/minecraftforge/client/event/RegisterKeyMappingsEvent.register:(Lnet/minecraft/client/KeyMapping;)V
+      49: getstatic     #68                 // Field com/hm/efn/gameasset/EFNComboTypes.KEY_DOPPELGANGER:Lcom/hm/efn/gameasset/EFNComboTypes;
+      52: getstatic     #44                 // Field DOPPELGANGER:Lnet/minecraft/client/KeyMapping;
+      55: invokestatic  #73                 // Method com/p1nero/invincible/client/InputManager.register:(Lcom/p1nero/invincible/api/skill/ComboType;Lnet/minecraft/client/KeyMapping;)V
+      58: getstatic     #76                 // Field com/hm/efn/gameasset/EFNComboTypes.KEY_EFN_ARTS:Lcom/hm/efn/gameasset/EFNComboTypes;
+      61: getstatic     #58                 // Field EFN_ARTS:Lnet/minecraft/client/KeyMapping;
+      64: invokestatic  #73                 // Method com/p1nero/invincible/client/InputManager.register:(Lcom/p1nero/invincible/api/skill/ComboType;Lnet/minecraft/client/KeyMapping;)V
+      67: getstatic     #79                 // Field com/hm/efn/gameasset/EFNComboTypes.KEY_SUMMONED_SWORD:Lcom/hm/efn/gameasset/EFNComboTypes;
+      70: getstatic     #54                 // Field SUMMONED_SWORD:Lnet/minecraft/client/KeyMapping;
+      73: invokestatic  #73                 // Method com/p1nero/invincible/client/InputManager.register:(Lcom/p1nero/invincible/api/skill/ComboType;Lnet/minecraft/client/KeyMapping;)V
+      76: return
+
+  public static net.minecraft.network.chat.Component getName(net.minecraft.client.KeyMapping);
+    Code:
+       0: aload_0
+       1: invokevirtual #89                 // Method net/minecraft/client/KeyMapping.m_90863_:()Lnet/minecraft/network/chat/Component;
+       4: areturn
+
+  public static net.minecraft.network.chat.Component getTranslatableDoppelganger();
+    Code:
+       0: getstatic     #44                 // Field DOPPELGANGER:Lnet/minecraft/client/KeyMapping;
+       3: invokestatic  #93                 // Method getName:(Lnet/minecraft/client/KeyMapping;)Lnet/minecraft/network/chat/Component;
+       6: areturn
+
+  public static net.minecraft.network.chat.Component getTranslatableEfn_arts();
+    Code:
+       0: getstatic     #58                 // Field EFN_ARTS:Lnet/minecraft/client/KeyMapping;
+       3: invokestatic  #93                 // Method getName:(Lnet/minecraft/client/KeyMapping;)Lnet/minecraft/network/chat/Component;
+       6: areturn
+
+  public static net.minecraft.network.chat.Component getTranslatableSummoned_sword();
+    Code:
+       0: getstatic     #54                 // Field SUMMONED_SWORD:Lnet/minecraft/client/KeyMapping;
+       3: invokestatic  #93                 // Method getName:(Lnet/minecraft/client/KeyMapping;)Lnet/minecraft/network/chat/Component;
+       6: areturn
+
+  static {};
+    Code:
+       0: new           #98                 // class com/hm/efn/client/input/keymapping/EFNKeyMapping
+       3: dup
+       4: ldc           #100                // String key.efn.doppelganger
+       6: bipush        86
+       8: ldc           #102                // String key.efn.category
+      10: invokespecial #105                // Method com/hm/efn/client/input/keymapping/EFNKeyMapping."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+      13: putstatic     #44                 // Field DOPPELGANGER:Lnet/minecraft/client/KeyMapping;
+      16: new           #98                 // class com/hm/efn/client/input/keymapping/EFNKeyMapping
+      19: dup
+      20: ldc           #107                // String key.efn.doppelganger_delay
+      22: bipush        90
+      24: ldc           #102                // String key.efn.category
+      26: invokespecial #105                // Method com/hm/efn/client/input/keymapping/EFNKeyMapping."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+      29: putstatic     #52                 // Field DOPPELGANGER_DELAY:Lnet/minecraft/client/KeyMapping;
+      32: new           #98                 // class com/hm/efn/client/input/keymapping/EFNKeyMapping
+      35: dup
+      36: ldc           #109                // String key.efn.angel
+      38: sipush        341
+      41: ldc           #102                // String key.efn.category
+      43: invokespecial #105                // Method com/hm/efn/client/input/keymapping/EFNKeyMapping."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+      46: putstatic     #60                 // Field ANGEL:Lnet/minecraft/client/KeyMapping;
+      49: new           #98                 // class com/hm/efn/client/input/keymapping/EFNKeyMapping
+      52: dup
+      53: ldc           #111                // String key.efn.demon
+      55: getstatic     #115                // Field com/mojang/blaze3d/platform/InputConstants$Type.MOUSE:Lcom/mojang/blaze3d/platform/InputConstants$Type;
+      58: iconst_1
+      59: ldc           #102                // String key.efn.category
+      61: invokespecial #118                // Method com/hm/efn/client/input/keymapping/EFNKeyMapping."<init>":(Ljava/lang/String;Lcom/mojang/blaze3d/platform/InputConstants$Type;ILjava/lang/String;)V
+      64: putstatic     #62                 // Field DEMON:Lnet/minecraft/client/KeyMapping;
+      67: new           #98                 // class com/hm/efn/client/input/keymapping/EFNKeyMapping
+      70: dup
+      71: ldc           #120                // String key.efn.arts
+      73: bipush        67
+      75: ldc           #102                // String key.efn.category
+      77: invokespecial #105                // Method com/hm/efn/client/input/keymapping/EFNKeyMapping."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+      80: putstatic     #58                 // Field EFN_ARTS:Lnet/minecraft/client/KeyMapping;
+      83: new           #98                 // class com/hm/efn/client/input/keymapping/EFNKeyMapping
+      86: dup
+      87: ldc           #122                // String key.efn.summoned_sword
+      89: getstatic     #115                // Field com/mojang/blaze3d/platform/InputConstants$Type.MOUSE:Lcom/mojang/blaze3d/platform/InputConstants$Type;
+      92: iconst_4
+      93: ldc           #102                // String key.efn.category
+      95: invokespecial #118                // Method com/hm/efn/client/input/keymapping/EFNKeyMapping."<init>":(Ljava/lang/String;Lcom/mojang/blaze3d/platform/InputConstants$Type;ILjava/lang/String;)V
+      98: putstatic     #54                 // Field SUMMONED_SWORD:Lnet/minecraft/client/KeyMapping;
+     101: new           #98                 // class com/hm/efn/client/input/keymapping/EFNKeyMapping
+     104: dup
+     105: ldc           #124                // String key.efn.zansetsu_input_switch
+     107: sipush        341
+     110: ldc           #102                // String key.efn.category
+     112: invokespecial #105                // Method com/hm/efn/client/input/keymapping/EFNKeyMapping."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+     115: putstatic     #56                 // Field ZANSETSU_INPUT_SWITCH:Lnet/minecraft/client/KeyMapping;
+     118: return
+}

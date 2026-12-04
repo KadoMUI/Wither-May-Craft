@@ -1,0 +1,36 @@
+Compiled from "YamatobossversionItem.java"
+public class com.voidjam.occ.item.YamatobossversionItem extends net.minecraft.world.item.SwordItem {
+  public com.voidjam.occ.item.YamatobossversionItem();
+    Code:
+       0: aload_0
+       1: new           #7                  // class com/voidjam/occ/item/YamatobossversionItem$1
+       4: dup
+       5: invokespecial #16                 // Method com/voidjam/occ/item/YamatobossversionItem$1."<init>":()V
+       8: iconst_3
+       9: ldc           #17                 // float -1.85f
+      11: new           #9                  // class net/minecraft/world/item/Item$Properties
+      14: dup
+      15: invokespecial #18                 // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      18: aconst_null
+      19: invokevirtual #22                 // Method net/minecraft/world/item/Item$Properties.m_41491_:(Lnet/minecraft/world/item/CreativeModeTab;)Lnet/minecraft/world/item/Item$Properties;
+      22: invokevirtual #26                 // Method net/minecraft/world/item/Item$Properties.m_41486_:()Lnet/minecraft/world/item/Item$Properties;
+      25: invokespecial #29                 // Method net/minecraft/world/item/SwordItem."<init>":(Lnet/minecraft/world/item/Tier;IFLnet/minecraft/world/item/Item$Properties;)V
+      28: return
+
+  public void m_7373_(net.minecraft.world.item.ItemStack, net.minecraft.world.level.Level, java.util.List<net.minecraft.network.chat.Component>, net.minecraft.world.item.TooltipFlag);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: aload_3
+       4: aload         4
+       6: invokespecial #36                 // Method net/minecraft/world/item/SwordItem.m_7373_:(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Ljava/util/List;Lnet/minecraft/world/item/TooltipFlag;)V
+       9: aload_3
+      10: new           #38                 // class net/minecraft/network/chat/TextComponent
+      13: dup
+      14: ldc           #40                 // String §6The other half of Sparda\'s power. Has the ability to cut anything
+      16: invokespecial #43                 // Method net/minecraft/network/chat/TextComponent."<init>":(Ljava/lang/String;)V
+      19: invokeinterface #49,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      24: pop
+      25: return
+}

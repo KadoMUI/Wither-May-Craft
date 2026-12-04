@@ -1,0 +1,9 @@
+Compiled from "EFNWeaponInnateBase.java"
+public class com.hm.efn.skill.EFNWeaponInnateBase extends com.p1nero.invincible.skill.ComboBasicAttack {
+  public com.hm.efn.skill.EFNWeaponInnateBase(com.p1nero.invincible.skill.ComboBasicAttack$Builder);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #12                 // Method com/p1nero/invincible/skill/ComboBasicAttack."<init>":(Lcom/p1nero/invincible/skill/ComboBasicAttack$Builder;)V
+       5: return
+}

@@ -1,0 +1,13 @@
+TSUNAMI = new AttackAnimation(0.2f, 0.2f, 0.35f, 1.0f, 1.8f, ColliderPreset.BIPED_BODY_COLLIDER, biped.rootJoint, "biped/skill/tsunami", biped).addProperty(AnimationProperty.AttackPhaseProperty.MAX_STRIKES_MODIFIER, ValueModifier.adder(10.0f)).addProperty(AnimationProperty.ActionAnimationProperty.COORD_SET_BEGIN, MoveCoordFunctions.RAW_COORD).addProperty(AnimationProperty.ActionAnimationProperty.COORD_SET_TICK, null).addProperty(AnimationProperty.ActionAnimationProperty.MOVE_VERTICAL, Boolean.valueOf(true)).addProperty(AnimationProperty.ActionAnimationProperty.NO_GRAVITY_TIME, TimePairList.create(0.2f, 1.1f)).addProperty(AnimationProperty.StaticAnimationProperty.PLAY_SPEED_MODIFIER, ReusableSources.CONSTANT_ONE).addEvents(AnimationProperty.StaticAnimationProperty.ON_END_EVENTS, AnimationEvent.create(ReusableSources.RESTORE_BOUNDING_BOX, AnimationEvent.Side.BOTH)).addEvents(AnimationProperty.StaticAnimationProperty.EVENTS, AnimationEvent.create(ReusableSources.RESIZE_BOUNDING_BOX, AnimationEvent.Side.BOTH).params(EntityDimensions.m_20395_((float)0.6f, (float)1.0f))).addEvents(AnimationEvent.TimePeriodEvent.create(0.35f, 1.0f, (entitypatch, animation, params) -> {
+            Vec3 pos = ((LivingEntity)entitypatch.getOriginal()).m_20182_();
+            for (int x = -1; x <= 1; x += 2) {
+                for (int z = -1; z <= 1; z += 2) {
+                    Vec3 rand = new Vec3(Math.random() * (double)x, Math.random(), Math.random() * (double)z).m_82541_().m_82490_(2.0);
+                    ((LivingEntity)entitypatch.getOriginal()).f_19853_.m_7106_((ParticleOptions)EpicFightParticles.TSUNAMI_SPLASH.get(), pos.f_82479_ + rand.f_82479_, pos.f_82480_ + rand.f_82480_ - 1.0, pos.f_82481_ + rand.f_82481_, rand.f_82479_ * 0.1, rand.f_82480_ * 0.1, rand.f_82481_ * 0.1);
+                }
+            }
+        }, AnimationEvent.Side.CLIENT)).addEvents(AnimationEvent.TimeStampedEvent.create(0.35f, (entitypatch, animation, params) -> entitypatch.playSound(SoundEvents.f_12519_, 0.0f, 0.0f), AnimationEvent.Side.CLIENT), AnimationEvent.TimeStampedEvent.create(0.35f, (entitypatch, animation, params) -> {
+            if (((LivingEntity)entitypatch.getOriginal()).m_20096_()) {
+                entitypatch.setAirborneState(true);
+            }
+        }, AnimationEvent.Side.SERVER));

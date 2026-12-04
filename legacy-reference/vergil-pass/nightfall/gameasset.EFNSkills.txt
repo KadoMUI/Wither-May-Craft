@@ -1,0 +1,264 @@
+Compiled from "EFNSkills.java"
+public class com.hm.efn.gameasset.EFNSkills {
+  public static yesman.epicfight.skill.Skill SCYTHE;
+
+  public static yesman.epicfight.skill.Skill THORNWHEEL;
+
+  public static yesman.epicfight.skill.Skill EFN_DODGE_ROLL;
+
+  public static yesman.epicfight.skill.Skill EFN_DODGE_STEP;
+
+  public static yesman.epicfight.skill.Skill YAMATO_DODGE;
+
+  public static yesman.epicfight.skill.Skill MURASAMA_DODGE;
+
+  public static yesman.epicfight.skill.Skill INDESTRUCTIBLE;
+
+  public static yesman.epicfight.skill.Skill PARRY_MASTER;
+
+  public static yesman.epicfight.skill.Skill PRECISE_PARRY;
+
+  public static yesman.epicfight.skill.Skill JUDGEMENTCUTEND;
+
+  public static yesman.epicfight.skill.Skill ZANSETSU;
+
+  public static yesman.epicfight.skill.Skill STOMP;
+
+  public static yesman.epicfight.skill.Skill EXECUTION;
+
+  public static yesman.epicfight.skill.Skill AVATAR;
+
+  public static yesman.epicfight.skill.Skill EFN_PARRY;
+
+  public static yesman.epicfight.skill.Skill MURASAMA_PARRY;
+
+  public static yesman.epicfight.skill.Skill MORTAL_BLADE;
+
+  private com.hm.efn.gameasset.EFNSkills();
+    Code:
+       0: aload_0
+       1: invokespecial #105                // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void buildSkillEvent(yesman.epicfight.api.forgeevent.SkillBuildEvent);
+    Code:
+       0: aload_0
+       1: ldc           #114                // String efn
+       3: invokevirtual #118                // Method yesman/epicfight/api/forgeevent/SkillBuildEvent.createRegistryWorker:(Ljava/lang/String;)Lyesman/epicfight/api/forgeevent/SkillBuildEvent$ModRegistryWorker;
+       6: astore_1
+       7: aload_1
+       8: ldc           #120                // String scythe_skill
+      10: invokedynamic #141,  0            // InvokeDynamic #0:apply:()Ljava/util/function/Function;
+      15: invokestatic  #145                // Method com/hm/efn/skill/weapon_innate/ScytheSkill.createWeaponInnateBuilder:()Lyesman/epicfight/skill/SkillBuilder;
+      18: invokevirtual #149                // Method yesman/epicfight/api/forgeevent/SkillBuildEvent$ModRegistryWorker.build:(Ljava/lang/String;Ljava/util/function/Function;Lyesman/epicfight/skill/SkillBuilder;)Lyesman/epicfight/skill/Skill;
+      21: putstatic     #151                // Field SCYTHE:Lyesman/epicfight/skill/Skill;
+      24: aload_1
+      25: ldc           #153                // String thornwheel
+      27: invokedynamic #158,  0            // InvokeDynamic #1:apply:()Ljava/util/function/Function;
+      32: invokestatic  #159                // Method com/hm/efn/skill/weapon_innate/ThornWheelSkill.createWeaponInnateBuilder:()Lyesman/epicfight/skill/SkillBuilder;
+      35: invokevirtual #149                // Method yesman/epicfight/api/forgeevent/SkillBuildEvent$ModRegistryWorker.build:(Ljava/lang/String;Ljava/util/function/Function;Lyesman/epicfight/skill/SkillBuilder;)Lyesman/epicfight/skill/Skill;
+      38: putstatic     #161                // Field THORNWHEEL:Lyesman/epicfight/skill/Skill;
+      41: aload_1
+      42: ldc           #163                // String efn_dodge
+      44: invokedynamic #172,  0            // InvokeDynamic #2:apply:()Ljava/util/function/Function;
+      49: invokestatic  #176                // Method com/hm/efn/skill/dodge/EFNDodgeSkill_Roll.createEFNDodgeBuilder:()Lcom/hm/efn/skill/dodge/EFNDodgeSkill$Builder;
+      52: getstatic     #182                // Field com/hm/efn/gameasset/animations/EFNDodgeAnimations.DODGE_ROLL_F:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      55: getstatic     #185                // Field com/hm/efn/gameasset/animations/EFNDodgeAnimations.DODGE_ROLL_B:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      58: aconst_null
+      59: aconst_null
+      60: getstatic     #185                // Field com/hm/efn/gameasset/animations/EFNDodgeAnimations.DODGE_ROLL_B:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+      63: invokevirtual #189                // Method com/hm/efn/skill/dodge/EFNDodgeSkill$Builder.setDefaultAnimations:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/skill/dodge/EFNDodgeSkill$Builder;
+      66: getstatic     #195                // Field com/hm/efn/registries/EFNItem.ITEM_TAB_MAIN:Lnet/minecraftforge/registries/RegistryObject;
+      69: invokevirtual #201                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      72: checkcast     #203                // class net/minecraft/world/item/CreativeModeTab
+      75: invokevirtual #207                // Method com/hm/efn/skill/dodge/EFNDodgeSkill$Builder.setCreativeTab:(Lnet/minecraft/world/item/CreativeModeTab;)Lyesman/epicfight/skill/SkillBuilder;
+      78: checkcast     #18                 // class com/hm/efn/skill/dodge/EFNDodgeSkill$Builder
+      81: invokevirtual #149                // Method yesman/epicfight/api/forgeevent/SkillBuildEvent$ModRegistryWorker.build:(Ljava/lang/String;Ljava/util/function/Function;Lyesman/epicfight/skill/SkillBuilder;)Lyesman/epicfight/skill/Skill;
+      84: putstatic     #209                // Field EFN_DODGE_ROLL:Lyesman/epicfight/skill/Skill;
+      87: aload_1
+      88: ldc           #211                // String efn_step
+      90: invokedynamic #216,  0            // InvokeDynamic #3:apply:()Ljava/util/function/Function;
+      95: invokestatic  #217                // Method com/hm/efn/skill/dodge/EFNDodgeSkill_Step.createEFNDodgeBuilder:()Lcom/hm/efn/skill/dodge/EFNDodgeSkill$Builder;
+      98: getstatic     #220                // Field com/hm/efn/gameasset/animations/EFNDodgeAnimations.DODGE_STEP_F:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     101: getstatic     #223                // Field com/hm/efn/gameasset/animations/EFNDodgeAnimations.DODGE_STEP_B:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     104: getstatic     #226                // Field com/hm/efn/gameasset/animations/EFNDodgeAnimations.DODGE_STEP_L:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     107: getstatic     #229                // Field com/hm/efn/gameasset/animations/EFNDodgeAnimations.DODGE_STEP_R:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     110: getstatic     #223                // Field com/hm/efn/gameasset/animations/EFNDodgeAnimations.DODGE_STEP_B:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     113: invokevirtual #189                // Method com/hm/efn/skill/dodge/EFNDodgeSkill$Builder.setDefaultAnimations:(Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lcom/hm/efn/skill/dodge/EFNDodgeSkill$Builder;
+     116: getstatic     #195                // Field com/hm/efn/registries/EFNItem.ITEM_TAB_MAIN:Lnet/minecraftforge/registries/RegistryObject;
+     119: invokevirtual #201                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     122: checkcast     #203                // class net/minecraft/world/item/CreativeModeTab
+     125: invokevirtual #207                // Method com/hm/efn/skill/dodge/EFNDodgeSkill$Builder.setCreativeTab:(Lnet/minecraft/world/item/CreativeModeTab;)Lyesman/epicfight/skill/SkillBuilder;
+     128: checkcast     #18                 // class com/hm/efn/skill/dodge/EFNDodgeSkill$Builder
+     131: invokevirtual #149                // Method yesman/epicfight/api/forgeevent/SkillBuildEvent$ModRegistryWorker.build:(Ljava/lang/String;Ljava/util/function/Function;Lyesman/epicfight/skill/SkillBuilder;)Lyesman/epicfight/skill/Skill;
+     134: putstatic     #231                // Field EFN_DODGE_STEP:Lyesman/epicfight/skill/Skill;
+     137: aload_1
+     138: ldc           #233                // String yamato_step
+     140: invokedynamic #242,  0            // InvokeDynamic #4:apply:()Ljava/util/function/Function;
+     145: invokestatic  #246                // Method com/hm/efn/skill/dodge/YamatoDodge.createDodgeBuilder:()Lyesman/epicfight/skill/dodge/DodgeSkill$Builder;
+     148: bipush        6
+     150: anewarray     #23                 // class yesman/epicfight/api/animation/AnimationManager$AnimationAccessor
+     153: dup
+     154: iconst_0
+     155: getstatic     #249                // Field com/hm/efn/gameasset/animations/EFNDodgeAnimations.YAMATO_STEP_F:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     158: aastore
+     159: dup
+     160: iconst_1
+     161: getstatic     #252                // Field com/hm/efn/gameasset/animations/EFNDodgeAnimations.YAMATO_STEP_B:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     164: aastore
+     165: dup
+     166: iconst_2
+     167: getstatic     #255                // Field com/hm/efn/gameasset/animations/EFNDodgeAnimations.YAMATO_STEP_L:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     170: aastore
+     171: dup
+     172: iconst_3
+     173: getstatic     #258                // Field com/hm/efn/gameasset/animations/EFNDodgeAnimations.YAMATO_STEP_R:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     176: aastore
+     177: dup
+     178: iconst_4
+     179: getstatic     #261                // Field com/hm/efn/gameasset/animations/EFNDodgeAnimations.YAMATO_STEP_U:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     182: aastore
+     183: dup
+     184: iconst_5
+     185: getstatic     #264                // Field com/hm/efn/gameasset/animations/EFNDodgeAnimations.YAMATO_STEP_D:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     188: aastore
+     189: invokevirtual #268                // Method yesman/epicfight/skill/dodge/DodgeSkill$Builder.setAnimations:([Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lyesman/epicfight/skill/dodge/DodgeSkill$Builder;
+     192: invokevirtual #149                // Method yesman/epicfight/api/forgeevent/SkillBuildEvent$ModRegistryWorker.build:(Ljava/lang/String;Ljava/util/function/Function;Lyesman/epicfight/skill/SkillBuilder;)Lyesman/epicfight/skill/Skill;
+     195: putstatic     #270                // Field YAMATO_DODGE:Lyesman/epicfight/skill/Skill;
+     198: aload_1
+     199: ldc_w         #272                // String murasama_dodge
+     202: invokedynamic #277,  0            // InvokeDynamic #5:apply:()Ljava/util/function/Function;
+     207: invokestatic  #278                // Method com/hm/efn/skill/dodge/MurasamaDodge.createDodgeBuilder:()Lyesman/epicfight/skill/dodge/DodgeSkill$Builder;
+     210: iconst_3
+     211: anewarray     #23                 // class yesman/epicfight/api/animation/AnimationManager$AnimationAccessor
+     214: dup
+     215: iconst_0
+     216: getstatic     #281                // Field com/hm/efn/gameasset/animations/EFNDodgeAnimations.MURASAMA_ROLL_F:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     219: aastore
+     220: dup
+     221: iconst_1
+     222: getstatic     #284                // Field com/hm/efn/gameasset/animations/EFNDodgeAnimations.MURASAMA_ROLL_B:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     225: aastore
+     226: dup
+     227: iconst_2
+     228: getstatic     #287                // Field com/hm/efn/gameasset/animations/EFNDodgeAnimations.MURASAMA_ROLL_F_AIR:Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;
+     231: aastore
+     232: invokevirtual #268                // Method yesman/epicfight/skill/dodge/DodgeSkill$Builder.setAnimations:([Lyesman/epicfight/api/animation/AnimationManager$AnimationAccessor;)Lyesman/epicfight/skill/dodge/DodgeSkill$Builder;
+     235: getstatic     #195                // Field com/hm/efn/registries/EFNItem.ITEM_TAB_MAIN:Lnet/minecraftforge/registries/RegistryObject;
+     238: invokevirtual #201                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     241: checkcast     #203                // class net/minecraft/world/item/CreativeModeTab
+     244: invokevirtual #288                // Method yesman/epicfight/skill/dodge/DodgeSkill$Builder.setCreativeTab:(Lnet/minecraft/world/item/CreativeModeTab;)Lyesman/epicfight/skill/SkillBuilder;
+     247: checkcast     #28                 // class yesman/epicfight/skill/dodge/DodgeSkill$Builder
+     250: invokevirtual #149                // Method yesman/epicfight/api/forgeevent/SkillBuildEvent$ModRegistryWorker.build:(Ljava/lang/String;Ljava/util/function/Function;Lyesman/epicfight/skill/SkillBuilder;)Lyesman/epicfight/skill/Skill;
+     253: putstatic     #290                // Field MURASAMA_DODGE:Lyesman/epicfight/skill/Skill;
+     256: aload_1
+     257: ldc_w         #292                // String indestructible
+     260: invokedynamic #299,  0            // InvokeDynamic #6:apply:()Ljava/util/function/Function;
+     265: invokestatic  #302                // Method com/hm/efn/skill/passive/IndestructiblePassive.createPassiveBuilder:()Lyesman/epicfight/skill/SkillBuilder;
+     268: getstatic     #195                // Field com/hm/efn/registries/EFNItem.ITEM_TAB_MAIN:Lnet/minecraftforge/registries/RegistryObject;
+     271: invokevirtual #201                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     274: checkcast     #203                // class net/minecraft/world/item/CreativeModeTab
+     277: invokevirtual #305                // Method yesman/epicfight/skill/SkillBuilder.setCreativeTab:(Lnet/minecraft/world/item/CreativeModeTab;)Lyesman/epicfight/skill/SkillBuilder;
+     280: invokevirtual #149                // Method yesman/epicfight/api/forgeevent/SkillBuildEvent$ModRegistryWorker.build:(Ljava/lang/String;Ljava/util/function/Function;Lyesman/epicfight/skill/SkillBuilder;)Lyesman/epicfight/skill/Skill;
+     283: putstatic     #307                // Field INDESTRUCTIBLE:Lyesman/epicfight/skill/Skill;
+     286: aload_1
+     287: ldc_w         #309                // String parry_master
+     290: invokedynamic #314,  0            // InvokeDynamic #7:apply:()Ljava/util/function/Function;
+     295: invokestatic  #318                // Method com/hm/efn/skill/passive/ParryMasterPassive.createParryMasterPassiveBuilder:()Lcom/hm/efn/skill/passive/ParryMasterPassive$Builder;
+     298: getstatic     #322                // Field yesman/epicfight/skill/Skill$Resource.COOLDOWN:Lyesman/epicfight/skill/Skill$Resource;
+     301: invokevirtual #326                // Method com/hm/efn/skill/passive/ParryMasterPassive$Builder.setResource:(Lyesman/epicfight/skill/Skill$Resource;)Lyesman/epicfight/skill/SkillBuilder;
+     304: getstatic     #195                // Field com/hm/efn/registries/EFNItem.ITEM_TAB_MAIN:Lnet/minecraftforge/registries/RegistryObject;
+     307: invokevirtual #201                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     310: checkcast     #203                // class net/minecraft/world/item/CreativeModeTab
+     313: invokevirtual #305                // Method yesman/epicfight/skill/SkillBuilder.setCreativeTab:(Lnet/minecraft/world/item/CreativeModeTab;)Lyesman/epicfight/skill/SkillBuilder;
+     316: invokevirtual #149                // Method yesman/epicfight/api/forgeevent/SkillBuildEvent$ModRegistryWorker.build:(Ljava/lang/String;Ljava/util/function/Function;Lyesman/epicfight/skill/SkillBuilder;)Lyesman/epicfight/skill/Skill;
+     319: putstatic     #328                // Field PARRY_MASTER:Lyesman/epicfight/skill/Skill;
+     322: aload_1
+     323: ldc_w         #330                // String precise_parry
+     326: invokedynamic #337,  0            // InvokeDynamic #8:apply:()Ljava/util/function/Function;
+     331: invokestatic  #341                // Method com/hm/efn/skill/passive/PreciseParryPassive.createPreciseParryBuilder:()Lcom/hm/efn/skill/passive/PreciseParryPassive$Builder;
+     334: getstatic     #195                // Field com/hm/efn/registries/EFNItem.ITEM_TAB_MAIN:Lnet/minecraftforge/registries/RegistryObject;
+     337: invokevirtual #201                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     340: checkcast     #203                // class net/minecraft/world/item/CreativeModeTab
+     343: invokevirtual #342                // Method com/hm/efn/skill/passive/PreciseParryPassive$Builder.setCreativeTab:(Lnet/minecraft/world/item/CreativeModeTab;)Lyesman/epicfight/skill/SkillBuilder;
+     346: checkcast     #41                 // class com/hm/efn/skill/passive/PreciseParryPassive$Builder
+     349: invokevirtual #149                // Method yesman/epicfight/api/forgeevent/SkillBuildEvent$ModRegistryWorker.build:(Ljava/lang/String;Ljava/util/function/Function;Lyesman/epicfight/skill/SkillBuilder;)Lyesman/epicfight/skill/Skill;
+     352: putstatic     #344                // Field PRECISE_PARRY:Lyesman/epicfight/skill/Skill;
+     355: aload_1
+     356: ldc_w         #346                // String judgementcutend
+     359: invokedynamic #353,  0            // InvokeDynamic #9:apply:()Ljava/util/function/Function;
+     364: invokestatic  #357                // Method com/hm/efn/skill/arts/JudgmentCutEndSkill.createJudgmentCutEndBuilder:()Lcom/hm/efn/skill/arts/JudgmentCutEndSkill$Builder;
+     367: getstatic     #361                // Field yesman/epicfight/skill/Skill$ActivateType.ONE_SHOT:Lyesman/epicfight/skill/Skill$ActivateType;
+     370: invokevirtual #365                // Method com/hm/efn/skill/arts/JudgmentCutEndSkill$Builder.setActivateType:(Lyesman/epicfight/skill/Skill$ActivateType;)Lyesman/epicfight/skill/SkillBuilder;
+     373: getstatic     #195                // Field com/hm/efn/registries/EFNItem.ITEM_TAB_MAIN:Lnet/minecraftforge/registries/RegistryObject;
+     376: invokevirtual #201                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     379: checkcast     #203                // class net/minecraft/world/item/CreativeModeTab
+     382: invokevirtual #305                // Method yesman/epicfight/skill/SkillBuilder.setCreativeTab:(Lnet/minecraft/world/item/CreativeModeTab;)Lyesman/epicfight/skill/SkillBuilder;
+     385: checkcast     #45                 // class com/hm/efn/skill/arts/JudgmentCutEndSkill$Builder
+     388: invokevirtual #149                // Method yesman/epicfight/api/forgeevent/SkillBuildEvent$ModRegistryWorker.build:(Ljava/lang/String;Ljava/util/function/Function;Lyesman/epicfight/skill/SkillBuilder;)Lyesman/epicfight/skill/Skill;
+     391: putstatic     #367                // Field JUDGEMENTCUTEND:Lyesman/epicfight/skill/Skill;
+     394: aload_1
+     395: ldc_w         #369                // String stomp
+     398: invokedynamic #376,  0            // InvokeDynamic #10:apply:()Ljava/util/function/Function;
+     403: invokestatic  #380                // Method com/hm/efn/skill/arts/StompSkill.createStompBuilder:()Lcom/hm/efn/skill/arts/StompSkill$Builder;
+     406: getstatic     #361                // Field yesman/epicfight/skill/Skill$ActivateType.ONE_SHOT:Lyesman/epicfight/skill/Skill$ActivateType;
+     409: invokevirtual #381                // Method com/hm/efn/skill/arts/StompSkill$Builder.setActivateType:(Lyesman/epicfight/skill/Skill$ActivateType;)Lyesman/epicfight/skill/SkillBuilder;
+     412: getstatic     #195                // Field com/hm/efn/registries/EFNItem.ITEM_TAB_MAIN:Lnet/minecraftforge/registries/RegistryObject;
+     415: invokevirtual #201                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     418: checkcast     #203                // class net/minecraft/world/item/CreativeModeTab
+     421: invokevirtual #305                // Method yesman/epicfight/skill/SkillBuilder.setCreativeTab:(Lnet/minecraft/world/item/CreativeModeTab;)Lyesman/epicfight/skill/SkillBuilder;
+     424: checkcast     #52                 // class com/hm/efn/skill/arts/StompSkill$Builder
+     427: invokevirtual #149                // Method yesman/epicfight/api/forgeevent/SkillBuildEvent$ModRegistryWorker.build:(Ljava/lang/String;Ljava/util/function/Function;Lyesman/epicfight/skill/SkillBuilder;)Lyesman/epicfight/skill/Skill;
+     430: putstatic     #383                // Field STOMP:Lyesman/epicfight/skill/Skill;
+     433: aload_1
+     434: ldc_w         #385                // String zansetsu
+     437: invokedynamic #392,  0            // InvokeDynamic #11:apply:()Ljava/util/function/Function;
+     442: invokestatic  #396                // Method com/hm/efn/skill/arts/ZansetsuSkill.createZansetsuBuilder:()Lcom/hm/efn/skill/arts/ZansetsuSkill$Builder;
+     445: getstatic     #361                // Field yesman/epicfight/skill/Skill$ActivateType.ONE_SHOT:Lyesman/epicfight/skill/Skill$ActivateType;
+     448: invokevirtual #397                // Method com/hm/efn/skill/arts/ZansetsuSkill$Builder.setActivateType:(Lyesman/epicfight/skill/Skill$ActivateType;)Lyesman/epicfight/skill/SkillBuilder;
+     451: getstatic     #195                // Field com/hm/efn/registries/EFNItem.ITEM_TAB_MAIN:Lnet/minecraftforge/registries/RegistryObject;
+     454: invokevirtual #201                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     457: checkcast     #203                // class net/minecraft/world/item/CreativeModeTab
+     460: invokevirtual #305                // Method yesman/epicfight/skill/SkillBuilder.setCreativeTab:(Lnet/minecraft/world/item/CreativeModeTab;)Lyesman/epicfight/skill/SkillBuilder;
+     463: checkcast     #56                 // class com/hm/efn/skill/arts/ZansetsuSkill$Builder
+     466: invokevirtual #149                // Method yesman/epicfight/api/forgeevent/SkillBuildEvent$ModRegistryWorker.build:(Ljava/lang/String;Ljava/util/function/Function;Lyesman/epicfight/skill/SkillBuilder;)Lyesman/epicfight/skill/Skill;
+     469: putstatic     #399                // Field ZANSETSU:Lyesman/epicfight/skill/Skill;
+     472: aload_1
+     473: ldc_w         #401                // String execution
+     476: invokedynamic #408,  0            // InvokeDynamic #12:apply:()Ljava/util/function/Function;
+     481: invokestatic  #412                // Method com/hm/efn/skill/arts/ExecuteSkill.createExecuteBuilder:()Lcom/hm/efn/skill/arts/ExecuteSkill$Builder;
+     484: getstatic     #361                // Field yesman/epicfight/skill/Skill$ActivateType.ONE_SHOT:Lyesman/epicfight/skill/Skill$ActivateType;
+     487: invokevirtual #413                // Method com/hm/efn/skill/arts/ExecuteSkill$Builder.setActivateType:(Lyesman/epicfight/skill/Skill$ActivateType;)Lyesman/epicfight/skill/SkillBuilder;
+     490: getstatic     #195                // Field com/hm/efn/registries/EFNItem.ITEM_TAB_MAIN:Lnet/minecraftforge/registries/RegistryObject;
+     493: invokevirtual #201                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     496: checkcast     #203                // class net/minecraft/world/item/CreativeModeTab
+     499: invokevirtual #305                // Method yesman/epicfight/skill/SkillBuilder.setCreativeTab:(Lnet/minecraft/world/item/CreativeModeTab;)Lyesman/epicfight/skill/SkillBuilder;
+     502: checkcast     #60                 // class com/hm/efn/skill/arts/ExecuteSkill$Builder
+     505: invokevirtual #149                // Method yesman/epicfight/api/forgeevent/SkillBuildEvent$ModRegistryWorker.build:(Ljava/lang/String;Ljava/util/function/Function;Lyesman/epicfight/skill/SkillBuilder;)Lyesman/epicfight/skill/Skill;
+     508: putstatic     #415                // Field EXECUTION:Lyesman/epicfight/skill/Skill;
+     511: aload_1
+     512: ldc_w         #417                // String efn_parry
+     515: invokedynamic #426,  0            // InvokeDynamic #13:apply:()Ljava/util/function/Function;
+     520: invokestatic  #430                // Method com/hm/efn/skill/guard/EFNParryingSkill.createActiveGuardBuilder:()Lyesman/epicfight/skill/guard/GuardSkill$Builder;
+     523: invokevirtual #149                // Method yesman/epicfight/api/forgeevent/SkillBuildEvent$ModRegistryWorker.build:(Ljava/lang/String;Ljava/util/function/Function;Lyesman/epicfight/skill/SkillBuilder;)Lyesman/epicfight/skill/Skill;
+     526: putstatic     #432                // Field EFN_PARRY:Lyesman/epicfight/skill/Skill;
+     529: aload_1
+     530: ldc_w         #434                // String murasama_parry
+     533: invokedynamic #439,  0            // InvokeDynamic #14:apply:()Ljava/util/function/Function;
+     538: invokestatic  #440                // Method com/hm/efn/skill/guard/MurasamaParry.createActiveGuardBuilder:()Lyesman/epicfight/skill/guard/GuardSkill$Builder;
+     541: invokevirtual #149                // Method yesman/epicfight/api/forgeevent/SkillBuildEvent$ModRegistryWorker.build:(Ljava/lang/String;Ljava/util/function/Function;Lyesman/epicfight/skill/SkillBuilder;)Lyesman/epicfight/skill/Skill;
+     544: putstatic     #442                // Field MURASAMA_PARRY:Lyesman/epicfight/skill/Skill;
+     547: aload_1
+     548: ldc_w         #444                // String mortal_blade
+     551: invokedynamic #449,  0            // InvokeDynamic #15:apply:()Ljava/util/function/Function;
+     556: invokestatic  #453                // Method com/hm/efn/skill/sekiro/MortalBladeSkill.createMortalBladeBuilder:()Lcom/hm/efn/skill/sekiro/MortalBladeSkill$Builder;
+     559: getstatic     #361                // Field yesman/epicfight/skill/Skill$ActivateType.ONE_SHOT:Lyesman/epicfight/skill/Skill$ActivateType;
+     562: invokevirtual #454                // Method com/hm/efn/skill/sekiro/MortalBladeSkill$Builder.setActivateType:(Lyesman/epicfight/skill/Skill$ActivateType;)Lyesman/epicfight/skill/SkillBuilder;
+     565: getstatic     #195                // Field com/hm/efn/registries/EFNItem.ITEM_TAB_MAIN:Lnet/minecraftforge/registries/RegistryObject;
+     568: invokevirtual #201                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     571: checkcast     #203                // class net/minecraft/world/item/CreativeModeTab
+     574: invokevirtual #305                // Method yesman/epicfight/skill/SkillBuilder.setCreativeTab:(Lnet/minecraft/world/item/CreativeModeTab;)Lyesman/epicfight/skill/SkillBuilder;
+     577: invokevirtual #149                // Method yesman/epicfight/api/forgeevent/SkillBuildEvent$ModRegistryWorker.build:(Ljava/lang/String;Ljava/util/function/Function;Lyesman/epicfight/skill/SkillBuilder;)Lyesman/epicfight/skill/Skill;
+     580: putstatic     #456                // Field MORTAL_BLADE:Lyesman/epicfight/skill/Skill;
+     583: return
+}

@@ -1,0 +1,74 @@
+Compiled from "EFNEnchantment.java"
+public class com.hm.efn.gameasset.EFNEnchantment {
+  public static final net.minecraftforge.registries.DeferredRegister<net.minecraft.world.item.enchantment.Enchantment> ENCHANTMENTS;
+
+  public static final net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.enchantment.Enchantment> YAMATO_SUMMONED_SWORD;
+
+  public static final net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.enchantment.Enchantment> YAMATO_SUMMONED_SWORD_END;
+
+  public static final net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.enchantment.Enchantment> YAMATO_JUDGEMENT_CUT_END;
+
+  public static final net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.enchantment.Enchantment> YAMATO_GUARD;
+
+  public static final net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.enchantment.Enchantment> YAMATO_DOPPELGANGER;
+
+  public static final net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.enchantment.Enchantment> YAMATO_HEAVY_RAIN;
+
+  public static final net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.enchantment.Enchantment> SCYTHE_ENHANCE;
+
+  public static final net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.enchantment.Enchantment> BROAD_BLADE_ENHANCE;
+
+  public com.hm.efn.gameasset.EFNEnchantment();
+    Code:
+       0: aload_0
+       1: invokespecial #27                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  static {};
+    Code:
+       0: getstatic     #35                 // Field net/minecraftforge/registries/ForgeRegistries.ENCHANTMENTS:Lnet/minecraftforge/registries/IForgeRegistry;
+       3: ldc           #37                 // String efn
+       5: invokestatic  #43                 // Method net/minecraftforge/registries/DeferredRegister.create:(Lnet/minecraftforge/registries/IForgeRegistry;Ljava/lang/String;)Lnet/minecraftforge/registries/DeferredRegister;
+       8: putstatic     #45                 // Field ENCHANTMENTS:Lnet/minecraftforge/registries/DeferredRegister;
+      11: getstatic     #45                 // Field ENCHANTMENTS:Lnet/minecraftforge/registries/DeferredRegister;
+      14: ldc           #47                 // String yamato_summoned_sword
+      16: invokedynamic #66,  0             // InvokeDynamic #0:get:()Ljava/util/function/Supplier;
+      21: invokevirtual #70                 // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+      24: putstatic     #72                 // Field YAMATO_SUMMONED_SWORD:Lnet/minecraftforge/registries/RegistryObject;
+      27: getstatic     #45                 // Field ENCHANTMENTS:Lnet/minecraftforge/registries/DeferredRegister;
+      30: ldc           #74                 // String yamato_summoned_sword_end
+      32: invokedynamic #79,  0             // InvokeDynamic #1:get:()Ljava/util/function/Supplier;
+      37: invokevirtual #70                 // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+      40: putstatic     #81                 // Field YAMATO_SUMMONED_SWORD_END:Lnet/minecraftforge/registries/RegistryObject;
+      43: getstatic     #45                 // Field ENCHANTMENTS:Lnet/minecraftforge/registries/DeferredRegister;
+      46: ldc           #83                 // String yamato_judgement_cut_end
+      48: invokedynamic #88,  0             // InvokeDynamic #2:get:()Ljava/util/function/Supplier;
+      53: invokevirtual #70                 // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+      56: putstatic     #90                 // Field YAMATO_JUDGEMENT_CUT_END:Lnet/minecraftforge/registries/RegistryObject;
+      59: getstatic     #45                 // Field ENCHANTMENTS:Lnet/minecraftforge/registries/DeferredRegister;
+      62: ldc           #92                 // String yamato_guard
+      64: invokedynamic #97,  0             // InvokeDynamic #3:get:()Ljava/util/function/Supplier;
+      69: invokevirtual #70                 // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+      72: putstatic     #99                 // Field YAMATO_GUARD:Lnet/minecraftforge/registries/RegistryObject;
+      75: getstatic     #45                 // Field ENCHANTMENTS:Lnet/minecraftforge/registries/DeferredRegister;
+      78: ldc           #101                // String yamato_doppelganger
+      80: invokedynamic #106,  0            // InvokeDynamic #4:get:()Ljava/util/function/Supplier;
+      85: invokevirtual #70                 // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+      88: putstatic     #108                // Field YAMATO_DOPPELGANGER:Lnet/minecraftforge/registries/RegistryObject;
+      91: getstatic     #45                 // Field ENCHANTMENTS:Lnet/minecraftforge/registries/DeferredRegister;
+      94: ldc           #110                // String yamato_heavy_rain
+      96: invokedynamic #115,  0            // InvokeDynamic #5:get:()Ljava/util/function/Supplier;
+     101: invokevirtual #70                 // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     104: putstatic     #117                // Field YAMATO_HEAVY_RAIN:Lnet/minecraftforge/registries/RegistryObject;
+     107: getstatic     #45                 // Field ENCHANTMENTS:Lnet/minecraftforge/registries/DeferredRegister;
+     110: ldc           #119                // String scythe_enhance
+     112: invokedynamic #124,  0            // InvokeDynamic #6:get:()Ljava/util/function/Supplier;
+     117: invokevirtual #70                 // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     120: putstatic     #126                // Field SCYTHE_ENHANCE:Lnet/minecraftforge/registries/RegistryObject;
+     123: getstatic     #45                 // Field ENCHANTMENTS:Lnet/minecraftforge/registries/DeferredRegister;
+     126: ldc           #128                // String broad_blade_enhance
+     128: invokedynamic #133,  0            // InvokeDynamic #7:get:()Ljava/util/function/Supplier;
+     133: invokevirtual #70                 // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     136: putstatic     #135                // Field BROAD_BLADE_ENHANCE:Lnet/minecraftforge/registries/RegistryObject;
+     139: return
+}

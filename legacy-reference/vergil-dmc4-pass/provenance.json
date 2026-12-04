@@ -1,0 +1,105 @@
+{
+  "cubes": 312,
+  "faces": 1872,
+  "vertices": 7488,
+  "texture_size": [
+    256,
+    240
+  ],
+  "origin_translation_pixels": [
+    0,
+    -8,
+    0
+  ],
+  "coordinate_transform": {
+    "bedrock_source_front": "-X",
+    "blockbench_front": "+X",
+    "minecraft_model_front": "-Z",
+    "renderer_yaw_degrees": 180,
+    "world_yaw_zero_front": "+Z",
+    "blender_mesh_axes": [
+      "blockbenchZ",
+      "blockbenchX",
+      "blockbenchY-8"
+    ],
+    "handedness_reflection": false
+  },
+  "bedrock_import": {
+    "reflect_x_bounds_and_pivots": true,
+    "rotation_signs": [
+      -1,
+      -1,
+      1
+    ],
+    "euler_order": "ZYX",
+    "reverse_up_down_uv_endpoints": true,
+    "preserve_signed_uv_sizes": true,
+    "face_uv_rotation": true
+  },
+  "bindings": {
+    "0-head.base": [
+      "head",
+      9
+    ],
+    "1-chest.base": [
+      "torso",
+      8
+    ],
+    "2-chest.leftArm": [
+      "leftArm",
+      16
+    ],
+    "3-chest.leftArm2": [
+      "leftArm",
+      17
+    ],
+    "4-chest.rightArm": [
+      "rightArm",
+      11
+    ],
+    "5-chest.rightArm2": [
+      "rightArm",
+      12
+    ],
+    "6-legs.leftLeg": [
+      "leftLeg",
+      4
+    ],
+    "7-legs.leftLeg2": [
+      "leftLeg",
+      5
+    ],
+    "8-legs.rightLeg": [
+      "rightLeg",
+      1
+    ],
+    "9-legs.rightLeg2": [
+      "rightLeg",
+      2
+    ],
+    "10-feet.leftFoot": [
+      "leftLeg",
+      5
+    ],
+    "11-feet.rightFoot": [
+      "rightLeg",
+      2
+    ]
+  },
+  "geometry_simplified": false,
+  "source": "model-source/geo/Vergil_DMC4_Detailed_Remapped.bbmodel",
+  "phase_scope": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "doppelganger": true,
+  "texture_copied_verbatim": true,
+  "bbmodel_sha256": "4f44645572b3e3154829d147a3593f1d308cdc7d620825d264b308d954fa30be",
+  "geo_sha256": "c77c4004ddab964df04beb07d7251acf9f34c3c4095a0567e5e68318e19ff5ad",
+  "atlas_sha256": "04d4cc30334f5dabc6502b8849457bf90a133244dc5235a467955ebd84818f62",
+  "mesh_sha256": "90545ddfb8d609dfa4e76b617e204e60a4c3834a9a26dd3c2ae7ba733c35c034",
+  "maximum_height": 2.172722917313403,
+  "horizontal_radius": 0.47483953552624153
+}

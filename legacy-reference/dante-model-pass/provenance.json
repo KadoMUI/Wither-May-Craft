@@ -1,0 +1,104 @@
+{
+  "cubes": 220,
+  "faces": 1315,
+  "vertices": 5260,
+  "texture_size": [
+    256,
+    240
+  ],
+  "origin_translation_pixels": [
+    0,
+    -8,
+    0
+  ],
+  "coordinate_transform": {
+    "bedrock_source_front": "-X",
+    "blockbench_front": "+X",
+    "minecraft_model_front": "-Z",
+    "renderer_yaw_degrees": 180,
+    "world_yaw_zero_front": "+Z",
+    "blender_mesh_axes": [
+      "blockbenchZ",
+      "blockbenchX",
+      "blockbenchY-8"
+    ],
+    "handedness_reflection": false
+  },
+  "bedrock_import": {
+    "reflect_x_bounds_and_pivots": true,
+    "rotation_signs": [
+      -1,
+      -1,
+      1
+    ],
+    "euler_order": "ZYX",
+    "reverse_up_down_uv_endpoints": true,
+    "preserve_signed_uv_sizes": true,
+    "face_uv_rotation": true
+  },
+  "bindings": {
+    "0-head.base": [
+      "head",
+      9
+    ],
+    "1-chest.base": [
+      "torso",
+      8
+    ],
+    "2-chest.leftArm": [
+      "leftArm",
+      16
+    ],
+    "3-chest.leftArm2": [
+      "leftArm",
+      17
+    ],
+    "4-chest.rightArm": [
+      "rightArm",
+      11
+    ],
+    "5-chest.rightArm2": [
+      "rightArm",
+      12
+    ],
+    "6-legs.leftLeg": [
+      "leftLeg",
+      4
+    ],
+    "7-legs.leftLeg2": [
+      "leftLeg",
+      5
+    ],
+    "8-legs.rightLeg": [
+      "rightLeg",
+      1
+    ],
+    "9-legs.rightLeg2": [
+      "rightLeg",
+      2
+    ],
+    "10-feet.leftFoot": [
+      "leftLeg",
+      5
+    ],
+    "11-feet.rightFoot": [
+      "rightLeg",
+      2
+    ]
+  },
+  "geometry_simplified": false,
+  "source": "model-source/geo/Dante_Smirk_v3.bbmodel",
+  "mesh": "src/main/resources/assets/wmc/animmodels/entity/dante_human.json",
+  "texture": "src/main/resources/assets/wmc/textures/entities/dante_human.png",
+  "phase_scope": [
+    1,
+    3
+  ],
+  "texture_copied_verbatim": true,
+  "bbmodel_sha256": "b6b26e99f0d27c3182a3fae3cfa6bcc3760d3371c3ac909ed1c90ffbe6a9c11e",
+  "geo_sha256": "16101a1e51ee95408007ed565aae639e0c0bf2907b1c0756d987c825e62877d6",
+  "texture_sha256": "84edd9cbcc82d75c686ea965d0b29a6488b2f250e3648a2ede652ea37f7d47b7",
+  "mesh_sha256": "b4789a7bdda7ce02b6ece129e29f46bcaa74f4b3c2fc41d7eef89884ec50f1de",
+  "maximum_height": 2.0344177951276916,
+  "horizontal_radius": 0.47483953552624153
+}

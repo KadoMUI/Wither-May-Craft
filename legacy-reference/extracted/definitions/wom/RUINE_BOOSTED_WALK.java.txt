@@ -1,0 +1,1 @@
+        RUINE_BOOSTED_WALK = new MovementAnimation(0.1f, true, "biped/living/ruine_boosted_walk", (Armature)biped);

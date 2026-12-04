@@ -1,0 +1,207 @@
+Compiled from "ClawEnhance.java"
+public class com.hm.efn.mobeffects.ClawEnhance$ClawEffect extends net.minecraft.world.effect.MobEffect {
+  public com.hm.efn.mobeffects.ClawEnhance$ClawEffect();
+    Code:
+       0: aload_0
+       1: getstatic     #21                 // Field net/minecraft/world/effect/MobEffectCategory.NEUTRAL:Lnet/minecraft/world/effect/MobEffectCategory;
+       4: ldc           #22                 // int 9127187
+       6: invokespecial #25                 // Method net/minecraft/world/effect/MobEffect."<init>":(Lnet/minecraft/world/effect/MobEffectCategory;I)V
+       9: return
+
+  public void m_6742_(net.minecraft.world.entity.LivingEntity, int);
+    Code:
+       0: aload_1
+       1: invokevirtual #35                 // Method net/minecraft/world/entity/LivingEntity.m_9236_:()Lnet/minecraft/world/level/Level;
+       4: invokevirtual #41                 // Method net/minecraft/world/level/Level.m_5776_:()Z
+       7: ifne          15
+      10: aload_0
+      11: aload_1
+      12: invokevirtual #45                 // Method applyModifiers:(Lnet/minecraft/world/entity/LivingEntity;)V
+      15: return
+
+  public boolean m_6584_(int, int);
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  private void applyModifiers(net.minecraft.world.entity.LivingEntity);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: getstatic     #58                 // Field yesman/epicfight/world/entity/ai/attribute/EpicFightAttributes.ARMOR_NEGATION:Lnet/minecraftforge/registries/RegistryObject;
+       5: invokevirtual #64                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+       8: checkcast     #66                 // class net/minecraft/world/entity/ai/attributes/Attribute
+      11: getstatic     #70                 // Field com/hm/efn/mobeffects/ClawEnhance.ARMOR_NEGATION_UUID:Ljava/util/UUID;
+      14: ldc           #72                 // String Claw Armor Negation
+      16: invokevirtual #76                 // Method safeAddModifier:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/ai/attributes/Attribute;Ljava/util/UUID;Ljava/lang/String;)V
+      19: aload_0
+      20: aload_1
+      21: getstatic     #79                 // Field yesman/epicfight/world/entity/ai/attribute/EpicFightAttributes.IMPACT:Lnet/minecraftforge/registries/RegistryObject;
+      24: invokevirtual #64                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      27: checkcast     #66                 // class net/minecraft/world/entity/ai/attributes/Attribute
+      30: getstatic     #82                 // Field com/hm/efn/mobeffects/ClawEnhance.IMPACT_UUID:Ljava/util/UUID;
+      33: ldc           #84                 // String Claw Impact
+      35: invokevirtual #76                 // Method safeAddModifier:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/ai/attributes/Attribute;Ljava/util/UUID;Ljava/lang/String;)V
+      38: aload_0
+      39: aload_1
+      40: getstatic     #87                 // Field yesman/epicfight/world/entity/ai/attribute/EpicFightAttributes.STUN_ARMOR:Lnet/minecraftforge/registries/RegistryObject;
+      43: invokevirtual #64                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      46: checkcast     #66                 // class net/minecraft/world/entity/ai/attributes/Attribute
+      49: getstatic     #90                 // Field com/hm/efn/mobeffects/ClawEnhance.STUN_ARMOR_UUID:Ljava/util/UUID;
+      52: ldc           #92                 // String Claw Stun Armor
+      54: invokevirtual #76                 // Method safeAddModifier:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/ai/attributes/Attribute;Ljava/util/UUID;Ljava/lang/String;)V
+      57: aload_0
+      58: aload_1
+      59: getstatic     #95                 // Field yesman/epicfight/world/entity/ai/attribute/EpicFightAttributes.STAMINA_REGEN:Lnet/minecraftforge/registries/RegistryObject;
+      62: invokevirtual #64                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      65: checkcast     #66                 // class net/minecraft/world/entity/ai/attributes/Attribute
+      68: getstatic     #98                 // Field com/hm/efn/mobeffects/ClawEnhance.STAMINA_REGEN_UUID:Ljava/util/UUID;
+      71: ldc           #100                // String Claw Stamina Regen
+      73: invokevirtual #76                 // Method safeAddModifier:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/ai/attributes/Attribute;Ljava/util/UUID;Ljava/lang/String;)V
+      76: aload_0
+      77: aload_1
+      78: getstatic     #106                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22281_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+      81: getstatic     #109                // Field com/hm/efn/mobeffects/ClawEnhance.DAMAGE_UUID:Ljava/util/UUID;
+      84: ldc           #111                // String Claw Damage
+      86: invokevirtual #76                 // Method safeAddModifier:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/ai/attributes/Attribute;Ljava/util/UUID;Ljava/lang/String;)V
+      89: aload_0
+      90: aload_1
+      91: getstatic     #114                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22279_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+      94: getstatic     #117                // Field com/hm/efn/mobeffects/ClawEnhance.SPEED_UUID:Ljava/util/UUID;
+      97: ldc           #119                // String Claw Speed
+      99: invokevirtual #76                 // Method safeAddModifier:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/ai/attributes/Attribute;Ljava/util/UUID;Ljava/lang/String;)V
+     102: aload_0
+     103: aload_1
+     104: getstatic     #122                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22283_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+     107: getstatic     #125                // Field com/hm/efn/mobeffects/ClawEnhance.ATKSPEED_UUID:Ljava/util/UUID;
+     110: ldc           #127                // String Claw AtkSpeed
+     112: invokevirtual #76                 // Method safeAddModifier:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/ai/attributes/Attribute;Ljava/util/UUID;Ljava/lang/String;)V
+     115: aload_0
+     116: aload_1
+     117: getstatic     #130                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22288_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+     120: getstatic     #133                // Field com/hm/efn/mobeffects/ClawEnhance.JUMP_UUID:Ljava/util/UUID;
+     123: ldc           #135                // String Claw Jump
+     125: invokevirtual #76                 // Method safeAddModifier:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/ai/attributes/Attribute;Ljava/util/UUID;Ljava/lang/String;)V
+     128: aload_0
+     129: aload_1
+     130: getstatic     #138                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22284_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+     133: getstatic     #141                // Field com/hm/efn/mobeffects/ClawEnhance.DAMAGE_VULNERABILITY_UUID:Ljava/util/UUID;
+     136: ldc           #143                // String Claw Vulnerability
+     138: ldc2_w        #144                // double -0.25d
+     141: invokevirtual #148                // Method safeAddModifier:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/ai/attributes/Attribute;Ljava/util/UUID;Ljava/lang/String;D)V
+     144: return
+
+  private void removeModifiers(net.minecraft.world.entity.LivingEntity);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: getstatic     #58                 // Field yesman/epicfight/world/entity/ai/attribute/EpicFightAttributes.ARMOR_NEGATION:Lnet/minecraftforge/registries/RegistryObject;
+       5: invokevirtual #64                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+       8: checkcast     #66                 // class net/minecraft/world/entity/ai/attributes/Attribute
+      11: getstatic     #70                 // Field com/hm/efn/mobeffects/ClawEnhance.ARMOR_NEGATION_UUID:Ljava/util/UUID;
+      14: invokevirtual #153                // Method safeRemoveModifier:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/ai/attributes/Attribute;Ljava/util/UUID;)V
+      17: aload_0
+      18: aload_1
+      19: getstatic     #79                 // Field yesman/epicfight/world/entity/ai/attribute/EpicFightAttributes.IMPACT:Lnet/minecraftforge/registries/RegistryObject;
+      22: invokevirtual #64                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      25: checkcast     #66                 // class net/minecraft/world/entity/ai/attributes/Attribute
+      28: getstatic     #82                 // Field com/hm/efn/mobeffects/ClawEnhance.IMPACT_UUID:Ljava/util/UUID;
+      31: invokevirtual #153                // Method safeRemoveModifier:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/ai/attributes/Attribute;Ljava/util/UUID;)V
+      34: aload_0
+      35: aload_1
+      36: getstatic     #87                 // Field yesman/epicfight/world/entity/ai/attribute/EpicFightAttributes.STUN_ARMOR:Lnet/minecraftforge/registries/RegistryObject;
+      39: invokevirtual #64                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      42: checkcast     #66                 // class net/minecraft/world/entity/ai/attributes/Attribute
+      45: getstatic     #90                 // Field com/hm/efn/mobeffects/ClawEnhance.STUN_ARMOR_UUID:Ljava/util/UUID;
+      48: invokevirtual #153                // Method safeRemoveModifier:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/ai/attributes/Attribute;Ljava/util/UUID;)V
+      51: aload_0
+      52: aload_1
+      53: getstatic     #95                 // Field yesman/epicfight/world/entity/ai/attribute/EpicFightAttributes.STAMINA_REGEN:Lnet/minecraftforge/registries/RegistryObject;
+      56: invokevirtual #64                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      59: checkcast     #66                 // class net/minecraft/world/entity/ai/attributes/Attribute
+      62: getstatic     #98                 // Field com/hm/efn/mobeffects/ClawEnhance.STAMINA_REGEN_UUID:Ljava/util/UUID;
+      65: invokevirtual #153                // Method safeRemoveModifier:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/ai/attributes/Attribute;Ljava/util/UUID;)V
+      68: aload_0
+      69: aload_1
+      70: getstatic     #106                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22281_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+      73: getstatic     #109                // Field com/hm/efn/mobeffects/ClawEnhance.DAMAGE_UUID:Ljava/util/UUID;
+      76: invokevirtual #153                // Method safeRemoveModifier:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/ai/attributes/Attribute;Ljava/util/UUID;)V
+      79: aload_0
+      80: aload_1
+      81: getstatic     #114                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22279_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+      84: getstatic     #117                // Field com/hm/efn/mobeffects/ClawEnhance.SPEED_UUID:Ljava/util/UUID;
+      87: invokevirtual #153                // Method safeRemoveModifier:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/ai/attributes/Attribute;Ljava/util/UUID;)V
+      90: aload_0
+      91: aload_1
+      92: getstatic     #122                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22283_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+      95: getstatic     #125                // Field com/hm/efn/mobeffects/ClawEnhance.ATKSPEED_UUID:Ljava/util/UUID;
+      98: invokevirtual #153                // Method safeRemoveModifier:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/ai/attributes/Attribute;Ljava/util/UUID;)V
+     101: aload_0
+     102: aload_1
+     103: getstatic     #130                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22288_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+     106: getstatic     #133                // Field com/hm/efn/mobeffects/ClawEnhance.JUMP_UUID:Ljava/util/UUID;
+     109: invokevirtual #153                // Method safeRemoveModifier:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/ai/attributes/Attribute;Ljava/util/UUID;)V
+     112: aload_0
+     113: aload_1
+     114: getstatic     #138                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22284_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+     117: getstatic     #141                // Field com/hm/efn/mobeffects/ClawEnhance.DAMAGE_VULNERABILITY_UUID:Ljava/util/UUID;
+     120: invokevirtual #153                // Method safeRemoveModifier:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/ai/attributes/Attribute;Ljava/util/UUID;)V
+     123: return
+
+  private void safeAddModifier(net.minecraft.world.entity.LivingEntity, net.minecraft.world.entity.ai.attributes.Attribute, java.util.UUID, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: aload_3
+       4: aload         4
+       6: ldc2_w        #154                // double 0.30000000000000004d
+       9: invokevirtual #148                // Method safeAddModifier:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/ai/attributes/Attribute;Ljava/util/UUID;Ljava/lang/String;D)V
+      12: return
+
+  private void safeAddModifier(net.minecraft.world.entity.LivingEntity, net.minecraft.world.entity.ai.attributes.Attribute, java.util.UUID, java.lang.String, double);
+    Code:
+       0: aload_1
+       1: aload_2
+       2: invokevirtual #163                // Method net/minecraft/world/entity/LivingEntity.m_21051_:(Lnet/minecraft/world/entity/ai/attributes/Attribute;)Lnet/minecraft/world/entity/ai/attributes/AttributeInstance;
+       5: ifnull        60
+       8: new           #12                 // class net/minecraft/world/entity/ai/attributes/AttributeModifier
+      11: dup
+      12: aload_3
+      13: aload         4
+      15: dload         5
+      17: getstatic     #167                // Field net/minecraft/world/entity/ai/attributes/AttributeModifier$Operation.MULTIPLY_TOTAL:Lnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;
+      20: invokespecial #170                // Method net/minecraft/world/entity/ai/attributes/AttributeModifier."<init>":(Ljava/util/UUID;Ljava/lang/String;DLnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;)V
+      23: astore        7
+      25: aload_1
+      26: aload_2
+      27: invokevirtual #163                // Method net/minecraft/world/entity/LivingEntity.m_21051_:(Lnet/minecraft/world/entity/ai/attributes/Attribute;)Lnet/minecraft/world/entity/ai/attributes/AttributeInstance;
+      30: invokestatic  #176                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      33: checkcast     #178                // class net/minecraft/world/entity/ai/attributes/AttributeInstance
+      36: aload         7
+      38: invokevirtual #182                // Method net/minecraft/world/entity/ai/attributes/AttributeInstance.m_22109_:(Lnet/minecraft/world/entity/ai/attributes/AttributeModifier;)Z
+      41: ifne          60
+      44: aload_1
+      45: aload_2
+      46: invokevirtual #163                // Method net/minecraft/world/entity/LivingEntity.m_21051_:(Lnet/minecraft/world/entity/ai/attributes/Attribute;)Lnet/minecraft/world/entity/ai/attributes/AttributeInstance;
+      49: invokestatic  #176                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      52: checkcast     #178                // class net/minecraft/world/entity/ai/attributes/AttributeInstance
+      55: aload         7
+      57: invokevirtual #186                // Method net/minecraft/world/entity/ai/attributes/AttributeInstance.m_22118_:(Lnet/minecraft/world/entity/ai/attributes/AttributeModifier;)V
+      60: return
+
+  private void safeRemoveModifier(net.minecraft.world.entity.LivingEntity, net.minecraft.world.entity.ai.attributes.Attribute, java.util.UUID);
+    Code:
+       0: aload_1
+       1: aload_2
+       2: invokevirtual #163                // Method net/minecraft/world/entity/LivingEntity.m_21051_:(Lnet/minecraft/world/entity/ai/attributes/Attribute;)Lnet/minecraft/world/entity/ai/attributes/AttributeInstance;
+       5: ifnull        23
+       8: aload_1
+       9: aload_2
+      10: invokevirtual #163                // Method net/minecraft/world/entity/LivingEntity.m_21051_:(Lnet/minecraft/world/entity/ai/attributes/Attribute;)Lnet/minecraft/world/entity/ai/attributes/AttributeInstance;
+      13: invokestatic  #176                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      16: checkcast     #178                // class net/minecraft/world/entity/ai/attributes/AttributeInstance
+      19: aload_3
+      20: invokevirtual #194                // Method net/minecraft/world/entity/ai/attributes/AttributeInstance.m_22120_:(Ljava/util/UUID;)V
+      23: return
+}

@@ -1,0 +1,283 @@
+Compiled from "VergilEntity.java"
+public class com.voidjam.occ.entity.VergilEntity extends net.minecraft.world.entity.monster.Monster {
+  private final net.minecraft.server.level.ServerBossEvent bossInfo;
+
+  public com.voidjam.occ.entity.VergilEntity(net.minecraftforge.network.PlayMessages$SpawnEntity, net.minecraft.world.level.Level);
+    Code:
+       0: aload_0
+       1: getstatic     #35                 // Field com/voidjam/occ/init/OccModEntities.VERGIL:Lnet/minecraftforge/registries/RegistryObject;
+       4: invokevirtual #41                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+       7: checkcast     #43                 // class net/minecraft/world/entity/EntityType
+      10: aload_2
+      11: invokespecial #46                 // Method "<init>":(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V
+      14: return
+
+  public com.voidjam.occ.entity.VergilEntity(net.minecraft.world.entity.EntityType<com.voidjam.occ.entity.VergilEntity>, net.minecraft.world.level.Level);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokespecial #54                 // Method net/minecraft/world/entity/monster/Monster."<init>":(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V
+       6: aload_0
+       7: new           #56                 // class net/minecraft/server/level/ServerBossEvent
+      10: dup
+      11: aload_0
+      12: invokevirtual #60                 // Method m_5446_:()Lnet/minecraft/network/chat/Component;
+      15: getstatic     #64                 // Field net/minecraft/world/BossEvent$BossBarColor.BLUE:Lnet/minecraft/world/BossEvent$BossBarColor;
+      18: getstatic     #68                 // Field net/minecraft/world/BossEvent$BossBarOverlay.PROGRESS:Lnet/minecraft/world/BossEvent$BossBarOverlay;
+      21: invokespecial #71                 // Method net/minecraft/server/level/ServerBossEvent."<init>":(Lnet/minecraft/network/chat/Component;Lnet/minecraft/world/BossEvent$BossBarColor;Lnet/minecraft/world/BossEvent$BossBarOverlay;)V
+      24: putfield      #73                 // Field bossInfo:Lnet/minecraft/server/level/ServerBossEvent;
+      27: aload_0
+      28: iconst_0
+      29: putfield      #77                 // Field f_21364_:I
+      32: aload_0
+      33: iconst_0
+      34: invokevirtual #81                 // Method m_21557_:(Z)V
+      37: aload_0
+      38: invokevirtual #85                 // Method m_21530_:()V
+      41: return
+
+  public net.minecraft.network.protocol.Packet<?> m_5654_();
+    Code:
+       0: aload_0
+       1: invokestatic  #97                 // Method net/minecraftforge/network/NetworkHooks.getEntitySpawningPacket:(Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/network/protocol/Packet;
+       4: areturn
+
+  protected void m_8099_();
+    Code:
+       0: aload_0
+       1: invokespecial #100                // Method net/minecraft/world/entity/monster/Monster.m_8099_:()V
+       4: aload_0
+       5: getfield      #104                // Field f_21345_:Lnet/minecraft/world/entity/ai/goal/GoalSelector;
+       8: iconst_1
+       9: new           #7                  // class com/voidjam/occ/entity/VergilEntity$1
+      12: dup
+      13: aload_0
+      14: aload_0
+      15: ldc2_w        #105                // double 1.2d
+      18: iconst_0
+      19: invokespecial #109                // Method com/voidjam/occ/entity/VergilEntity$1."<init>":(Lcom/voidjam/occ/entity/VergilEntity;Lnet/minecraft/world/entity/PathfinderMob;DZ)V
+      22: invokevirtual #115                // Method net/minecraft/world/entity/ai/goal/GoalSelector.m_25352_:(ILnet/minecraft/world/entity/ai/goal/Goal;)V
+      25: aload_0
+      26: getfield      #104                // Field f_21345_:Lnet/minecraft/world/entity/ai/goal/GoalSelector;
+      29: iconst_2
+      30: new           #117                // class net/minecraft/world/entity/ai/goal/RandomStrollGoal
+      33: dup
+      34: aload_0
+      35: dconst_1
+      36: invokespecial #120                // Method net/minecraft/world/entity/ai/goal/RandomStrollGoal."<init>":(Lnet/minecraft/world/entity/PathfinderMob;D)V
+      39: invokevirtual #115                // Method net/minecraft/world/entity/ai/goal/GoalSelector.m_25352_:(ILnet/minecraft/world/entity/ai/goal/Goal;)V
+      42: aload_0
+      43: getfield      #123                // Field f_21346_:Lnet/minecraft/world/entity/ai/goal/GoalSelector;
+      46: iconst_3
+      47: new           #125                // class net/minecraft/world/entity/ai/goal/target/HurtByTargetGoal
+      50: dup
+      51: aload_0
+      52: iconst_0
+      53: anewarray     #127                // class java/lang/Class
+      56: invokespecial #130                // Method net/minecraft/world/entity/ai/goal/target/HurtByTargetGoal."<init>":(Lnet/minecraft/world/entity/PathfinderMob;[Ljava/lang/Class;)V
+      59: invokevirtual #115                // Method net/minecraft/world/entity/ai/goal/GoalSelector.m_25352_:(ILnet/minecraft/world/entity/ai/goal/Goal;)V
+      62: aload_0
+      63: getfield      #104                // Field f_21345_:Lnet/minecraft/world/entity/ai/goal/GoalSelector;
+      66: iconst_4
+      67: new           #132                // class net/minecraft/world/entity/ai/goal/RandomLookAroundGoal
+      70: dup
+      71: aload_0
+      72: invokespecial #135                // Method net/minecraft/world/entity/ai/goal/RandomLookAroundGoal."<init>":(Lnet/minecraft/world/entity/Mob;)V
+      75: invokevirtual #115                // Method net/minecraft/world/entity/ai/goal/GoalSelector.m_25352_:(ILnet/minecraft/world/entity/ai/goal/Goal;)V
+      78: aload_0
+      79: getfield      #104                // Field f_21345_:Lnet/minecraft/world/entity/ai/goal/GoalSelector;
+      82: iconst_5
+      83: new           #137                // class net/minecraft/world/entity/ai/goal/FloatGoal
+      86: dup
+      87: aload_0
+      88: invokespecial #138                // Method net/minecraft/world/entity/ai/goal/FloatGoal."<init>":(Lnet/minecraft/world/entity/Mob;)V
+      91: invokevirtual #115                // Method net/minecraft/world/entity/ai/goal/GoalSelector.m_25352_:(ILnet/minecraft/world/entity/ai/goal/Goal;)V
+      94: return
+
+  public net.minecraft.world.entity.MobType m_6336_();
+    Code:
+       0: getstatic     #146                // Field net/minecraft/world/entity/MobType.f_21640_:Lnet/minecraft/world/entity/MobType;
+       3: areturn
+
+  public boolean m_6785_(double);
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public net.minecraft.sounds.SoundEvent m_7975_(net.minecraft.world.damagesource.DamageSource);
+    Code:
+       0: getstatic     #158                // Field net/minecraftforge/registries/ForgeRegistries.SOUND_EVENTS:Lnet/minecraftforge/registries/IForgeRegistry;
+       3: new           #160                // class net/minecraft/resources/ResourceLocation
+       6: dup
+       7: ldc           #162                // String
+       9: invokespecial #165                // Method net/minecraft/resources/ResourceLocation."<init>":(Ljava/lang/String;)V
+      12: invokeinterface #171,  2          // InterfaceMethod net/minecraftforge/registries/IForgeRegistry.getValue:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraftforge/registries/IForgeRegistryEntry;
+      17: checkcast     #173                // class net/minecraft/sounds/SoundEvent
+      20: areturn
+
+  public net.minecraft.sounds.SoundEvent m_5592_();
+    Code:
+       0: getstatic     #158                // Field net/minecraftforge/registries/ForgeRegistries.SOUND_EVENTS:Lnet/minecraftforge/registries/IForgeRegistry;
+       3: new           #160                // class net/minecraft/resources/ResourceLocation
+       6: dup
+       7: ldc           #162                // String
+       9: invokespecial #165                // Method net/minecraft/resources/ResourceLocation."<init>":(Ljava/lang/String;)V
+      12: invokeinterface #171,  2          // InterfaceMethod net/minecraftforge/registries/IForgeRegistry.getValue:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraftforge/registries/IForgeRegistryEntry;
+      17: checkcast     #173                // class net/minecraft/sounds/SoundEvent
+      20: areturn
+
+  public boolean m_6469_(net.minecraft.world.damagesource.DamageSource, float);
+    Code:
+       0: aload_0
+       1: getfield      #182                // Field f_19853_:Lnet/minecraft/world/level/Level;
+       4: aload_0
+       5: invokevirtual #186                // Method m_20185_:()D
+       8: aload_0
+       9: invokevirtual #189                // Method m_20186_:()D
+      12: aload_0
+      13: invokevirtual #192                // Method m_20189_:()D
+      16: invokestatic  #198                // Method com/voidjam/occ/procedures/AntiComboProcedure.execute:(Lnet/minecraft/world/level/LevelAccessor;DDD)V
+      19: aload_1
+      20: getstatic     #203                // Field net/minecraft/world/damagesource/DamageSource.f_19315_:Lnet/minecraft/world/damagesource/DamageSource;
+      23: if_acmpne     28
+      26: iconst_0
+      27: ireturn
+      28: aload_0
+      29: aload_1
+      30: fload_2
+      31: invokespecial #205                // Method net/minecraft/world/entity/monster/Monster.m_6469_:(Lnet/minecraft/world/damagesource/DamageSource;F)Z
+      34: ireturn
+
+  public void m_6667_(net.minecraft.world.damagesource.DamageSource);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #212                // Method net/minecraft/world/entity/monster/Monster.m_6667_:(Lnet/minecraft/world/damagesource/DamageSource;)V
+       5: aload_0
+       6: getfield      #182                // Field f_19853_:Lnet/minecraft/world/level/Level;
+       9: aload_0
+      10: invokevirtual #186                // Method m_20185_:()D
+      13: aload_0
+      14: invokevirtual #189                // Method m_20186_:()D
+      17: aload_0
+      18: invokevirtual #192                // Method m_20189_:()D
+      21: aload_0
+      22: invokestatic  #217                // Method com/voidjam/occ/procedures/VergilEntityDiesProcedure.execute:(Lnet/minecraft/world/level/LevelAccessor;DDDLnet/minecraft/world/entity/Entity;)V
+      25: return
+
+  public net.minecraft.world.entity.SpawnGroupData m_6518_(net.minecraft.world.level.ServerLevelAccessor, net.minecraft.world.DifficultyInstance, net.minecraft.world.entity.MobSpawnType, net.minecraft.world.entity.SpawnGroupData, net.minecraft.nbt.CompoundTag);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: aload_3
+       4: aload         4
+       6: aload         5
+       8: invokespecial #222                // Method net/minecraft/world/entity/monster/Monster.m_6518_:(Lnet/minecraft/world/level/ServerLevelAccessor;Lnet/minecraft/world/DifficultyInstance;Lnet/minecraft/world/entity/MobSpawnType;Lnet/minecraft/world/entity/SpawnGroupData;Lnet/minecraft/nbt/CompoundTag;)Lnet/minecraft/world/entity/SpawnGroupData;
+      11: astore        6
+      13: aload_0
+      14: invokestatic  #227                // Method com/voidjam/occ/procedures/VergilOnInitialEntitySpawnProcedure.execute:(Lnet/minecraft/world/entity/Entity;)V
+      17: aload         6
+      19: areturn
+
+  public boolean m_6094_();
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  protected void m_7324_(net.minecraft.world.entity.Entity);
+    Code:
+       0: return
+
+  protected void m_6138_();
+    Code:
+       0: return
+
+  public boolean m_6072_();
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public void m_6457_(net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #248                // Method net/minecraft/world/entity/monster/Monster.m_6457_:(Lnet/minecraft/server/level/ServerPlayer;)V
+       5: aload_0
+       6: getfield      #73                 // Field bossInfo:Lnet/minecraft/server/level/ServerBossEvent;
+       9: aload_1
+      10: invokevirtual #251                // Method net/minecraft/server/level/ServerBossEvent.m_6543_:(Lnet/minecraft/server/level/ServerPlayer;)V
+      13: return
+
+  public void m_6452_(net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #256                // Method net/minecraft/world/entity/monster/Monster.m_6452_:(Lnet/minecraft/server/level/ServerPlayer;)V
+       5: aload_0
+       6: getfield      #73                 // Field bossInfo:Lnet/minecraft/server/level/ServerBossEvent;
+       9: aload_1
+      10: invokevirtual #259                // Method net/minecraft/server/level/ServerBossEvent.m_6539_:(Lnet/minecraft/server/level/ServerPlayer;)V
+      13: return
+
+  public void m_8024_();
+    Code:
+       0: aload_0
+       1: invokespecial #262                // Method net/minecraft/world/entity/monster/Monster.m_8024_:()V
+       4: aload_0
+       5: getfield      #73                 // Field bossInfo:Lnet/minecraft/server/level/ServerBossEvent;
+       8: aload_0
+       9: invokevirtual #266                // Method m_21223_:()F
+      12: aload_0
+      13: invokevirtual #269                // Method m_21233_:()F
+      16: fdiv
+      17: invokevirtual #273                // Method net/minecraft/server/level/ServerBossEvent.m_142711_:(F)V
+      20: return
+
+  public static void init();
+    Code:
+       0: return
+
+  public static net.minecraft.world.entity.ai.attributes.AttributeSupplier$Builder createAttributes();
+    Code:
+       0: invokestatic  #281                // Method net/minecraft/world/entity/Mob.m_21552_:()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+       3: astore_0
+       4: aload_0
+       5: getstatic     #287                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22279_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+       8: ldc2_w        #288                // double 0.3d
+      11: invokevirtual #293                // Method net/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder.m_22268_:(Lnet/minecraft/world/entity/ai/attributes/Attribute;D)Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+      14: astore_0
+      15: aload_0
+      16: getstatic     #296                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22276_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+      19: ldc2_w        #297                // double 500.0d
+      22: invokevirtual #293                // Method net/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder.m_22268_:(Lnet/minecraft/world/entity/ai/attributes/Attribute;D)Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+      25: astore_0
+      26: aload_0
+      27: getstatic     #301                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22284_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+      30: ldc2_w        #302                // double 25.0d
+      33: invokevirtual #293                // Method net/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder.m_22268_:(Lnet/minecraft/world/entity/ai/attributes/Attribute;D)Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+      36: astore_0
+      37: aload_0
+      38: getstatic     #306                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22281_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+      41: ldc2_w        #307                // double 6.0d
+      44: invokevirtual #293                // Method net/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder.m_22268_:(Lnet/minecraft/world/entity/ai/attributes/Attribute;D)Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+      47: astore_0
+      48: aload_0
+      49: getstatic     #311                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22277_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+      52: ldc2_w        #312                // double 16.0d
+      55: invokevirtual #293                // Method net/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder.m_22268_:(Lnet/minecraft/world/entity/ai/attributes/Attribute;D)Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+      58: astore_0
+      59: aload_0
+      60: getstatic     #316                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22278_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+      63: dconst_1
+      64: invokevirtual #293                // Method net/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder.m_22268_:(Lnet/minecraft/world/entity/ai/attributes/Attribute;D)Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+      67: astore_0
+      68: aload_0
+      69: getstatic     #319                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22282_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+      72: ldc2_w        #320                // double 3.0d
+      75: invokevirtual #293                // Method net/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder.m_22268_:(Lnet/minecraft/world/entity/ai/attributes/Attribute;D)Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+      78: astore_0
+      79: aload_0
+      80: areturn
+}

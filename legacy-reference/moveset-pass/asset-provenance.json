@@ -1,0 +1,194 @@
+[
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/textures/items/bluerose.png",
+    "target": "src/main/resources/assets/wmc/textures/items/bluerose.png",
+    "sha256": "fafebe60c3fe93ef518deab78a815269bd47ecaf37736c0c2cd9a950c9712fb4"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/textures/items/blueroseitem.png",
+    "target": "src/main/resources/assets/wmc/textures/items/blueroseitem.png",
+    "sha256": "83cdebbc5abcb4ddf5f357cb7332ef230ddd562f934d5940d9a0207f4cd02885"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/textures/items/coyoteitem.png",
+    "target": "src/main/resources/assets/wmc/textures/items/coyoteitem.png",
+    "sha256": "74946f15a881541c3cf44fb5d65d3ec721d14b38b639af1c1524e35a9053f22b"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/textures/items/devilswordsparda.png",
+    "target": "src/main/resources/assets/wmc/textures/items/devilswordsparda.png",
+    "sha256": "61bd73d045f5f1d95f0f820573237ca4d99bef0aa9b90a6ebf0ecd4ad00a102e"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/textures/items/ebony.png",
+    "target": "src/main/resources/assets/wmc/textures/items/ebony.png",
+    "sha256": "b2feed8338e238bfbb107236e691a22bb620200d4856edcfd499200a1666bf55"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/textures/items/eniitem.png",
+    "target": "src/main/resources/assets/wmc/textures/items/eniitem.png",
+    "sha256": "9b3e58328713c68dac5f633f3486268bffca27c7c1a6b706c087eec16ab33ee3"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/textures/items/forceedge.png",
+    "target": "src/main/resources/assets/wmc/textures/items/forceedge.png",
+    "sha256": "a92ba862063e3cec02af82dbf111df0b89f7bfb69662ec26071020333e56d34c"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/textures/items/forceedgetexture.png",
+    "target": "src/main/resources/assets/wmc/textures/items/forceedgetexture.png",
+    "sha256": "350c4e64843cd91b6e59ddfe6eb2280d431eb630791f648fe91e644ee51a4773"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/textures/items/ivory.png",
+    "target": "src/main/resources/assets/wmc/textures/items/ivory.png",
+    "sha256": "0fbaaecdfa5eebd82fabd4b5064309a3783b6e01f68ff340c093037dac1a2e47"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/textures/items/rebellionitem.png",
+    "target": "src/main/resources/assets/wmc/textures/items/rebellionitem.png",
+    "sha256": "54e131daf93e0e7be3e613e77998e18c22eced022f09d0c07434b2856de3cb24"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/textures/items/rebelliontexture.png",
+    "target": "src/main/resources/assets/wmc/textures/items/rebelliontexture.png",
+    "sha256": "f36e96bb72d3d739ea99a594ca43babc773b776a9c1a3830109faea6c17b68b8"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/textures/items/redqueen.png",
+    "target": "src/main/resources/assets/wmc/textures/items/redqueen.png",
+    "sha256": "76d2a44f78c7cadfc677814f5b7dcc793b8d2b4c66c8cfa08d9d31b67608d6d4"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/textures/items/redqueenitem.png",
+    "target": "src/main/resources/assets/wmc/textures/items/redqueenitem.png",
+    "sha256": "06436f7200e0c1464362db8c850ad97afc8ac8c8c73fcf30f23bb6b120a73990"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/textures/items/shotguntexture.png",
+    "target": "src/main/resources/assets/wmc/textures/items/shotguntexture.png",
+    "sha256": "646d052d2424c6ff69e204084aa7beb30016915fa2c1d68965589f88a3b603e7"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/textures/items/sparda.png",
+    "target": "src/main/resources/assets/wmc/textures/items/sparda.png",
+    "sha256": "2eb20dcc0b01316f51484edf997f78f4ce7c220dbee0e78cb8284ef804748aff"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/textures/items/totallynotkalinaitem.png",
+    "target": "src/main/resources/assets/wmc/textures/items/totallynotkalinaitem.png",
+    "sha256": "2382441e723a03b24c26d7c9f3bcd439f8d61d8cbff95fd88d7072ff23e35d43"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/textures/items/totallynotkalinaweapontexture.png",
+    "target": "src/main/resources/assets/wmc/textures/items/totallynotkalinaweapontexture.png",
+    "sha256": "da5ed861729b715841225d3caece93ed44b1f2feeac61443eb7775fcf965df70"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/textures/models/armor/dtarmor__layer_1.png",
+    "target": "src/main/resources/assets/wmc/textures/models/armor/dtarmor__layer_1.png",
+    "sha256": "e8b50e6db4b68acd0630c65869bddebc3e6a7683f7317ee32c35b89f80d08547"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/textures/models/armor/dtarmor__layer_2.png",
+    "target": "src/main/resources/assets/wmc/textures/models/armor/dtarmor__layer_2.png",
+    "sha256": "55e30adf2e3e589232c331939a2b05aa2acd2fcc8188eca83138f356d1711077"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/models/item/custom/bluerose.obj",
+    "target": "src/main/resources/assets/wmc/models/item/custom/bluerose.obj",
+    "sha256": "23f4a5bbf19f3d64442792978e4938a199f89e724bdc35094cc5f22a39c5ce19"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/models/item/custom/forceedge.obj",
+    "target": "src/main/resources/assets/wmc/models/item/custom/forceedge.obj",
+    "sha256": "efe4d74b717e79b7667f87d9603357239aa69c48c16422e87486ff52d682a33d"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/models/item/custom/ivory.obj",
+    "target": "src/main/resources/assets/wmc/models/item/custom/ivory.obj",
+    "sha256": "2ac071e54b4772389ed018618245d243d6e4ae6ca384256c92fe33ad20c7ac2c"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/models/item/custom/rebellion.obj",
+    "target": "src/main/resources/assets/wmc/models/item/custom/rebellion.obj",
+    "sha256": "88be368b686d85c006d22e9a047dfeecced3e4c6cc6621c2f1123a7044112472"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/models/item/custom/redqueen.obj",
+    "target": "src/main/resources/assets/wmc/models/item/custom/redqueen.obj",
+    "sha256": "f06eaf1c64055ae9584af6544855043316a8a2ffff38570e99ab537047988821"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/models/item/custom/shotgun.obj",
+    "target": "src/main/resources/assets/wmc/models/item/custom/shotgun.obj",
+    "sha256": "a0f207e1137e3c588490fd6f7db5ec3b51eaa252ceade67ffaf6d2ec00736382"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/models/item/custom/sparda.obj",
+    "target": "src/main/resources/assets/wmc/models/item/custom/sparda.obj",
+    "sha256": "4394be2cc475d75f1d91e28f49e04c322d9ebc6ec2ae3effa741c4b99f3adb63"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/models/item/custom/totallynotkalina.obj",
+    "target": "src/main/resources/assets/wmc/models/item/custom/totallynotkalina.obj",
+    "sha256": "c29fa70a4e551ca8364b0a4cfe66021e21c7f8e41edad6a2a286ea6bc6cffba8"
+  },
+  {
+    "source_jar": "occ-1.18-v1.2.0.jar",
+    "source": "assets/occ/models/item/custom/trueebony.obj",
+    "target": "src/main/resources/assets/wmc/models/item/custom/trueebony.obj",
+    "sha256": "5d8702f704a5dbc9b6d9df7df9b3a5d1b0f5d2fbb4cb5617ae0201fd89857f3c"
+  },
+  {
+    "source_jar": "WeaponsOfMiracles-18.1.7.38.jar",
+    "source": "assets/wom/animmodels/particle/ruine_plunder_sword.json",
+    "target": "src/main/resources/assets/wmc/animmodels/particle/ruine_plunder_sword.json",
+    "sha256": "9452dce0c77756c037fc4042939001b095ade020c24fbe1a9b41d7cdbbe3e7bc"
+  },
+  {
+    "source_jar": "WeaponsOfMiracles-18.1.7.38.jar",
+    "source": "assets/wom/textures/item/ruine_texture.png",
+    "target": "src/main/resources/assets/wmc/textures/particle/ruine_texture.png",
+    "sha256": "6c72599b7f3dc28f417b6c744f8f8483949babf117f14e5b66b709a71f2c278e"
+  },
+  {
+    "source_jar": "WeaponsOfMiracles-18.1.7.38.jar",
+    "source": "assets/wom/textures/gui/skills/plunder_perdition.png",
+    "target": "src/main/resources/assets/wmc/textures/gui/skills/plunder_perdition.png",
+    "sha256": "206aa77f8a084d5bd3020815e6db67e92301cdeeae7bb249b3a05080ed0b8ca9"
+  },
+  {
+    "source_jar": "WeaponsOfMiracles-18.1.7.38.jar",
+    "source": "assets/wom/textures/particle/agony/weapon_trail/thrust.png",
+    "target": "src/main/resources/assets/wmc/textures/particle/agony/weapon_trail/thrust.png",
+    "sha256": "f906cfb7389ed86806968da8bb9f148ba6d139fb956c161ed431d97ad7719be4"
+  }
+]
